@@ -1,0 +1,240 @@
+{
+  "timestamp": "20261108T164131Z",
+  "funnel": {
+    "generated_answerable": 92,
+    "verified_answerable": 92,
+    "after_development_overlap_filter": 86,
+    "generated_near_miss": 44,
+    "verified_near_miss": 19
+  },
+  "chunks": 80,
+  "models": {
+    "answer": "gpt-4o-mini-2024-07-18",
+    "judge": "gpt-4.1-mini-2025-04-14",
+    "questions": "gpt-4.1-2025-04-14"
+  },
+  "by_condition": {
+    "none": {
+      "n": 86,
+      "citation_correct": 0.13953488372093023,
+      "gold_cited": 0.046511627906976744,
+      "retrieval_hit": 0.9418604651162791,
+      "unresolved": 0.046511627906976744,
+      "default_db": 0.9302325581395349,
+      "false_abstention": 0.011627906976744186,
+      "faithfulness": 0.9782171201814058,
+      "near_miss_abstention": 0.9473684210526315
+    },
+    "document": {
+      "n": 86,
+      "citation_correct": 0.6395348837209303,
+      "gold_cited": 0.6046511627906976,
+      "retrieval_hit": 0.9418604651162791,
+      "unresolved": 0.0,
+      "default_db": 0.18604651162790697,
+      "false_abstention": 0.011627906976744186,
+      "faithfulness": 0.9736323696145125,
+      "near_miss_abstention": 0.9473684210526315
+    },
+    "labels_only": {
+      "n": 86,
+      "citation_correct": 0.8255813953488372,
+      "gold_cited": 0.8488372093023255,
+      "retrieval_hit": 0.9418604651162791,
+      "unresolved": 0.0,
+      "default_db": 0.03488372093023256,
+      "false_abstention": 0.011627906976744186,
+      "faithfulness": 0.9604503643562688,
+      "near_miss_abstention": 0.9473684210526315
+    },
+    "chunk": {
+      "n": 86,
+      "citation_correct": 0.872093023255814,
+      "gold_cited": 0.8604651162790697,
+      "retrieval_hit": 0.9418604651162791,
+      "unresolved": 0.0,
+      "default_db": 0.046511627906976744,
+      "false_abstention": 0.011627906976744186,
+      "faithfulness": 0.9660177404295051,
+      "near_miss_abstention": 1.0
+    }
+  },
+  "P1_document_vs_none": {
+    "n": 86,
+    "first": 0.6395348837209303,
+    "second": 0.13953488372093023,
+    "only_first": 47,
+    "only_second": 4,
+    "p": 2.4163071543625847e-10,
+    "mean_diff": 0.5,
+    "ci95": [
+      0.37209302325581395,
+      0.627906976744186
+    ]
+  },
+  "P2_chunk_vs_document": {
+    "n": 86,
+    "first": 0.872093023255814,
+    "second": 0.6395348837209303,
+    "only_first": 22,
+    "only_second": 2,
+    "p": 3.5881996154785156e-05,
+    "mean_diff": 0.23255813953488372,
+    "ci95": [
+      0.13953488372093023,
+      0.3372093023255814
+    ]
+  },
+  "P3_labels_only_vs_document": {
+    "n": 86,
+    "first": 0.8255813953488372,
+    "second": 0.6395348837209303,
+    "only_first": 17,
+    "only_second": 1,
+    "p": 0.00014495849609375,
+    "mean_diff": 0.18604651162790697,
+    "ci95": [
+      0.10465116279069768,
+      0.27906976744186046
+    ]
+  },
+  "secondary": {
+    "chunk_vs_none_citation_correct": {
+      "n": 86,
+      "first": 0.872093023255814,
+      "second": 0.13953488372093023,
+      "only_first": 66,
+      "only_second": 3,
+      "p": 1.857035033560328e-16,
+      "mean_diff": 0.7325581395348837,
+      "ci95": [
+        0.6162790697674418,
+        0.8372093023255814
+      ]
+    },
+    "gold_document_vs_none": {
+      "n": 86,
+      "first": 0.6046511627906976,
+      "second": 0.046511627906976744,
+      "only_first": 50,
+      "only_second": 2,
+      "p": 6.123990203832363e-13,
+      "mean_diff": 0.5581395348837209,
+      "ci95": [
+        0.4418604651162791,
+        0.6744186046511628
+      ]
+    },
+    "gold_chunk_vs_document": {
+      "n": 86,
+      "first": 0.8604651162790697,
+      "second": 0.6046511627906976,
+      "only_first": 24,
+      "only_second": 2,
+      "p": 1.049041748046875e-05,
+      "mean_diff": 0.2558139534883721,
+      "ci95": [
+        0.1511627906976744,
+        0.36046511627906974
+      ]
+    },
+    "gold_labels_only_vs_document": {
+      "n": 86,
+      "first": 0.8488372093023255,
+      "second": 0.6046511627906976,
+      "only_first": 23,
+      "only_second": 2,
+      "p": 1.9431114196777344e-05,
+      "mean_diff": 0.2441860465116279,
+      "ci95": [
+        0.1511627906976744,
+        0.3488372093023256
+      ]
+    },
+    "chunk_vs_labels_only_citation_correct": {
+      "n": 86,
+      "first": 0.872093023255814,
+      "second": 0.8255813953488372,
+      "only_first": 7,
+      "only_second": 3,
+      "p": 0.34375,
+      "mean_diff": 0.046511627906976744,
+      "ci95": [
+        -0.023255813953488372,
+        0.11627906976744186
+      ]
+    },
+    "retrieval_chunk_vs_document": {
+      "n": 86,
+      "first": 0.9418604651162791,
+      "second": 0.9418604651162791,
+      "only_first": 1,
+      "only_second": 1,
+      "p": 1.0,
+      "mean_diff": 0.0,
+      "ci95": [
+        -0.03488372093023256,
+        0.03488372093023256
+      ]
+    },
+    "faithfulness_labels_only_vs_none": {
+      "n": 84,
+      "mean_diff": -0.017766755825137075,
+      "ci95": [
+        -0.03547633965867049,
+        -0.0029761904761904747
+      ],
+      "non_inferior": true
+    },
+    "faithfulness_chunk_vs_none": {
+      "n": 83,
+      "mean_diff": -0.012755785044941674,
+      "ci95": [
+        -0.032453624019889084,
+        0.004776247848537002
+      ],
+      "non_inferior": true
+    }
+  },
+  "by_language_chunk": {
+    "en": {
+      "gold_cited": 0.8604651162790697,
+      "retrieval_hit": 0.9418604651162791,
+      "false_abstention": 0.011627906976744186
+    },
+    "es": {
+      "gold_cited": 0.813953488372093,
+      "retrieval_hit": 0.9418604651162791,
+      "false_abstention": 0.011627906976744186
+    },
+    "pt": {
+      "gold_cited": 0.8255813953488372,
+      "retrieval_hit": 0.9186046511627907,
+      "false_abstention": 0.011627906976744186
+    },
+    "fr": {
+      "gold_cited": 0.7906976744186046,
+      "retrieval_hit": 0.9069767441860465,
+      "false_abstention": 0.03488372093023256
+    }
+  },
+  "judge_negative_control": {
+    "foreign_claims": 237,
+    "accepted": 62,
+    "accept_rate": 0.2616033755274262
+  },
+  "usage": {
+    "gpt-4o-mini-2024-07-18": {
+      "input": 1284011,
+      "cached": 82688,
+      "output": 70234,
+      "calls": 678
+    },
+    "gpt-4.1-mini-2025-04-14": {
+      "input": 5499019,
+      "cached": 2655872,
+      "output": 55614,
+      "calls": 5310
+    }
+  }
+}

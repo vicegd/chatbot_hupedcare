@@ -1,0 +1,691 @@
+{
+ "answerable": [
+  {
+   "question": "What are the key principles recommended for pharmacological pain management in children with medical illnesses?",
+   "gold": "fictional_analgesic_guideline_summary.pdf",
+   "es": "¿Cuáles son los principios clave recomendados para el manejo farmacológico del dolor en niños con enfermedades médicas?",
+   "pt": "Quais são os principais princípios recomendados para o manejo farmacológico da dor em crianças com doenças médicas?",
+   "fr": "Quels sont les principes clés recommandés pour la prise en charge pharmacologique de la douleur chez les enfants atteints de maladies médicales ?"
+  },
+  {
+   "question": "What is the recommended approach for managing constipation when initiating opioid therapy in children?",
+   "gold": "fictional_analgesic_guideline_summary.pdf",
+   "es": "¿Cuál es el enfoque recomendado para el manejo del estreñimiento al iniciar la terapia con opioides en niños?",
+   "pt": "Qual é a abordagem recomendada para o manejo da constipação ao iniciar a terapia com opioides em crianças?",
+   "fr": "Quelle est l'approche recommandée pour la prise en charge de la constipation lors de l'initiation d'un traitement par opioïdes chez l'enfant ?"
+  },
+  {
+   "question": "How should breakthrough opioid dosing be calculated and administered for children experiencing persistent pain?",
+   "gold": "fictional_analgesic_guideline_summary.pdf",
+   "es": "¿Cómo se debe calcular y administrar la dosis de opioides de rescate en niños que experimentan dolor persistente?",
+   "pt": "Como a dosagem de opioides para dor incidental deve ser calculada e administrada em crianças com dor persistente?",
+   "fr": "Comment le dosage et l'administration des opioïdes de secours doivent-ils être calculés et effectués chez les enfants souffrant de douleurs persistantes ?"
+  },
+  {
+   "question": "What age group is the FLACC scale validated for, and can it be used for older children with cognitive impairment?",
+   "gold": "fictional_flacc_scale_clinical_guide.pdf",
+   "es": "¿Para qué grupo de edad está validada la escala FLACC y puede utilizarse en niños mayores con discapacidad cognitiva?",
+   "pt": "Para qual faixa etária a escala FLACC é validada e ela pode ser utilizada em crianças mais velhas com deficiência cognitiva?",
+   "fr": "Pour quelle tranche d'âge l'échelle FLACC est-elle validée, et peut-elle être utilisée chez les enfants plus âgés présentant une déficience cognitive ?"
+  },
+  {
+   "question": "How is the FLACC score interpreted, and what actions are recommended for different score ranges?",
+   "gold": "fictional_flacc_scale_clinical_guide.pdf",
+   "es": "¿Cómo se interpreta la escala FLACC y qué acciones se recomiendan para los diferentes rangos de puntuación?",
+   "pt": "Como o escore FLACC é interpretado e quais ações são recomendadas para diferentes faixas de pontuação?",
+   "fr": "Comment le score FLACC est-il interprété et quelles actions sont recommandées pour les différentes plages de scores ?"
+  },
+  {
+   "question": "What are the five categories assessed in the FLACC scale, and how are they scored?",
+   "gold": "fictional_flacc_scale_clinical_guide.pdf",
+   "es": "¿Cuáles son las cinco categorías evaluadas en la escala FLACC y cómo se puntúan?",
+   "pt": "Quais são as cinco categorias avaliadas na escala FLACC e como elas são pontuadas?",
+   "fr": "Quelles sont les cinq catégories évaluées dans l'échelle FLACC, et comment sont-elles notées ?"
+  },
+  {
+   "question": "How should clinicians document the use of the FLACC scale and subsequent interventions?",
+   "gold": "fictional_flacc_scale_clinical_guide.pdf",
+   "es": "¿Cómo deben los clínicos documentar el uso de la escala FLACC y las intervenciones subsiguientes?",
+   "pt": "Como os clínicos devem documentar o uso da escala FLACC e as intervenções subsequentes?",
+   "fr": "Comment les cliniciens doivent-ils documenter l’utilisation de l’échelle FLACC et les interventions qui en découlent ?"
+  },
+  {
+   "question": "What age group is the Faces Pain Scale Revised validated for self-report use?",
+   "gold": "fictional_faces_pain_scale_revised.pdf",
+   "es": "¿Para qué grupo de edad está validada la Escala de Caras de Dolor Revisada (Faces Pain Scale Revised) para su uso en autoinforme?",
+   "pt": "Para qual faixa etária a Escala de Faces de Dor Revisada está validada para uso de autorrelato?",
+   "fr": "Pour quelle tranche d'âge l'échelle des visages de la douleur révisée (Faces Pain Scale-Revised) est-elle validée pour l'auto-évaluation ?"
+  },
+  {
+   "question": "How should the Faces Pain Scale Revised be administered to a child?",
+   "gold": "fictional_faces_pain_scale_revised.pdf",
+   "es": "¿Cómo se debe administrar la Escala de Caras para el Dolor Revisada a un niño?",
+   "pt": "Como a Escala de Faces de Dor Revisada deve ser administrada a uma criança?",
+   "fr": "Comment l'échelle des visages pour l'évaluation de la douleur révisée (Faces Pain Scale Revised) doit-elle être administrée à un enfant ?"
+  },
+  {
+   "question": "How is the Faces Pain Scale Revised scored, and how does it align with other pain metrics?",
+   "gold": "fictional_faces_pain_scale_revised.pdf",
+   "es": "¿Cómo se puntúa la Escala de Caras para Dolor Revisada y cómo se compara con otras métricas de dolor?",
+   "pt": "Como é pontuada a Escala de Faces de Dor Revisada e como ela se alinha com outras métricas de dor?",
+   "fr": "Comment l’échelle des visages pour la douleur révisée (Faces Pain Scale – Revised) est-elle cotée, et comment s’aligne-t-elle avec d’autres mesures de la douleur ?"
+  },
+  {
+   "question": "What should be done if a child under 4 years old cannot reliably use the Faces Pain Scale Revised?",
+   "gold": "fictional_faces_pain_scale_revised.pdf",
+   "es": "¿Qué se debe hacer si un niño menor de 4 años no puede utilizar de manera fiable la Escala de Caras para el Dolor Revisada?",
+   "pt": "O que deve ser feito se uma criança com menos de 4 anos de idade não conseguir usar de forma confiável a Escala de Faces de Dor Revisada?",
+   "fr": "Que faut-il faire si un enfant de moins de 4 ans ne peut pas utiliser de manière fiable l'Échelle des visages de la douleur révisée (Faces Pain Scale Revised) ?"
+  },
+  {
+   "question": "What age group is the numerical rating scale appropriate for in pediatric patients?",
+   "gold": "fictional_numerical_rating_scale_pediatric_guide.pdf",
+   "es": "¿Para qué grupo de edad es apropiada la escala de valoración numérica en pacientes pediátricos?",
+   "pt": "Para qual faixa etária a escala numérica de avaliação é apropriada em pacientes pediátricos?",
+   "fr": "Pour quel groupe d'âge l'échelle numérique d'évaluation est-elle appropriée chez les patients pédiatriques ?"
+  },
+  {
+   "question": "How is pain severity categorized based on the numerical rating scale scores?",
+   "gold": "fictional_numerical_rating_scale_pediatric_guide.pdf",
+   "es": "¿Cómo se categoriza la gravedad del dolor según las puntuaciones de la escala numérica de valoración?",
+   "pt": "Como a gravidade da dor é categorizada com base nos escores da escala numérica de avaliação?",
+   "fr": "Comment la gravité de la douleur est-elle catégorisée en fonction des scores de l'échelle numérique d'évaluation ?"
+  },
+  {
+   "question": "What is considered a minimal clinically important difference when using this pain scale?",
+   "gold": "fictional_numerical_rating_scale_pediatric_guide.pdf",
+   "es": "¿Cuál se considera una diferencia mínima clínicamente importante al utilizar esta escala de dolor?",
+   "pt": "O que é considerado uma diferença clínica minimamente importante ao utilizar esta escala de dor?",
+   "fr": "Quelle est la différence minimale cliniquement importante lorsqu’on utilise cette échelle de douleur ?"
+  },
+  {
+   "question": "How does the reliability of this pain scale compare to the visual analogue scale?",
+   "gold": "fictional_numerical_rating_scale_pediatric_guide.pdf",
+   "es": "¿Cómo se compara la fiabilidad de esta escala de dolor con la escala analógica visual?",
+   "pt": "Como a confiabilidade desta escala de dor se compara à escala visual analógica?",
+   "fr": "Comment la fiabilité de cette échelle de douleur se compare-t-elle à l'échelle visuelle analogique ?"
+  },
+  {
+   "question": "What is the minimum CRIES score that indicates significant pain requiring treatment in neonates?",
+   "gold": "fictional_neonatal_pain_assessment_cries_nips.pdf",
+   "es": "¿Cuál es la puntuación mínima en la escala CRIES que indica dolor significativo que requiere tratamiento en neonatos?",
+   "pt": "Qual é a pontuação mínima na escala CRIES que indica dor significativa que requer tratamento em neonatos?",
+   "fr": "Quel est le score minimum au test CRIES indiquant une douleur significative nécessitant un traitement chez les nouveau-nés ?"
+  },
+  {
+   "question": "Which neonatal pain assessment scale is most appropriate for infants below 28 weeks gestational age?",
+   "gold": "fictional_neonatal_pain_assessment_cries_nips.pdf",
+   "es": "¿Qué escala de evaluación del dolor neonatal es más adecuada para los lactantes menores de 28 semanas de edad gestacional?",
+   "pt": "Qual escala de avaliação da dor neonatal é mais apropriada para recém-nascidos com menos de 28 semanas de idade gestacional?",
+   "fr": "Quelle échelle d’évaluation de la douleur néonatale est la plus appropriée pour les nourrissons de moins de 28 semaines d’âge gestationnel ?"
+  },
+  {
+   "question": "How is the 'cry' category scored in the NIPS scale?",
+   "gold": "fictional_neonatal_pain_assessment_cries_nips.pdf",
+   "es": "¿Cómo se puntúa la categoría 'llanto' en la escala NIPS?",
+   "pt": "Como a categoria 'choro' é pontuada na escala NIPS?",
+   "fr": "Comment la catégorie 'pleurs' est-elle cotée dans l'échelle NIPS ?"
+  },
+  {
+   "question": "What is the recommended maximum daily dose of paracetamol for a term neonate (0-28 days old)?",
+   "gold": "fictional_pharmacological_protocol_pediatric_analgesics.pdf",
+   "es": "¿Cuál es la dosis máxima diaria recomendada de paracetamol para un recién nacido a término (0-28 días de vida)?",
+   "pt": "Qual é a dose máxima diária recomendada de paracetamol para um recém-nascido a termo (0-28 dias de vida)?",
+   "fr": "Quelle est la dose quotidienne maximale recommandée de paracétamol pour un nouveau-né à terme (0 à 28 jours) ?"
+  },
+  {
+   "question": "How should morphine be dosed for intravenous bolus administration in opioid-naive pediatric patients?",
+   "gold": "fictional_pharmacological_protocol_pediatric_analgesics.pdf",
+   "es": "¿Cómo se debe dosificar la morfina para la administración en bolo intravenoso en pacientes pediátricos sin exposición previa a opioides?",
+   "pt": "Como a morfina deve ser dosada para administração em bolus intravenoso em pacientes pediátricos sem exposição prévia a opioides?",
+   "fr": "Comment la morphine doit-elle être dosée pour une administration en bolus intraveineux chez les patients pédiatriques naïfs aux opioïdes ?"
+  },
+  {
+   "question": "Which opioid is considered first-line for strong pain management in children, and what are its common side effects and their management?",
+   "gold": "fictional_pharmacological_protocol_pediatric_analgesics.pdf",
+   "es": "¿Qué opioide se considera de primera línea para el manejo del dolor intenso en niños, y cuáles son sus efectos secundarios comunes y su manejo?",
+   "pt": "Qual opioide é considerado de primeira escolha para o manejo de dor intensa em crianças, e quais são seus efeitos colaterais comuns e como eles são manejados?",
+   "fr": "Quel opioïde est considéré comme de première intention pour la prise en charge de douleurs intenses chez l’enfant, et quels sont ses effets secondaires courants ainsi que leur prise en charge ?"
+  },
+  {
+   "question": "What is the oral dosing regimen for ibuprofen in children, and what are its main contraindications?",
+   "gold": "fictional_pharmacological_protocol_pediatric_analgesics.pdf",
+   "es": "¿Cuál es el régimen de dosificación oral de ibuprofeno en niños y cuáles son sus principales contraindicaciones?",
+   "pt": "Qual é o esquema de dosagem oral de ibuprofeno em crianças e quais são as suas principais contraindicações?",
+   "fr": "Quel est le schéma posologique oral de l'ibuprofène chez l'enfant, et quelles sont ses principales contre-indications ?"
+  },
+  {
+   "question": "What are some age-appropriate distraction techniques for managing procedural pain in children?",
+   "gold": "fictional_nonpharmacological_interventions_pediatric_pain.pdf",
+   "es": "¿Cuáles son algunas técnicas de distracción apropiadas para la edad para manejar el dolor procedimental en niños?",
+   "pt": "Quais são algumas técnicas de distração apropriadas para a idade no manejo da dor procedimental em crianças?",
+   "fr": "Quelles sont certaines techniques de distraction adaptées à l'âge pour gérer la douleur procédurale chez les enfants ?"
+  },
+  {
+   "question": "How is sucrose solution used to reduce procedural pain in neonates, and what is its mechanism of action?",
+   "gold": "fictional_nonpharmacological_interventions_pediatric_pain.pdf",
+   "es": "¿Cómo se utiliza la solución de sacarosa para reducir el dolor procedimental en neonatos y cuál es su mecanismo de acción?",
+   "pt": "Como a solução de sacarose é utilizada para reduzir a dor procedimental em neonatos e qual é seu mecanismo de ação?",
+   "fr": "Comment la solution de saccharose est-elle utilisée pour réduire la douleur procédurale chez les nouveau-nés, et quel est son mécanisme d'action ?"
+  },
+  {
+   "question": "What evidence supports the use of cognitive behavioral therapy (CBT) for chronic pediatric pain conditions?",
+   "gold": "fictional_nonpharmacological_interventions_pediatric_pain.pdf",
+   "es": "¿Qué evidencia respalda el uso de la terapia cognitivo-conductual (TCC) para las condiciones de dolor crónico en pediatría?",
+   "pt": "Quais evidências apoiam o uso da terapia cognitivo-comportamental (TCC) para condições de dor crônica em crianças?",
+   "fr": "Quelles preuves soutiennent l'utilisation de la thérapie cognitivo-comportementale (TCC) pour les douleurs chroniques chez l'enfant ?"
+  },
+  {
+   "question": "What precautions should be taken when applying heat or cold therapy for pediatric pain management?",
+   "gold": "fictional_nonpharmacological_interventions_pediatric_pain.pdf",
+   "es": "¿Qué precauciones se deben tomar al aplicar terapia de calor o frío para el manejo del dolor en pacientes pediátricos?",
+   "pt": "Quais precauções devem ser tomadas ao aplicar terapia de calor ou frio para o manejo da dor em pacientes pediátricos?",
+   "fr": "Quelles précautions doivent être prises lors de l'application de la thermothérapie ou de la cryothérapie pour la gestion de la douleur chez l'enfant ?"
+  },
+  {
+   "question": "What is the recommended dosing and timing for oral midazolam as premedication in highly anxious children before surgery?",
+   "gold": "fictional_postoperative_pain_management_protocol.pdf",
+   "es": "¿Cuál es la dosis y el momento recomendados para la administración oral de midazolam como premedicación en niños altamente ansiosos antes de una cirugía?",
+   "pt": "Qual é a dose recomendada e o tempo de administração do midazolam oral como pré-medicação em crianças altamente ansiosas antes da cirurgia?",
+   "fr": "Quelle est la posologie recommandée et le moment d'administration pour le midazolam oral en tant que prémédication chez les enfants très anxieux avant une chirurgie ?"
+  },
+  {
+   "question": "Which regional anesthesia techniques are recommended for inguinal hernia repair in children, and what are their typical doses?",
+   "gold": "fictional_postoperative_pain_management_protocol.pdf",
+   "es": "¿Qué técnicas de anestesia regional se recomiendan para la reparación de hernia inguinal en niños y cuáles son sus dosis habituales?",
+   "pt": "Quais técnicas de anestesia regional são recomendadas para a reparação de hérnia inguinal em crianças, e quais são suas doses típicas?",
+   "fr": "Quelles techniques d’anesthésie régionale sont recommandées pour la cure de hernie inguinale chez l’enfant, et quelles sont leurs doses habituelles ?"
+  },
+  {
+   "question": "What is the protocol for managing moderate pain (FLACC 4-6) in the pediatric PACU according to the pain score algorithm?",
+   "gold": "fictional_postoperative_pain_management_protocol.pdf",
+   "es": "¿Cuál es el protocolo para el manejo del dolor moderado (FLACC 4-6) en la unidad de recuperación postanestésica pediátrica (PACU) según el algoritmo de puntuación del dolor?",
+   "pt": "Qual é o protocolo para manejo da dor moderada (FLACC 4-6) na unidade de recuperação pós-anestésica pediátrica (URPA) de acordo com o algoritmo de avaliação da dor?",
+   "fr": "Quel est le protocole de prise en charge de la douleur modérée (FLACC 4-6) en SSPI pédiatrique selon l’algorithme d’évaluation de la douleur ?"
+  },
+  {
+   "question": "How should parents be educated about pain management and medication dosing before their child is discharged home after surgery?",
+   "gold": "fictional_postoperative_pain_management_protocol.pdf",
+   "es": "¿Cómo se debe educar a los padres sobre el manejo del dolor y la dosificación de medicamentos antes de que su hijo sea dado de alta a casa después de una cirugía?",
+   "pt": "Como os pais devem ser orientados sobre o manejo da dor e a dosagem de medicamentos antes de seu filho receber alta para casa após uma cirurgia?",
+   "fr": "Comment les parents devraient-ils être informés sur la gestion de la douleur et le dosage des médicaments avant que leur enfant ne sorte de l’hôpital après une chirurgie ?"
+  },
+  {
+   "question": "What are the most common types of chronic pain conditions in school-age children and adolescents?",
+   "gold": "fictional_chronic_pain_children_management.pdf",
+   "es": "¿Cuáles son los tipos más comunes de condiciones de dolor crónico en niños en edad escolar y adolescentes?",
+   "pt": "Quais são os tipos mais comuns de condições de dor crônica em crianças em idade escolar e adolescentes?",
+   "fr": "Quels sont les types les plus courants de douleurs chroniques chez les enfants d'âge scolaire et les adolescents ?"
+  },
+  {
+   "question": "What are the red flags that require further investigation in a child presenting with recurrent headaches?",
+   "gold": "fictional_chronic_pain_children_management.pdf",
+   "es": "¿Cuáles son las señales de alarma que requieren una investigación adicional en un niño que presenta cefaleas recurrentes?",
+   "pt": "Quais são os sinais de alerta que exigem investigação adicional em uma criança com cefaleias recorrentes?",
+   "fr": "Quels sont les signes d’alerte qui nécessitent des investigations supplémentaires chez un enfant présentant des céphalées récurrentes ?"
+  },
+  {
+   "question": "What are the core components of an interdisciplinary pain management program for children with chronic pain?",
+   "gold": "fictional_chronic_pain_children_management.pdf",
+   "es": "¿Cuáles son los componentes principales de un programa interdisciplinario de manejo del dolor para niños con dolor crónico?",
+   "pt": "Quais são os componentes principais de um programa interdisciplinar de manejo da dor para crianças com dor crônica?",
+   "fr": "Quels sont les éléments essentiels d’un programme interdisciplinaire de prise en charge de la douleur destiné aux enfants souffrant de douleur chronique ?"
+  },
+  {
+   "question": "Which pharmacological treatments are considered for chronic pain in children, and what is the role of opioids?",
+   "gold": "fictional_chronic_pain_children_management.pdf",
+   "es": "¿Qué tratamientos farmacológicos se consideran para el dolor crónico en niños y cuál es el papel de los opioides?",
+   "pt": "Quais tratamentos farmacológicos são considerados para dor crônica em crianças, e qual é o papel dos opioides?",
+   "fr": "Quels traitements pharmacologiques sont envisagés pour la douleur chronique chez l’enfant, et quel est le rôle des opioïdes ?"
+  },
+  {
+   "question": "What are some non-medicine approaches recommended for managing mild pain in children at home?",
+   "gold": "fictional_caregiver_education_guide_pediatric_pain.pdf",
+   "es": "¿Cuáles son algunos enfoques no farmacológicos recomendados para manejar el dolor leve en niños en casa?",
+   "pt": "Quais são algumas abordagens não medicamentosas recomendadas para o manejo da dor leve em crianças em casa?",
+   "fr": "Quelles sont les approches non médicamenteuses recommandées pour gérer une douleur légère chez les enfants à la maison ?"
+  },
+  {
+   "question": "How can caregivers recognize signs of pain in babies and toddlers?",
+   "gold": "fictional_caregiver_education_guide_pediatric_pain.pdf",
+   "es": "¿Cómo pueden los cuidadores reconocer signos de dolor en bebés y niños pequeños?",
+   "pt": "Como os cuidadores podem reconhecer sinais de dor em bebês e crianças pequenas?",
+   "fr": "Comment les soignants peuvent-ils reconnaître les signes de douleur chez les bébés et les tout-petits ?"
+  },
+  {
+   "question": "Which pain medications should never be given to children under 16 years old?",
+   "gold": "fictional_caregiver_education_guide_pediatric_pain.pdf",
+   "es": "¿Qué medicamentos para el dolor nunca deben administrarse a niños menores de 16 años?",
+   "pt": "Quais medicamentos para dor nunca devem ser administrados a crianças menores de 16 anos?",
+   "fr": "Quels médicaments contre la douleur ne doivent jamais être administrés aux enfants de moins de 16 ans ?"
+  },
+  {
+   "question": "When should a caregiver seek urgent medical help for a child experiencing pain?",
+   "gold": "fictional_caregiver_education_guide_pediatric_pain.pdf",
+   "es": "¿Cuándo debe un cuidador buscar ayuda médica urgente para un niño que experimenta dolor?",
+   "pt": "Quando um cuidador deve procurar ajuda médica urgente para uma criança com dor?",
+   "fr": "Quand un soignant doit-il demander une aide médicale urgente pour un enfant qui ressent de la douleur ?"
+  },
+  {
+   "question": "What is the current IASP definition of pain and how was it revised in 2020?",
+   "gold": "fictional_pain_assessment_training_module_1.html",
+   "es": "¿Cuál es la definición actual de dolor según la IASP y cómo fue revisada en 2020?",
+   "pt": "Qual é a definição atual de dor pela IASP e como ela foi revisada em 2020?",
+   "fr": "Quelle est la définition actuelle de la douleur selon l’IASP et comment a-t-elle été révisée en 2020 ?"
+  },
+  {
+   "question": "What are the main categories of pediatric pain assessment tools and which are appropriate for different age groups?",
+   "gold": "fictional_pain_assessment_training_module_1.html",
+   "es": "¿Cuáles son las principales categorías de herramientas para la evaluación del dolor pediátrico y cuáles son apropiadas para los diferentes grupos de edad?",
+   "pt": "Quais são as principais categorias de instrumentos de avaliação da dor pediátrica e quais são apropriados para diferentes faixas etárias?",
+   "fr": "Quelles sont les principales catégories d’outils d’évaluation de la douleur pédiatrique et lesquels sont appropriés pour les différents groupes d’âge ?"
+  },
+  {
+   "question": "What are some immediate and long-term consequences of undertreated pain in children?",
+   "gold": "fictional_pain_assessment_training_module_1.html",
+   "es": "¿Cuáles son algunas consecuencias inmediatas y a largo plazo del dolor insuficientemente tratado en niños?",
+   "pt": "Quais são algumas consequências imediatas e a longo prazo da dor subtratada em crianças?",
+   "fr": "Quelles sont les conséquences immédiates et à long terme d'une douleur insuffisamment traitée chez les enfants ?"
+  },
+  {
+   "question": "How does the biopsychosocial model explain differences in pain experiences among children with similar injuries?",
+   "gold": "fictional_pain_assessment_training_module_1.html",
+   "es": "¿Cómo explica el modelo biopsicosocial las diferencias en las experiencias de dolor entre niños con lesiones similares?",
+   "pt": "Como o modelo biopsicossocial explica as diferenças nas experiências de dor entre crianças com lesões semelhantes?",
+   "fr": "Comment le modèle biopsychosocial explique-t-il les différences dans l'expérience de la douleur chez les enfants ayant des blessures similaires ?"
+  },
+  {
+   "question": "Which pain scale is most appropriate for assessing pain in a post-operative, intubated neonate and why?",
+   "gold": "fictional_pain_assessment_training_module_2.html",
+   "es": "¿Qué escala de dolor es la más apropiada para evaluar el dolor en un neonato posoperatorio intubado y por qué?",
+   "pt": "Qual escala de dor é mais apropriada para avaliar a dor em um neonato pós-operatório intubado e por quê?",
+   "fr": "Quelle échelle d’évaluation de la douleur est la plus appropriée pour évaluer la douleur chez un nouveau-né post-opératoire intubé et pourquoi ?"
+  },
+  {
+   "question": "What pain scale should be used to assess procedural pain during dressing changes in a 2.5-year-old with burns?",
+   "gold": "fictional_pain_assessment_training_module_2.html",
+   "es": "¿Qué escala de dolor debe utilizarse para evaluar el dolor procedimental durante los cambios de apósito en un niño de 2,5 años con quemaduras?",
+   "pt": "Qual escala de dor deve ser utilizada para avaliar a dor procedimental durante a troca de curativos em uma criança de 2,5 anos com queimaduras?",
+   "fr": "Quelle échelle d'évaluation de la douleur doit être utilisée pour évaluer la douleur procédurale lors des changements de pansement chez un enfant de 2,5 ans présentant des brûlures ?"
+  },
+  {
+   "question": "How should pain be assessed and managed in a 9-year-old child admitted with sickle cell crisis?",
+   "gold": "fictional_pain_assessment_training_module_2.html",
+   "es": "¿Cómo se debe evaluar y manejar el dolor en un niño de 9 años ingresado con una crisis de células falciformes?",
+   "pt": "Como a dor deve ser avaliada e manejada em uma criança de 9 anos internada com crise falciforme?",
+   "fr": "Comment la douleur doit-elle être évaluée et prise en charge chez un enfant de 9 ans admis pour une crise drépanocytaire ?"
+  },
+  {
+   "question": "What comprehensive assessment tools should be used for a 15-year-old adolescent with complex regional pain syndrome (CRPS)?",
+   "gold": "fictional_pain_assessment_training_module_2.html",
+   "es": "¿Qué herramientas de evaluación integral deben utilizarse para un adolescente de 15 años con síndrome de dolor regional complejo (SDRC)?",
+   "pt": "Quais instrumentos de avaliação abrangentes devem ser utilizados para um adolescente de 15 anos com síndrome de dor regional complexa (SDRC)?",
+   "fr": "Quels outils d'évaluation complets devraient être utilisés pour un adolescent de 15 ans atteint du syndrome douloureux régional complexe (SDRC) ?"
+  },
+  {
+   "question": "What pain assessment scales should be used for children of different ages presenting with vaso-occlusive crisis?",
+   "gold": "fictional_sickle_cell_pain_pediatric_protocol.pdf",
+   "es": "¿Qué escalas de evaluación del dolor deben utilizarse para niños de diferentes edades que presentan crisis vaso-oclusiva?",
+   "pt": "Quais escalas de avaliação da dor devem ser utilizadas para crianças de diferentes idades que apresentam crise vaso-oclusiva?",
+   "fr": "Quelles échelles d’évaluation de la douleur doivent être utilisées chez les enfants d’âges différents présentant une crise vaso-occlusive ?"
+  },
+  {
+   "question": "What is the recommended initial dose of IV morphine for pediatric patients experiencing a vaso-occlusive crisis?",
+   "gold": "fictional_sickle_cell_pain_pediatric_protocol.pdf",
+   "es": "¿Cuál es la dosis inicial recomendada de morfina intravenosa para pacientes pediátricos que presentan una crisis vaso-oclusiva?",
+   "pt": "Qual é a dose inicial recomendada de morfina intravenosa para pacientes pediátricos em crise vaso-oclusiva?",
+   "fr": "Quelle est la dose initiale recommandée de morphine IV pour les patients pédiatriques présentant une crise vaso-occlusive ?"
+  },
+  {
+   "question": "What monitoring is required for children receiving opioid analgesia for vaso-occlusive crisis pain?",
+   "gold": "fictional_sickle_cell_pain_pediatric_protocol.pdf",
+   "es": "¿Qué monitoreo se requiere en niños que reciben analgesia con opioides para el dolor por crisis vaso-oclusiva?",
+   "pt": "Quais monitorizações são necessárias para crianças recebendo analgesia opioide devido à dor de crise vaso-oclusiva?",
+   "fr": "Quelle surveillance est nécessaire chez les enfants recevant des antalgiques opioïdes pour une douleur liée à une crise vaso-occlusive ?"
+  },
+  {
+   "question": "What are the discharge criteria for a child hospitalized with vaso-occlusive crisis pain?",
+   "gold": "fictional_sickle_cell_pain_pediatric_protocol.pdf",
+   "es": "¿Cuáles son los criterios de alta para un niño hospitalizado con dolor por crisis vaso-oclusiva?",
+   "pt": "Quais são os critérios de alta para uma criança hospitalizada com dor por crise vaso-oclusiva?",
+   "fr": "Quels sont les critères de sortie pour un enfant hospitalisé pour une douleur liée à une crise vaso-occlusive ?"
+  },
+  {
+   "question": "What are the five categories assessed in this pain scale?",
+   "gold": "fictional_flacc_scale_chart.png",
+   "es": "¿Cuáles son las cinco categorías evaluadas en esta escala de dolor?",
+   "pt": "Quais são as cinco categorias avaliadas nesta escala de dor?",
+   "fr": "Quelles sont les cinq catégories évaluées dans cette échelle de la douleur ?"
+  },
+  {
+   "question": "How is a score of 2 for the LEGS category visually represented?",
+   "gold": "fictional_flacc_scale_chart.png",
+   "es": "¿Cómo se representa visualmente una puntuación de 2 en la categoría de PIERNAS?",
+   "pt": "Como uma pontuação de 2 para a categoria PERNAS é representada visualmente?",
+   "fr": "Comment un score de 2 pour la catégorie JAMBES est-il représenté visuellement ?"
+  },
+  {
+   "question": "What total score range indicates moderate pain according to the scoring legend?",
+   "gold": "fictional_flacc_scale_chart.png",
+   "es": "¿Qué rango de puntuación total indica dolor moderado según la leyenda de puntuación?",
+   "pt": "Qual faixa de pontuação total indica dor moderada de acordo com a legenda de pontuação?",
+   "fr": "Quelle plage de scores totaux indique une douleur modérée selon la légende de cotation ?"
+  },
+  {
+   "question": "How is the CRY category scored from 0 to 2 in terms of sound wave icons?",
+   "gold": "fictional_flacc_scale_chart.png",
+   "es": "¿Cómo se puntúa la categoría LLANTO de 0 a 2 en términos de iconos de ondas sonoras?",
+   "pt": "Como a categoria CHORO é pontuada de 0 a 2 em termos de ícones de ondas sonoras?",
+   "fr": "Comment la catégorie PLEURS est-elle notée de 0 à 2 en termes d’icônes d’ondes sonores ?"
+  },
+  {
+   "question": "What are the recommended medications for mild pain in children according to the WHO two-step analgesic ladder?",
+   "gold": "fictional_analgesic_ladder_infographic.png",
+   "es": "¿Cuáles son los medicamentos recomendados para el dolor leve en niños según la escalera analgésica de dos pasos de la OMS?",
+   "pt": "Quais são os medicamentos recomendados para dor leve em crianças de acordo com a escada analgésica em dois passos da OMS?",
+   "fr": "Quels sont les médicaments recommandés pour la douleur légère chez les enfants selon l'échelle analgésique en deux étapes de l'OMS ?"
+  },
+  {
+   "question": "Which medications are not recommended for pediatric pain management as per the infographic?",
+   "gold": "fictional_analgesic_ladder_infographic.png",
+   "es": "¿Qué medicamentos no se recomiendan para el manejo del dolor pediátrico según la infografía?",
+   "pt": "Quais medicamentos não são recomendados para o manejo da dor pediátrica, de acordo com o infográfico?",
+   "fr": "Quels médicaments ne sont pas recommandés pour la prise en charge de la douleur pédiatrique selon l’infographie ?"
+  },
+  {
+   "question": "For moderate to severe pain in children, which opioid is preferred and how should it be administered?",
+   "gold": "fictional_analgesic_ladder_infographic.png",
+   "es": "Para el dolor moderado a severo en niños, ¿qué opioide se prefiere y cómo debe administrarse?",
+   "pt": "Para dor moderada a intensa em crianças, qual opioide é preferido e como deve ser administrado?",
+   "fr": "Pour une douleur modérée à sévère chez l'enfant, quel opioïde est préféré et comment doit-il être administré ?"
+  },
+  {
+   "question": "Should the dose of non-opioid analgesics for children be determined by weight or age?",
+   "gold": "fictional_analgesic_ladder_infographic.png",
+   "es": "¿La dosis de los analgésicos no opioides para niños debe determinarse según el peso o la edad?",
+   "pt": "A dose de analgésicos não opioides para crianças deve ser determinada pelo peso ou pela idade?",
+   "fr": "La dose d’analgésiques non opioïdes pour les enfants doit-elle être déterminée en fonction du poids ou de l’âge ?"
+  },
+  {
+   "question": "What is the required compliance target for avoiding codeine-containing analgesics in children under 12 years?",
+   "gold": "fictional_pain_management_audit_checklist.pdf",
+   "es": "¿Cuál es el objetivo de cumplimiento requerido para evitar analgésicos que contienen codeína en niños menores de 12 años?",
+   "pt": "Qual é a meta de conformidade exigida para evitar analgésicos contendo codeína em crianças menores de 12 anos?",
+   "fr": "Quel est l'objectif de conformité requis pour éviter les antalgiques contenant de la codéine chez les enfants de moins de 12 ans ?"
+  },
+  {
+   "question": "Is it necessary to document the use of non-pharmacological pain management interventions?",
+   "gold": "fictional_pain_management_audit_checklist.pdf",
+   "es": "¿Es necesario documentar el uso de intervenciones no farmacológicas para el manejo del dolor?",
+   "pt": "É necessário documentar o uso de intervenções não farmacológicas para o manejo da dor?",
+   "fr": "Est-il nécessaire de documenter l'utilisation des interventions non pharmacologiques de gestion de la douleur ?"
+  },
+  {
+   "question": "How soon after admission should a validated pain scale be documented for pediatric patients?",
+   "gold": "fictional_pain_management_audit_checklist.pdf",
+   "es": "¿Cuánto tiempo después del ingreso debe documentarse una escala de dolor validada para pacientes pediátricos?",
+   "pt": "Com que rapidez após a admissão uma escala de dor validada deve ser documentada para pacientes pediátricos?",
+   "fr": "Dans quel délai après l'admission une échelle de douleur validée doit-elle être documentée pour les patients pédiatriques ?"
+  },
+  {
+   "question": "What is the minimum compliance percentage required for regular pain reassessment documentation?",
+   "gold": "fictional_pain_management_audit_checklist.pdf",
+   "es": "¿Cuál es el porcentaje mínimo de cumplimiento requerido para la documentación regular de la reevaluación del dolor?",
+   "pt": "Qual é a porcentagem mínima de conformidade exigida para a documentação regular da reavaliação da dor?",
+   "fr": "Quel est le pourcentage minimal de conformité requis pour la documentation régulière de la réévaluation de la douleur ?"
+  },
+  {
+   "question": "Why is codeine considered unsafe for use in children?",
+   "gold": "fictional_training_module_3_pharmacology.html",
+   "es": "¿Por qué se considera que la codeína es insegura para su uso en niños?",
+   "pt": "Por que a codeína é considerada insegura para uso em crianças?",
+   "fr": "Pourquoi la codéine est-elle considérée comme dangereuse pour les enfants ?"
+  },
+  {
+   "question": "How does the proportion of body water in neonates affect the dosing of hydrophilic drugs like morphine?",
+   "gold": "fictional_training_module_3_pharmacology.html",
+   "es": "¿Cómo afecta la proporción de agua corporal en los neonatos a la dosificación de fármacos hidrofílicos como la morfina?",
+   "pt": "Como a proporção de água corporal em neonatos afeta a dosagem de fármacos hidrofílicos como a morfina?",
+   "fr": "Comment la proportion d'eau corporelle chez les nouveau-nés influence-t-elle le dosage des médicaments hydrophiles comme la morphine ?"
+  },
+  {
+   "question": "What are the main side effects associated with non-selective NSAIDs in pediatric patients?",
+   "gold": "fictional_training_module_3_pharmacology.html",
+   "es": "¿Cuáles son los principales efectos secundarios asociados con los AINEs no selectivos en pacientes pediátricos?",
+   "pt": "Quais são os principais efeitos colaterais associados aos AINEs não seletivos em pacientes pediátricos?",
+   "fr": "Quels sont les principaux effets indésirables associés aux AINS non sélectifs chez les patients pédiatriques ?"
+  },
+  {
+   "question": "How does naloxone work to reverse opioid-induced respiratory depression in children?",
+   "gold": "fictional_training_module_3_pharmacology.html",
+   "es": "¿Cómo actúa la naloxona para revertir la depresión respiratoria inducida por opioides en niños?",
+   "pt": "Como a naloxona atua para reverter a depressão respiratória induzida por opioides em crianças?",
+   "fr": "Comment la naloxone agit-elle pour inverser la dépression respiratoire induite par les opioïdes chez les enfants ?"
+  },
+  {
+   "question": "What percentage of healthcare providers in sub-Saharan Africa and parts of Latin America reported no formal training in pediatric pain assessment?",
+   "gold": "fictional_pediatric_pain_global_disparities.pdf",
+   "es": "¿Qué porcentaje de los proveedores de atención médica en África subsahariana y partes de América Latina reportaron no haber recibido formación formal en la evaluación del dolor pediátrico?",
+   "pt": "Qual porcentagem dos profissionais de saúde na África Subsaariana e em partes da América Latina relataram não ter treinamento formal em avaliação da dor pediátrica?",
+   "fr": "Quel pourcentage de professionnels de santé en Afrique subsaharienne et dans certaines régions d’Amérique latine ont déclaré ne pas avoir reçu de formation formelle à l’évaluation de la douleur pédiatrique ?"
+  },
+  {
+   "question": "What are some of the key barriers to effective pediatric pain management identified in low- and middle-income countries?",
+   "gold": "fictional_pediatric_pain_global_disparities.pdf",
+   "es": "¿Cuáles son algunas de las principales barreras para el manejo efectivo del dolor pediátrico identificadas en países de ingresos bajos y medianos?",
+   "pt": "Quais são algumas das principais barreiras para o manejo eficaz da dor pediátrica identificadas em países de baixa e média renda?",
+   "fr": "Quels sont certains des principaux obstacles à une gestion efficace de la douleur pédiatrique identifiés dans les pays à revenu faible et intermédiaire ?"
+  },
+  {
+   "question": "How does the HUPEDCARE platform aim to address the knowledge deficit in pediatric pain management?",
+   "gold": "fictional_pediatric_pain_global_disparities.pdf",
+   "es": "¿Cómo pretende la plataforma HUPEDCARE abordar el déficit de conocimiento en el manejo del dolor pediátrico?",
+   "pt": "Como a plataforma HUPEDCARE pretende abordar o déficit de conhecimento no manejo da dor pediátrica?",
+   "fr": "Comment la plateforme HUPEDCARE vise-t-elle à combler le déficit de connaissances en gestion de la douleur pédiatrique ?"
+  },
+  {
+   "question": "What cultural factors contribute to the undertreatment of pediatric pain in certain regions?",
+   "gold": "fictional_pediatric_pain_global_disparities.pdf",
+   "es": "¿Qué factores culturales contribuyen al tratamiento insuficiente del dolor pediátrico en ciertas regiones?",
+   "pt": "Quais fatores culturais contribuem para o subtratamento da dor pediátrica em determinadas regiões?",
+   "fr": "Quels facteurs culturels contribuent à la sous-traitance de la douleur pédiatrique dans certaines régions ?"
+  },
+  {
+   "question": "What are the core outcome domains recommended for pediatric pain research according to PedIMMPACT?",
+   "gold": "fictional_pain_measurement_outcome_research.pdf",
+   "es": "¿Cuáles son los dominios principales de resultados recomendados para la investigación del dolor pediátrico según PedIMMPACT?",
+   "pt": "Quais são os domínios centrais de desfecho recomendados para pesquisas sobre dor pediátrica de acordo com o PedIMMPACT?",
+   "fr": "Quels sont les domaines de résultats principaux recommandés pour la recherche sur la douleur pédiatrique selon PedIMMPACT ?"
+  },
+  {
+   "question": "What is the minimal clinically important difference (MCID) for the NRS-11 and FPS-R pain intensity scales in children?",
+   "gold": "fictional_pain_measurement_outcome_research.pdf",
+   "es": "¿Cuál es la diferencia mínima clínicamente importante (MCID) para las escalas de intensidad del dolor NRS-11 y FPS-R en niños?",
+   "pt": "Qual é a diferença clínica minimamente importante (MCID) para as escalas de intensidade da dor NRS-11 e FPS-R em crianças?",
+   "fr": "Quelle est la différence minimale cliniquement importante (MCID) pour les échelles d’intensité de la douleur NRS-11 et FPS-R chez les enfants ?"
+  },
+  {
+   "question": "What reliability and validity criteria should pain measurement scales meet in pediatric pain research?",
+   "gold": "fictional_pain_measurement_outcome_research.pdf",
+   "es": "¿Qué criterios de fiabilidad y validez deben cumplir las escalas de medición del dolor en la investigación del dolor pediátrico?",
+   "pt": "Quais critérios de confiabilidade e validade as escalas de mensuração da dor devem atender em pesquisas sobre dor pediátrica?",
+   "fr": "Quels critères de fiabilité et de validité les échelles de mesure de la douleur doivent-elles respecter dans la recherche sur la douleur pédiatrique ?"
+  },
+  {
+   "question": "What are the recommended minimum sample sizes for pilot studies and adequately powered RCTs in pediatric pain trials?",
+   "gold": "fictional_pain_measurement_outcome_research.pdf",
+   "es": "¿Cuáles son los tamaños mínimos de muestra recomendados para estudios piloto y para ensayos clínicos aleatorizados (ECA) con potencia estadística adecuada en ensayos sobre dolor pediátrico?",
+   "pt": "Quais são os tamanhos mínimos de amostra recomendados para estudos piloto e para ECRs (ensaios clínicos randomizados) com poder estatístico adequado em ensaios de dor pediátrica?",
+   "fr": "Quelles sont les tailles d'échantillon minimales recommandées pour les études pilotes et les essais contrôlés randomisés (ECR) suffisamment puissants dans les essais sur la douleur pédiatrique ?"
+  },
+  {
+   "question": "What are some common painful procedures that neonates undergo in the NICU?",
+   "gold": "fictional_neonatal_procedural_pain_best_practices.pdf",
+   "es": "¿Cuáles son algunos procedimientos dolorosos comunes a los que se someten los neonatos en la UCIN?",
+   "pt": "Quais são alguns procedimentos dolorosos comuns que neonatos sofrem na UTI Neonatal?",
+   "fr": "Quelles sont certaines procédures douloureuses courantes auxquelles les nouveau-nés sont soumis en unité de soins intensifs néonatals (USIN) ?"
+  },
+  {
+   "question": "How should oral sucrose be administered for minor procedures in neonates?",
+   "gold": "fictional_neonatal_procedural_pain_best_practices.pdf",
+   "es": "¿Cómo se debe administrar la sacarosa oral para procedimientos menores en neonatos?",
+   "pt": "Como a sacarose oral deve ser administrada para procedimentos menores em neonatos?",
+   "fr": "Comment le saccharose oral doit-il être administré lors de procédures mineures chez les nouveau-nés ?"
+  },
+  {
+   "question": "What interventions are recommended for moderate procedures such as lumbar puncture or PICC insertion in neonates?",
+   "gold": "fictional_neonatal_procedural_pain_best_practices.pdf",
+   "es": "¿Qué intervenciones se recomiendan para procedimientos moderados como la punción lumbar o la inserción de un PICC en neonatos?",
+   "pt": "Quais intervenções são recomendadas para procedimentos moderados, como punção lombar ou inserção de PICC em neonatos?",
+   "fr": "Quelles interventions sont recommandées pour des procédures modérées telles que la ponction lombaire ou l’insertion d’un PICC chez les nouveau-nés ?"
+  },
+  {
+   "question": "What documentation is required before, during, and after a neonatal procedure involving pain?",
+   "gold": "fictional_neonatal_procedural_pain_best_practices.pdf",
+   "es": "¿Qué documentación se requiere antes, durante y después de un procedimiento neonatal que implique dolor?",
+   "pt": "Quais documentações são exigidas antes, durante e após um procedimento neonatal que envolva dor?",
+   "fr": "Quels documents sont requis avant, pendant et après une procédure néonatale impliquant de la douleur ?"
+  },
+  {
+   "question": "What strategies can be used to encourage adolescents to report pain to healthcare providers?",
+   "gold": "fictional_adolescent_pain_management_guide.pdf",
+   "es": "¿Qué estrategias se pueden utilizar para incentivar a los adolescentes a informar sobre el dolor a los profesionales de la salud?",
+   "pt": "Quais estratégias podem ser utilizadas para incentivar adolescentes a relatar dor aos profissionais de saúde?",
+   "fr": "Quelles stratégies peuvent être utilisées pour encourager les adolescents à signaler leur douleur aux professionnels de santé ?"
+  },
+  {
+   "question": "Why is it important to involve adolescents in decisions about their pain management?",
+   "gold": "fictional_adolescent_pain_management_guide.pdf",
+   "es": "¿Por qué es importante involucrar a los adolescentes en las decisiones sobre el manejo de su dolor?",
+   "pt": "Por que é importante envolver os adolescentes nas decisões sobre o manejo da sua dor?",
+   "fr": "Pourquoi est-il important d'impliquer les adolescents dans les décisions concernant la prise en charge de leur douleur ?"
+  },
+  {
+   "question": "What precautions should be taken when prescribing tricyclic antidepressants to adolescents for pain management?",
+   "gold": "fictional_adolescent_pain_management_guide.pdf",
+   "es": "¿Qué precauciones se deben tomar al prescribir antidepresivos tricíclicos a adolescentes para el manejo del dolor?",
+   "pt": "Quais precauções devem ser tomadas ao prescrever antidepressivos tricíclicos para adolescentes no manejo da dor?",
+   "fr": "Quelles précautions doivent être prises lors de la prescription d'antidépresseurs tricycliques aux adolescents pour la prise en charge de la douleur ?"
+  },
+  {
+   "question": "How should school reintegration be managed for adolescents with chronic pain?",
+   "gold": "fictional_adolescent_pain_management_guide.pdf",
+   "es": "¿Cómo se debe manejar la reintegración escolar en adolescentes con dolor crónico?",
+   "pt": "Como deve ser gerenciada a reintegração escolar de adolescentes com dor crônica?",
+   "fr": "Comment la réintégration scolaire doit-elle être gérée chez les adolescents souffrant de douleur chronique ?"
+  },
+  {
+   "question": "Which pain assessment tools are recommended for non-verbal or pre-verbal children?",
+   "gold": "data base",
+   "es": "¿Qué herramientas de evaluación del dolor se recomiendan para niños no verbales o preverbales?",
+   "pt": "Quais instrumentos de avaliação da dor são recomendados para crianças não verbais ou pré-verbais?",
+   "fr": "Quels outils d'évaluation de la douleur sont recommandés pour les enfants non verbaux ou préverbaux ?"
+  },
+  {
+   "question": "At what age can children reliably use self-report pain scales for pain assessment?",
+   "gold": "data base",
+   "es": "¿A qué edad pueden los niños utilizar de manera fiable las escalas de autoevaluación del dolor para la valoración del dolor?",
+   "pt": "A partir de que idade as crianças podem utilizar de forma confiável as escalas de autoavaliação da dor para avaliação da dor?",
+   "fr": "À partir de quel âge les enfants peuvent-ils utiliser de manière fiable des échelles d’auto-évaluation de la douleur pour l’évaluation de la douleur ?"
+  },
+  {
+   "question": "What are the recommended first-line non-pharmacological interventions for procedural pain in children?",
+   "gold": "data base",
+   "es": "¿Cuáles son las intervenciones no farmacológicas de primera línea recomendadas para el dolor procedimental en niños?",
+   "pt": "Quais são as intervenções não farmacológicas de primeira linha recomendadas para a dor procedimental em crianças?",
+   "fr": "Quelles sont les interventions non pharmacologiques de première intention recommandées pour la douleur procédurale chez l’enfant ?"
+  },
+  {
+   "question": "What is the recommended dosing regimen for oral paracetamol in children?",
+   "gold": "data base",
+   "es": "¿Cuál es el régimen de dosificación recomendado para el paracetamol oral en niños?",
+   "pt": "Qual é o esquema posológico recomendado para o paracetamol oral em crianças?",
+   "fr": "Quel est le schéma posologique recommandé pour le paracétamol oral chez l'enfant ?"
+  }
+ ],
+ "near_miss": [
+  {
+   "question": "How long does it take on average to complete a FLACC assessment in a clinical setting?",
+   "topic_source": "fictional_flacc_scale_clinical_guide.pdf"
+  },
+  {
+   "question": "What are the specific training requirements or certifications needed for clinicians to use the FLACC scale?",
+   "topic_source": "fictional_flacc_scale_clinical_guide.pdf"
+  },
+  {
+   "question": "How long does it typically take to administer the Faces Pain Scale Revised to a child?",
+   "topic_source": "fictional_faces_pain_scale_revised.pdf"
+  },
+  {
+   "question": "What is the recommended protocol for tapering opioids in pediatric patients after prolonged use?",
+   "topic_source": "fictional_pharmacological_protocol_pediatric_analgesics.pdf"
+  },
+  {
+   "question": "What are the specific monitoring parameters for liver function when administering paracetamol to children?",
+   "topic_source": "fictional_pharmacological_protocol_pediatric_analgesics.pdf"
+  },
+  {
+   "question": "What are the long-term developmental outcomes for children who receive non-pharmacological pain interventions in infancy?",
+   "topic_source": "fictional_nonpharmacological_interventions_pediatric_pain.pdf"
+  },
+  {
+   "question": "What is the cost-effectiveness of virtual reality compared to traditional distraction techniques in pediatric pain management?",
+   "topic_source": "fictional_nonpharmacological_interventions_pediatric_pain.pdf"
+  },
+  {
+   "question": "What specific monitoring parameters are required for children receiving a continuous epidural infusion on the ward?",
+   "topic_source": "fictional_postoperative_pain_management_protocol.pdf"
+  },
+  {
+   "question": "What is the exact mechanism underlying functional abdominal pain in children?",
+   "topic_source": "fictional_chronic_pain_children_management.pdf"
+  },
+  {
+   "question": "What is the long-term prognosis for children diagnosed with complex regional pain syndrome?",
+   "topic_source": "fictional_chronic_pain_children_management.pdf"
+  },
+  {
+   "question": "What is the maximum total daily dose of morphine allowed for pediatric patients with vaso-occlusive crisis?",
+   "topic_source": "fictional_sickle_cell_pain_pediatric_protocol.pdf"
+  },
+  {
+   "question": "How long should a child remain on patient-controlled analgesia (PCA) before transitioning to oral medications?",
+   "topic_source": "fictional_sickle_cell_pain_pediatric_protocol.pdf"
+  },
+  {
+   "question": "What are the consequences or actions taken if compliance targets are not met during the audit?",
+   "topic_source": "fictional_pain_management_audit_checklist.pdf"
+  },
+  {
+   "question": "What are the long-term cognitive effects of opioid use in children?",
+   "topic_source": "fictional_training_module_3_pharmacology.html"
+  },
+  {
+   "question": "What is the exact cost of oral morphine in low- and middle-income countries?",
+   "topic_source": "fictional_pediatric_pain_global_disparities.pdf"
+  },
+  {
+   "question": "How many children in sub-Saharan Africa receive adequate pain management annually?",
+   "topic_source": "fictional_pediatric_pain_global_disparities.pdf"
+  },
+  {
+   "question": "What are the contraindications for using oral sucrose in neonates?",
+   "topic_source": "fictional_neonatal_procedural_pain_best_practices.pdf"
+  },
+  {
+   "question": "How long should cognitive behavioral therapy for insomnia (CBT-I) be continued in adolescents with chronic pain?",
+   "topic_source": "fictional_adolescent_pain_management_guide.pdf"
+  },
+  {
+   "question": "What are the long-term side effects of repeated paracetamol use in children?",
+   "topic_source": "data base"
+  }
+ ],
+ "funnel": {
+  "generated_answerable": 92,
+  "verified_answerable": 92,
+  "after_development_overlap_filter": 86,
+  "generated_near_miss": 44,
+  "verified_near_miss": 19
+ }
+}
