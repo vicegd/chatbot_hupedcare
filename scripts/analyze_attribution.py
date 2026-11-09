@@ -188,6 +188,7 @@ def main():
     parser.add_argument("--claims", required=True)
     parser.add_argument("--bank", default=BANK)
     parser.add_argument("--mitigation", help="Run with translated retrieval queries")
+    parser.add_argument("--output", default="analysis.json", help="File name in the results folder")
     args = parser.parse_args()
 
     english = primary_records(args.english)
@@ -202,7 +203,7 @@ def main():
     }
     if args.mitigation:
         result["query_translation"] = mitigation_analysis(translated, primary_records(args.mitigation))
-    path = os.path.join(OUTPUT, "analysis.json")
+    path = os.path.join(OUTPUT, args.output)
     with open(path, "w", encoding="utf-8") as handle:
         json.dump(result, handle, indent=1)
 
