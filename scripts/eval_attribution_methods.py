@@ -44,8 +44,11 @@ import random
 import re
 import statistics
 import sys
+import threading
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from types import SimpleNamespace
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(SCRIPT_DIR, "..")
@@ -119,6 +122,27 @@ def cited_labels(answer):
             if label:
                 labels.append(label)
     return labels
+
+
+class MeteredClient:
+    """Attribute chat tokens to the method running in the current thread."""
+
+    def __init__(self, client):
+        self.embeddings = client.embeddings
+        self.chat = SimpleNamespace(completions=SimpleNamespace(create=self.create))
+        self.inner = client.chat.completions.create
+        self.scope = threading.local()
+        self.lock = threading.Lock()
+        self.usage = collections.defaultdict(collections.Counter)
+
+    def create(self, **kwargs):
+        response = self.inner(**kwargs)
+        with self.lock:
+            counts = self.usage[self.scope.name]
+            counts["input"] += response.usage.prompt_tokens
+            counts["output"] += response.usage.completion_tokens
+            counts["calls"] += 1
+        return response
 
 
 def prompt_with(system_prompt, rule):
@@ -196,10 +220,17 @@ class Methods:
         return None, raw
 
     def embed(self, texts):
-        data = self.client.embeddings.create(model=EMBEDDING_MODEL, input=texts).data
-        return [item.embedding for item in data]
+        for attempt in range(6):
+            try:
+                data = self.client.embeddings.create(model=EMBEDDING_MODEL, input=texts).data
+                return [item.embedding for item in data]
+            except Exception:
+                if attempt == 5:
+                    raise
+                time.sleep(2 ** attempt)
 
     def prepare(self, sample):
+        self.client.scope.name = "unlabelled_answer"
         sample["unlabelled_answer"] = self.ask(self.unlabelled, sample["plain"], sample["question"])
 
     def labelled_answer(self, system, contexts, sample):
@@ -496,10 +527,12 @@ def main():
     raw, labelled, _, retrieved = holdout.build_indexes(corpus, config, api_key, sorted({i["question"] for i in items}))
     for run_item in runs:
         run_item.update(contexts_for(run_item["question"], raw, labelled, retrieved))
-    methods = Methods(client, config)
+    metered = MeteredClient(client)
+    methods = Methods(metered, config)
 
     def run(task):
         name, sample = task
+        metered.scope.name = name
         result = METHODS[name](methods, sample)
         from_document_index = name in DOCUMENT_INDEX
         return {
@@ -510,10 +543,14 @@ def main():
             **result, "cited": sorted(result["cited"]),
         }
 
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    os.makedirs(OUTPUT, exist_ok=True)
     with ThreadPoolExecutor(max_workers=holdout.WORKERS) as pool:
         if any(name in NEEDS_UNLABELLED for name, _ in tasks):
             list(pool.map(methods.prepare, runs))
         records = list(pool.map(run, tasks))
+        with open(os.path.join(OUTPUT, f"generations_{stamp}.json"), "w", encoding="utf-8") as handle:
+            json.dump(records, handle, indent=1, ensure_ascii=False)
         judge_abstention(client, records, pool)
 
     primary = [r for r in records if r["repeat"] == 0]
@@ -523,15 +560,14 @@ def main():
     }
     near_miss = summarize_near_miss([r for r in primary if r["group"] == "near_miss"])
     stable = stability(records)
-    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    os.makedirs(OUTPUT, exist_ok=True)
     path = os.path.join(OUTPUT, f"run_{stamp}.json")
     with open(path, "w", encoding="utf-8") as handle:
         json.dump(
             {
                 "corpus_sha256": hashlib.sha256(corpus.encode()).hexdigest(), "model": config["ai"]["model"],
                 "summary": rows, "near_miss": near_miss, "stability": stable, "records": records,
-                "usage": holdout.usage, "spent_usd": api_budget.spent(),
+                "usage": holdout.usage, "usage_by_method": metered.usage,
+                "runs_by_method": collections.Counter(name for name, _ in tasks), "spent_usd": api_budget.spent(),
             },
             handle, indent=1, ensure_ascii=False,
         )

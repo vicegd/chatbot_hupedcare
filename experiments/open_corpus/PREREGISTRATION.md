@@ -1,6 +1,6 @@
 # Analysis plan: source attribution on the open-access corpus
 
-Written on 2026-11-09, before any answer to the final question bank was generated. The commit that adds this file fixes the code and the plan.
+Written on 2026-11-09, before any answer to the final question bank was generated. The commit that adds this file fixes the code and the plan. A second commit on the same day, also before any such answer, added the cost outcome, the claim-level judge and the human rating.
 
 ## Frozen inputs
 
@@ -39,6 +39,7 @@ A non-significant comparison is reported as inconclusive, not as equivalence. No
 - Mean distinct sources cited, answers without citation, citations outside the retrieved sources, invalid references, unparseable replies, and verified quotes.
 - Near-miss questions: share of answers with no citation and share judged as abstaining.
 - False abstention on answerable questions.
+- Cost: input tokens, output tokens, calls and USD per answer for each method, and the total cost of the study by stage, including pilots and failed runs.
 - Stability: 50 randomly chosen answerable English questions, 5 runs each (seed 20261109): modal citation agreement, identical citations, identical text, and standard deviation of F1.
 
 ## Languages
@@ -46,6 +47,20 @@ A non-significant comparison is reported as inconclusive, not as equivalence. No
 After the English run, three methods are run in the four other languages: chunk, and the two methods with the highest English F1 among clean_prompt, numbered, json_claims, quote_first, posthoc_similarity, posthoc_llm and ablation. Ties are broken by higher precision. If fewer than two differ from each other, the order in this list decides.
 
 For each language and method the analysis reports F1 and its paired difference from English, with the same interval method. These analyses are descriptive. The selection depends on English results, so English performance of the selected methods is not an unbiased estimate.
+
+## Claim-level support (secondary)
+
+F1 shows whether the right document was named, not whether it supports what the answer says. This is measured on the five analysed methods: document, labels_only, chunk, and the two methods selected for the other languages. For these methods, a language-model judge (gpt-4.1-mini-2025-04-14) assesses each claim against the passages of the cited source among those retrieved, on 100 randomly chosen answerable English questions (seed 20261109), for each model run.
+
+## Human rating (after the automatic results)
+
+Nurses from the project rate sentences after the automatic results exist, under these rules, which are fixed before those results are seen:
+
+- 120 items: 21 sentences for each of the five analysed methods (105 in total), sampled with seed 20261109 from cited sentences in primary English answers, in equal numbers across the models run, plus 15 control pairs joining a sentence to a passage from an unrelated answer.
+- Each item shows one sentence and the passages of its cited source. The rater answers whether the passages support the sentence. Raters do not see the method or the model, and items are shuffled.
+- Each item is rated independently by two nurses who read clinical English. Agreement is reported as Cohen's kappa with a bootstrap 95% interval. Disagreements stay in the data as not agreed; they are not resolved afterwards.
+- Reported outcomes are the share supported per method among agreed items with a 95% interval, the acceptance of control pairs, and the sensitivity and specificity of the language-model judge against agreed human ratings.
+- If human ratings contradict the automatic results, both are reported. The rating does not assess clinical accuracy.
 
 ## Run rules
 
