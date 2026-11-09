@@ -74,6 +74,14 @@ Each translated question is translated into English by the answer model for retr
 
 The primary outcome is the paired difference in F1 for chunk between this condition and the earlier language run, in each of the four languages, on the same questions. Each uses a sign-flip permutation test and a document bootstrap as above, corrected together with Holm at alpha 0.05. Secondary outcomes are the gold document at first rank and among the top 6, and F1 relative to English. The language run for comparison is run_20261109T120655Z.json.
 
+## Replication with other models
+
+Added on 2026-11-09, before any answer from these models was generated. Two further answer models are called through OpenRouter: anthropic/claude-haiku-5.5 (closed) and google/gemma-4-31b-it (open weights). Reasoning is disabled and temperature 0 is requested, although the provider may not apply it to every model. Retrieval, passages, prompts and the abstention judge are unchanged.
+
+For each model: the full English run with all methods and the stability subset; chunk alone in the four other languages, because the retrieval step does not depend on the answer model; query translation with chunk and top_chunk, translated by that same model; and the claim-level judge on the same five methods and 100 questions. This replaces the language selection rule for these two models.
+
+The twelve primary comparisons are repeated within each model, with Holm correction within that model, and reported as replications. The gpt-4o-mini results remain the primary analysis.
+
 ## Run rules
 
 - Prompts, methods, parsing and metrics do not change after this commit. Any necessary deviation is reported with its reason.

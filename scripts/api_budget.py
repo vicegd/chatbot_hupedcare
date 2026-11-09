@@ -13,6 +13,10 @@ PRICES = {  # USD per million tokens (input, cached input, output)
     "gpt-4.1-2025-04-14": (2.00, 0.50, 8.00),
     "gpt-4.1-mini-2025-04-14": (0.40, 0.10, 1.60),
     "gpt-4o-mini-2024-07-18": (0.15, 0.075, 0.60),
+    # OpenRouter list prices on 2026-11-09; cached input is charged in full to stay conservative.
+    "anthropic/claude-haiku-5.5": (0.10, 0.10, 0.50),
+    "google/gemma-4-31b-it": (0.20, 0.20, 0.40),
+    "google/gemma-4-26b-a4b-it": (0.09, 0.09, 0.30),
 }
 
 

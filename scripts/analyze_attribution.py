@@ -146,6 +146,23 @@ def top_chunk_by_language(english, translated):
     return rows
 
 
+def mitigation_analysis(baseline, mitigated):
+    """Query translation against the earlier language run, for chunk, on the same questions."""
+    rows = {}
+    for language in LANGUAGES:
+        before = table([r for r in baseline if r["language"] == language], "chunk")
+        after = table([r for r in mitigated if r["language"] == language], "chunk")
+        keys = sorted(after)
+        row = compare([f1(after[k]) for k in keys], [f1(before[k]) for k in keys], [after[k]["gold"] for k in keys])
+        for label, records in (("before", before), ("after", after)):
+            row[f"first_retrieved_is_gold_{label}"] = float(np.mean([records[k]["sources"][0] == records[k]["gold"] for k in keys]))
+            row[f"gold_in_top6_{label}"] = float(np.mean([records[k]["gold"] in records[k]["sources"] for k in keys]))
+        rows[language] = row
+    for name, adjusted in zip(rows, holm([row["p"] for row in rows.values()])):
+        rows[name]["holm_p"] = adjusted
+    return rows
+
+
 def claim_analysis(path):
     with open(path, encoding="utf-8") as handle:
         result = json.load(handle)
@@ -170,6 +187,7 @@ def main():
     parser.add_argument("--languages", required=True)
     parser.add_argument("--claims", required=True)
     parser.add_argument("--bank", default=BANK)
+    parser.add_argument("--mitigation", help="Run with translated retrieval queries")
     args = parser.parse_args()
 
     english = primary_records(args.english)
@@ -182,6 +200,8 @@ def main():
         "exploratory_chunk_vs_first_source": top_chunk_by_language(english, translated),
         "claim_support": claim_analysis(args.claims),
     }
+    if args.mitigation:
+        result["query_translation"] = mitigation_analysis(translated, primary_records(args.mitigation))
     path = os.path.join(OUTPUT, "analysis.json")
     with open(path, "w", encoding="utf-8") as handle:
         json.dump(result, handle, indent=1)
@@ -199,6 +219,14 @@ def main():
     print("\nExploratory: chunk minus first retrieved source")
     for name, row in result["exploratory_chunk_vs_first_source"].items():
         print(f"{name:6}{row['first']:7.3f}{row['second']:7.3f}{row['mean_diff']:8.3f}  [{row['ci95'][0]:.3f}, {row['ci95'][1]:.3f}]  p={row['p']:.4f}  top6={row['gold_in_top6']:.3f}")
+    if args.mitigation:
+        print("\nQuery translation: chunk F1, after minus before")
+        for name, row in result["query_translation"].items():
+            print(
+                f"{name:6}{row['first']:7.3f}{row['second']:7.3f}{row['mean_diff']:8.3f}  [{row['ci95'][0]:.3f}, {row['ci95'][1]:.3f}]  "
+                f"Holm={row['holm_p']:.4f}  top1 {row['first_retrieved_is_gold_before']:.3f}->{row['first_retrieved_is_gold_after']:.3f}  "
+                f"top6 {row['gold_in_top6_before']:.3f}->{row['gold_in_top6_after']:.3f}"
+            )
     print("\nClaim support (secondary): chunk minus method")
     for name, row in result["claim_support"]["comparisons"].items():
         print(f"{name:38}{row['first']:7.3f}{row['second']:7.3f}{row['mean_diff']:8.3f}  [{row['ci95'][0]:.3f}, {row['ci95'][1]:.3f}]  p={row['p']:.4f}")

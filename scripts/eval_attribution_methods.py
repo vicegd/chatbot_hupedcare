@@ -65,6 +65,7 @@ OPEN_CORPUS = os.path.join(ROOT, "experiments", "open_corpus")
 CORPUS = os.path.join(OPEN_CORPUS, "corpus.txt")
 QUESTION_BANK = os.path.join(OPEN_CORPUS, "questions.json")
 EMBEDDING_MODEL = "text-embedding-3-small"
+OPENROUTER_URL = "https://openrouter.ai/api/v1"
 TRANSLATED = ("es", "pt", "tr", "pl")
 # Measured in the smoke test; real passages are shorter, so this should overestimate.
 TOKENS_PER_CALL = (1700, 109)
@@ -131,21 +132,27 @@ def cited_labels(answer):
 class MeteredClient:
     """Attribute chat tokens to the method running in the current thread."""
 
-    def __init__(self, client):
-        self.embeddings = client.embeddings
+    def __init__(self, chat_client, embeddings_client, extra_body=None):
+        self.embeddings = embeddings_client.embeddings
         self.chat = SimpleNamespace(completions=SimpleNamespace(create=self.create))
-        self.inner = client.chat.completions.create
+        self.inner = chat_client.chat.completions.create
+        self.extra_body = extra_body
         self.scope = threading.local()
         self.lock = threading.Lock()
         self.usage = collections.defaultdict(collections.Counter)
 
     def create(self, **kwargs):
+        if self.extra_body:
+            kwargs["extra_body"] = self.extra_body
         response = self.inner(**kwargs)
+        if not response.choices or response.choices[0].message.content is None or response.usage is None:
+            raise RuntimeError("Empty reply from the model")  # the caller's retry loop handles it
         with self.lock:
             counts = self.usage[self.scope.name]
             counts["input"] += response.usage.prompt_tokens
             counts["output"] += response.usage.completion_tokens
             counts["calls"] += 1
+            counts[f"provider: {getattr(response, 'provider', None)}"] += 1
         return response
 
 
@@ -191,9 +198,9 @@ def resolve(references, sample):
 
 
 class Methods:
-    def __init__(self, client, config):
+    def __init__(self, client, config, model):
         self.client = client
-        self.model = config["ai"]["model"]
+        self.model = model
         system = config["ai"]["system_prompt"]
         self.production = system
         self.clean = prompt_with(system, CLEAN_RULE)
@@ -491,6 +498,8 @@ def main():
     parser.add_argument("--stability-questions", type=int, default=50, help="Questions to run repeatedly")
     parser.add_argument("--repeats", type=int, default=5, help="Total runs of each stability question")
     parser.add_argument("--max-usd", type=float, help="Required unless --dry-run")
+    parser.add_argument("--model", help="Answer model; a name with a slash is called through OpenRouter")
+    parser.add_argument("--workers", type=int, default=holdout.WORKERS)
     parser.add_argument("--dry-run", action="store_true", help="Print the planned calls and make none")
     parser.add_argument("--translate-queries", action="store_true", help="Translate each question into English for retrieval only")
     args = parser.parse_args()
@@ -520,7 +529,8 @@ def main():
     items = question_items(bank, languages, args.limit)
     runs, tasks = planned_tasks(items, names, args.stability_questions, args.repeats)
     calls = model_calls(runs, tasks) + (len(items) if args.translate_queries else 0)
-    full, _, output = api_budget.PRICES[config["ai"]["model"]]
+    model = args.model or config["ai"]["model"]
+    full, _, output = api_budget.PRICES[model]
     expected = calls * (TOKENS_PER_CALL[0] * full + TOKENS_PER_CALL[1] * output) / 1e6
     print(f"{len(items)} questions, {len(runs)} runs, {calls} model calls, about {expected:.2f} USD before abstention judging")
     if args.dry_run:
@@ -530,23 +540,29 @@ def main():
     api_key = os.environ["MODEL_API_KEY"]
     client = OpenAI(base_url=config["ai"].get("base_url"), api_key=api_key)
     api_budget.install(args.max_usd)
+    if "/" in model:
+        answer_client = OpenAI(base_url=OPENROUTER_URL, api_key=os.environ["OPENROUTER_API_KEY"])
+        metered = MeteredClient(answer_client, client, extra_body={"reasoning": {"enabled": False}})
+    else:
+        metered = MeteredClient(client, client)
+    metered.scope.name = "query_translation"
 
     questions_asked = sorted({i["question"] for i in items})
     retrieval_query = dict(zip(questions_asked, questions_asked))
     if args.translate_queries:
-        with ThreadPoolExecutor(max_workers=holdout.WORKERS) as pool:
-            retrieval_query = dict(zip(questions_asked, pool.map(
-                lambda q: holdout.chat(client, config["ai"]["model"], [
-                    {"role": "user", "content": QUERY_TRANSLATE_PROMPT.format(question=q)},
-                ]).strip(),
-                questions_asked,
-            )))
+        def translate_query(question):
+            metered.scope.name = "query_translation"
+            return holdout.chat(metered, model, [
+                {"role": "user", "content": QUERY_TRANSLATE_PROMPT.format(question=question)},
+            ]).strip()
+
+        with ThreadPoolExecutor(max_workers=args.workers) as pool:
+            retrieval_query = dict(zip(questions_asked, pool.map(translate_query, questions_asked)))
     raw, labelled, _, retrieved = holdout.build_indexes(corpus, config, api_key, sorted(set(retrieval_query.values())))
     for run_item in runs:
         run_item["retrieval_query"] = retrieval_query[run_item["question"]]
         run_item.update(contexts_for(run_item["retrieval_query"], raw, labelled, retrieved))
-    metered = MeteredClient(client)
-    methods = Methods(metered, config)
+    methods = Methods(metered, config, model)
 
     def run(task):
         name, sample = task
@@ -563,7 +579,7 @@ def main():
 
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     os.makedirs(OUTPUT, exist_ok=True)
-    with ThreadPoolExecutor(max_workers=holdout.WORKERS) as pool:
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
         if any(name in NEEDS_UNLABELLED for name, _ in tasks):
             list(pool.map(methods.prepare, runs))
         records = list(pool.map(run, tasks))
@@ -582,7 +598,7 @@ def main():
     with open(path, "w", encoding="utf-8") as handle:
         json.dump(
             {
-                "corpus_sha256": hashlib.sha256(corpus.encode()).hexdigest(), "model": config["ai"]["model"],
+                "corpus_sha256": hashlib.sha256(corpus.encode()).hexdigest(), "model": model,
                 "summary": rows, "near_miss": near_miss, "stability": stable, "records": records,
                 "usage": holdout.usage, "usage_by_method": metered.usage,
                 "runs_by_method": collections.Counter(name for name, _ in tasks), "spent_usd": api_budget.spent(),
