@@ -82,6 +82,8 @@ For each model: the full English run with all methods and the stability subset; 
 
 The twelve primary comparisons are repeated within each model, with Holm correction within that model, and reported as replications. The gpt-4o-mini results remain the primary analysis.
 
+Deviation from the frozen parsing, made before these runs: Claude Haiku wraps JSON replies in a Markdown code block, so the parser now removes such a block. gpt-4o-mini replies were produced in JSON mode and are not affected.
+
 ## Run rules
 
 - Prompts, methods, parsing and metrics do not change after this commit. Any necessary deviation is reported with its reason.

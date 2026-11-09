@@ -80,6 +80,7 @@ SENTENCE_RE = re.compile(r"(?<=[.!?])\s+|\n+")
 MIN_SENTENCE_CHARS = 15
 JSON_ATTEMPTS = 3
 INVALID = "invalid reference"
+CODE_FENCE_RE = re.compile(r"^```(?:json)?\s*|\s*```$")  # some models wrap JSON in a code block
 QUERY_TRANSLATE_PROMPT = (
     "Translate this question into English, keeping medical terms accurate. "
     "Reply with the translation only.\n\nQuestion: {question}"
@@ -221,7 +222,7 @@ class Methods:
         for _ in range(JSON_ATTEMPTS):
             raw = holdout.chat(self.client, self.model, messages, json_mode=True)
             try:
-                parsed = json.loads(raw)
+                parsed = json.loads(CODE_FENCE_RE.sub("", raw.strip()))
             except json.JSONDecodeError:
                 continue
             if isinstance(parsed, dict) and isinstance(parsed.get(key, []), list) and all(
