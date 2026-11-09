@@ -84,6 +84,10 @@ The twelve primary comparisons are repeated within each model, with Holm correct
 
 Deviation from the frozen parsing, made before these runs: Claude Haiku wraps JSON replies in a Markdown code block, so the parser now removes such a block. gpt-4o-mini replies were produced in JSON mode and are not affected.
 
+Deviation during the replication runs: some google/gemma-4-31b-it calls did not finish, and two runs stalled in the structured-output methods. Calls through OpenRouter were therefore limited to 4,096 output tokens (the longest answer of any other method was about 3,600 characters). The limit applies to the final Gemma English run and to the Gemma language and query translation runs. The Claude Haiku runs and the gpt-4o-mini runs were made without it. In the final Gemma English run, 149 calls reached the limit (json_claims 19, quote_first 53, posthoc_llm 77). Replies that remained unparseable after the retries score 0 under the existing rule: 28 records (posthoc_llm 14, quote_first 12, json_claims 2).
+
+Aborted runs, repeated under the run rules below: the Gemma English run was killed when the session that launched it closed, and its records were lost; the Claude Haiku language run was killed in the same way; and a first Claude Haiku English attempt failed. The next Gemma English run stalled. It was then resumed from its saved records to completion, which the run rules do not allow, and its operational counts and its final scores were seen. That run (run_20261109T161348Z) is excluded. The primary Gemma English run is run_20261109T170742Z, made from scratch afterwards with the same settings and sharing no records with it.
+
 ## Run rules
 
 - Prompts, methods, parsing and metrics do not change after this commit. Any necessary deviation is reported with its reason.

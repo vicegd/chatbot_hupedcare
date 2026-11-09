@@ -66,6 +66,7 @@ CORPUS = os.path.join(OPEN_CORPUS, "corpus.txt")
 QUESTION_BANK = os.path.join(OPEN_CORPUS, "questions.json")
 EMBEDDING_MODEL = "text-embedding-3-small"
 OPENROUTER_URL = "https://openrouter.ai/api/v1"
+REPLICATION_MAX_TOKENS = 4096
 TRANSLATED = ("es", "pt", "tr", "pl")
 # Measured in the smoke test; real passages are shorter, so this should overestimate.
 TOKENS_PER_CALL = (1700, 109)
@@ -130,6 +131,41 @@ def cited_labels(answer):
     return labels
 
 
+class Checkpoint:
+    """Append-only log of paid results, so an interrupted run resumes without paying for them again."""
+
+    def __init__(self, path):
+        self.path = path
+        self.lock = threading.Lock()
+        self.saved = {}
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as handle:
+                for line in handle:
+                    try:
+                        kind, key, value = json.loads(line)
+                    except ValueError:  # a blank separator, or the last line of a killed run
+                        continue
+                    self.saved[json.dumps([kind, key])] = value
+        self.loaded = len(self.saved)
+        self.handle = open(path, "a", encoding="utf-8")
+        self.handle.write("\n")  # a killed run may have left half a line
+
+    def get_or(self, kind, key, compute):
+        token = json.dumps([kind, key])
+        if token in self.saved:
+            return self.saved[token]
+        value = compute()
+        with self.lock:
+            self.saved[token] = value
+            self.handle.write(json.dumps([kind, key, value], ensure_ascii=False) + "\n")
+            self.handle.flush()
+        return value
+
+    def remove(self):
+        self.handle.close()
+        os.remove(self.path)
+
+
 class MeteredClient:
     """Attribute chat tokens to the method running in the current thread."""
 
@@ -145,11 +181,14 @@ class MeteredClient:
     def create(self, **kwargs):
         if self.extra_body:
             kwargs["extra_body"] = self.extra_body
+            # Normal answers stay under 1,000 tokens; this stops runaway generations, which then fail to parse.
+            kwargs["max_tokens"] = REPLICATION_MAX_TOKENS
         response = self.inner(**kwargs)
         if not response.choices or response.choices[0].message.content is None or response.usage is None:
             raise RuntimeError("Empty reply from the model")  # the caller's retry loop handles it
         with self.lock:
             counts = self.usage[self.scope.name]
+            counts[f"finish: {response.choices[0].finish_reason}"] += 1
             counts["input"] += response.usage.prompt_tokens
             counts["output"] += response.usage.completion_tokens
             counts["calls"] += 1
@@ -542,20 +581,31 @@ def main():
     client = OpenAI(base_url=config["ai"].get("base_url"), api_key=api_key)
     api_budget.install(args.max_usd)
     if "/" in model:
-        answer_client = OpenAI(base_url=OPENROUTER_URL, api_key=os.environ["OPENROUTER_API_KEY"])
+        answer_client = OpenAI(base_url=OPENROUTER_URL, api_key=os.environ["OPENROUTER_API_KEY"], timeout=180)
         metered = MeteredClient(answer_client, client, extra_body={"reasoning": {"enabled": False}})
     else:
         metered = MeteredClient(client, client)
     metered.scope.name = "query_translation"
 
+    os.makedirs(OUTPUT, exist_ok=True)
+    design = json.dumps([
+        model, languages, names, args.limit, args.stability_questions, args.repeats, args.translate_queries,
+        hashlib.sha256(corpus.encode()).hexdigest(), bank.get("corpus_sha256"), len(items),
+    ])
+    checkpoint = Checkpoint(os.path.join(OUTPUT, f"checkpoint_{hashlib.sha256(design.encode()).hexdigest()[:16]}.jsonl"))
+    if checkpoint.loaded:
+        print(f"Resuming: {checkpoint.loaded} paid results reused from {checkpoint.path}", flush=True)
+
     questions_asked = sorted({i["question"] for i in items})
     retrieval_query = dict(zip(questions_asked, questions_asked))
     if args.translate_queries:
         def translate_query(question):
-            metered.scope.name = "query_translation"
-            return holdout.chat(metered, model, [
-                {"role": "user", "content": QUERY_TRANSLATE_PROMPT.format(question=question)},
-            ]).strip()
+            def translate():
+                metered.scope.name = "query_translation"
+                return holdout.chat(metered, model, [
+                    {"role": "user", "content": QUERY_TRANSLATE_PROMPT.format(question=question)},
+                ]).strip()
+            return checkpoint.get_or("translation", question, translate)
 
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             retrieval_query = dict(zip(questions_asked, pool.map(translate_query, questions_asked)))
@@ -578,12 +628,23 @@ def main():
             **result, "cited": sorted(result["cited"]),
         }
 
+    def run_key(sample):
+        return [sample["question"], sample["language"], sample["group"], sample["repeat"]]
+
+    def prepare_saved(sample):
+        def answer():
+            methods.prepare(sample)
+            return sample["unlabelled_answer"]
+        sample["unlabelled_answer"] = checkpoint.get_or("unlabelled", run_key(sample), answer)
+
+    def run_saved(task):
+        return checkpoint.get_or("record", [task[0], *run_key(task[1])], lambda: run(task))
+
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + re.sub(r"\W+", "-", model)
-    os.makedirs(OUTPUT, exist_ok=True)
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         if any(name in NEEDS_UNLABELLED for name, _ in tasks):
-            list(pool.map(methods.prepare, runs))
-        records = list(pool.map(run, tasks))
+            list(pool.map(prepare_saved, runs))
+        records = list(pool.map(run_saved, tasks))
         with open(os.path.join(OUTPUT, f"generations_{stamp}.json"), "w", encoding="utf-8") as handle:
             json.dump(records, handle, indent=1, ensure_ascii=False)
         judge_abstention(client, records, pool)
@@ -603,9 +664,11 @@ def main():
                 "summary": rows, "near_miss": near_miss, "stability": stable, "records": records,
                 "usage": holdout.usage, "usage_by_method": metered.usage,
                 "runs_by_method": collections.Counter(name for name, _ in tasks), "spent_usd": api_budget.spent(),
+                "resumed_results": checkpoint.loaded,  # paid by an earlier process, so absent from spent_usd
             },
             handle, indent=1, ensure_ascii=False,
         )
+    checkpoint.remove()
 
     print(f"{len(items)} questions -> {path}")
     for language, table in rows.items():
