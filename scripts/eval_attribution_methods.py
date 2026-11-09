@@ -79,6 +79,10 @@ SENTENCE_RE = re.compile(r"(?<=[.!?])\s+|\n+")
 MIN_SENTENCE_CHARS = 15
 JSON_ATTEMPTS = 3
 INVALID = "invalid reference"
+QUERY_TRANSLATE_PROMPT = (
+    "Translate this question into English, keeping medical terms accurate. "
+    "Reply with the translation only.\n\nQuestion: {question}"
+)
 SEED = 20261109
 MODEL_FREE = {"top_chunk", "all_retrieved"}
 DOCUMENT_INDEX = {"none", "document", "labels_only"}
@@ -488,11 +492,14 @@ def main():
     parser.add_argument("--repeats", type=int, default=5, help="Total runs of each stability question")
     parser.add_argument("--max-usd", type=float, help="Required unless --dry-run")
     parser.add_argument("--dry-run", action="store_true", help="Print the planned calls and make none")
+    parser.add_argument("--translate-queries", action="store_true", help="Translate each question into English for retrieval only")
     args = parser.parse_args()
     if not args.dry_run and args.max_usd is None:
         parser.error("--max-usd is required for a paid run")
     names = args.methods.split(",") if args.methods else list(METHODS)
     languages = args.languages.split(",")
+    if args.translate_queries and "en" in languages:
+        parser.error("--translate-queries applies to translated questions only")
     if set(names) - set(METHODS) or set(languages) - {"en", *TRANSLATED}:
         parser.error("Unknown method or language")
 
@@ -512,7 +519,7 @@ def main():
 
     items = question_items(bank, languages, args.limit)
     runs, tasks = planned_tasks(items, names, args.stability_questions, args.repeats)
-    calls = model_calls(runs, tasks)
+    calls = model_calls(runs, tasks) + (len(items) if args.translate_queries else 0)
     full, _, output = api_budget.PRICES[config["ai"]["model"]]
     expected = calls * (TOKENS_PER_CALL[0] * full + TOKENS_PER_CALL[1] * output) / 1e6
     print(f"{len(items)} questions, {len(runs)} runs, {calls} model calls, about {expected:.2f} USD before abstention judging")
@@ -524,9 +531,20 @@ def main():
     client = OpenAI(base_url=config["ai"].get("base_url"), api_key=api_key)
     api_budget.install(args.max_usd)
 
-    raw, labelled, _, retrieved = holdout.build_indexes(corpus, config, api_key, sorted({i["question"] for i in items}))
+    questions_asked = sorted({i["question"] for i in items})
+    retrieval_query = dict(zip(questions_asked, questions_asked))
+    if args.translate_queries:
+        with ThreadPoolExecutor(max_workers=holdout.WORKERS) as pool:
+            retrieval_query = dict(zip(questions_asked, pool.map(
+                lambda q: holdout.chat(client, config["ai"]["model"], [
+                    {"role": "user", "content": QUERY_TRANSLATE_PROMPT.format(question=q)},
+                ]).strip(),
+                questions_asked,
+            )))
+    raw, labelled, _, retrieved = holdout.build_indexes(corpus, config, api_key, sorted(set(retrieval_query.values())))
     for run_item in runs:
-        run_item.update(contexts_for(run_item["question"], raw, labelled, retrieved))
+        run_item["retrieval_query"] = retrieval_query[run_item["question"]]
+        run_item.update(contexts_for(run_item["retrieval_query"], raw, labelled, retrieved))
     metered = MeteredClient(client)
     methods = Methods(metered, config)
 
@@ -537,7 +555,7 @@ def main():
         from_document_index = name in DOCUMENT_INDEX
         return {
             "method": name, "repeat": sample["repeat"], "question": sample["question"], "gold": sample["gold"],
-            "language": sample["language"], "group": sample["group"],
+            "language": sample["language"], "group": sample["group"], "retrieval_query": sample["retrieval_query"],
             "sources": sample["doc_sources" if from_document_index else "sources"],
             "chunk_ids": sample["doc_ids" if from_document_index else "chunk_ids"],
             **result, "cited": sorted(result["cited"]),

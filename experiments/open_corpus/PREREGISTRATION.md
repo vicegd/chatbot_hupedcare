@@ -66,6 +66,14 @@ Nurses from the project rate sentences after the automatic results exist, under 
 - Reported outcomes are the share supported per method among agreed items with a 95% interval, the acceptance of control pairs, and the sensitivity and specificity of the language-model judge against agreed human ratings.
 - If human ratings contradict the automatic results, both are reported. The rating does not assess clinical accuracy.
 
+## Query translation (added after the language results were seen)
+
+Attribution was worse in Turkish and Polish, and the gold document reached the model less often. This second experiment tests one mitigation. It is reported as a separate study, designed after those results.
+
+Each translated question is translated into English by the answer model for retrieval only. The model still receives the original question and answers it from the passages retrieved for the translation. The methods are chunk and top_chunk.
+
+The primary outcome is the paired difference in F1 for chunk between this condition and the earlier language run, in each of the four languages, on the same questions. Each uses a sign-flip permutation test and a document bootstrap as above, corrected together with Holm at alpha 0.05. Secondary outcomes are the gold document at first rank and among the top 6, and F1 relative to English. The language run for comparison is run_20261109T120655Z.json.
+
 ## Run rules
 
 - Prompts, methods, parsing and metrics do not change after this commit. Any necessary deviation is reported with its reason.
