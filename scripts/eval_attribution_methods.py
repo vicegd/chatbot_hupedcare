@@ -578,7 +578,7 @@ def main():
             **result, "cited": sorted(result["cited"]),
         }
 
-    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + re.sub(r"\W+", "-", model)
     os.makedirs(OUTPUT, exist_ok=True)
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         if any(name in NEEDS_UNLABELLED for name, _ in tasks):
