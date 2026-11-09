@@ -50,7 +50,11 @@ For each language and method the analysis reports F1 and its paired difference f
 
 ## Claim-level support (secondary)
 
-F1 shows whether the right document was named, not whether it supports what the answer says. This is measured on the five analysed methods: document, labels_only, chunk, and the two methods selected for the other languages. For these methods, a language-model judge (gpt-4.1-mini-2025-04-14) assesses each claim against the passages of the cited source among those retrieved, on 100 randomly chosen answerable English questions (seed 20261109), for each model run.
+F1 shows whether the right document was named, not whether it supports what the answer says. This is measured on the five analysed methods: document, labels_only, chunk, and the two methods selected for the other languages. For these methods, a language-model judge (gpt-4.1-mini-2025-04-14) assesses each claim against the passages of the cited source among those retrieved, on 100 randomly chosen answerable English questions (seed 20261109), for each model run. The two selected methods are ablation and clean_prompt, chosen by the rule above from the English run.
+
+An answer's support is the share of its claims the judge finds supported. An answer is fully supported if that share is at least 0.8. Answers that abstain, have no citation, or have no claims score 0. A control tests claims from another question against each passage set, using the chunk method, to measure judge leniency.
+
+Exploratory, added after the English F1 results were seen: top_chunk is scored on the answer written without labels (the one used by ablation), to test whether naming the first retrieved source is also enough at claim level. Its result does not enter any corrected comparison.
 
 ## Human rating (after the automatic results)
 
