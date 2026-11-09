@@ -1,0 +1,68 @@
+# Analysis plan: source attribution on the open-access corpus
+
+Written on 2026-11-09, before any answer to the final question bank was generated. The commit that adds this file fixes the code and the plan.
+
+## Frozen inputs
+
+| Input | Value |
+|---|---|
+| Corpus | corpus.txt, 112 English documents, SHA-256 fd56b8230d2213cd99b18204e5c3f485dbed00b3cdeb74fa560a6be85ee7c5de |
+| Question bank | questions.json, 418 answerable and 185 near-miss questions, SHA-256 1cd45ba0f70c88ff22c3272ef264728ccb67478ab6862c9c20ec678c461b716c |
+| Answer model | gpt-4o-mini-2024-07-18, temperature 0 |
+| Retrieval | text-embedding-3-small, top 6, chunks of 1100 characters with overlap 200 |
+| Languages | English; Spanish, Portuguese, Turkish and Polish as translated queries over the English corpus |
+
+## Unit of analysis and primary outcome
+
+The unit is one answerable English question, using its first complete run (repeat 0). The primary outcome is gold-source F1 over the distinct sources an answer cites: 0 if the gold source is not cited, otherwise 2p/(p+1), where p is 1 divided by the number of distinct cited sources.
+
+An answer with no citation, an unparseable reply, or an abstention scores 0. Citation of a source that was not retrieved counts as a wrong source. No question is excluded after this point.
+
+## Primary comparisons
+
+Twelve paired comparisons of F1, each two-sided, corrected together with the Holm procedure at alpha 0.05:
+
+1. document vs none
+2. labels_only vs document
+3. chunk vs document
+4. chunk vs labels_only
+5. chunk vs top_chunk
+6. to 12. each of clean_prompt, numbered, json_claims, quote_first, posthoc_similarity, posthoc_llm and ablation vs chunk
+
+Each comparison reports the mean paired difference, a sign-flip permutation test on question-level differences (10,000 permutations, seed 20261109), and a 95% bootstrap interval resampling gold documents (10,000 samples, same seed), because questions from one document are not independent.
+
+A non-significant comparison is reported as inconclusive, not as equivalence. No method is declared best unless it differs significantly from the reference.
+
+## Secondary outcomes (descriptive, no correction)
+
+- Recall and precision of the gold source; exact McNemar test on recall for the twelve comparisons.
+- Mean distinct sources cited, answers without citation, citations outside the retrieved sources, invalid references, unparseable replies, and verified quotes.
+- Near-miss questions: share of answers with no citation and share judged as abstaining.
+- False abstention on answerable questions.
+- Stability: 50 randomly chosen answerable English questions, 5 runs each (seed 20261109): modal citation agreement, identical citations, identical text, and standard deviation of F1.
+
+## Languages
+
+After the English run, three methods are run in the four other languages: chunk, and the two methods with the highest English F1 among clean_prompt, numbered, json_claims, quote_first, posthoc_similarity, posthoc_llm and ablation. Ties are broken by higher precision. If fewer than two differ from each other, the order in this list decides.
+
+For each language and method the analysis reports F1 and its paired difference from English, with the same interval method. These analyses are descriptive. The selection depends on English results, so English performance of the selected methods is not an unbiased estimate.
+
+## Run rules
+
+- Prompts, methods, parsing and metrics do not change after this commit. Any necessary deviation is reported with its reason.
+- The first complete run is primary. If a run aborts, its partial records are not inspected and the run is repeated, and this is reported.
+- Other models, if run, follow this plan and are reported as replications.
+- Citation correctness by a language-model judge is not part of this plan. Any later use is exploratory.
+
+## Disclosed before this plan
+
+- Earlier results on a fictional corpus (86 answerable questions) motivated this study.
+- A 20-question smoke test on that earlier bank compared the methods. It is not used here.
+- The final pipeline was tested on 26 questions from a pilot bank over 5 documents, excluding every question also in the final bank. Only operational counts were inspected: no citation, invalid references, parse errors and tokens. Gold-source scores were not inspected.
+
+## Known limitations
+
+- Questions and translations are model-generated. Translations were not reviewed by native speakers when this plan was frozen.
+- The corpus is published literature used as test material. It was selected by title and metadata.
+- Each question has a single gold source. Questions also answered by another retrieved passage were removed, using a language-model check on the per-chunk index.
+- This evaluation measures attribution behaviour, not clinical accuracy or safety.

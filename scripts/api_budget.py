@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""
+Hard spending limit for the evaluation scripts.
+
+Counts the chat tokens recorded by eval_holdout_provenance.chat and refuses new calls once
+the limit is reached. Calls already in flight finish, so a run can overshoot by at most one
+call per worker. Embeddings are not counted; a full corpus index costs about 0.04 USD.
+"""
+
+import eval_holdout_provenance as holdout
+
+PRICES = {  # USD per million tokens (input, cached input, output)
+    "gpt-4.1-2025-04-14": (2.00, 0.50, 8.00),
+    "gpt-4.1-mini-2025-04-14": (0.40, 0.10, 1.60),
+    "gpt-4o-mini-2024-07-18": (0.15, 0.075, 0.60),
+}
+
+
+class BudgetExceeded(RuntimeError):
+    pass
+
+
+def cost(model, counts):
+    full, cached, output = PRICES[model]
+    uncached = counts["input"] - counts["cached"]
+    return (uncached * full + counts["cached"] * cached + counts["output"] * output) / 1e6
+
+
+def spent():
+    return sum(cost(model, counts) for model, counts in holdout.usage.items())
+
+
+def install(limit):
+    """Make every chat call fail once the recorded spending reaches the limit."""
+    original = holdout.chat
+
+    def guarded(client, model, *args, **kwargs):
+        if model not in PRICES:
+            raise BudgetExceeded(f"No price recorded for {model}")
+        if spent() >= limit:
+            raise BudgetExceeded(f"Spending limit of {limit} USD reached")
+        return original(client, model, *args, **kwargs)
+
+    holdout.chat = guarded
