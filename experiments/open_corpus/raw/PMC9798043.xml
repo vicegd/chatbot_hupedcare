@@ -1,0 +1,921 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="pne212088" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Paediatr Neonatal Pain</journal-id><journal-id journal-id-type="iso-abbrev">Paediatr Neonatal Pain</journal-id><journal-id journal-id-type="pmc-domain-id">4166</journal-id><journal-id journal-id-type="pmc-domain">pneopain</journal-id><journal-id journal-id-type="nlm-id">101777799</journal-id><journal-id journal-id-type="publisher-id">PNE2</journal-id><journal-title-group><journal-title>Paediatric &amp; Neonatal Pain</journal-title></journal-title-group><issn pub-type="epub">2637-3807</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9798043</article-id><article-id pub-id-type="pmcid-ver">PMC9798043.1</article-id><article-id pub-id-type="pmcaid">9798043</article-id><article-id pub-id-type="pmcaiid">9798043</article-id><article-id pub-id-type="pmid">36618512</article-id><article-id pub-id-type="doi">10.1002/pne2.12088</article-id><article-id pub-id-type="publisher-id">PNE212088</article-id><article-id pub-id-type="other">PNE-2021-11-0031.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Review Articles</subject></subj-group></article-categories><title-group><article-title>Flourishing among adolescents living with chronic pain and their parents: A scoping review</article-title><alt-title alt-title-type="left-running-head">Parsons et al.</alt-title></title-group><contrib-group><contrib id="pne212088-cr-0001" contrib-type="author"><name name-style="western"><surname>Parsons</surname><given-names initials="RD">Ryan D.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6720-4505</contrib-id><xref rid="pne212088-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pne212088-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="pne212088-cr-0002" contrib-type="author"><name name-style="western"><surname>McParland</surname><given-names initials="JL">Joanna L.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0580-2179</contrib-id><xref rid="pne212088-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="pne212088-cr-0003" contrib-type="author"><name name-style="western"><surname>Halligan</surname><given-names initials="SL">Sarah L.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3436-3358</contrib-id><xref rid="pne212088-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pne212088-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="pne212088-cr-0004" contrib-type="author"><name name-style="western"><surname>Goubert</surname><given-names initials="L">Liesbet</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7657-5148</contrib-id><xref rid="pne212088-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="pne212088-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Jordan</surname><given-names initials="A">Abbie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1595-5574</contrib-id><xref rid="pne212088-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pne212088-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>a.l.jordan@bath.ac.uk</email></address></contrib></contrib-group><aff id="pne212088-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Psychology</named-content>
+<institution>University of Bath</institution>
+<city>Bath</city>
+<country country="GB">UK</country>
+</aff><aff id="pne212088-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Centre for Pain Research</named-content>
+<institution>University of Bath</institution>
+<city>Bath</city>
+<country country="GB">UK</country>
+</aff><aff id="pne212088-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Psychology</named-content>
+<institution>Glasgow Caledonian University</institution>
+<city>Glasgow</city>
+<country country="GB">UK</country>
+</aff><aff id="pne212088-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Psychiatry and Mental Health</named-content>
+<institution>University of Cape Town</institution>
+<city>Cape Town</city>
+<country country="ZA">South Africa</country>
+</aff><aff id="pne212088-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Experimental‐Clinical and Health Psychology</named-content>
+<institution>Ghent University</institution>
+<city>Ghent</city>
+<country country="BE">Belgium</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break />
+Abbie Jordan, Department of Psychology, University of Bath, Claverton Down, Bath, UK, BA2 7AY.<break />
+Email: <email>a.l.jordan@bath.ac.uk</email>
+<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>07</day><month>10</month><year>2022</year></pub-date><pub-date pub-type="collection"><month>12</month><year>2022</year></pub-date><volume>4</volume><issue seq="30">4</issue><issue-id pub-id-type="pmc-issue-id">424676</issue-id><issue-id pub-id-type="doi">10.1111/pne2.v4.4</issue-id><fpage>158</fpage><lpage>168</lpage><history><date date-type="rev-recd"><day>30</day><month>6</month><year>2022</year></date><date date-type="received"><day>23</day><month>11</month><year>2021</year></date><date date-type="accepted"><day>22</day><month>9</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>10</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>05</day><month>01</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-09-01 14:25:15.963"><day>01</day><month>09</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Paediatric and Neonatal Pain</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="PNE2-4-158.pdf" /><self-uri content-type="pdf" ns1:href="file:PNE2-4-158.pdf" /><abstract><title>Abstract</title><p>Evidence exists regarding the impact of flourishing in individuals living with chronic pain, but there are currently no reviews which collate the literature on flourishing in adolescents living with chronic pain and their parents. Therefore, the aim of this scoping review was to map and review the current literature, to document how flourishing is defined and understood in the literature, and to identify gaps in the field. Six databases were searched (Web of Science, Medline, Embase, APA PsycNet and the Cochrane Central Register of Controlled Trials). In addition, a limited gray literature search was conducted. The resulting data were collated and reported in relation to the review questions, by examining the included papers to search for the presence of flourishing. Database searches resulted in 7326 papers after duplicate removal, with eight remaining papers being assessed for full‐text eligibility. Following full‐text screening, a final four papers were included in the review. Within the papers, flourishing was defined in relation to commonalities of benefit finding, enhanced maturity and growth, and social support. Gaps in the literature and directions for future research are considered. This review suggests that there is a dearth of knowledge and research regarding flourishing among adolescents living with chronic pain and their parents, despite aspects of flourishing identified in limited literature. This warrants further investigation.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="pne212088-kwd-0001">adolescent</kwd><kwd id="pne212088-kwd-0002">benefit finding</kwd><kwd id="pne212088-kwd-0003">chronic pain</kwd><kwd id="pne212088-kwd-0004">flourishing</kwd><kwd id="pne212088-kwd-0005">positive psychology</kwd><kwd id="pne212088-kwd-0006">social support</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Pain Relief Foundation
+</institution><institution-id institution-id-type="doi">10.13039/501100000323</institution-id></institution-wrap></funding-source></award-group></funding-group><counts><fig-count count="1" /><table-count count="3" /><page-count count="11" /><word-count count="7201" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2022</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.2.3 mode:remove_FC converted:29.12.2022</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="PNE212088-cit-2001">
+<string-name name-style="western">
+<surname>Parsons</surname>
+<given-names>RD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McParland</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halligan</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goubert</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jordan</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Flourishing among adolescents living with chronic pain and their parents: A scoping review</article-title>. <source>Paediatr Neonatal Pain</source>. <year>2022</year>;<volume>4</volume>:<fpage>158</fpage>‐<lpage>168</lpage>. doi: <pub-id pub-id-type="doi">10.1002/pne2.12088</pub-id>
+<pub-id pub-id-type="pmcid">PMC9798043</pub-id><pub-id pub-id-type="pmid">36618512</pub-id></mixed-citation>
+</p></notes></front><body id="pne212088-body-0001"><sec id="pne212088-sec-0001"><label>1</label><title>INTRODUCTION</title><p>Chronic pain (recurring or persistent pain lasting longer than 3 months<xref rid="pne212088-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>) is a common experience in childhood and beyond. A meta‐analysis by King et al.<xref rid="pne212088-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> found that 11%–38% of young people report experiencing chronic pain, with rates of chronic pain typically increasing during adolescence. Such rates alongside a high number of adolescents (35%) reporting the experience of chronic pain into adulthood has identified adolescent chronic pain as a public health concern.<xref rid="pne212088-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="pne212088-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+</p><p>The impact of chronic pain on adolescent life is wide‐ranging and often deleterious, affecting familial, emotional, social, physical, school, and developmental functioning.<xref rid="pne212088-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="pne212088-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="pne212088-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="pne212088-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212088-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="pne212088-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> However, despite a dominant focus on disability in the chronic pain literature, some evidence exists regarding flourishing while living with chronic pain.<xref rid="pne212088-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> For example, a study by Trompetter et al.<xref rid="pne212088-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> conducted with two adult chronic pain samples concluded that those living with chronic pain are able to flourish, while a qualitative study by Umberger and Risko<xref rid="pne212088-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> observed positive growth in children and adolescents of parents living with chronic pain. The experiences of these children and adolescents led to growth in areas such as improved understanding and skills, and stronger character development and spirituality. It is likely that similar findings may be applicable to adolescents living with chronic pain and/or their parents.</p><p>There is currently no single agreed upon conceptualization of flourishing.<xref rid="pne212088-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> In the context of mental health, Keyes<xref rid="pne212088-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="pne212088-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> considers flourishing to be achieved when high levels of psychological, social, and emotional well‐being are experienced together, while Huppert and So<xref rid="pne212088-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> conceptualize flourishing as “life going well.” Taking a slightly different approach, Goubert and Trompetter<xref rid="pne212088-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> describe the construct of sustainability (used interchangeably with flourishing) as long‐term positive outcomes and optimal well‐being despite adversity. For the purposes of this review, we use flourishing as an umbrella term to describe positive changes in functioning and include related constructs such as benefit finding, hope, optimism, resilience, pain self‐efficacy, psychological flexibility, and acceptance,<xref rid="pne212088-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="pne212088-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> or Post‐Traumatic Growth<xref rid="pne212088-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> under this umbrella term. Therefore, our definition of flourishing extends beyond a simple reduction of negative outcomes and into the realm of positive change, either as a result of, or despite, chronic pain. However, despite our suggested definition, given the heterogeneity in how flourishing is recognized in the literature, within this review, we also include an investigation of how flourishing is defined and understood.</p><p>To fully understand flourishing in adolescents living with chronic pain, it is also important to acknowledge the wider social context in which they live. This includes the importance of considering the influence of parents and peers on adolescent chronic pain. A strong relationship with friends and adaptive parents may positively affect adolescent pain outcomes,<xref rid="pne212088-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> while studies have found that higher family conflict and reduced adolescent autonomy are associated with increased depression and functional impairment,<xref rid="pne212088-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="pne212088-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> which may also impact flourishing. Parents can serve as important role models in the context of pain<xref rid="pne212088-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> and a key means of support can include strong family relationships.<xref rid="pne212088-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> In addition to positive outcomes for adolescents due to strong family relationships, parenting an adolescent with chronic pain may also have a positive impact on parental well‐being by means of a bi‐directional relationship between adolescent and parent.<xref rid="pne212088-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+</p><p>To our knowledge, no reviews currently exist which report and synthesize the literature on flourishing in adolescents living with chronic pain and their parents. This collation may serve to broaden our understanding of the current literature and prove useful to inform future studies. Additionally, gaining a better understanding of flourishing in chronic pain could be useful to improve and expand on chronic pain interventions<xref rid="pne212088-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> which promote growth and positive change over time.<xref rid="pne212088-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> In particular, a positive focused approach could be especially useful to expand treatments in the context of a more typically deficits‐based approach to care for individuals living with chronic pain.</p><p>Therefore, the overall aim of this scoping review was to identify, map, and review the current literature, as well as identify gaps in the field.<xref rid="pne212088-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Using original methodological guidance provided by Arksey and O'Malley<xref rid="pne212088-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> and updated guidance provided by Peters et al.<xref rid="pne212088-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> for further consideration, we devised broad research questions which would enable us to generate appropriate breadth of coverage. Consequently, this review aimed to address the following research questions which considered flourishing in the context of adolescents who experience chronic pain and their parents:
+<list list-type="order" id="pne212088-list-0001"><list-item id="pne212088-li-0001"><p>What is the current scope of the literature with regard to flourishing in the context of adolescent chronic pain?</p></list-item><list-item id="pne212088-li-0002"><p>How is flourishing defined and understood in the pediatric pain literature?</p></list-item><list-item id="pne212088-li-0003"><p>What gaps exist in the current literature with regard to flourishing in the context of adolescent chronic pain and what are the directions for future research in the field?</p></list-item></list>
+</p></sec><sec id="pne212088-sec-0002"><label>2</label><title>LITERATURE SEARCH METHODS</title><sec id="pne212088-sec-0003"><label>2.1</label><title>Approach to the scoping review</title><p>This scoping review followed published methodological procedures as outlined in Arksey and O'Malley.<xref rid="pne212088-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> The methodology includes a five‐stage process; (1) identifying the research questions, (2) identifying relevant studies, (3) study selection, (4) charting the data, and lastly (5) collating, summarizing, and reporting the results. Although not necessarily required for a scoping review,<xref rid="pne212088-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> it is good practice to include a quality appraisal to facilitate a robust review.<xref rid="pne212088-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> Therefore, the quality of the included studies was evaluated during data extraction using an appraisal tool.<xref rid="pne212088-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> The protocol for this scoping review is registered with the Open Science Framework (OSF) database: <ext-link ns1:href="https://osf.io/xrhnm/?view_only=49b4b1b4b5e44f7a83cada1e0edee784" ext-link-type="uri">https://osf.io/xrhnm/?view_only=49b4b1b4b5e44f7a83cada1e0edee784</ext-link>.</p></sec><sec id="pne212088-sec-0004"><label>2.2</label><title>Search strategy</title><p>A comprehensive search strategy was developed in consultation with specialist subject librarians at both the University of Bath and Glasgow Caledonian University. Literature searches were conducted in July 2020 in five major databases by the first author (RP): Web of Science, Medline, Embase, APA PsycNet and the Cochrane Central Register of Controlled Trials. In addition, a limited gray literature search was conducted of conference abstracts as well as unpublished theses using EThOS. Although books were excluded, relevant book chapters were set aside for reference sections to be screened to augment the search. The search strategy involved searching for titles, abstracts, keywords, and MeSH terms as appropriate for each database, using a combination of four search strings. Search strings were developed following pilot searches in order to refine the search strategy and reduce irrelevant results, while retaining a broader focus. These search strings included <italic toggle="yes">Age</italic>, <italic toggle="yes">Chronic Pain</italic>, <italic toggle="yes">Flourishing</italic> and <italic toggle="yes">Positive Associations</italic> (see Table <xref rid="pne212088-tbl-0001" ref-type="table">1</xref> for full list of search terms used). An example of a search strategy from APA PsycNet is shown in Table <xref rid="pne212088-tbl-0002" ref-type="table">2</xref>. Searches were limited to English only and no limits were placed on dates of publication.</p><table-wrap position="float" id="pne212088-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Search terms used under each search string</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Age</td><td align="left" valign="top" rowspan="1" colspan="1">Child* OR Adoles* OR “Late Childhood” OR “Young Adult” OR “Early Adulthood” OR “Young People” OR Young* OR Youth* OR “Young Person” OR Paediatric OR Pediatric OR Teen* OR Juveni* OR Minor* Or Pubesc*</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Chronic pain</td><td align="left" valign="top" rowspan="1" colspan="1">“Chronic Pain” OR Pain* OR “Long‐Term Pain” OR “Persistent Pain” OR “Recurrent Pain”</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Flourishing</td><td align="left" valign="top" rowspan="1" colspan="1">Flourish* OR “Positive Change” OR Grow* OR Thriv* OR Benefit OR Goal OR “Emotional Development” OR Well‐Being OR Well Being OR Adjustment OR Silver Lining OR Silver‐Lining OR Social OR Change OR Optimism OR Hope OR “Plans for Future” OR Self‐Efficacy OR Self Efficacy OR “Sense of Control” OR “Positive Affect” OR Sustain* OR Independence OR Identity OR “Developmentally Ahead” OR Acceptance OR Autonomy OR Character OR Spirit* OR “Treatment of Others” OR Engaged OR “Purpose in Life” OR Adjustment OR Optimism OR “Engagement in Meaningful Activities” OR “Quality of Life” OR “Fulfilling Life” OR Asset* OR “Mood” OR “Post Traumatic Growth” OR “Post‐Traumatic Growth” OR “Adversarial Growth” OR Satisf*</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Positive associations</td><td align="left" valign="top" rowspan="1" colspan="1">Flexib* OR Resilien* OR Positiv* OR Enhanc* OR Develop* OR Increas* OR Improv* OR “Better” OR Strong* OR “Enhanced Maturity” OR “Increased Well‐Being” OR “Improved Interpersonal Relationships” OR “Improved Relationship” OR “Better Adjustment” OR “Improved Social Relationships” OR “Increased Self‐Efficacy” OR “Increased Independence” OR “Improved Identity” OR “Increased Acceptance” OR “Increased Autonomy” OR “Stronger Character” OR “Nurtured Spirituality” OR “Engaged Living” OR “Better Adjustment” OR “Life Satisfaction” OR “Valued Activities” OR parent* OR Caregiver OR Care‐Giver</td></tr></tbody></table></table-wrap><table-wrap position="float" id="pne212088-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>APA PsycNet search strategy</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<p>((((<bold>abstract</bold>: [Child*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Adoles*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Late Childhood”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Young Adult”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Early Adulthood”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Young People”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Young*]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [Youth*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Young Person”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Paediatric]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Pediatric]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Teen*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Juveni*]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [Minor*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Pubesc*]))) <italic toggle="yes">OR</italic> (((<bold>Keywords</bold>: [Child*]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [Adoles*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Late Childhood”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Young Adult”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Early Adulthood”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Young People”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Young*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Youth*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Young Person”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Paediatric]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Pediatric]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [Teen*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Juveni*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Minor*]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [Pubesc*])))) <italic toggle="yes">AND</italic> ((((<bold>Keywords</bold>: [Flexib*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Resilien*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Positiv*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Enhanc*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Develop*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Increas*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Improv*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Better”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Strong*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Enhanced Maturity”]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [“Increased Well‐Being”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Improved Interpersonal Relationships”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Improved Relationship”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Better Adjustment”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Improved Social Relationships”]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [“Increased Self‐Efficacy”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Increased Independence”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Improved Identity”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Increased Acceptance”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Increased Autonomy”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Stronger Character”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Nurtured Spirituality”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Engaged Living”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Better Adjustment”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Life Satisfaction”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Valued Activities”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [parent*]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [Caregiver]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Care‐Giver]))) <italic toggle="yes">OR</italic> (((<bold>abstract</bold>: [Flexib*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Resilien*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Positiv*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Enhanc*]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [Develop*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Increas*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Improv*]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [“Better”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Strong*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Enhanced Maturity”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Increased Well‐Being”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Improved Interpersonal Relationships”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Improved Relationship”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Better Adjustment”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Improved Social Relationships”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Increased Self‐Efficacy”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Increased Independence”]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [“Improved Identity”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Increased Acceptance”]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [“Increased Autonomy”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Stronger Character”]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [“Nurtured Spirituality”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Engaged Living”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Better Adjustment”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Life Satisfaction”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Valued Activities”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [parent*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Caregiver]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Care‐Giver])))) <italic toggle="yes">AND</italic> ((((<bold>Keywords</bold>: [Flourish*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Positive Change”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Grow*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Thriv*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Benefit]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Goal]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Emotional Development”]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [Well‐Being]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Well Being]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Adjustment]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Silver Lining]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Silver‐Lining]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [Social]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Change]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Optimism]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [Hope]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Plans for Future”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Self‐Efficacy]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Self Efficacy]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Sense of Control”]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [“Positive Affect”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Sustain*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Independence]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Identity]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Developmentally Ahead”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Acceptance]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Autonomy]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [Character]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Spirit*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Treatment of Others”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Engaged]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Purpose in Life”]) <italic toggle="yes">OR</italic>(<bold>Keywords</bold>: [Adjustment]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Optimism]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Engagement in Meaningful Activities”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Improved Quality of Life”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Fulfilling Life”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Asset*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: (“Positive Mood”)) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Post Traumatic Growth”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: (“Post‐Traumatic Growth”)) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Adversarial Growth”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Satisf*]))) <italic toggle="yes">OR</italic> (((<bold>abstract</bold>: [Flourish*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Positive Change”]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [Grow*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Thriv*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Benefit]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Goal]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Emotional Development”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Well‐Being]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [Well Being]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Adjustment]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Silver Lining]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Silver‐Lining]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Social]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Change]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [Optimism]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Hope]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Plans for Future”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Self‐Efficacy]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Self Efficacy]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Sense of Control”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Positive Affect”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Sustain*]) <italic toggle="yes">OR</italic>(<bold>abstract</bold>: [Independence]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Identity]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Developmentally Ahead”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Acceptance]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Autonomy]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Character]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Spirit*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Treatment of Others”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Engaged]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Purpose in Life”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Adjustment]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Optimism]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Engagement in Meaningful Activities”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Improved Quality of Life”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Fulfilling Life”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Asset*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Positive Mood”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Post Traumatic Growth”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Post‐Traumatic Growth”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Adversarial Growth”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Satisf*])))) <italic toggle="yes">AND</italic>((((<bold>Keywords</bold>: [“Chronic Pain”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [Pain*]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Long‐Term Pain”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Persistent Pain”]) <italic toggle="yes">OR</italic> (<bold>Keywords</bold>: [“Recurrent Pain”]))) <italic toggle="yes">OR</italic> (((<bold>abstract</bold>: [“Chronic Pain”])<italic toggle="yes">OR</italic> (<bold>abstract</bold>: [Pain*]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Long‐Term Pain”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Persistent Pain”]) <italic toggle="yes">OR</italic> (<bold>abstract</bold>: [“Recurrent Pain”])))) <italic toggle="yes">NOT</italic>
+<bold>Any Field</bold>: Cancer</p>
+</td></tr></tbody></table></table-wrap></sec><sec id="pne212088-sec-0005"><label>2.3</label><title>Study selection</title><p>Following completion of all database searches, references were imported into reference management software, Zotero (<ext-link ns1:href="http://www.zotero.org" ext-link-type="uri">www.zotero.org</ext-link>), where duplicates were removed. Remaining references were imported into Covidence (<ext-link ns1:href="http://www.covidence.co.uk" ext-link-type="uri">www.covidence.co.uk</ext-link>), a specialized software used for managing review data for screening. After further duplicates were removed, all remaining papers were screened against title and abstract by the first author (RP). A total of 60% of papers were double screened by trained research assistants (CH, AD, AO), a process that has been followed in other research (<xref rid="pne212088-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>: 50% double screened). Any conflicts were resolved by co‐author AJ.</p><p>At the title and abstract screening stage, papers were included if they were related to adolescents aged 10–24 years old (congruent with a recent extended definition of adolescence of 10–24 years<xref rid="pne212088-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>) who live with chronic pain conditions as their primary concern, or parents of such adolescents, and addressed findings which explicitly related to flourishing in adolescents with chronic pain. For the purposes of our database search and study selection, we adopted a broad definition of flourishing in order to include as many papers as possible to enable us to best address our research questions. The definition used was as follows: ‘Flourishing in this review describes any positive changes as a result of living with chronic pain, beyond only an absence of negative outcomes. The positive aspect should not only be a result of an intervention or treatment but rather naturally occur due to the person's experience with chronic pain’. Eligible papers included those which adopted a qualitative, quantitative, or mixed method approach, were longitudinal, cross‐sectional or intervention/experimental (randomized controlled trials) studies. Additionally, eligible papers were required to be published primary research studies which reported on original findings in peer‐reviewed journal articles, conference abstracts, or unpublished theses. Papers were excluded if they were related to adolescents, or parents of such adolescents, who were not aged 10–24 years old, who only had pain which appeared to be a secondary concern, who had pain which was due to cancer (due to the potential life‐threatening aspect of cancer and the unique causes of pain associated with cancer, for example, tumor pressing on nerves or nerve damage due to cancer treatment), or if papers did not address findings which explicitly related to flourishing in adolescent chronic pain. Studies were also excluded if they were editorials, commentaries, case studies, review papers, letters, books, or book chapters. Papers were retained for further full‐text consideration if it was not possible to infer suitability for inclusion or exclusion based on title and abstract screening alone.</p><p>Following the title and abstract screening stage, remaining papers were assessed for full‐text eligibility. As guided by Arksey and O'Malley,<xref rid="pne212088-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> these papers were all double screened by the first author (RP) and a fully trained research assistant (SG) using the same inclusion and exclusion criteria as at the title and abstract screening stage. Conflicts were resolved by co‐author, JM.</p></sec><sec id="pne212088-sec-0006"><label>2.4</label><title>Charting the results</title><p>Data extraction for the included papers was conducted by the first author (RP) using a data extraction template devised by Peters, Godfrey, et al.<xref rid="pne212088-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Data extracted was also completed independently by a trained research assistant (AD) and compared with RP to ensure accuracy of the data extracted for each eligible study. According to this template, data were extracted for the following: author(s), year of publication, study aims/purpose/objective, origin/country of origin, participant characteristics and sample size if applicable (age, gender, racial, cultural), type of pain, duration of pain, methodology (e.g., self‐report, interview), study design (qualitative, quantitative, or mixed methods), and duration of the study. In addition, outcome data particularly relevant to the research questions were extracted for the following: key outcomes which relate to flourishing in adolescents with chronic pain, such as definitions, impact, assessment, gaps, and future research. Following data extraction, a narrative synthesis was conducted to analyze findings from the eligible papers, as part of the process of charting the data.<xref rid="pne212088-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> This synthesis focused on generating codes which identified important features of the included papers. These codes were subsequently examined and collated to identify commonalities among the papers. Following this, commonalities were compared with the data to identify final patterns present across the papers, moving beyond merely a description of each individual study (such as the approach taken by Hynes et al.<xref rid="pne212088-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>). The data from the final four papers were further collated and reported in relation to the review questions, by examining the included papers to search for common findings and the occurrence of flourishing.</p></sec><sec id="pne212088-sec-0007"><label>2.5</label><title>Quality assessment</title><p>To ensure rigor, data were subjected to quality assessment using a tool developed by Alderfer et al.<xref rid="pne212088-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> This assessment was undertaken by the first author (RP) and a research assistant (AD) at the point of data extraction. A maximum of 16 quality criteria were used (quantitative methods studies rated on 9 criteria, qualitative methods studies rated on 11 criteria and mixed methods studies rated on 16 criteria), with a rating of between 1 (low quality, little to no evidence of guideline fulfillment) and 3 (high quality, good evidence of guideline fulfillment). Ratings were then averaged to obtain a total scientific merit score for each paper.</p></sec></sec><sec sec-type="results" id="pne212088-sec-0008"><label>3</label><title>RESULTS</title><p>Following completion of all database searches, a total of 9086 references were imported in Zotero to screen for duplicates. Following this, 8814 remaining references were imported into Covidence for further screening. After another 1488 duplicates were removed, 7326 remaining papers were screened against title and abstract, resulting in 7318 papers being excluded and eight remaining papers being assessed for full‐text eligibility. Following full‐text screening, a further four papers were excluded, resulting in a final four papers<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> being included in the review.</p><p>A limited gray literature hand search of conference abstracts, unpublished theses and book chapter reference sections identified one potentially relevant book chapter reference, 17 potentially relevant conference abstracts and one potentially relevant result from an unpublished thesis. However, all of these were ultimately excluded as they did not meet the eligibility criteria. Reference sections of, and papers citing, the final four papers included in this review were also searched but produced no relevant results.</p><p>No papers were excluded from the review based on the scientific merit quality rating (1–3), as all papers were rated highly on average by both reviewers, ranging from 2.18 to 2.55, <italic toggle="yes">M</italic> = 2.42 (<italic toggle="yes">SD</italic> = 0.12). The results of this scoping review are reported in accordance with Preferred Reporting Items for Systematic Reviews and Meta‐Analyses extension for Scoping Reviews (PRISMA‐ScR) guidelines.<xref rid="pne212088-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> See Figure <xref rid="pne212088-fig-0001" ref-type="fig">1</xref> for a PRISMA flow diagram of the screening process, including reasons for exclusion of the papers at full‐text screening stage.</p><fig position="float" fig-type="FIGURE" id="pne212088-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>PRISMA flow diagram of screening process. Findings are now presented in relation to each of the three research questions.</p></caption><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="PNE2-4-158-g001.jpg" /></fig><sec id="pne212088-sec-0009"><label>3.1</label><title>Scope of the literature (research question 1)</title><p>The results of the review indicate that the scope of the current literature on flourishing in pediatric chronic pain is highly limited, with only four papers matching the search criteria. The papers were included in the scoping review based on their characteristics, which are summarized in Table <xref rid="pne212088-tbl-0003" ref-type="table">3</xref>.</p><table-wrap position="float" id="pne212088-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Overview of included papers' characteristics</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Paper</th><th align="left" valign="bottom" rowspan="1" colspan="1">Study Title</th><th align="left" valign="bottom" rowspan="1" colspan="1">Aims of Study</th><th align="left" valign="bottom" rowspan="1" colspan="1">Country</th><th align="left" valign="bottom" rowspan="1" colspan="1">Sample Size</th><th align="left" valign="bottom" rowspan="1" colspan="1">Mean Age</th><th align="left" valign="bottom" rowspan="1" colspan="1">Gender</th><th align="left" valign="bottom" rowspan="1" colspan="1">Racial Background</th><th align="left" valign="bottom" rowspan="1" colspan="1">Study Design</th><th align="left" valign="bottom" rowspan="1" colspan="1">Assessment Methodology</th><th align="left" valign="bottom" rowspan="1" colspan="1">Type of Pain</th><th align="left" valign="bottom" rowspan="1" colspan="1">Mean Duration of Pain (years)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Cartwright et al. (2015)</td><td align="left" valign="top" rowspan="1" colspan="1">Journeys of adjustment: the experiences of adolescents living with juvenile idiopathic arthritis</td><td align="left" valign="top" rowspan="1" colspan="1">To explore adolescents' experiences of living with JIA, with a particular focus on adjustment</td><td align="left" valign="top" rowspan="1" colspan="1">United Kingdom</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">14.9</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>‐7 Female,</p>
+<p>‐3 Male</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">White</td><td align="left" valign="top" rowspan="1" colspan="1">Qualitative</td><td align="left" valign="top" rowspan="1" colspan="1">Semi‐structured interviews</td><td align="left" valign="top" rowspan="1" colspan="1">100% JIA</td><td align="left" valign="top" rowspan="1" colspan="1">4.8</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Eccleston et al. (2008)</td><td align="left" valign="top" rowspan="1" colspan="1">Adolescent social development and chronic pain</td><td align="left" valign="top" rowspan="1" colspan="1">To investigate the psychosocial impact of pain on social development</td><td align="left" valign="top" rowspan="1" colspan="1">United Kingdom</td><td align="left" valign="top" rowspan="1" colspan="1">110</td><td align="left" valign="top" rowspan="1" colspan="1">15.1</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>‐80 Female,</p>
+<p>‐30 Male</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Not reported</td><td align="left" valign="top" rowspan="1" colspan="1">Quantitative</td><td align="left" valign="top" rowspan="1" colspan="1">Self‐report measures</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>‐47 Mulitple site idiopathic pain</p>
+<p>‐41 CRPS</p>
+<p>‐9 Chronic Headache</p>
+<p>‐7 Low back pain</p>
+<p>‐6 Recurrent abdominal pain</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">4.1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Jordan et al. (2016)</td><td align="left" valign="top" rowspan="1" colspan="1">‘You have to be a jack of all trades’: Fathers parenting their adolescent with chronic pain</td><td align="left" valign="top" rowspan="1" colspan="1">To examine the experiences of being a father of an adolescent with chronic pain</td><td align="left" valign="top" rowspan="1" colspan="1">United Kingdom</td><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="left" valign="top" rowspan="1" colspan="1">15.1 (adolescents), 37.5 (fathers)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>‐3 Female,</p>
+<p>‐3 Male (adolescents),</p>
+<p>‐6 Male (Fathers)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">White</td><td align="left" valign="top" rowspan="1" colspan="1">Qualitative</td><td align="left" valign="top" rowspan="1" colspan="1">Semi‐structured interviews</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>‐4 Localized Idiopathic Pain</p>
+<p>‐1 Diffuse Idiopathic Pain</p>
+<p>‐1 Chronic Regional Pain Syndrome Type 1</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">&gt;3 months (no mean reported)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Soltani et al. (2018)</td><td align="left" valign="top" rowspan="1" colspan="1">Finding Silver Linings: A preliminary examination of benefit finding in youth with chronic pain</td><td align="left" valign="top" rowspan="1" colspan="1">To examine the construct of benefit finding in youth with chronic pain</td><td align="left" valign="top" rowspan="1" colspan="1">Canada</td><td align="left" valign="top" rowspan="1" colspan="1">145</td><td align="left" valign="top" rowspan="1" colspan="1">13.3</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>‐Approx. 98 Female,</p>
+<p>‐Approx. 47 Male</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>‐81.3% White</p>
+<p>‐7.6% Multi‐racial</p>
+<p>‐4.2% Asian</p>
+<p>‐3.5% Latin American</p>
+<p>‐2.8% Other</p>
+<p>‐0.7% No answer</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Quantitative</td><td align="left" valign="top" rowspan="1" colspan="1">Self‐report measures</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>‐61% Headache</p>
+<p>‐38% Complex pain</p>
+<p>‐1% Abdominal pain</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">2.95</td></tr></tbody></table></table-wrap><p>Papers were published in 2008, 2015, 2016, and 2018, with <italic toggle="yes">n</italic> = 3 papers originating in the United Kingdom and <italic toggle="yes">n</italic> = 1 in Canada. Three papers focused on adolescents living with chronic pain, while one paper<xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> examined the experiences of fathers of adolescents with chronic pain. Sample sizes varied between papers, with the two qualitative papers recruiting sample sizes of <italic toggle="yes">n</italic> = 6 and <italic toggle="yes">n</italic> = 10, and the two quantitative papers recruiting sample sizes of <italic toggle="yes">n</italic> = 110 and <italic toggle="yes">n</italic> = 145. The mean age of participants in the three adolescent focused papers was <italic toggle="yes">M</italic> = 14.43 years, while the mean age for fathers reported in Jordan et al.<xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> was <italic toggle="yes">M</italic> = 37.5 years. Participants were predominantly female in all papers (70%), apart from the parent focused study (100% fathers). While three of the papers explored multiple types of chronic pain (including Complex Regional Pain Syndrome, idiopathic pain, chronic headache, and lower back pain), one paper<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> focused solely on Juvenile Idiopathic Arthritis (JIA). With regard to study design, two papers adopted a qualitative design<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> while two papers adopted a quantitative design.<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> Both of the papers that adopted a qualitative design used semi‐structured interviews to generate qualitative data, investigating adjustment in adolescents living with JIA<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> and father's experiences of parenting an adolescent living with chronic pain.<xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> The two quantitative papers used self‐report measures at a single time point to investigate the psychosocial impact pain may have on social development,<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> and the relationships between benefit finding and internalizing mental health symptoms, quality of life, and pain‐related outcomes.<xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+</p></sec><sec id="pne212088-sec-0010"><label>3.2</label><title>Defining flourishing (research question 2)</title><p>To address the research question regarding the definition and understanding of flourishing in pediatric pain literature, commonalities were identified among the four papers. These commonalities may prove useful in supplementing our definition of flourishing in adolescent chronic pain and included: benefit finding, enhanced maturity and growth, and social support.</p><sec id="pne212088-sec-0011"><label>3.2.1</label><title>Benefit finding</title><p>A dominant commonality within the eligible papers was benefit finding in the context of living with adolescent chronic pain. Benefit finding may be considered an important aspect of flourishing and is defined by Soltani et al.<xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> as the perception of positive consequences despite adversity.</p><p>All four studies observed benefit finding among participants. While Soltani et al.<xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> was primarily focused on benefit finding, the remaining three papers were primarily focused on other variables but observed aspects of benefit finding in line with the above definition. Three of the papers observed benefit finding among adolescents,<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> while one paper observed parental (paternal) benefit finding.<xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Benefit finding in two of the papers<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> was observed using quantitative self‐report measures such as the <italic toggle="yes">Benefit and Burden Scale for Children</italic>
+<xref rid="pne212088-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> used in Soltani et al.<xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> Conversely, benefit finding was reported in the remaining two papers<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> in qualitative interview data with adolescents and parents.</p><p>In the Soltani et al.<xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> paper, the researchers found that benefit finding was significantly positively associated with anxiety (<italic toggle="yes">r</italic> = 0.32, <italic toggle="yes">p</italic> = &lt;0.001), depression (<italic toggle="yes">r</italic> = 0.29, <italic toggle="yes">p</italic> = 0.001), and Post‐Traumatic Stress Disorder (<italic toggle="yes">r</italic> = 0.30, <italic toggle="yes">p</italic> = 0.002). Benefit finding was also positively associated with higher pain intensity (<italic toggle="yes">r</italic> = 0.26, <italic toggle="yes">p</italic> = 0.002) and pain interference (<italic toggle="yes">r</italic> = 0.25, <italic toggle="yes">p</italic> = 0.002), indicating that higher levels of benefit finding may be associated with negative outcomes. In addition, benefit finding was found to be negatively associated with quality of life (<italic toggle="yes">r</italic> = −0.31, <italic toggle="yes">p</italic> = &lt;0.001). Although some of these results may appear surprising, Soltani et al.<xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> offer the explanation that these results may reflect the complexity of chronic pain, and that past literature on chronic pain recognizes both highs (resilience) and lows (distress), which may change over the course of treatment.<xref rid="pne212088-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>
+</p><p>A common finding relating to benefit finding in adolescent chronic pain was identified among two of the papers<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> in this review. Namely, that individuals adopted a more positive outlook due to living with their chronic pain. In Cartwright et al.,<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> this was demonstrated by adolescents living with JIA who reported benefits due to living with their chronic pain, such as developing a positive ‘can do’ attitude and feelings of gratitude regarding current and future functioning. These positive outcomes were linked to regaining a sense of control. Cartwright et al.<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> describe how adolescents living with JIA reported being resilient to negative feelings and thoughts, which appeared to be facilitated by regaining a broader sense of control over their body and life. Specific strategies for regaining control were identified by adolescents, including taking charge and overcoming limitations (leading to positive attitudes), downward comparisons with those more disabled (leading to positive emotions), and the choice of disclosure of their condition to others which was something which they could control. Of relevance in this paper was how participants altered their outlook and behavior to be more positive, which in turn appeared to lead to positive outcomes and benefit finding. For example, qualitative findings included how living with JIA had enabled the discovery that maintaining positivity leads to things going in one's favor. All participants discussed the importance of altering their outlook to having a positive attitude and acceptance of the condition. Similarly, a focus was placed on positive change in Jordan et al.<xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Fathers in this study reported learning to reappraise what is important to them about their relationship with their child and learning to focus on the child's current quality of life rather than on shared activities that were no longer possible. This led to a strengthening of their relationship through experiencing shared adversity together.</p></sec><sec id="pne212088-sec-0012"><label>3.2.2</label><title>Enhanced maturity and growth</title><p>A second common finding among two of the papers<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> was enhanced maturity and growth. Adolescents in Cartwright et al.<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> reported self‐growth and reappraisal in life due to the challenges they experienced as a result of living with JIA. Such experiences were described as character forming, resulting in the development of strength as an individual and positive trait. Qualitative findings also showed that participants reported adopting a more extroverted personality in social situations to enable them to cope with their pain condition, resulting in positive social outcomes. Similarly, to Cartwright et al.,<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> enhanced maturity was also reported by adolescents in relation to living with chronic pain in the quantitative paper of Eccleston et al.<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> This was demonstrated in adolescents' perceptions of their superior ability to solve problems when compared to their peers, which can be considered a developmental advancement. It is important to note, however, that participants rated themselves developmentally ahead of their peers in only this one item out of 11 items measured, while participants rated themselves as either developmentally similar to (five items) or behind (five items) their peers for the remaining items in this study.</p></sec><sec id="pne212088-sec-0013"><label>3.2.3</label><title>Social support</title><p>Social support was identified as a commonality among three of the papers.<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> In Cartwright et al.,<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> adolescents living with JIA reported gaining additional social support from friends when choosing to disclose their condition. Greater awareness of love and support from family as well as closer friendships were also mentioned as positive outcomes by adolescents, which developed from living with their pain condition and was identified by the authors as an important coping resource. Family and friends provided a sense of normality and hope, a possible contributor to flourishing. In Jordan et al.,<xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> fathers of adolescents living with chronic pain reported a positive change in a strengthened relationship with their adolescents, particularly in relation to engaging in shared activities. The main positive outcome noted in Eccleston et al.<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> of maturity in dealing with problems was likewise attributed to the adolescent's experience of coping, which was linked to a social aspect with peers. Three factors of social development were self‐perceived in adolescents with chronic pain; emotional adjustment (made up of three items associated with adolescent's behavior regarding competence and emotional problem solving), identity formation (made up of four items associated with adolescent's socially assured behavior), and independence (made up of four items associated with adolescent's behavior independent of parents). Across these three factors, strong peer relations appeared to play a protective role and were associated with positive judgments of the adolescent's social development.<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p></sec></sec><sec id="pne212088-sec-0014"><label>3.3</label><title>Gaps in the literature and directions for future research (research question 3)</title><p>Numerous gaps in knowledge were identified when collating these results. Most importantly, only four papers were identified which matched the search criteria for flourishing in adolescent chronic pain. In addition, only two of these papers specifically focused on potential contributors to flourishing (<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>: adjustment and adaptation to living with JIA,<xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>: benefit finding), while the remaining two papers were primarily focused on other areas (<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>: social development of adolescent with chronic pain,<xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>: parenting an adolescent with chronic pain), with flourishing only included in the findings as part of their larger results. Furthermore, no papers offered suggestions for a general definition of flourishing. In addition to the overall highly limited literature identified, review of the papers highlighted a lack of diversity of participants in relation to gender, racial, ethnic, and cultural backgrounds, and a reliance on cross‐sectional, self‐report or interview methodology. Cartwright et al.<xref rid="pne212088-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> note the limitations of their small sample of predominantly white participants recruited from a single clinical center, as well as data collection at single time point. Similarly, Soltani et al.<xref rid="pne212088-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> note the limitations of their participants being primarily white middle‐class and the need for longitudinal research. Eccleston et al.<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> and Jordan et al.<xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> also note the absence of, and need for, a longitudinal approach to research on the effect of pain on development, and parenting an adolescent with chronic pain, respectively.</p></sec></sec><sec sec-type="discussion" id="pne212088-sec-0015"><label>4</label><title>DISCUSSION</title><p>The aim of this scoping review was to provide an overview of the current scope of the literature, document how flourishing is defined and understood in the literature and identify the current knowledge gaps to direct future research. A total of four eligible papers were identified with commonalities of benefit finding, enhanced maturity and growth, and social support identified within the findings. Notably, this review identified a dearth of literature and knowledge regarding what is known about how flourishing is defined and understood in the context of adolescent chronic pain, and how it is studied.</p><p>To provide further clarity on a definition of flourishing in chronic pain, we made use of constructs identified in our included papers to identify commonalities related to flourishing among these studies. Findings from our review support the inclusion of benefit finding, enhanced maturity and growth, and social support in defining flourishing in adolescents living with chronic pain. Thus, flourishing may be seen as either a predictor of positive outcomes or as a positive outcome in itself. For example, the construct of benefit finding, which we believe to fall under the umbrella term of flourishing, may predict positive outcomes such as growth, while growth as a positive outcome may be seen as flourishing in itself. These findings tie in with previous suggested definitions of flourishing, including psychological, social, and emotional well‐being<xref rid="pne212088-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="pne212088-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> and sustainability despite adversity<xref rid="pne212088-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> with a strong emphasis on positive outcomes or change, and growth. Benefit finding was identified as a major commonality present across all papers and a likely key contributor to flourishing in adolescent chronic pain. This was demonstrated in the way that participants focused on the benefits of their current abilities despite living with their chronic pain and associated negative outcomes. Behaviors described by participants such as adopting a more positive outlook and developing a more outgoing personality leading to more positive outcomes, are congruent with the Broaden and Build Theory<xref rid="pne212088-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> which forms part of the Positive Psychology tradition. This theory postulates that positive emotions may be used to broaden a person's attention and awareness towards positive aspects which may still be present in their lives.<xref rid="pne212088-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> In the long term, this broadened perspective can then lead to a building of personal resources, including physical, psychological, and social resources such as increased social support.<xref rid="pne212088-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+</p><p>Since a combination of biological and psychosocial variables may influence pain in each individual,<xref rid="pne212088-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> it is important to consider flourishing within the broader social context in which an adolescent's pain is experienced. Findings from the included studies indicate that social support from family and peers may have a positive effect on pain outcomes and provide additional resources to promote positive behaviors in adolescents living with chronic pain. Likewise, relationships between parents and their child may be strengthened due to adolescent chronic pain,<xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> a positive outcome for both family members. Additionally, strong social relationships may be altered to mitigate the negative effects of pain,<xref rid="pne212088-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> leading to positive changes. Further resources may be provided by parents who promote coping, pain management and adjustment in their child<xref rid="pne212088-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> to encourage these adaptive behaviors. Social support from family and friends can also lead to perceived positive outcomes such as a greater awareness of love and support, as well as the direct benefit of strengthened friendships. In addition, this support may provide a coping resource and lead to hope, a concept linked to flourishing.<xref rid="pne212088-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> As indicated in one of the papers included in this review, strong friendships may also lead to perceived strengthened social development, and strong relationships with peers have been linked to positive emotional adjustment and independence in adolescents living with chronic pain.<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>The link found in this review between social support and positive outcomes, including growth, is further emphasized in the broader literature on Post‐Traumatic Growth. Meyerson et al.<xref rid="pne212088-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> conducted a comprehensive systematic review on Post‐Traumatic Growth in young people and found preliminary support for the link between Post‐Traumatic Growth and social support. In a more pain specific study by Dirik and Karanci<xref rid="pne212088-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> in adults living with Rheumatoid Arthritis, perceived social support appeared to be a significant predictor of Post‐Traumatic Growth.</p><p>Importantly, gaps identifying research needs, limitations, and directions for future research were identified among the four papers: Firstly, the majority of participants included in papers in this review were of a White racial background. In addition, three of the four papers were conducted in the United Kingdom, with only one study conducted in Canada. Likewise, our review only included studies which were published in English. This focus on exclusively Western countries highlights the issue of research studies focusing primarily on participants from Western Educated Industrialized Rich Democratic (WEIRD) societies for data collection, which are not representative of the global population.<xref rid="pne212088-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> Further studies are therefore needed to be fully representative and thoroughly investigate the occurrence of flourishing in adolescent chronic pain across multiple contexts. Secondly, most adolescents were female. Although rates of chronic pain are typically higher in female adolescents,<xref rid="pne212088-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> further studies involving male participants would be useful to investigate whether there may be differences in results due to sex and gender differences. Likewise, in the only study involving parents, all parent participants were male. Further studies involving flourishing in mothers of adolescents living with chronic pain would be useful to investigate their experience of flourishing and how this may differ from those identified by fathers in Jordan et al.<xref rid="pne212088-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Thirdly, as we have noted, social factors in general appear to play an important role in contributing to flourishing in adolescent chronic pain. However, social considerations of family and peers were only included in two of the papers. While there may be a temptation to focus solely on adolescents living with chronic pain themselves in future studies, the potential importance of familial factors on adolescent flourishing warrants further investigation. In addition, very little has been investigated on the important role peers may play in those living with chronic pain.<xref rid="pne212088-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Future studies should include a consideration of an adolescent's wider social circle, to take account of the wider social context in adolescent chronic pain. Fourthly, all papers in this review used either questionnaires or interviews as their methodology. Despite this, there are insufficient developmentally appropriate and psychometrically robust measures available to sufficiently assess flourishing as well as adaptive functioning in the context of adolescent chronic pain, which may possibly explain the dearth of studies in this area. It may also be fruitful to qualitatively examine what flourishing means to adolescents themselves and their perceptions on how this may be pursued. Studies using a variety of other methodologies could usefully provide a more detailed exploration of flourishing in the context of adolescent chronic pain, by developing our understanding of everyday experiences and subjectivity in chronic pain. In addition to interview studies, diary studies may be used as a way of capturing details of everyday experiences related to chronic pain, while avoiding recall issues with methods that require retrospective recall.<xref rid="pne212088-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> Another methodological approach which may be considered is Q‐methodology. Q‐methodology is a robust methodology and could be used to further explore subjectivity in relation to flourishing in adolescent chronic pain by investigating dominant shared viewpoints across multiple stake holders associated with adolescent chronic pain (e.g., the adolescent, their parents, their peers, and healthcare professionals who are involved in their care and treatment). There is also a lack of longitudinal studies in the literature, which would be useful to examine the construct of flourishing over time and its predictors. Additionally, it may also be useful to investigate flourishing in particular conditions, as there may be differences in levels of flourishing experienced based on different causes of chronic pain and their related severity and intensity. Finally, we note the potential important influence co‐occurring mental health symptoms may have on adolescent chronic pain.<xref rid="pne212088-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref> These symptoms may influence the relationship between flourishing and chronic pain, as adolescents with chronic have been shown to be twice as likely to report high emotional distress than those not living with chronic pain.<xref rid="pne212088-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Future research should consider flourishing in adolescents living with co‐occurring chronic pain and diagnosable mental health conditions, and the specific nature of the relationship between flourishing and mental health factors.</p><p>There were also some limitations in our review. Firstly, our search only included papers published in the English language. Due to a lack of capacity to translate papers in other languages, it is possible that relevant results to our searches may have been missed or overlooked. Secondly, we were unable to retrieve the full paper (if written) for a potentially relevant conference abstract which was identified as potentially eligible for inclusion in the review.</p><p>Further studies examining flourishing could be used to explore and build on this overlooked but potentially valuable resource in supporting adolescents living with chronic pain. Results from such studies could be useful to inform treatment strategies based on Positive Psychology for adolescents with chronic pain and their parents, which draw on existing strengths and capabilities to support the self‐management of chronic pain among adolescents. Positive Psychology interventions have been shown to be beneficial for adults living with chronic pain<xref rid="pne212088-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="pne212088-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> and successful positive interventions have been effective in other related areas such as psychological flexibility and acceptance.<xref rid="pne212088-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="pne212088-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref> This research could be further developed or drawn upon, to support adolescents living with chronic pain in self‐management of their pain symptoms.</p><p>In conclusion, this review, although based on a limited number of studies, suggests that there is a lack of research into flourishing among adolescents living with chronic pain and parents of such adolescents. Despite this, it is clear from the four papers identified in this review that adolescents living with chronic pain can indeed experience positive outcomes along with the predominant negative outcomes usually associated with living with chronic pain. This warrants further investigation to further explore flourishing, not only for the individual adolescent, but also for their wider social environment.</p></sec><sec id="pne212088-sec-0017"><title>FUNDING INFORMATION</title><p>This study was undertaken as part of a PhD Studentship funded by the Pain Relief Foundation.</p></sec><sec sec-type="COI-statement" id="pne212088-sec-0018"><title>CONFLICT OF INTEREST</title><p>None of the authors have any conflicts of interest to declare.</p></sec></body><back><ack id="pne212088-sec-0016"><title>ACKNOWLEDGMENTS</title><p>We would like to thank Alice Denman (AD), Chloe Hsu (CH), Agata Olszewska (AO), and Saz Guscott (SG) for their assistance with paper screening and/or data extraction, and librarians, Kirsten McCormick and Justin Hodds, for their assistance with search strategy development.</p></ack><ref-list content-type="cited-references" id="pne212088-bibl-0001"><title>REFERENCES</title><ref id="pne212088-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="pne212088-cit-0001">
+<string-name name-style="western">
+<surname>Treede</surname>
+<given-names>RD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rief</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barke</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>A classification of chronic pain for ICD‐11</article-title>. <source>Pain</source>. <year>2015</year>, Jun;<volume>156</volume>(<issue>6</issue>):<fpage>1003</fpage>‐<lpage>1007</lpage>. doi:<pub-id pub-id-type="doi">10.1097/j.pain.0000000000000160</pub-id>
+<pub-id pub-id-type="pmid">25844555</pub-id><pub-id pub-id-type="pmcid">PMC4450869</pub-id></mixed-citation></ref><ref id="pne212088-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="pne212088-cit-0002">
+<string-name name-style="western">
+<surname>King</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chambers</surname>
+<given-names>CT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huguet</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>The epidemiology of chronic pain in children and adolescents revisited: a systematic review</article-title>. <source>Pain</source>. <year>2011</year>;<volume>152</volume>(<issue>12</issue>):<fpage>2729</fpage>‐<lpage>2738</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.pain.2011.07.016</pub-id>
+<pub-id pub-id-type="pmid">22078064</pub-id></mixed-citation></ref><ref id="pne212088-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="pne212088-cit-0003">
+<string-name name-style="western">
+<surname>Fisher</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>TM</given-names>
+</string-name>. <article-title>Goal pursuit in youth with chronic pain</article-title>. <source>Children (Basel)</source>. <year>2016</year>;<volume>3</volume>(<issue>4</issue>):<fpage>36</fpage>. doi:<pub-id pub-id-type="doi">10.3390/children3040036</pub-id>
+<pub-id pub-id-type="pmid">27879686</pub-id><pub-id pub-id-type="pmcid">PMC5184811</pub-id></mixed-citation></ref><ref id="pne212088-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="pne212088-cit-0004">
+<string-name name-style="western">
+<surname>Groenewald</surname>
+<given-names>CB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>TM</given-names>
+</string-name>. <article-title>The price of pain: the economics of chronic adolescent pain</article-title>. <source>Pain Manag</source>. <year>2015</year>;<volume>5</volume>(<issue>2</issue>):<fpage>61</fpage>‐<lpage>64</lpage>.<pub-id pub-id-type="pmid">25806898</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2217/pmt.14.52</pub-id><pub-id pub-id-type="pmcid">PMC4562402</pub-id></mixed-citation></ref><ref id="pne212088-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="pne212088-cit-0005">
+<string-name name-style="western">
+<surname>Eccleston</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crombez</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scotford</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clinch</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Connell</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Adolescent chronic pain: patterns and predictors of emotional distress in adolescents with chronic pain and their parents</article-title>. <source>Pain</source>. <year>2004</year>;<volume>108</volume>(<issue>3</issue>):<fpage>221</fpage>‐<lpage>229</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.pain.2003.11.008</pub-id>
+<pub-id pub-id-type="pmid">15030941</pub-id></mixed-citation></ref><ref id="pne212088-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="pne212088-cit-0006">
+<string-name name-style="western">
+<surname>Eccleston</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wastell</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crombez</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jordan</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Adolescent social development and chronic pain</article-title>. <source>Eur J Pain</source>. <year>2008</year>;<volume>12</volume>(<issue>6</issue>):<fpage>765</fpage>‐<lpage>774</lpage>.<pub-id pub-id-type="pmid">18248750</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ejpain.2007.11.002</pub-id></mixed-citation></ref><ref id="pne212088-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="pne212088-cit-0007">
+<string-name name-style="western">
+<surname>Forgeron</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>King</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stinson</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGrath</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacDonald</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chambers</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Social functioning and peer relationships in children and adolescents with chronic pain: a systematic review</article-title>. <source>Pain Res Manag</source>. <year>2010</year>;<volume>15</volume>(<issue>1</issue>):<fpage>27</fpage>‐<lpage>41</lpage>. doi:<pub-id pub-id-type="doi">10.1155/2010/820407</pub-id>
+<pub-id pub-id-type="pmid">20195556</pub-id><pub-id pub-id-type="pmcid">PMC2855293</pub-id></mixed-citation></ref><ref id="pne212088-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="pne212088-cit-0008">
+<string-name name-style="western">
+<surname>Goubert</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trompetter</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Towards a science and practice of resilience in the face of pain</article-title>. <source>Eur J Pain</source>. <year>2017</year>;<volume>21</volume>(<issue>8</issue>):<fpage>1301</fpage>‐<lpage>1315</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ejp.1062</pub-id>
+<pub-id pub-id-type="pmid">28573783</pub-id></mixed-citation></ref><ref id="pne212088-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="pne212088-cit-0009">
+<string-name name-style="western">
+<surname>Groenewald</surname>
+<given-names>CB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tham</surname>
+<given-names>SW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>TM</given-names>
+</string-name>. <article-title>Impaired school functioning in children with chronic pain: a national perspective</article-title>. <source>Clin J Pain</source>. <year>2020</year>;<volume>36</volume>(<issue>9</issue>):<fpage>693</fpage>‐<lpage>699</lpage>.<pub-id pub-id-type="pmid">32487871</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/AJP.0000000000000850</pub-id><pub-id pub-id-type="pmcid">PMC7429324</pub-id></mixed-citation></ref><ref id="pne212088-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="pne212088-cit-0010">
+<string-name name-style="western">
+<surname>Jones</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caes</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McMurtry</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eccleston</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jordan</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Sociodevelopmental challenges faced by young people with chronic pain: a scoping review</article-title>. <source>J Pediatr Psychol</source>. <year>2021</year>;<volume>46</volume>(<issue>2</issue>):<fpage>219</fpage>‐<lpage>230</lpage>.<pub-id pub-id-type="pmid">33211876</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jpepsy/jsaa101</pub-id></mixed-citation></ref><ref id="pne212088-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="pne212088-cit-0011">
+<string-name name-style="western">
+<surname>Jordan</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eccleston</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Osborn</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Being a parent of the adolescent with complex chronic pain: an interpretative phenomenological analysis</article-title>. <source>Eur J Pain</source>. <year>2007</year>;<volume>11</volume>(<issue>1</issue>):<fpage>49</fpage>‐<lpage>56</lpage>.<pub-id pub-id-type="pmid">16458550</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ejpain.2005.12.012</pub-id></mixed-citation></ref><ref id="pne212088-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="pne212088-cit-0012">
+<string-name name-style="western">
+<surname>Trompetter</surname>
+<given-names>HR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mols</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Westerhof</surname>
+<given-names>GJ</given-names>
+</string-name>. <article-title>Beyond adaptive mental functioning with pain as the absence of psychopathology: prevalence and correlates of flourishing in two chronic pain samples</article-title>. <source>Front Psychol</source>. <year>2019</year>;<volume>10</volume>:<elocation-id>2443</elocation-id>. doi:<pub-id pub-id-type="doi">10.3389/fpsyg.2019.02443</pub-id>
+<pub-id pub-id-type="pmid">31749743</pub-id><pub-id pub-id-type="pmcid">PMC6848389</pub-id></mixed-citation></ref><ref id="pne212088-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="pne212088-cit-0013">
+<string-name name-style="western">
+<surname>Umberger</surname>
+<given-names>WA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Risko</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>“It didn't kill me. It just made me stronger and wiser”: silver linings for children and adolescents of parents with chronic pain</article-title>. <source>Arch Psychiatr Nurs</source>. <year>2016</year>;<volume>30</volume>(<issue>2</issue>):<fpage>138</fpage>‐<lpage>143</lpage>.<pub-id pub-id-type="pmid">26992861</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.apnu.2015.08.001</pub-id></mixed-citation></ref><ref id="pne212088-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="pne212088-cit-0014">
+<string-name name-style="western">
+<surname>Witten</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Savahl</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adams</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Adolescent flourishing: a systematic review</article-title>. <source>Cogent Psychol</source>. <year>2019</year>;<volume>6</volume>(<issue>1</issue>):<elocation-id>1640341</elocation-id>.</mixed-citation></ref><ref id="pne212088-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="pne212088-cit-0015">
+<string-name name-style="western">
+<surname>Keyes</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>The mental health continuum: from languishing to flourishing in life</article-title>. <source>J Health Soc Behav</source>. <year>2002</year>;<volume>43</volume>:<fpage>207</fpage>‐<lpage>222</lpage>.<pub-id pub-id-type="pmid">12096700</pub-id></mixed-citation></ref><ref id="pne212088-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="pne212088-cit-0016">
+<string-name name-style="western">
+<surname>Keyes</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Mental illness and/or mental health? Investigating axioms of the complete state model of health</article-title>. <source>J Consult Clin Psychol</source>. <year>2005</year>;<volume>73</volume>(<issue>3</issue>):<fpage>539</fpage>‐<lpage>548</lpage>.<pub-id pub-id-type="pmid">15982151</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1037/0022-006X.73.3.539</pub-id></mixed-citation></ref><ref id="pne212088-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="pne212088-cit-0017">
+<string-name name-style="western">
+<surname>Huppert</surname>
+<given-names>FA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>So</surname>
+<given-names>TT</given-names>
+</string-name>. <article-title>Flourishing across Europe: application of a new conceptual framework for defining well‐being</article-title>. <source>Soc Indicators Res</source>. <year>2013</year>;<volume>110</volume>(<issue>3</issue>):<fpage>837</fpage>‐<lpage>861</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11205-011-9966-7</pub-id><pub-id pub-id-type="pmcid">PMC3545194</pub-id><pub-id pub-id-type="pmid">23329863</pub-id></mixed-citation></ref><ref id="pne212088-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="pne212088-cit-0018">
+<string-name name-style="western">
+<surname>Vowles</surname>
+<given-names>KE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCracken</surname>
+<given-names>LM</given-names>
+</string-name>. <article-title>Comparing the role of psychological flexibility and traditional pain management coping strategies in chronic pain treatment outcomes</article-title>. <source>Behav Res Ther</source>. <year>2010</year>;<volume>48</volume>(<issue>2</issue>):<fpage>141</fpage>‐<lpage>146</lpage>.<pub-id pub-id-type="pmid">19853243</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.brat.2009.09.011</pub-id></mixed-citation></ref><ref id="pne212088-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="pne212088-cit-0019">
+<string-name name-style="western">
+<surname>Dirik</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karanci</surname>
+<given-names>AN</given-names>
+</string-name>. <article-title>Variables related to posttraumatic growth in Turkish rheumatoid arthritis patients</article-title>. <source>J Clin Psychol Med Settings</source>. <year>2008</year>;<volume>15</volume>(<issue>3</issue>):<fpage>193</fpage>‐<lpage>203</lpage>.<pub-id pub-id-type="pmid">19104964</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10880-008-9115-x</pub-id></mixed-citation></ref><ref id="pne212088-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="pne212088-cit-0020">
+<string-name name-style="western">
+<surname>Ross</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simons</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feinstein</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoon</surname>
+<given-names>IA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhandari</surname>
+<given-names>RP</given-names>
+</string-name>. <article-title>Social risk and resilience factors in adolescent chronic pain: examining the role of parents and peers</article-title>. <source>J Pediatr Psychol</source>. <year>2018</year>;<volume>43</volume>(<issue>3</issue>):<fpage>303</fpage>‐<lpage>313</lpage>.<pub-id pub-id-type="pmid">29048554</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jpepsy/jsx118</pub-id></mixed-citation></ref><ref id="pne212088-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="pne212088-cit-0021">
+<string-name name-style="western">
+<surname>Lewandowski</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>TM</given-names>
+</string-name>. <article-title>Parent–teen interactions as predictors of depressive symptoms in adolescents with headache</article-title>. <source>J Clin Psychol Med Settings</source>. <year>2009</year>;<volume>16</volume>(<issue>4</issue>):<fpage>331</fpage>‐<lpage>338</lpage>.<pub-id pub-id-type="pmid">19680791</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10880-009-9173-8</pub-id><pub-id pub-id-type="pmcid">PMC3569544</pub-id></mixed-citation></ref><ref id="pne212088-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="pne212088-cit-0022">
+<string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>TM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Putnam</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Armstrong</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daily</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Adolescent autonomy and family functioning are associated with headache‐related disability</article-title>. <source>Clin J Pain</source>. <year>2007</year>;<volume>23</volume>(<issue>5</issue>):<fpage>458</fpage>‐<lpage>465</lpage>.<pub-id pub-id-type="pmid">17515745</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/AJP.0b013e31805f70e2</pub-id></mixed-citation></ref><ref id="pne212088-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="pne212088-cit-0023">
+<string-name name-style="western">
+<surname>Carter</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lambrenos</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thursfield</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>A pain workshop: an approach to eliciting the views of young people with chronic pain</article-title>. <source>J Clin Nurs</source>. <year>2002</year>;<volume>11</volume>(<issue>6</issue>):<fpage>753</fpage>‐<lpage>762</lpage>.<pub-id pub-id-type="pmid">12427180</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1046/j.1365-2702.2002.00642.x</pub-id></mixed-citation></ref><ref id="pne212088-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="pne212088-cit-0024">
+<string-name name-style="western">
+<surname>Evans</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moloney</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seidman</surname>
+<given-names>LC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeltzer</surname>
+<given-names>LK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsao</surname>
+<given-names>JC</given-names>
+</string-name>. <article-title>Parental bonding in adolescents with and without chronic pain</article-title>. <source>J Pediatr Psychol</source>. <year>2018</year>;<volume>43</volume>(<issue>3</issue>):<fpage>276</fpage>‐<lpage>284</lpage>.<pub-id pub-id-type="pmid">29048481</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jpepsy/jsx110</pub-id><pub-id pub-id-type="pmcid">PMC6454511</pub-id></mixed-citation></ref><ref id="pne212088-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="pne212088-cit-0025">
+<string-name name-style="western">
+<surname>Munn</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peters</surname>
+<given-names>MD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stern</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tufanaru</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McArthur</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aromataris</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Systematic review or scoping review? Guidance for authors when choosing between a systematic or scoping review approach</article-title>. <source>BMC Med Res Methodol</source>. <year>2018</year>;<volume>18</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>7</lpage>.<pub-id pub-id-type="pmid">30453902</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12874-018-0611-x</pub-id><pub-id pub-id-type="pmcid">PMC6245623</pub-id></mixed-citation></ref><ref id="pne212088-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="pne212088-cit-0026">
+<string-name name-style="western">
+<surname>Arksey</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Malley</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Scoping studies: towards a methodological framework</article-title>. <source>Int J Soc Res Methodol</source>. <year>2005</year>;<volume>8</volume>(<issue>1</issue>):<fpage>19</fpage>‐<lpage>32</lpage>.</mixed-citation></ref><ref id="pne212088-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="pne212088-cit-0027">
+<string-name name-style="western">
+<surname>Peters</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marnie</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tricco</surname>
+<given-names>AC</given-names>
+</string-name>, et al. <article-title>Updated methodological guidance for the conduct of scoping reviews</article-title>. <source>JBI Evid Synthesis</source>. <year>2020</year>;<volume>18</volume>(<issue>10</issue>):<fpage>2119</fpage>‐<lpage>2126</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.11124/JBIES-20-00167</pub-id><pub-id pub-id-type="pmid">33038124</pub-id></mixed-citation></ref><ref id="pne212088-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="pne212088-cit-0028">
+<string-name name-style="western">
+<surname>Tricco</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lillie</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zarin</surname>
+<given-names>W</given-names>
+</string-name>, et al. <article-title>PRISMA extension for scoping reviews (PRISMA‐ScR): checklist and explanation</article-title>. <source>Ann Intern Med</source>. <year>2018</year>;<volume>169</volume>(<issue>7</issue>):<fpage>467</fpage>‐<lpage>473</lpage>.<pub-id pub-id-type="pmid">30178033</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.7326/M18-0850</pub-id></mixed-citation></ref><ref id="pne212088-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="pne212088-cit-0029">
+<string-name name-style="western">
+<surname>Alderfer</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Long</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lown</surname>
+<given-names>EA</given-names>
+</string-name>, et al. <article-title>Psychosocial adjustment of siblings of children with cancer: a systematic review</article-title>. <source>Psychooncology</source>. <year>2010</year>;<volume>19</volume>(<issue>8</issue>):<fpage>789</fpage>‐<lpage>805</lpage>. doi:<pub-id pub-id-type="doi">10.1002/pon.1638</pub-id>
+<pub-id pub-id-type="pmid">19862680</pub-id></mixed-citation></ref><ref id="pne212088-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="pne212088-cit-0030">
+<string-name name-style="western">
+<surname>Sawyer</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Azzopardi</surname>
+<given-names>PS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wickremarathne</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patton</surname>
+<given-names>GC</given-names>
+</string-name>. <article-title>The age of adolescence</article-title>. <source>Lancet Child Adolescent Health</source>. <year>2018</year>;<volume>2</volume>(<issue>3</issue>):<fpage>223</fpage>‐<lpage>228</lpage>. doi:<pub-id pub-id-type="doi">10.1016/S2352-4642(18)30022-1</pub-id>
+<pub-id pub-id-type="pmid">30169257</pub-id></mixed-citation></ref><ref id="pne212088-bib-0031"><label>31</label><mixed-citation publication-type="book" id="pne212088-cit-0031">
+<string-name name-style="western">
+<surname>Peters</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Godfrey</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McInerney</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baldini Soares</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khalil</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parker</surname>
+<given-names>D</given-names>
+</string-name>. <part-title>Chapter 11: scoping reviews</part-title>. <source>Joanna Briggs Institute Reviewer's Manual</source>. <publisher-name>The Joanna Briggs Institute</publisher-name>; <year>2017</year>.</mixed-citation></ref><ref id="pne212088-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="pne212088-cit-0032">
+<string-name name-style="western">
+<surname>Hynes</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saetes</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGuire</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caes</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Child and family adaptation to juvenile idiopathic arthritis—a systematic review of the role of resilience resources and mechanisms</article-title>. <source>Front Psychol</source>. <year>2019</year>;<volume>10</volume>:<fpage>2445</fpage>.<pub-id pub-id-type="pmid">31749744</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fpsyg.2019.02445</pub-id><pub-id pub-id-type="pmcid">PMC6848885</pub-id></mixed-citation></ref><ref id="pne212088-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="pne212088-cit-0033">
+<string-name name-style="western">
+<surname>Cartwright</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fraser</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edmunds</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilkinson</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacobs</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Journeys of adjustment: the experiences of adolescents living with juvenile idiopathic arthritis</article-title>. <source>Child Care Health Dev</source>. <year>2015</year>;<volume>41</volume>(<issue>5</issue>):<fpage>734</fpage>‐<lpage>743</lpage>.<pub-id pub-id-type="pmid">25287720</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/cch.12206</pub-id></mixed-citation></ref><ref id="pne212088-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="pne212088-cit-0034">
+<string-name name-style="western">
+<surname>Jordan</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crabtree</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eccleston</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>‘You have to be a jack of all trades’: fathers parenting their adolescent with chronic pain</article-title>. <source>J Health Psychol</source>. <year>2016</year>;<volume>21</volume>(<issue>11</issue>):<fpage>2466</fpage>‐<lpage>2476</lpage>.<pub-id pub-id-type="pmid">25897044</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1359105315580461</pub-id></mixed-citation></ref><ref id="pne212088-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="pne212088-cit-0035">
+<string-name name-style="western">
+<surname>Soltani</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neville</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hurtubise</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hildenbrand</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noel</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Finding silver linings: a preliminary examination of benefit finding in youth with chronic pain</article-title>. <source>J Pediatr Psychol</source>. <year>2018</year>;<volume>43</volume>(<issue>3</issue>):<fpage>285</fpage>‐<lpage>293</lpage>.<pub-id pub-id-type="pmid">29048519</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jpepsy/jsx126</pub-id></mixed-citation></ref><ref id="pne212088-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="pne212088-cit-0036">
+<string-name name-style="western">
+<surname>Currier</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hermes</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phipps</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Brief report: Children's response to serious illness: perceptions of benefit and burden in a pediatric cancer population</article-title>. <source>J Pediatr Psychol</source>. <year>2009</year>;<volume>34</volume>(<issue>10</issue>):<fpage>1129</fpage>‐<lpage>1134</lpage>.<pub-id pub-id-type="pmid">19342537</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jpepsy/jsp021</pub-id><pub-id pub-id-type="pmcid">PMC2782252</pub-id></mixed-citation></ref><ref id="pne212088-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="pne212088-cit-0037">
+<string-name name-style="western">
+<surname>Meldrum</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsao</surname>
+<given-names>JC‐I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeltzer</surname>
+<given-names>LK</given-names>
+</string-name>. <article-title>“I can't be what I want to be”: Children's narratives of chronic pain experiences and treatment outcomes</article-title>. <source>Pain Med</source>. <year>2009</year>;<volume>10</volume>(<issue>6</issue>):<fpage>1018</fpage>‐<lpage>1034</lpage>.<pub-id pub-id-type="pmid">19594848</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1526-4637.2009.00650.x</pub-id><pub-id pub-id-type="pmcid">PMC2758095</pub-id></mixed-citation></ref><ref id="pne212088-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="pne212088-cit-0038">
+<string-name name-style="western">
+<surname>Fredrickson</surname>
+<given-names>BL</given-names>
+</string-name>. <article-title>The role of positive emotions in positive psychology: the broaden‐and‐build theory of positive emotions</article-title>. <source>Am Psychol</source>. <year>2001</year>;<volume>56</volume>(<issue>3</issue>):<fpage>218</fpage>‐<lpage>226</lpage>.<pub-id pub-id-type="pmid">11315248</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1037//0003-066x.56.3.218</pub-id><pub-id pub-id-type="pmcid">PMC3122271</pub-id></mixed-citation></ref><ref id="pne212088-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="pne212088-cit-0039">
+<string-name name-style="western">
+<surname>Fillingim</surname>
+<given-names>RB</given-names>
+</string-name>. <article-title>Individual differences in pain: understanding the mosaic that makes pain personal</article-title>. <source>Pain</source>. <year>2017</year>;<volume>158</volume>(<issue>Suppl 1</issue>):<fpage>S11</fpage>‐<lpage>S18</lpage>.<pub-id pub-id-type="pmid">27902569</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/j.pain.0000000000000775</pub-id><pub-id pub-id-type="pmcid">PMC5350021</pub-id></mixed-citation></ref><ref id="pne212088-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="pne212088-cit-0040">
+<string-name name-style="western">
+<surname>Cousins</surname>
+<given-names>LA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohen</surname>
+<given-names>LL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Venable</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Risk and resilience in pediatric chronic pain: exploring the protective role of optimism</article-title>. <source>J Pediatr Psychol</source>. <year>2015</year>;<volume>40</volume>(<issue>9</issue>):<fpage>934</fpage>‐<lpage>942</lpage>.<pub-id pub-id-type="pmid">25355543</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jpepsy/jsu094</pub-id></mixed-citation></ref><ref id="pne212088-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="pne212088-cit-0041">
+<string-name name-style="western">
+<surname>Howell</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacobson</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Larsen</surname>
+<given-names>DJ</given-names>
+</string-name>. <article-title>Enhanced psychological health among chronic pain clients engaged in hope‐focused group counseling</article-title>. <source>Counseling Psychol</source>. <year>2015</year>;<volume>43</volume>(<issue>4</issue>):<fpage>586</fpage>‐<lpage>613</lpage>.</mixed-citation></ref><ref id="pne212088-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="pne212088-cit-0042">
+<string-name name-style="western">
+<surname>Meyerson</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grant</surname>
+<given-names>KE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carter</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kilmer</surname>
+<given-names>RP</given-names>
+</string-name>. <article-title>Posttraumatic growth among children and adolescents: a systematic review</article-title>. <source>Clin Psychol Rev</source>. <year>2011</year>;<volume>31</volume>(<issue>6</issue>):<fpage>949</fpage>‐<lpage>964</lpage>.<pub-id pub-id-type="pmid">21718663</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cpr.2011.06.003</pub-id></mixed-citation></ref><ref id="pne212088-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="pne212088-cit-0043">
+<string-name name-style="western">
+<surname>Henrich</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heine</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Norenzayan</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>The weirdest people in the world?</article-title>
+<source>Behav Brain Sci</source>. <year>2010</year>;<volume>33</volume>(<issue>2–3</issue>):<fpage>61</fpage>‐<lpage>83</lpage>.<pub-id pub-id-type="pmid">20550733</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0140525X0999152X</pub-id></mixed-citation></ref><ref id="pne212088-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="pne212088-cit-0044">
+<string-name name-style="western">
+<surname>Fillingim</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>King</surname>
+<given-names>CD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ribeiro‐Dasilva</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rahim‐Williams</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riley</surname>
+<given-names>JL</given-names>
+<suffix>III</suffix>
+</string-name>. <article-title>Sex, gender, and pain: a review of recent clinical and experimental findings</article-title>. <source>J Pain</source>. <year>2009</year>;<volume>10</volume>(<issue>5</issue>):<fpage>447</fpage>‐<lpage>485</lpage>.<pub-id pub-id-type="pmid">19411059</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpain.2008.12.001</pub-id><pub-id pub-id-type="pmcid">PMC2677686</pub-id></mixed-citation></ref><ref id="pne212088-bib-0045"><label>45</label><mixed-citation publication-type="book" id="pne212088-cit-0045">
+<string-name name-style="western">
+<surname>Holloway</surname>
+<given-names>I</given-names>
+</string-name>. <source>AZ of Qualitative Research in Healthcare</source>. <publisher-name>Blackwell Pub</publisher-name>; <year>2008</year>.</mixed-citation></ref><ref id="pne212088-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="pne212088-cit-0046">
+<string-name name-style="western">
+<surname>Tegethoff</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belardi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stalujanis</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meinlschmidt</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Comorbidity of mental disorders and chronic pain: chronology of onset in adolescents of a national representative cohort</article-title>. <source>J Pain</source>. <year>2015</year>;<volume>16</volume>(<issue>10</issue>):<fpage>1054</fpage>‐<lpage>1064</lpage>.<pub-id pub-id-type="pmid">26168877</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpain.2015.06.009</pub-id></mixed-citation></ref><ref id="pne212088-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="pne212088-cit-0047">
+<string-name name-style="western">
+<surname>Hanssen</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peters</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vlaeyen</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meevissen</surname>
+<given-names>YM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vancleef</surname>
+<given-names>LM</given-names>
+</string-name>. <article-title>Optimism lowers pain: evidence of the causal status and underlying mechanisms</article-title>. <source>Pain</source>. <year>2013</year>;<volume>154</volume>(<issue>1</issue>):<fpage>53</fpage>‐<lpage>58</lpage>.<pub-id pub-id-type="pmid">23084002</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pain.2012.08.006</pub-id></mixed-citation></ref><ref id="pne212088-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="pne212088-cit-0048">
+<string-name name-style="western">
+<surname>Peters</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smeets</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feijge</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Happy despite pain: a randomized controlled trial of an 8‐week internet‐delivered positive psychology intervention for enhancing well‐being in patients with chronic pain</article-title>. <source>Clin J Pain</source>. <year>2017</year>;<volume>33</volume>(<issue>11</issue>):<fpage>962</fpage>‐<lpage>975</lpage>.<pub-id pub-id-type="pmid">28379873</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/AJP.0000000000000494</pub-id><pub-id pub-id-type="pmcid">PMC5636048</pub-id></mixed-citation></ref><ref id="pne212088-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="pne212088-cit-0049">
+<string-name name-style="western">
+<surname>Veehof</surname>
+<given-names>MM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trompetter</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bohlmeijer</surname>
+<given-names>ET</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schreurs</surname>
+<given-names>KMG</given-names>
+</string-name>. <article-title>Acceptance‐and mindfulness‐based interventions for the treatment of chronic pain: a meta‐analytic review</article-title>. <source>Cogn Behav Ther</source>. <year>2016</year>;<volume>45</volume>(<issue>1</issue>):<fpage>5</fpage>‐<lpage>31</lpage>.<pub-id pub-id-type="pmid">26818413</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/16506073.2015.1098724</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,657 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="ejp1936" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Eur J Pain</journal-id><journal-id journal-id-type="iso-abbrev">Eur J Pain</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9801774</journal-id><journal-id journal-id-type="publisher-id">EJP</journal-id><journal-title-group><journal-title>European Journal of Pain (London, England)</journal-title></journal-title-group><issn pub-type="ppub">1090-3801</issn><issn pub-type="epub">1532-2149</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9311729</article-id><article-id pub-id-type="pmcid-ver">PMC9311729.1</article-id><article-id pub-id-type="pmcaid">9311729</article-id><article-id pub-id-type="pmcaiid">9311729</article-id><article-id pub-id-type="pmid">35271756</article-id><article-id pub-id-type="doi">10.1002/ejp.1936</article-id><article-id pub-id-type="publisher-id">EJP1936</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Review Articles</subject></subj-group></article-categories><title-group><article-title>Detection and assessment of postoperative pain in children with cognitive impairment: A systematic literature review and meta‐analysis</article-title><alt-title alt-title-type="left-running-head">PIZZINATO et al.</alt-title></title-group><contrib-group><contrib id="ejp1936-cr-0001" contrib-type="author"><name name-style="western"><surname>Pizzinato</surname><given-names initials="A">Anna</given-names></name><xref rid="ejp1936-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ejp1936-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Liguoro</surname><given-names initials="I">Ilaria</given-names></name><xref rid="ejp1936-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>ilarialiguoro@gmail.com</email></address></contrib><contrib id="ejp1936-cr-0003" contrib-type="author"><name name-style="western"><surname>Pusiol</surname><given-names initials="A">Anna</given-names></name><xref rid="ejp1936-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ejp1936-cr-0004" contrib-type="author"><name name-style="western"><surname>Cogo</surname><given-names initials="P">Paola</given-names></name><xref rid="ejp1936-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="ejp1936-cr-0005" contrib-type="author"><name name-style="western"><surname>Palese</surname><given-names initials="A">Alvisa</given-names></name><xref rid="ejp1936-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="ejp1936-cr-0006" contrib-type="author"><name name-style="western"><surname>Vidal</surname><given-names initials="E">Enrico</given-names></name><xref rid="ejp1936-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="ejp1936-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine (DAME)</named-content>
+<named-content content-type="organisation-division">School of Nursing</named-content>
+<institution>University of Udine</institution>
+<city>Udine</city>
+<country country="IT">Italy</country>
+</aff><aff id="ejp1936-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Medicine (DAME)</named-content>
+<named-content content-type="organisation-division">Division of Pediatrics</named-content>
+<institution>University of Udine</institution>
+<city>Udine</city>
+<country country="IT">Italy</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break />
+Ilaria Liguoro, Division of Pediatrics, Department of Medicine, University of Udine. P.zzale S. Maria della Misericordia, 15. 33100, Udine, Italy.<break />
+Email: <email>ilarialiguoro@gmail.com</email>
+<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>17</day><month>3</month><year>2022</year></pub-date><pub-date pub-type="ppub"><month>5</month><year>2022</year></pub-date><volume>26</volume><issue seq="30">5</issue><issue-id pub-id-type="pmc-issue-id">413021</issue-id><issue-id pub-id-type="doi">10.1002/ejp.v26.5</issue-id><fpage>965</fpage><lpage>979</lpage><pub-history><event event-type="pmc-release"><date><day>25</day><month>07</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>30</day><month>07</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-05 03:25:18.747"><day>05</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">European Journal of Pain</italic> published by John Wiley &amp; Sons Ltd on behalf of European Pain Federation ‐ EFIC ®</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="EJP-26-965.pdf" /><self-uri content-type="pdf" ns1:href="file:EJP-26-965.pdf" /><abstract id="ejp1936-abs-0001"><title>Abstract</title><sec id="ejp1936-sec-0001"><title>Background and Objective</title><p>Children with cognitive impairment (CI) are at risk of experiencing pain. Several specific pain rating scales have been developed to date. Thus, the aim of this meta‐analysis was to estimate the degree of reliability of different pain assessment scales for the postoperative pain in children with CI.</p></sec><sec id="ejp1936-sec-0002"><title>Databases and Data Treatment</title><p>PubMed, Scopus and Web of Science databases were approached: all studies validating and/or using pain assessment tool in children (0–20 years) with CI published in English from the 1st of January 2000 to the 1st of January 2022 were included. Only studies reporting the interclass correlation coefficient (ICC) to evaluate the concordance between caregivers’ and external researchers’ scores were eligible.</p></sec><sec id="ejp1936-sec-0003"><title>Results</title><p>Twelve studies were included (586 children with CI, 60% males; weighted mean age 9.9 years – range 2–20). Five of them evaluated the Non‐Communicating Children's Pain Checklist‐Postoperative Version (NCCPC‐PV) scale whereas four the original and revised Face, Legs, Activity, Cry, Consolability (FLACC) scale. The analysis showed an overall ICC value of 0.76 (0.74–0.78) for the NCCPC‐PV scale, with a high heterogeneity index (<italic toggle="yes">I</italic>
+<sup>2</sup> = 97%) and 0.87 (0.84–0.90) for the FLACC scale, with a discrete <italic toggle="yes">I</italic>
+<sup>2</sup> index (59%).</p></sec><sec id="ejp1936-sec-0004"><title>Conclusions</title><p>The NCCPC‐PV and FLACC pain rating scales showed the strongest evidence for validity and reliability for assessing postoperative pain in children with CI. However, due to the high heterogeneity of the studies available, these results should not be considered conclusive.</p></sec><sec id="ejp1936-sec-0005"><title>Significance</title><p>This review is focused on the assessment of pain in children with CI in the postoperative period. Simplified observation‐based pain assessment tools that rely on evaluating non‐verbal expressions of pain should be recommended for children with difficulties to communicate their feelings. Even if there is a high degree of heterogeneity in clinical presentations among youth with CI, two tools (NCCPC‐PV and FLACC) have emerged as reliable and valid in this population.</p></sec></abstract><counts><fig-count count="4" /><table-count count="1" /><page-count count="15" /><word-count count="6472" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2022</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.1.7 mode:remove_FC converted:25.07.2022</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="ejp1936-cit-1001">
+<string-name name-style="western">
+<surname>Pizzinato</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liguoro</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pusiol</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cogo</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palese</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Vidal</surname>, <given-names>E.</given-names>
+</string-name> (<year>2022</year>). <article-title>Detection and assessment of postoperative pain in children with cognitive impairment: A systematic literature review and meta‐analysis</article-title>. <source>European Journal of Pain</source>, <volume>26</volume>, <fpage>965</fpage>–<lpage>979</lpage>. <pub-id pub-id-type="doi">10.1002/ejp.1936</pub-id>
+<pub-id pub-id-type="pmid">35271756</pub-id><pub-id pub-id-type="pmcid">PMC9311729</pub-id></mixed-citation>
+</p><fn-group id="ejp1936-ntgp-0001"><fn fn-type="equal" id="ejp1936-note-0001"><p>Anna Pizzinato and Ilaria Liguoro are contributed equally.</p></fn><fn fn-type="funding" id="ejp1936-note-0002"><p>
+<bold>Funding information</bold>
+</p><p>None.</p></fn></fn-group></notes></front><body id="ejp1936-body-0001"><sec id="ejp1936-sec-0006"><label>1</label><title>INTRODUCTION</title><p>Children with severe cognitive impairment (CI) have been recognized as being at greater risk of experiencing pain in comparison to healthy controls (Breau et al., <xref rid="ejp1936-bib-0004" ref-type="bibr">2003</xref>) especially during daily care activities (Bourseul et al., <xref rid="ejp1936-bib-0003" ref-type="bibr">2016</xref>; Zernikow et al., <xref rid="ejp1936-bib-0038" ref-type="bibr">2012</xref>). They have been reported also at high risk of chronic conditions (e.g., gastro‐oesophageal reflux, hip luxation, tooth decay) triggering pain (Helen &amp; Burne, <xref rid="ejp1936-bib-0018" ref-type="bibr">1995</xref>) and requiring surgical procedures (e.g., Doralp &amp; Bartlett, <xref rid="ejp1936-bib-0012" ref-type="bibr">2010</xref>). While recent advances in pain assessment and management have minimized the postoperative discomfort in paediatric care (Vittinghoff et al., <xref rid="ejp1936-bib-0044" ref-type="bibr">2018</xref>), children with CI remain under‐recognized and under‐managed in their postoperative pain (e.g., Malviya et al., <xref rid="ejp1936-bib-0022" ref-type="bibr">2006</xref>).</p><p>The term CI encompasses a broad spectrum of situations including any intellectual disability or global developmental delay, and describes the condition of a child whose intellectual functioning level and adaptive skills are significantly below the average for a child of his/her chronological age (American Psychiatric Association, <xref rid="ejp1936-bib-0001" ref-type="bibr">2013</xref>). Clinically it is important to distinguish children with CI who are able to report pain from those who are not. Up to 50% of child with borderline or mild to moderate CI have been reported to be able to use the numerical pain‐rating scale (Zabalia, <xref rid="ejp1936-bib-0036" ref-type="bibr">2013</xref>). Therefore, whenever possible, self‐report remains the most useful tool for pain assessment among children with CI (Dubois et al., <xref rid="ejp1936-bib-0013" ref-type="bibr">2010</xref>).</p><p>However, CI can be due to a variety of clinical conditions including cerebral palsy, genetic syndromes, traumatic brain injury, neurodegenerative disorders, and there is no agreement regarding which pain assessments tool should be used in the context of postoperative pain. Moreover, among children with autism spectrum disorders (ASD), there is a high heterogeneity in the expression (or in the lack of expression) of pain: patients may present hyper‐ and hyposensitivity to pain up to no overt pain signs (Clarke, <xref rid="ejp1936-bib-0008" ref-type="bibr">2015</xref>). Children with ASD usually show some qualitative impairments in language abilities, expressing pain through stereotyped behaviours that may be misinterpreted (Courtemanche et al., <xref rid="ejp1936-bib-0009" ref-type="bibr">2016</xref>). Early studies in these patients reported no reactions, such as facial expressions nor avoidance reflex, in response to pain; however, increased heart rate and blood endorphin levels were recorded during painful episodes compared to children in the control group (Oberlander et al., <xref rid="ejp1936-bib-0026" ref-type="bibr">1999</xref>). Therefore, the lack of behavioural responsiveness does not mean no pain perception, but rather represents a kind of physiological modality to express it (Ely et al., <xref rid="ejp1936-bib-0015" ref-type="bibr">2016</xref>; Ghai et al., <xref rid="ejp1936-bib-0017" ref-type="bibr">2008</xref>). As a consequence, pain assessment in children with CI should include observations of physiological and behavioural changes potentially related to pain. Family caregivers and/or healthcare professionals are crucial in detecting episodes of pain.</p><p>In this context, several pain rating tool, checklists or scales (hereinafter scales) have been developed including various sets of potential pain indicators (Breau et al., <xref rid="ejp1936-bib-0005" ref-type="bibr">2002</xref>; Cascella et al., <xref rid="ejp1936-bib-0007" ref-type="bibr">2019</xref>; Ghai et al., <xref rid="ejp1936-bib-0017" ref-type="bibr">2008</xref>; Johansson et al., <xref rid="ejp1936-bib-0020" ref-type="bibr">2010</xref>; Koh et al., <xref rid="ejp1936-bib-0021" ref-type="bibr">2004</xref>; Massaro et al., <xref rid="ejp1936-bib-0023" ref-type="bibr">2014</xref>; Palese et al., <xref rid="ejp1936-bib-0028" ref-type="bibr">2021</xref>; Zanchi et al., <xref rid="ejp1936-bib-0037" ref-type="bibr">2017</xref>). However, some scales have been created without attention to research literature and include items that have not been validated as pain‐specific; hence, their evidence base is questionable (Barney et al., <xref rid="ejp1936-bib-0045" ref-type="bibr">2020</xref>). To our best knowledge, no systematic reviews and no meta‐analysis have been performed to date in the attempt to assess the most reliable pain scale aiming at supporting clinicians in their practice. Therefore, the main intent of this study was to fill‐in the gap by (a) summarizing the evidence available on scales assessing postoperative pain in children with CI, and (b) identifying the scale with the most reliable properties in this field. We used meta‐analytic methods to cumulate interrater reliabilities across studies and to estimate the degree of reliability of different pain assessment scales.</p></sec><sec sec-type="methods" id="ejp1936-sec-0007"><label>2</label><title>METHODS</title><p>The systematic review was conducted in compliance with the Preferred Reporting Items for Systematic Reviews and Meta‐analyses guidelines (Page et al., <xref rid="ejp1936-bib-0027" ref-type="bibr">2021</xref>).</p><sec id="ejp1936-sec-0008"><label>2.1</label><title>Literature search</title><p>An electronic search was conducted on studies published in the last twenty years, from the 1<sup>st</sup> of January 2000 to the 1<sup>st</sup> of January 2022 in PubMed, Scopus and Web of Science databases. The time frame was defined according to the intent of identifying recent studies validating scales in children with CI who underwent healthcare procedures, embodying the several initiatives aimed at – among others –controlling pain in children (Schechter et al., <xref rid="ejp1936-bib-0029" ref-type="bibr">2010</xref>). In our search strategy, we incorporated the use of MeSH terms in addition to keywords deducted from relevant titles and abstracts of studies in the field in order to narrow the search, as the topic was particularly specific. Therefore, the following terms were combined and applied in the approached database: Population: <italic toggle="yes">autism spectrum disorder</italic>, <italic toggle="yes">cognitive impairment</italic>, <italic toggle="yes">children</italic>; <italic toggle="yes">an</italic>d Exposure/Outcome(s): <italic toggle="yes">pain</italic>, <italic toggle="yes">pain assessment</italic>, <italic toggle="yes">pain management</italic>. Examples of the adopted search strategy are shown in Table <xref rid="ejp1936-sup-0001" ref-type="supplementary-material">S1</xref>.</p><p>After identifying the list of pain assessment scales used, an additional search was performed by using the emerged scales to check, if any, additional studies had been published. To identify missing studies, we also checked the reference list for each included paper.</p></sec><sec id="ejp1936-sec-0009"><label>2.2</label><title>Inclusion criteria</title><p>The review seeks to include all studies providing data regarding the reliability and the validity of pain assessment scales concerning youths with CI as determined by the use of “cognitive impairment” in the study and/or the specific use of diagnostic inclusion criteria related to ASD, global developmental delay or any other condition (e.g., cerebral palsy, genetic syndrome, perinatal or traumatic brain injury) implying an intellectual disability. Thus, all primary studies with quantitative design structure focusing on (a) pain assessment of children/youth aged from 0 to 20 years (hereinafter, children) with any CI, (b) enrolled in a hospital or an outpatient setting for any surgical/invasive procedure, and (c) published in the English language, were included. Opinion and clinical commentary articles, narrative reviews, as well as single case reports, were excluded.</p><p>Studies were first screened by title and abstract: duplicates and those with no available English summary were excluded. Eligible full texts were then assessed for inclusion criteria. Papers reporting information on both children and adults were included only if paediatric data could be retrieved and extracted.</p><p>To further ensure the high quality of reporting of this review, included studies were also assessed for methodological quality according to the Joanna Briggs Institute (JBI) Critical Appraisal Tools (Munn et al., <xref rid="ejp1936-bib-0025" ref-type="bibr">2014</xref>) (Table <xref rid="ejp1936-sup-0002" ref-type="supplementary-material">S2</xref>).</p></sec><sec id="ejp1936-sec-0010"><label>2.3</label><title>Data extraction</title><p>A standardized grid was developed and then piloted in a preliminary fashion on 3 studies. Then, the final version was used for data extraction regarding: first author, country, date and journal of publication, study design (cohort study, case series, retrospective study, case‐control study), sample size, age, aetiology of CI (if reported), clinical setting, surgical/invasive procedure, pain assessment scale, primary outcome and conclusion(s).</p><p>During the data analysis process, studies were also grouped according to the adopted pain assessment scale. Two researchers (A. Piz. and I.L.) extracted the data independently and then they agreed on the findings. A third researcher (A. Pal.) was consulted in case of discordances.</p></sec><sec id="ejp1936-sec-0011"><label>2.4</label><title>Meta‐analytic process</title><p>Meta‐analysis was planned to assess the reliability of the included pain assessment scales. In particular, only studies reporting the Interclass Correlation Coefficient (ICC) to evaluate the concordance between caregivers’ and external researchers’ scores were selected. Therefore, the ICC was considered as a measure of reliability or reproducibility of quantitative measurements as expressed by different observers (Bobak et al., <xref rid="ejp1936-bib-0002" ref-type="bibr">2018</xref>; Shrout &amp; Fleiss, <xref rid="ejp1936-bib-0030" ref-type="bibr">1979</xref>). As secondary outcome, we also evaluated if there were significant differences between caregivers’ and observers’ scores for each assessment scale.</p></sec><sec id="ejp1936-sec-0012"><label>2.5</label><title>Statistical analysis</title><p>A quantitative synthesis of the included studies was performed. For continuous variables, weighted mean (range) was calculated as appropriate, while categorical variables were expressed as percentages or frequencies.</p><p>Statistical analysis was performed using the Review Manager 5 software (RevMan 5; The Cochrane Collaboration, Oxford, UK). The heterogeneity of the studies was quantified using the I<sup>2</sup> statistic, with I<sup>2</sup> values greater than 50% indicative of substantial heterogeneity (Higgins et al., <xref rid="ejp1936-bib-0019" ref-type="bibr">2013</xref>), and a random‐effects model was applied. The results were represented in a forest plot by comparing for each scale the intraclass classification (ICC) reported by the selected studies. Differences between external researchers’ and caregivers’ scores in means (confidence intervals [CI] at 95%) were also analysed.</p></sec></sec><sec sec-type="results" id="ejp1936-sec-0013"><label>3</label><title>RESULTS</title><sec id="ejp1936-sec-0014"><label>3.1</label><title>Studies</title><p>A total of 952 papers on the use of pain assessment scales in children with CI were initially identified. After removing duplicates, 120 articles were screened by title and abstract, and subsequently 36 evaluated for eligibility. Finally, 12 studies were included in the analysis (see Figure <xref rid="ejp1936-fig-0001" ref-type="fig">1</xref> for details) (Breau et al., <xref rid="ejp1936-bib-0005" ref-type="bibr">2002</xref>; Duivenvoorden et al., <xref rid="ejp1936-bib-0014" ref-type="bibr">2006</xref>; Ely et al., <xref rid="ejp1936-bib-0015" ref-type="bibr">2016</xref>; Johansson et al., <xref rid="ejp1936-bib-0020" ref-type="bibr">2010</xref>; Malviya et al., <xref rid="ejp1936-bib-0022" ref-type="bibr">2006</xref>; Solodiuk et al., <xref rid="ejp1936-bib-0031" ref-type="bibr">2010</xref>; Terstegen et al., <xref rid="ejp1936-bib-0032" ref-type="bibr">2003</xref>; Voepel‐Lewis et al., <xref rid="ejp1936-bib-0035" ref-type="bibr">2002</xref>, <xref rid="ejp1936-bib-0033" ref-type="bibr">2005</xref>, <xref rid="ejp1936-bib-0034" ref-type="bibr">2008</xref>; Zanchi et al., <xref rid="ejp1936-bib-0037" ref-type="bibr">2017</xref>), with a total sample size of 586 children with CI (60% males) and a weighted mean age of 9.9 years (range 2–20). Diagnoses of CI in the enrolled population were mainly represented by cerebral palsy (111/586, 19%), genetic syndromes (57/586, 10%), perinatal complications (44/586, 7.5%), communicating (40/586, 7%) and non‐speaking ASD (22/586, 4%). These patients were evaluated in a hospital/outpatient setting during surgical or minimally invasive procedures (e.g., tooth extraction, percutaneous endoscopic gastrostomy button change, tonsillectomy, vascular accesses positioning). A complete description of the included studies is summarized in Table <xref rid="ejp1936-tbl-0001" ref-type="table">1</xref>. As reported in Table <xref rid="ejp1936-sup-0002" ref-type="supplementary-material">S2</xref>, some studies did not clearly define the inclusion criteria and the period of data collection, as well as omitted details on the population and the setting considered.</p><fig position="float" fig-type="FIGURE" id="ejp1936-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Preferred Reporting Items for Systematic Reviews and Meta‐analyses (PRISMA) 2020 flow diagram of the included studies on pain assessment scales in children with cognitive impairment (CI). Adapted from Page et al. (<xref rid="ejp1936-bib-0027" ref-type="bibr">2021</xref>). For more information, visit: <ext-link ns1:href="http://www.prisma-statement.org/" ext-link-type="uri">http://www.prisma‐statement.org/</ext-link>
+</p></caption><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="EJP-26-965-g002.jpg" /></fig><table-wrap position="float" id="ejp1936-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Characteristics of the included studies on pain assessment scales and main outcome measures in children with cognitive impairment.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Author</th><th align="left" valign="top" rowspan="1" colspan="1">Country</th><th align="left" valign="top" rowspan="1" colspan="1">Study design</th><th align="left" valign="top" rowspan="1" colspan="1">Study aims</th><th align="left" valign="top" rowspan="1" colspan="1">Pain assessment scale(s)</th><th align="left" valign="top" rowspan="1" colspan="1">Patients (N)</th><th align="left" valign="top" rowspan="1" colspan="1">Age, average (range)</th><th align="left" valign="top" rowspan="1" colspan="1">Diagnosis (N)</th><th align="left" valign="top" rowspan="1" colspan="1">Setting</th><th align="left" valign="top" rowspan="1" colspan="1">Procedures (N)</th><th align="left" valign="top" rowspan="1" colspan="1">Measures of outcome</th><th align="left" valign="top" rowspan="1" colspan="1">Main conclusions</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Breau et al. (<xref rid="ejp1936-bib-0005" ref-type="bibr">2002</xref>)</td><td align="left" rowspan="1" colspan="1">Canada</td><td align="left" rowspan="1" colspan="1">Diagnostic test accuracy</td><td align="left" rowspan="1" colspan="1">To validate the NCCPC‐PV scale</td><td align="left" rowspan="1" colspan="1">NCCPC‐PV <italic toggle="yes">vs</italic> VAS</td><td align="left" rowspan="1" colspan="1">24</td><td align="char" char="( –" rowspan="1" colspan="1">11.5 (3–19)</td><td align="left" rowspan="1" colspan="1">Genetic syndromes (9), head trauma (3), perinatal complications (5), extreme prematurity (2), neurodegenerative syndromes (1), not known (4)</td><td align="left" rowspan="1" colspan="1">Day‐surgery</td><td align="left" rowspan="1" colspan="1">Dental extractions (5); G‐button insertions/removals (3); orthopaedic surgery (3); myringotomy tube insertion (2); heel cord–tendon lengthening (2); venous access device insertion (2); strabismus repair (2); other biopsies or endoscopies (6)</td><td align="left" rowspan="1" colspan="1">VAS: comparison of pre‐post‐surgery scores; correlation of VAS scores among caregivers; NCCPC‐PV: inter‐rater and intra‐rater reliability; comparison of pre‐post‐surgery scores; correlation with VAS; sensitivity and specificity</td><td align="left" rowspan="1" colspan="1">NCCPC‐PV is a valid scale to assess pain in children with CI in a post‐procedural hospital setting</td></tr><tr><td align="left" rowspan="1" colspan="1">Voepel‐Lewis et al. (<xref rid="ejp1936-bib-0035" ref-type="bibr">2002</xref>)</td><td align="left" rowspan="1" colspan="1">USA</td><td align="left" rowspan="1" colspan="1">Diagnostic test accuracy</td><td align="left" rowspan="1" colspan="1">To validate the FLACC scale</td><td align="left" rowspan="1" colspan="1">FLACC <italic toggle="yes">vs</italic> VAS</td><td align="left" rowspan="1" colspan="1">79</td><td align="char" char="( –" rowspan="1" colspan="1">10.1 (4–18)</td><td align="left" rowspan="1" colspan="1">Children with various degrees of cognitive impairment</td><td align="left" rowspan="1" colspan="1">Hospital</td><td align="left" rowspan="1" colspan="1">Orthopaedic or general surgery</td><td align="left" rowspan="1" colspan="1">Reliability assessed with Cohen's Kappa; validity evaluated with the correlation coefficient</td><td align="left" rowspan="1" colspan="1">The FLACC tool can be used as an objective measure of postoperative pain in children with CI</td></tr><tr><td align="left" rowspan="1" colspan="1">Terstegen et al. (<xref rid="ejp1936-bib-0032" ref-type="bibr">2003</xref>)</td><td align="left" rowspan="1" colspan="1">The Netherlands</td><td align="left" rowspan="1" colspan="1">Cross‐sectional</td><td align="left" rowspan="1" colspan="1">To identify indicators of postoperative pain in children with CI</td><td align="left" rowspan="1" colspan="1">138 possible pain indicators <italic toggle="yes">vs</italic> VAS</td><td align="left" rowspan="1" colspan="1">52</td><td align="char" char="( –" rowspan="1" colspan="1">8 (3–19)</td><td align="left" rowspan="1" colspan="1">Congenital/metabolic syndromes (12), brain abnormalities (12), infections (5), metachromatic leukodystrophy (3), intrauterine‐perinatal asphyxia (9), drowning (1), others (10)</td><td align="left" rowspan="1" colspan="1">Hospital</td><td align="left" rowspan="1" colspan="1">Surgery on gastrointestinal tract (27); orthopaedic surgery (11); ENT surgery (9); dentistry (2); plastic surgery (1); cystoscopy (1); enucleation of the eye (1)</td><td align="left" rowspan="1" colspan="1">The pain indicators that emerged were compared with the scores obtained from the VAS scale</td><td align="left" rowspan="1" colspan="1">23 pain indicators (PBC) of the 138 possible indicators studied were sensitive to the detection of postoperative pain in children with CI</td></tr><tr><td align="left" rowspan="1" colspan="1">Voepel‐Lewis et al. (<xref rid="ejp1936-bib-0033" ref-type="bibr">2005</xref>)</td><td align="left" rowspan="1" colspan="1">USA</td><td align="left" rowspan="1" colspan="1">Diagnostic test accuracy</td><td align="left" rowspan="1" colspan="1">To assess the validity of caregivers’ FLACC scores</td><td align="left" rowspan="1" colspan="1">FLACC <italic toggle="yes">vs</italic> 0 to 10 global Numbers pain scores</td><td align="left" rowspan="1" colspan="1">52</td><td align="char" char="( –" rowspan="1" colspan="1">11.3 (4–19)</td><td align="left" rowspan="1" colspan="1">Cerebral palsy (26), ASD (8), congenital syndromes (9), others (8)</td><td align="left" rowspan="1" colspan="1">Hospital</td><td align="left" rowspan="1" colspan="1">Surgery</td><td align="left" rowspan="1" colspan="1">Reliability evaluated with ICC and with Cohen's Kappa</td><td align="left" rowspan="1" colspan="1">Parents of children with CI provide reasonable estimates of their child's pain, but tend to overestimate it during the early postoperative period</td></tr><tr><td align="left" rowspan="1" colspan="1">Duivenvoorden et al., (<xref rid="ejp1936-bib-0014" ref-type="bibr">2006</xref>)</td><td align="left" rowspan="1" colspan="1">The Netherlands</td><td align="left" rowspan="1" colspan="1">Cross‐sectional</td><td align="left" rowspan="1" colspan="1">To identify whether the 23‐item version of the PBC can be reduced to 10 items</td><td align="left" rowspan="1" colspan="1">Reduced PBC</td><td align="left" rowspan="1" colspan="1">73</td><td align="char" char="( –" rowspan="1" colspan="1">6.5 (2–19)</td><td align="left" rowspan="1" colspan="1">Children with cognitive impairment, varying from severe to profound, i.e., children with an IQ equivalent &lt;35</td><td align="left" rowspan="1" colspan="1">Hospital</td><td align="left" rowspan="1" colspan="1">Surgery on gastrointestinal tract (35); orthopaedic surgery (14); ENT surgery (15); dentistry (5); plastic surgery (1); cystoscopy (2); enucleation of the eye (1)</td><td align="left" rowspan="1" colspan="1">Reduced PBC results compared with the dichotomized VAS results (&lt;4/&gt;4); reliability assessed with Mokken model</td><td align="left" rowspan="1" colspan="1">The 10‐item version of PBC is a reliable tool for assessing postoperative pain in children with cognitive disabilities</td></tr><tr><td align="left" rowspan="1" colspan="1">Malviya et al. (<xref rid="ejp1936-bib-0022" ref-type="bibr">2006</xref>)</td><td align="left" rowspan="1" colspan="1">USA</td><td align="left" rowspan="1" colspan="1">Diagnostic test accuracy</td><td align="left" rowspan="1" colspan="1">To validate the FLACC scale</td><td align="left" rowspan="1" colspan="1">r‐FLACC <italic toggle="yes">vs</italic> NAPI</td><td align="left" rowspan="1" colspan="1">52</td><td align="char" char="( –" rowspan="1" colspan="1">11.3 (4–19)</td><td align="left" rowspan="1" colspan="1">Cerebral palsy (26), ASD (8), syndromes with CI (9), others (8)</td><td align="left" rowspan="1" colspan="1">Hospital</td><td align="left" rowspan="1" colspan="1">NR</td><td align="left" rowspan="1" colspan="1">Reliability evaluated with Cohen's Kappa and ICC</td><td align="left" rowspan="1" colspan="1">The results support the reliability and validity of the r‐FLACC scale as a pain assessment tool for children with CI</td></tr><tr><td align="left" rowspan="1" colspan="1">Voepel‐Lewis et al. (<xref rid="ejp1936-bib-0034" ref-type="bibr">2008</xref>)</td><td align="left" rowspan="1" colspan="1">USA</td><td align="left" rowspan="1" colspan="1">Diagnostic test accuracy</td><td align="left" rowspan="1" colspan="1">To compare three scales</td><td align="left" rowspan="1" colspan="1">NCCPC‐PV <italic toggle="yes">vs</italic> r‐FLACC <italic toggle="yes">vs</italic> NAPI</td><td align="left" rowspan="1" colspan="1">52</td><td align="char" char="( –" rowspan="1" colspan="1">11.3 (4–19)</td><td align="left" rowspan="1" colspan="1">Children with various degrees of cognitive impairment</td><td align="left" rowspan="1" colspan="1">Hospital</td><td align="left" rowspan="1" colspan="1">Surgery</td><td align="left" rowspan="1" colspan="1">
+<p>Reliability of the scales: Cohen's Kappa and ICC; Scale's validity: pain reduction after analgesic administration (r‐FLACC), transition from pain +to pain 0 (for NAPI) and pre‐ and postoperative comparison (NCCPC‐PV).</p>
+<p>Clinical utility and feasibility of use of each scale with the CUAQ – Cronbach's alpha</p>
+</td><td align="left" rowspan="1" colspan="1">Clinicians and nurses who assessed pain in children with CI, reported greater clinical utility due to less complexity and ease of use, for r‐FLACC and NAPI</td></tr><tr><td align="left" rowspan="1" colspan="1">Johansson et al. (<xref rid="ejp1936-bib-0020" ref-type="bibr">2010</xref>)</td><td align="left" rowspan="1" colspan="1">Sweden</td><td align="left" rowspan="1" colspan="1">Cross‐sectional</td><td align="left" rowspan="1" colspan="1">To assess the validity and reliability of the Swedish version of the NCCPC‐PV scale</td><td align="left" rowspan="1" colspan="1">NCCPC‐PV</td><td align="left" rowspan="1" colspan="1">32</td><td align="char" char="( –" rowspan="1" colspan="1">11 (2–20)</td><td align="left" rowspan="1" colspan="1">Cerebral palsy (17), genetic syndromes (7), ASD (4), not known (4)</td><td align="left" rowspan="1" colspan="1">NR</td><td align="left" rowspan="1" colspan="1">NR</td><td align="left" rowspan="1" colspan="1">Caregiver <italic toggle="yes">vs</italic> observer; pain <italic toggle="yes">vs</italic> not pain; validity assessed with ICC</td><td align="left" rowspan="1" colspan="1">The Swedish version of the NCCPC‐PV can be used for pain assessment in children with cognitive disabilities</td></tr><tr><td align="left" rowspan="1" colspan="1">Solodiuk et al. (<xref rid="ejp1936-bib-0031" ref-type="bibr">2010</xref>)</td><td align="left" rowspan="1" colspan="1">USA</td><td align="left" rowspan="1" colspan="1">Diagnostic test accuracy</td><td align="left" rowspan="1" colspan="1">To validate the INRS scale</td><td align="left" rowspan="1" colspan="1">INRS vs NCCPC‐PV</td><td align="left" rowspan="1" colspan="1">50</td><td align="char" char="( –" rowspan="1" colspan="1">10.4 (6–18)</td><td align="left" rowspan="1" colspan="1">Pre/perinatal event (30), epilepsy (4), others (16)</td><td align="left" rowspan="1" colspan="1">Hospital</td><td align="left" rowspan="1" colspan="1">Spinal fusion (16); other orthopaedic surgeries (26); general surgeries (6); ENT surgeries (2)</td><td align="left" rowspan="1" colspan="1">Validity assessed with ICC; compared with NCCPC‐PV scale</td><td align="left" rowspan="1" colspan="1">The INRS scale is a valid and reliable tool for assessing pain in children with noncommunicating intellectual disabilities in the postoperative period</td></tr><tr><td align="left" rowspan="1" colspan="1">Massaro et al. (<xref rid="ejp1936-bib-0023" ref-type="bibr">2014</xref>)</td><td align="left" rowspan="1" colspan="1">Italy</td><td align="left" rowspan="1" colspan="1">Cross‐sectional</td><td align="left" rowspan="1" colspan="1">To compare three scales</td><td align="left" rowspan="1" colspan="1">NCCPC‐PV <italic toggle="yes">vs</italic> DESS <italic toggle="yes">vs</italic> CHEOPS</td><td align="left" rowspan="1" colspan="1">40</td><td align="char" char="( –" rowspan="1" colspan="1">9.1 (3–18)</td><td align="left" rowspan="1" colspan="1">Cerebral palsy (22), mitochondrial encephalopathy (4), epileptic encephalopathy (2), genetic syndromes (3), others (9)</td><td align="left" rowspan="1" colspan="1">Out‐ and in‐hospital</td><td align="left" rowspan="1" colspan="1">Surgery (13); venipuncture (11); botulinum toxin injection (6); nasogastric tube placement (3); enema (1); infections (5); abdominal pain (1)</td><td align="left" rowspan="1" colspan="1">Validity assessed with ICC; structured interview to caregivers</td><td align="left" rowspan="1" colspan="1">The NCCPC‐PV scale was found to be the most adequate and easiest to use according to caregivers</td></tr><tr><td align="left" rowspan="1" colspan="1">Ely et al. (<xref rid="ejp1936-bib-0015" ref-type="bibr">2016</xref>)</td><td align="left" rowspan="1" colspan="1">USA</td><td align="left" rowspan="1" colspan="1">Descriptive qualitative</td><td align="left" rowspan="1" colspan="1">To identify barriers in pain assessment, describe methods of pain expression using familiar vocabulary</td><td align="left" rowspan="1" colspan="1">iPad applications (doodle app and Body outline); Hester Poker Chip tool; Wong‐Baker FACES pain rating scale; VAS</td><td align="left" rowspan="1" colspan="1">40</td><td align="char" char="( –" rowspan="1" colspan="1">11.7 (6–17)</td><td align="left" rowspan="1" colspan="1">ASD with verbal communication skills</td><td align="left" rowspan="1" colspan="1">Hospital</td><td align="left" rowspan="1" colspan="1">Orthopaedic (17); Gastrointestinal‐related (9); ENT (9); General surgery (2); Plastics (2); Neurosurgery (1)</td><td align="left" rowspan="1" colspan="1">Structured interviews: answers were coded into words used to describe one's pain, preference for pain assessment method and how to manage it</td><td align="left" rowspan="1" colspan="1">No pain detection method was preferred; the importance for children of parents’ presence was noted; 75% of participants indicated distraction as a method used to feel less pain</td></tr><tr><td align="left" rowspan="1" colspan="1">Zanchi et al. (<xref rid="ejp1936-bib-0037" ref-type="bibr">2017</xref>)</td><td align="left" rowspan="1" colspan="1">Italy</td><td align="left" rowspan="1" colspan="1">Diagnostic test accuracy</td><td align="left" rowspan="1" colspan="1">To assess the validity and reliability of the Italian version of the NCCPC‐PV scale</td><td align="left" rowspan="1" colspan="1">NCCPC‐PV</td><td align="left" rowspan="1" colspan="1">40</td><td align="char" char="( –" rowspan="1" colspan="1">9.5 (3–18)</td><td align="left" rowspan="1" colspan="1">Cerebral palsy (20), genetic syndromes (8), epileptic encephalopathy (5), ASD (2), others (5)</td><td align="left" rowspan="1" colspan="1">Out‐ and in‐hospital</td><td align="left" rowspan="1" colspan="1">Venipuncture (30); botulinum toxin (5); surgery for scoliosis correction (4); nasogastric tube insertion (1)</td><td align="left" rowspan="1" colspan="1">Caregiver vs observer; pain <italic toggle="yes">vs</italic> not pain; validity assessed with ICC</td><td align="left" rowspan="1" colspan="1">The Italian version of the NCCPC‐PV is a valid and reliable tool and can discriminate episodes of pain and non‐pain in children with intellectual disabilities</td></tr></tbody></table><table-wrap-foot id="ejp1936-ntgp-0002"><fn id="ejp1936-note-0003"><p>Abbreviations: ASD, Autism Spectrum Disorders; CHEOPS, Children's Hospital of Eastern Ontario Pain Scale; CI, Cognitive Impairment; CUAQ, Clinical Utility Attributes Questionnaire; DESS, Echelle Douleur Enfant San Salvador;ENT, Ear Nose and Throat; FLACC, Faces, Legs, Activity, Cry, and Consolability; ICC, Intraclass correlation coefficient; INRS, Individualized Numeric Rating Scale; NAPI, Nursing Assessment of Pain Intensity; NCCPC‐PV, Non‐communicating Children's Pain Checklist–Postoperative Version; NR, Not reported; PBC, Pain Behavior Checklist; VAS, Visual Analogical Scale.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap></sec><sec id="ejp1936-sec-0015"><label>3.2</label><title>Pain assessment scales</title><p>The pain assessment scales used in the included studies were: the Non‐Communicating Children's Pain Checklist‐Postoperative Version (NCCPC‐PV), the original and revised versions of the Face, Legs, Activity, Cry, Consolability scale (FLACC, r‐FLACC), the Nursing Assessment of Pain Intensity scale (NAPI), the Echelle Douleur Enfant San Salvador scale (DESS), the Children's Hospital of Eastern Ontario Pain Scale (CHEOPS), the Pain Behavior Checklist (PBC), with the reduced version, and the Individualized Numeric Rating Scale (INRS). Terstegen et al. (<xref rid="ejp1936-bib-0032" ref-type="bibr">2003</xref>) also used a group of 134 possible pain indicator items from which 23 resulted predictive for pain, while Ely et al. (<xref rid="ejp1936-bib-0015" ref-type="bibr">2016</xref>) adopted the pain self‐report methodology through the use of tablets with the Doodle and Body Outline applications, the Visual Analogic Scale (VAS) scale and the Wong‐Baker Faces Pain Rating Scale (WBFPRS).</p><p>The included studies were then grouped according to the used scale: five (Breau et al., <xref rid="ejp1936-bib-0005" ref-type="bibr">2002</xref>; Johansson et al., <xref rid="ejp1936-bib-0020" ref-type="bibr">2010</xref>; Massaro et al., <xref rid="ejp1936-bib-0023" ref-type="bibr">2014</xref>; Voepel‐Lewis et al., <xref rid="ejp1936-bib-0034" ref-type="bibr">2008</xref>; Zanchi et al., <xref rid="ejp1936-bib-0037" ref-type="bibr">2017</xref>) evaluated the NCCPC‐PV scale, and four (Malviya et al., <xref rid="ejp1936-bib-0022" ref-type="bibr">2006</xref>; Voepel‐Lewis et al., <xref rid="ejp1936-bib-0035" ref-type="bibr">2002</xref>, <xref rid="ejp1936-bib-0033" ref-type="bibr">2005</xref>, <xref rid="ejp1936-bib-0034" ref-type="bibr">2008</xref>) evaluated the original and revised FLACC scale (Table <xref rid="ejp1936-tbl-0001" ref-type="table">1</xref>).</p></sec><sec id="ejp1936-sec-0016"><label>3.3</label><title>Meta‐analysis</title><p>The individual and cumulative effect size of the pain assessment scale adopted in each study was estimated on the basis of the reliability calculated as ICC. The analysis showed an overall ICC value of 0.76 (0.74–0.78) for the NCCPC‐PV scale, with a high heterogeneity index (<italic toggle="yes">I</italic>
+<sup>2</sup> = 97%) and 0.87 (0.84–0.90) for the FLACC/ r‐FLACC scale, with a discrete <italic toggle="yes">I</italic>
+<sup>2</sup> index (59%) (Figure <xref rid="ejp1936-fig-0002" ref-type="fig">2</xref>).</p><fig position="float" fig-type="FIGURE" id="ejp1936-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Interclass correlation coefficient (ICC) of the included studies. Non‐Communicating Children's Pain Checklist‐Postoperative Version (NCCPC‐PV); revised version of the Face, Legs, Activity, Cry, Consolability scale (r‐FLACC); heterogeneity index (<italic toggle="yes">I</italic>
+<sup>2</sup>).</p></caption><graphic position="anchor" id="jats-graphic-3" orientation="portrait" ns1:href="EJP-26-965-g001.jpg" /></fig><p>The NCCPC‐PV and the FLACC scales were then analysed to evaluate any difference in pain assessment between the scores obtained by caregivers and external observers. No statistically significant differences emerged between evaluations from caregivers and researchers for the NCCPC‐PV scale, either in no pain (mean difference 2.08, 95%CI −1.12–5.28; <italic toggle="yes">I</italic>
+<sup>2 </sup>= 73%) and pain situations (mean difference 1.29, 95%CI −2.35–4.94; <italic toggle="yes">I</italic>
+<sup>2 </sup>= 0%) (Figure <xref rid="ejp1936-fig-0003" ref-type="fig">3</xref>). Similarly, the scores of caregivers and researchers who used the FLACC scale were not significantly different, either in no pain (mean difference −0.06, 95%CI −0.80–0.68; <italic toggle="yes">I</italic>
+<sup>2 </sup>= 0%) and pain situations (mean difference −0.26, 95%CI −0.53 – 1.05; <italic toggle="yes">I</italic>
+<sup>2</sup> = 0%) (Figure <xref rid="ejp1936-fig-0004" ref-type="fig">4</xref>).</p><fig position="float" fig-type="FIGURE" id="ejp1936-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Difference in pain assessment's scores between caregivers and external observers among the included studies for the Non‐Communicating Children's Pain Checklist‐Postoperative Version (NCCPC‐PV). CI, Confidence Interval; IV, Inverse Variance; SD, Standard Deviation.</p></caption><graphic position="anchor" id="jats-graphic-5" orientation="portrait" ns1:href="EJP-26-965-g003.jpg" /></fig><fig position="float" fig-type="FIGURE" id="ejp1936-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Difference in pain assessment's scores between caregivers and external observers among the included studies for the revised version of the Face, Legs, Activity, Cry, Consolability scale (r‐FLACC). CI, Confidence Interval; IV, Inverse Variance; SD, Standard Deviation.</p></caption><graphic position="anchor" id="jats-graphic-7" orientation="portrait" ns1:href="EJP-26-965-g004.jpg" /></fig></sec></sec><sec sec-type="discussion" id="ejp1936-sec-0017"><label>4</label><title>DISCUSSION</title><p>This systematic review followed by a meta‐analysis aimed at reviewing the evidence on the pain assessment scales used in children with CI who underwent surgical procedures. Studies included show several limits in their methodological quality, suggesting the need of improvements in this field of research; according to the lacks emerged, the meta‐analysis based on the ICC, which is an indirect index of reliability (Bobak et al., <xref rid="ejp1936-bib-0002" ref-type="bibr">2018</xref>; Shrout &amp; Fleiss, <xref rid="ejp1936-bib-0030" ref-type="bibr">1979</xref>), might have influenced the findings. Among the identified tools, the NCCPC‐PV and the r‐FLACC scales were the most frequently investigated tools, both showing a high reliability index, but based on very heterogeneous data. The heterogeneity emerged might be interpreted under different lines, as the attempt of researchers to have a pragmatic approach in order to develop and validate tools useful for a range of conditions, mainly for clinical purposes where it might be unfeasible to recommend the use of several scales according to the condition of the child; and as a consequence of the monocentric nature of the studies thus at need to broaden the participants by including a range of conditions and ages in order to achieve the expected sample size.</p><sec id="ejp1936-sec-0018"><label>4.1</label><title>The NCCPC‐PV</title><p>The postoperative version of the NCCPC scale is a 27‐item pain checklist specifically designed for children with CI unable to communicate verbally (Breau et al., <xref rid="ejp1936-bib-0005" ref-type="bibr">2002</xref>). Compared to the original version, the NCCPC‐PV excludes eating/sleeping‐related items, because of the risk to possibly introduce false‐positive results, and a score of 11 or greater resulted able to detect up to 88% of children with clinically significant pain (Breau et al., <xref rid="ejp1936-bib-0005" ref-type="bibr">2002</xref>). Similarly to Johansson et al. (<xref rid="ejp1936-bib-0020" ref-type="bibr">2010</xref>) our findings further confirmed that the NCCPC‐PV fairly discriminate painful from not‐painful episodes. We also demonstrated a high inter‐observer reliability between caregivers and researchers, except for the Social and Body and Limb subscales, likely because caregivers were more familiar with the children's abilities to interact socially and to use their body and limbs voluntarily (Breau et al., <xref rid="ejp1936-bib-0005" ref-type="bibr">2002</xref>). The NCCPC‐PV was validated in a Swedish (Johansson et al., <xref rid="ejp1936-bib-0020" ref-type="bibr">2010</xref>) and an Italian (Zanchi et al., <xref rid="ejp1936-bib-0037" ref-type="bibr">2017</xref>) cohort, both showing a good agreement between the different raters in defining the presence or absence of pain, in particular in the painful situations (Johansson et al., <xref rid="ejp1936-bib-0020" ref-type="bibr">2010</xref>; Zanchi et al., <xref rid="ejp1936-bib-0037" ref-type="bibr">2017</xref>). However, the restricted use of this scale to the severely impaired children may also limit the ability to generalize these findings to other populations of children with mild‐moderate CI (Malviya et al., <xref rid="ejp1936-bib-0022" ref-type="bibr">2006</xref>).</p><p>According to some authors, the interpretation of the NCCPC‐PV scoring appeared to be inconsistent with other clinical pain measures, and it was therefore ranked by clinicians as significantly less feasible for clinical practice compared with the r‐FLACC (Voepel‐Lewis et al., <xref rid="ejp1936-bib-0034" ref-type="bibr">2008</xref>). In another study (Massaro et al., <xref rid="ejp1936-bib-0023" ref-type="bibr">2014</xref>), the NCCPC‐PV was defined by observers (both researchers and caregivers) as the easiest tool to use in comparison to the DESS and the CHEOPS, with a higher percentage of caregivers (about 80%) feeling the NCCPC‐PV correctly rated their child's pain more often than the other scales. Recently, a revised version of the NCCPC was also specifically validated for children with ASD (Palese et al., <xref rid="ejp1936-bib-0028" ref-type="bibr">2021</xref>).</p></sec><sec id="ejp1936-sec-0019"><label>4.2</label><title>The FLACC/r‐FLACC</title><p>The FLACC pain scale is a validated behavioural scale that is useful in paediatric patients up to the age of 16 who cannot or will not verbalize the severity of their pain and measures both pain and psychologic distress (Merkel et al., <xref rid="ejp1936-bib-0043" ref-type="bibr">1997</xref>; Nilsson et al., <xref rid="ejp1936-bib-0046" ref-type="bibr">2008</xref>). FLACC pain scale measures both pain and psychologic distress, and has been specifically developed and validated for the evaluation of the immediate postoperative period in healthy children aged from 2 months to 7 years (Merkel et al., <xref rid="ejp1936-bib-0043" ref-type="bibr">1997</xref>). It has been showing high interrater reliability, and it is extensively applied in several settings (post‐surgery or peri‐procedural pain management, emergency department) (Crellin et al., <xref rid="ejp1936-bib-0041" ref-type="bibr">2018</xref>; Nilsson et al., <xref rid="ejp1936-bib-0046" ref-type="bibr">2008</xref>; Redmann et al., <xref rid="ejp1936-bib-0042" ref-type="bibr">2017</xref>). It was also considered particularly suitable for children with different types of CI (Voepel‐Lewis et al., <xref rid="ejp1936-bib-0040" ref-type="bibr">2003</xref>, <xref rid="ejp1936-bib-0034" ref-type="bibr">2008</xref>). The FLACC scale contains five categories, each scoring from 0 to 2 to provide a total score ranging from 0 to 10. However, while measures of agreement between observers were found to be acceptable for comparisons in the Face, Cry and Consolability categories, there was low agreement in the Legs and Activity categories (Voepel‐Lewis et al., <xref rid="ejp1936-bib-0035" ref-type="bibr">2002</xref>), similar to the findings by Breau et al. (<xref rid="ejp1936-bib-0005" ref-type="bibr">2002</xref>) for the NCCPC‐PV scale. The r‐FLACC version incorporates several additional behavioural descriptors, including verbal outbursts, tremors, increased spasticity, jerking movements, and respiratory pattern changes. Malviya and colleagues demonstrated an improvement in reliability measures for all categories in comparison to previous studies with the addition of these specific behavioural descriptors (Malviya et al., <xref rid="ejp1936-bib-0022" ref-type="bibr">2006</xref>). Moreover, the r‐FLACC allows the individualization of the scoring in each category, as parents of children with CI provide reasonable estimates of their child's pain, particularly when using a structured pain tool (Voepel‐Lewis et al., <xref rid="ejp1936-bib-0033" ref-type="bibr">2005</xref>). Interestingly, several parents noted that a lack of expression or responsiveness was most indicative of pain in their children. Inclusion of these behaviours may have contributed to the improved reliability and validity of the r‐FLACC pain scores (Malviya et al., <xref rid="ejp1936-bib-0022" ref-type="bibr">2006</xref>).</p><p>These findings also suggest that for children with CI, a comprehensive preoperative interview may help to establish baseline and individual behaviour that facilitate accurate pain assessment during the entire postoperative period.</p></sec><sec id="ejp1936-sec-0020"><label>4.3</label><title>Researchers’ and caregivers’ scoring</title><p>The data collected from the included studies were also analysed to highlight possible discrepancies in the use of the NCCPC‐PV and the FLACC scales by researchers and caregivers, both in painful and non‐painful situations. However, no statistically significant differences emerged between caregivers’ and researchers’ evaluations for both scales.</p><p>In clinical practice, caregivers are often required to interpret the child's behaviour and its relationship to pain, particularly for those with CI, as they are more familiar with their child's normal behaviour than clinicians (Cascella et al., <xref rid="ejp1936-bib-0007" ref-type="bibr">2019</xref>). Some authors demonstrated that mothers become experts in assessing their child's pain without health professionals’ support (Carter et al., <xref rid="ejp1936-bib-0006" ref-type="bibr">2017</xref>), and healthcare personnel tend to underestimate pain in children (Zhou et al., <xref rid="ejp1936-bib-0039" ref-type="bibr">2008</xref>). On the other hand, caregivers may tend to overestimate symptoms in acute pain conditions and underestimate them in the setting of chronic disease (Matziou et al., <xref rid="ejp1936-bib-0024" ref-type="bibr">2016</xref>). Overall evidence remains inconclusive on this aspect (Voepel‐Lewis et al., <xref rid="ejp1936-bib-0033" ref-type="bibr">2005</xref>), and more research is needed on the individual and situational factors that predict concordance between anecdotal parent report and standardized assessment of child pain.</p><p>However, our study documented the overall effect of caregivers’ estimates of children's pain in comparison with external observers (e.g., nurses or physicians), by using the NCCPC‐PV and the FLACC scales. The results showed a very good concordance between evaluations from parents and researchers in all studies included, which were based on consistently homogenous and highly comparable populations.</p></sec><sec id="ejp1936-sec-0021"><label>4.4</label><title>Other pain assessment scales</title><p>Several other pain assessment scales were identified but not included in the analysis, due to an insufficient number of studies available on them. Among these, the NAPI was considered one of the easiest tools to adopt in scoring mild, moderate and severe pain in children with CI, with an excellent reliability (ICC) (Voepel‐Lewis et al., <xref rid="ejp1936-bib-0034" ref-type="bibr">2008</xref>).</p><p>The CHEOPS, a scale that was not specifically designed for children with CI, resulted easy to use for caregivers, as it required very little information about their children (Massaro et al., <xref rid="ejp1936-bib-0023" ref-type="bibr">2014</xref>), while the DESS was less simple to use for the observers who were not familiar with children (Massaro et al., <xref rid="ejp1936-bib-0023" ref-type="bibr">2014</xref>).</p><p>Solodiuk et al. tried to validate the INRS scale comparing it to the NCCPC‐PV (Solodiuk et al., <xref rid="ejp1936-bib-0031" ref-type="bibr">2010</xref>). The authors found a good inter‐rater agreement (ICC 0.64–0.73) between the INRS and the NCCPC‐PV scores. Moreover, according to the parents participating in the study, the INRS scale also allowed to specifically evaluate and recognize the particular behaviour occurring in their children when they were in pain (Solodiuk et al., <xref rid="ejp1936-bib-0031" ref-type="bibr">2010</xref>).</p><p>Duivenvoorden et al. aimed to assess the reliability of the reduced PBC, but it resulted less accurate than the original 23 items version (Duivenvoorden et al., <xref rid="ejp1936-bib-0014" ref-type="bibr">2006</xref>). Terstegen et al. (<xref rid="ejp1936-bib-0032" ref-type="bibr">2003</xref>) identified more than 200 pain indicators in children with CI by using semi‐structured interviews to parents and to various specialists. Behaviours not suited to the clinical context were then discarded, obtaining a group of 138 items that were tested in the postoperative period in comparison to the VAS scale, and 23 sensitive indicators were included in the final version of the questionnaire (Terstegen et al., <xref rid="ejp1936-bib-0032" ref-type="bibr">2003</xref>).</p><p>Another qualitative study was conducted by Ely et al. who tried to identify barriers to methods of pain assessment and pain expression in children with ASD who were able to communicate verbally (Ely et al., <xref rid="ejp1936-bib-0015" ref-type="bibr">2016</xref>). They used self‐report tools, such as iPad applications, the Wong‐Baker Faces Scale and the VAS and reported that their parents were able to properly understand their pain, sometimes using to look to them for confirmation during the interview (Ely et al., <xref rid="ejp1936-bib-0015" ref-type="bibr">2016</xref>).</p><p>All these findings underline the need to individualize the pain assessment for each child with CI. Describing pain may be preferred to the use of a number scale, as facial expressions and body language often do not match pain scores or descriptors of pain intensity. However, further evidence is needed to support the validity data of these tools.</p></sec><sec id="ejp1936-sec-0022"><label>4.5</label><title>Strengths and limitations of the study</title><p>One of the main limitations of this review is represented by the fact that the included studies were only a few, very heterogeneous, with small samples and considerable differences in the age range; moreover, studies lacked in reporting the complete characteristics of the patients (as for example, the Gross Motor Function Classification System data), which are suggested to be described in future papers in order to allow the assessment of external validity of the findings. Studies have been also assessed in their methodology quality without considering the findings of this evaluation as inclusion criteria; however, the methodological evaluation performed might address researchers in covering the gaps in future studies. Furthermore, we did not perform any sensitive analysis (e.g., to estimate the stability of their pooled ICC by removing influential studies that might contribute to heterogeneity) given the limited number of studies included for each scale.</p><p>There is also accumulating evidence that racial/ethnic minority youth experience disparities related to pain management, including in postoperative settings (Donaldson et al., <xref rid="ejp1936-bib-0011" ref-type="bibr">2020</xref>). Similarly, we have evidence that children who might be characterized as having language difficulties also experience disparities in pain care (Dixit et al., <xref rid="ejp1936-bib-0010" ref-type="bibr">2020</xref>; Friedlaender et al., <xref rid="ejp1936-bib-0016" ref-type="bibr">2019</xref>). The lack of racial/ethnic diversity in the reviewed studies and possible implications for patients with CI (i.e., compounded risk for disparities) represents another important limitation of studies available, suggesting future areas of research improvements.</p><p>However, this is the first meta‐analysis focused on the management of pain in children with CI in the postoperative period.</p></sec><sec sec-type="conclusions" id="ejp1936-sec-0023"><label>4.6</label><title>Conclusions</title><p>This initial meta‐analysis focused on the assessment of pain in children with CI in the postoperative period documents the availability of two tools (NCCPC‐PV and FLACC) with strong evidence for reliability and validity in this population. However, due to the high heterogeneity of the published studies, findings emerged should not be considered conclusive, and more targeted studies are recommended. Other pain rating scales such as the DESS, CHEOPS, NAPI, PBC and INRS need to be further investigated as well.</p><p>Alongside their validity, in assessing pain, healthcare providers should be trained in the use of the various pain assessment scales, particularly when addressing children with CI. Moreover, children with mild CI should be given the chance to use a self‐report scale if health professionals are sure that they fully comprehend how to use the adopted scale. On the other hand, simplified observation‐based pain assessment tools that rely on evaluating non‐verbal expressions of pain should be recommended for children with difficulties to communicate their feelings, in particular when caregivers or other family members are not present, such as in emergency conditions. Given the high degree of heterogeneity in clinical presentations among youth with CI, an array of evidence‐based strategies is needed to allow for tailored selection and implementation of pain assessment in this population.</p></sec></sec><sec sec-type="COI-statement" id="ejp1936-sec-0024"><title>CONFLICT OF INTEREST</title><p>All authors have no conflicts of interest to disclose.</p></sec><sec id="ejp1936-sec-0025"><title>AUTHOR CONTRIBUTIONS</title><p>EV and IL conceptualized and designed the study. APi and IL collected and analysed data. APi and IL drafted the first version of the article. APa, EV and APu critically revised the manuscript for important intellectual content. All authors discussed the results and commented on the manuscript. All authors approved the final version of the manuscript.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="ejp1936-sup-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Table S1</p></caption><media ns1:href="EJP-26-965-s001.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="ejp1936-sup-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>Table S2</p></caption><media ns1:href="EJP-26-965-s002.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="ejp1936-sec-3323"><title>ACKNOWLEDGEMENTS</title><p>Open Access Funding provided by Universita degli Studi di Udine within the CRUI‐CARE Agreement. [Correction added on 13 May 2022, after first online publication: CRUI‐CARE funding statement has been added.]</p></ack><ref-list content-type="cited-references" id="ejp1936-bibl-0001"><title>REFERENCES</title><ref id="ejp1936-bib-0001"><mixed-citation publication-type="miscellaneous" id="ejp1936-cit-0001">
+<collab collab-type="authors">American Psychiatric Association</collab>
+(<year>2013</year>). Diagnostic and statistical manual of mental disorders: DSM‐5, Fifth Edition. Vol 33‐41.</mixed-citation></ref><ref id="ejp1936-bib-0045"><mixed-citation publication-type="journal" id="ejp1936-cit-0045">
+<string-name name-style="western">
+<surname>Barney</surname>, <given-names>C. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andersen</surname>, <given-names>R. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Defrin</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Genik</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGuire</surname>, <given-names>B. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Symons</surname>, <given-names>F. J.</given-names>
+</string-name> (<year>2020</year>). <article-title>Challenges in pain assessment and management among individuals with intellectual and developmental disabilities</article-title>. <source>Pain Reports</source>, <volume>5</volume>(<issue>4</issue>), <fpage>e821</fpage>. <pub-id pub-id-type="doi">10.1097/pr9.0000000000000822</pub-id>
+<pub-id pub-id-type="pmcid">PMC7302581</pub-id><pub-id pub-id-type="pmid">32656458</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0002"><mixed-citation publication-type="journal" id="ejp1936-cit-0002">
+<string-name name-style="western">
+<surname>Bobak</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barr</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>O’Malley</surname>, <given-names>A.</given-names>
+</string-name> (<year>2018</year>). <article-title>Estimation of an inter‐rater intra‐class correlation coefficient that overcomes common assumption violations in the assessment of health measurement scales</article-title>. <source>BMC Research Methodology</source>, <volume>18</volume>, <fpage>93</fpage>. <pub-id pub-id-type="doi">10.1186/s12874-018-0550-6</pub-id>
+<pub-id pub-id-type="pmcid">PMC6134634</pub-id><pub-id pub-id-type="pmid">30208858</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0003"><mixed-citation publication-type="journal" id="ejp1936-cit-0003">
+<string-name name-style="western">
+<surname>Bourseul</surname>, <given-names>J.‐S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brochard</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Houx</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pons</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bué</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manesse</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ropars</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guyader</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Le Moine</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Dubois</surname>, <given-names>A.</given-names>
+</string-name> (<year>2016</year>). <article-title>Care‐related pain and discomfort in children with motor disabilities in rehabilitation centres</article-title>. <source>Annals of Physical and Rehabilitation Medicine</source>, <volume>59</volume>(<issue>5–6</issue>), <fpage>314</fpage>–<lpage>319</lpage>. <pub-id pub-id-type="doi">10.1016/j.rehab.2016.04.009</pub-id>
+<pub-id pub-id-type="pmid">27315695</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0004"><mixed-citation publication-type="journal" id="ejp1936-cit-0004">
+<string-name name-style="western">
+<surname>Breau</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Camfield</surname>, <given-names>C. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGrath</surname>, <given-names>P. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Finley</surname>, <given-names>G. A.</given-names>
+</string-name> (<year>2003</year>). <article-title>The incidence of pain in children with severe cognitive impairments</article-title>. <source>Archives of Pediatrics &amp; Adolescent Medicine</source>, <volume>157</volume>(<issue>12</issue>), <fpage>1219</fpage>–<lpage>1226</lpage>. <pub-id pub-id-type="doi">10.1001/archpedi.157.12.1219</pub-id>
+<pub-id pub-id-type="pmid">14662579</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0005"><mixed-citation publication-type="journal" id="ejp1936-cit-0005">
+<string-name name-style="western">
+<surname>Breau</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Finley</surname>, <given-names>G. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGrath</surname>, <given-names>P. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Camfield</surname>, <given-names>C. S.</given-names>
+</string-name> (<year>2002</year>). <article-title>Validation of the non‐communicating children's pain checklist–postoperative version</article-title>. <source>The Journal of the American Society of Anesthesiologists</source>, <volume>96</volume>(<issue>3</issue>), <fpage>528</fpage>–<lpage>535</lpage>. <pub-id pub-id-type="doi">10.1097/00000542-200203000-00004</pub-id>
+<pub-id pub-id-type="pmid">11873023</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0006"><mixed-citation publication-type="journal" id="ejp1936-cit-0006">
+<string-name name-style="western">
+<surname>Carter</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arnott</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simons</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bray</surname>, <given-names>L.</given-names>
+</string-name> (<year>2017</year>). <article-title>Developing a sense of knowing and acquiring the skills to manage pain in children with profound cognitive impairments: Mothers’ perspectives</article-title>. <source>Pain Research and Management</source>, <volume>2017</volume>, <pub-id pub-id-type="doi">10.1155/2017/2514920</pub-id>
+<pub-id pub-id-type="pmcid">PMC5385219</pub-id><pub-id pub-id-type="pmid">28458591</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0007"><mixed-citation publication-type="journal" id="ejp1936-cit-0007">
+<string-name name-style="western">
+<surname>Cascella</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bimonte</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saettini</surname>, <given-names>F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Muzio</surname>, <given-names>M. R.</given-names>
+</string-name> (<year>2019</year>). <article-title>The challenge of pain assessment in children with cognitive disabilities: Features and clinical applicability of different observational tools</article-title>. <source>Journal of Paediatrics and Child Health</source>, <volume>55</volume>(<issue>2</issue>), <fpage>129</fpage>–<lpage>135</lpage>. <pub-id pub-id-type="doi">10.1111/jpc.14230</pub-id>
+<pub-id pub-id-type="pmid">30264421</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0008"><mixed-citation publication-type="journal" id="ejp1936-cit-0008">
+<string-name name-style="western">
+<surname>Clarke</surname>, <given-names>C.</given-names>
+</string-name> (<year>2015</year>). <article-title>Autism spectrum disorder and amplified pain</article-title>. <source>Case Reports in Psychiatry</source>, <volume>2015</volume>, <pub-id pub-id-type="doi">10.1155/2015/930874</pub-id>
+<pub-id pub-id-type="pmcid">PMC4438170</pub-id><pub-id pub-id-type="pmid">26064754</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0009"><mixed-citation publication-type="journal" id="ejp1936-cit-0009">
+<string-name name-style="western">
+<surname>Courtemanche</surname>, <given-names>A. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Black</surname>, <given-names>W. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Reese</surname>, <given-names>R. M.</given-names>
+</string-name> (<year>2016</year>). <article-title>The relationship between pain, self‐injury, and other problem behaviors in young children with autism and other developmental disabilities</article-title>. <source>American Journal on Intellectual and Developmental Disabilities</source>, <volume>121</volume>(<issue>3</issue>), <fpage>194</fpage>–<lpage>203</lpage>. <pub-id pub-id-type="doi">10.1352/1944-7558-121.3.194</pub-id>
+<pub-id pub-id-type="pmid">27119211</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0041"><mixed-citation publication-type="journal" id="ejp1936-cit-0041">
+<string-name name-style="western">
+<surname>Crellin</surname>, <given-names>D. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harrison</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santamaria</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huque</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Babl</surname>, <given-names>F. E.</given-names>
+</string-name> (<year>2018</year>). <article-title>The psychometric properties of the FLACC scale used to assess procedural pain</article-title>. <source>The Journal of Pain</source>, <volume>19</volume>, (<issue>8</issue>), <fpage>862</fpage> –<lpage>872</lpage>. <pub-id pub-id-type="doi">10.1016/j.jpain.2018.02.013</pub-id>
+<pub-id pub-id-type="pmid">29551662</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0010"><mixed-citation publication-type="journal" id="ejp1936-cit-0010">
+<string-name name-style="western">
+<surname>Dixit</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elser</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>C. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferschl</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Manuel</surname>, <given-names>S. P.</given-names>
+</string-name> (<year>2020</year>). <article-title>Language‐related disparities in pain management in the post‐anesthesia care unit for children undergoing laparosc</article-title>. <source>Children (Basel)</source>, <pub-id pub-id-type="doi">10.3390/children7100163</pub-id>
+<pub-id pub-id-type="pmcid">PMC7600632</pub-id><pub-id pub-id-type="pmid">33020409</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0011"><mixed-citation publication-type="journal" id="ejp1936-cit-0011">
+<string-name name-style="western">
+<surname>Donaldson</surname>, <given-names>C. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jenkins</surname>, <given-names>B. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fortier</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phan</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tomaszewski</surname>, <given-names>D. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kain</surname>, <given-names>Z. N.</given-names>
+</string-name> (<year>2020</year>). <article-title>Parent responses to pediatric pain: The differential effects of ethnicity on opioid consumption</article-title>. <source>Journal of Psychosomatic Research</source>, <volume>138</volume>, <elocation-id>110251</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jpsychores.2020.110251</pub-id>
+<pub-id pub-id-type="pmid">32979697</pub-id><pub-id pub-id-type="pmcid">PMC8552765</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0012"><mixed-citation publication-type="journal" id="ejp1936-cit-0012">
+<string-name name-style="western">
+<surname>Doralp</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bartlett</surname>, <given-names>D. J.</given-names>
+</string-name> (<year>2010</year>). <article-title>The prevalence, distribution, and effect of pain among adolescents with cerebral palsy</article-title>. <source>Pediatric Physical Therapy</source>, <volume>22</volume>(<issue>1</issue>), <fpage>26</fpage>–<lpage>33</lpage>. <pub-id pub-id-type="doi">10.1097/PEP.0b013e3181ccbabb</pub-id>
+<pub-id pub-id-type="pmid">20142702</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0013"><mixed-citation publication-type="journal" id="ejp1936-cit-0013">
+<string-name name-style="western">
+<surname>Dubois</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Capdevila</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bringuier</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Pry</surname>, <given-names>R.</given-names>
+</string-name> (<year>2010</year>). <article-title>Pain expression in children with an intellectual disability</article-title>. <source>European Journal of Pain</source>, <volume>14</volume>(<issue>6</issue>), <fpage>654</fpage>–<lpage>660</lpage>. <pub-id pub-id-type="doi">10.1016/j.ejpain.2009.10.013</pub-id>
+<pub-id pub-id-type="pmid">19963417</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0014"><mixed-citation publication-type="journal" id="ejp1936-cit-0014">
+<string-name name-style="western">
+<surname>Duivenvoorden</surname>, <given-names>H. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tibboel</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koot</surname>, <given-names>H. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Dijk</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Peters</surname>, <given-names>J. W. B.</given-names>
+</string-name> (<year>2006</year>). <article-title>Pain assessment in profound cognitive impaired children using the Checklist Pain Behavior; is item reduction valid?</article-title>
+<source>Pain</source>, <volume>126</volume>(<issue>1–3</issue>), <fpage>147</fpage>–<lpage>154</lpage>. <pub-id pub-id-type="doi">10.1016/j.pain.2006.06.025</pub-id>
+<pub-id pub-id-type="pmid">16949753</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0015"><mixed-citation publication-type="journal" id="ejp1936-cit-0015">
+<string-name name-style="western">
+<surname>Ely</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen‐Lim</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carpenter</surname>, <given-names>K. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wallhauser</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Friedlaender</surname>, <given-names>E.</given-names>
+</string-name> (<year>2016</year>). <article-title>Pain assessment of children with autism spectrum disorders</article-title>. <source>Journal of Developmental &amp; Behavioral Pediatrics</source>, <volume>37</volume>(<issue>1</issue>), <fpage>53</fpage>–<lpage>61</lpage>. <pub-id pub-id-type="doi">10.1097/DBP.0000000000000240</pub-id>
+<pub-id pub-id-type="pmid">26703326</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0016"><mixed-citation publication-type="journal" id="ejp1936-cit-0016">
+<string-name name-style="western">
+<surname>Friedlaender</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffis</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faerber</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quarshie</surname>, <given-names>W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ely</surname>, <given-names>B.</given-names>
+</string-name> (<year>2019</year>). <article-title>Disparities in care: do children with autism spectrum disorder experience differential medication receipt in the emergency department?</article-title>
+<source>Journal of Developmental &amp; Behavioral Pediatrics</source>, <volume>40</volume>(<issue>3</issue>), <fpage>170</fpage>–<lpage>175</lpage>. <pub-id pub-id-type="doi">10.1097/DBP.0000000000000650</pub-id>
+<pub-id pub-id-type="pmid">30907771</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0017"><mixed-citation publication-type="journal" id="ejp1936-cit-0017">
+<string-name name-style="western">
+<surname>Ghai</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makkar</surname>, <given-names>J. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wig</surname>, <given-names>J.</given-names>
+</string-name> (<year>2008</year>). <article-title>Postoperative pain assessment in preverbal children and children with cognitive impairment</article-title>. <source>Pediatric Anesthesia</source>, <volume>18</volume>(<issue>6</issue>), <fpage>462</fpage>–<lpage>477</lpage>. <pub-id pub-id-type="doi">10.1111/j.1460-9592.2008.02433.x</pub-id>
+<pub-id pub-id-type="pmid">18363630</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0018"><mixed-citation publication-type="journal" id="ejp1936-cit-0018">
+<string-name name-style="western">
+<surname>Helen</surname>, <given-names>A. H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Burne</surname>, <given-names>R.</given-names>
+</string-name> (<year>1995</year>). <article-title>Medical and nursing problems of children with neurodegenerative disease</article-title>. <source>Palliative Medicine</source>, <volume>9</volume>(<issue>1</issue>), <fpage>19</fpage>–<lpage>26</lpage>. <pub-id pub-id-type="doi">10.1177/026921639500900104</pub-id>
+<pub-id pub-id-type="pmid">7719515</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0019"><mixed-citation publication-type="journal" id="ejp1936-cit-0019">
+<string-name name-style="western">
+<surname>Higgins</surname>, <given-names>J. P. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lane</surname>, <given-names>P. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anagnostelis</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anzures‐Cabrera</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baker</surname>, <given-names>N. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cappelleri</surname>, <given-names>J. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haughie</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hollis</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewis</surname>, <given-names>S. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moneuse</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Whitehead</surname>, <given-names>A.</given-names>
+</string-name> (<year>2013</year>). <article-title>A tool to assess the quality of a meta‐analysis</article-title>. <source>Research Synthesis Methods</source>, <volume>4</volume>(<issue>4</issue>), <fpage>351</fpage>–<lpage>366</lpage>. <pub-id pub-id-type="doi">10.1002/jrsm.1092</pub-id>
+<pub-id pub-id-type="pmid">26053948</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0020"><mixed-citation publication-type="journal" id="ejp1936-cit-0020">
+<string-name name-style="western">
+<surname>Johansson</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carlberg</surname>, <given-names>E. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jylli</surname>, <given-names>L.</given-names>
+</string-name> (<year>2010</year>). <article-title>Validity and reliability of a Swedish version of the Non‐Communicating Children’s Pain Checklist‐Postoperative Version</article-title>. <source>Acta Paediatrica</source>, <volume>99</volume>(<issue>6</issue>), <fpage>929</fpage>–<lpage>933</lpage>. <pub-id pub-id-type="doi">10.1111/j.1651-2227.2009.01632.x</pub-id>
+<pub-id pub-id-type="pmid">20002626</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0021"><mixed-citation publication-type="journal" id="ejp1936-cit-0021">
+<string-name name-style="western">
+<surname>Koh</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fanurik</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harrison</surname>, <given-names>R. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmitz</surname>, <given-names>M. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Norvell</surname>, <given-names>D.</given-names>
+</string-name> (<year>2004</year>). <article-title>Analgesia following surgery in children with and without cognitive impairment</article-title>. <source>Pain</source>, <volume>111</volume>(<issue>3</issue>), <fpage>239</fpage>–<lpage>244</lpage>. <pub-id pub-id-type="doi">10.1016/j.pain.2004.07.005</pub-id>
+<pub-id pub-id-type="pmid">15363866</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0022"><mixed-citation publication-type="journal" id="ejp1936-cit-0022">
+<string-name name-style="western">
+<surname>Malviya</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Voepel‐Lewis</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burke</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Merkel</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tait</surname>, <given-names>A. R.</given-names>
+</string-name> (<year>2006</year>). <article-title>The revised FLACC observational pain tool: improved reliability and validity for pain assessment in children with cognitive impairment</article-title>. <source>Pediatric Anesthesia</source>, <volume>16</volume>(<issue>3</issue>), <fpage>258</fpage>–<lpage>265</lpage>. <pub-id pub-id-type="doi">10.1111/j.1460-9592.2005.01773.x</pub-id>
+<pub-id pub-id-type="pmid">16490089</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0023"><mixed-citation publication-type="journal" id="ejp1936-cit-0023">
+<string-name name-style="western">
+<surname>Massaro</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ronfani</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferrara</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Badina</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giorgi</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>D'Osualdo</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taddio</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Barbi</surname>, <given-names>E.</given-names>
+</string-name> (<year>2014</year>). <article-title>A comparison of three scales for measuring pain in children with cognitive impairment</article-title>. <source>Acta Paediatrica</source>, <volume>103</volume>(<issue>11</issue>), <fpage>e495</fpage>–<lpage>e500</lpage>. <pub-id pub-id-type="doi">10.1111/apa.12748</pub-id>
+<pub-id pub-id-type="pmid">25040148</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0024"><mixed-citation publication-type="journal" id="ejp1936-cit-0024">
+<string-name name-style="western">
+<surname>Matziou</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vlachioti</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Megapanou</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ntoumou</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dionisakopoulou</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dimitriou</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsoumakas</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matziou</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Perdikaris</surname>, <given-names>P.</given-names>
+</string-name> (<year>2016</year>). <article-title>Perceptions of children and their parents about the pain experienced during their hospitalization and its impact on parents’ quality of life</article-title>. <source>Japanese Journal of Clinical Oncology</source>, <volume>46</volume>(<issue>9</issue>), <fpage>862</fpage>–<lpage>870</lpage>. <pub-id pub-id-type="doi">10.1093/jjco/hyw074</pub-id>
+<pub-id pub-id-type="pmid">27307575</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0043"><mixed-citation publication-type="journal" id="ejp1936-cit-0043">
+<string-name name-style="western">
+<surname>Merkel</surname>, <given-names>S. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Voepel‐Lewis</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shayevitz</surname>, <given-names>J. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Malviya</surname>, <given-names>S.</given-names>
+</string-name> (<year>1997</year>). <article-title>The FLACC: A behavioral scale for scoring postoperative pain in young children</article-title>. <source>Pediatric Nursing</source>, <volume>29</volume>(<issue>3</issue>), <fpage>293</fpage>–<lpage>297</lpage>.<pub-id pub-id-type="pmid">9220806</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0025"><mixed-citation publication-type="journal" id="ejp1936-cit-0025">
+<string-name name-style="western">
+<surname>Munn</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moola</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riitano</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lisy</surname>, <given-names>K.</given-names>
+</string-name> (<year>2014</year>). <article-title>The development of a critical appraisal tool for use in systematic reviews addressing questions of prevalence</article-title>. <source>International Journal of Health Policy and Management</source>, <volume>3</volume>(<issue>3</issue>), <fpage>123</fpage>. <pub-id pub-id-type="doi">10.15171/ijhpm.2014.71</pub-id>
+<pub-id pub-id-type="pmid">25197676</pub-id><pub-id pub-id-type="pmcid">PMC4154549</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0046"><mixed-citation publication-type="journal" id="ejp1936-cit-0046">
+<string-name name-style="western">
+<surname>Nilsson</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Finnstrm</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kokinsky</surname>, <given-names>E.</given-names>
+</string-name> (<year>2008</year>). <article-title>The FLACC behavioral scale for procedural pain assessment in children aged 516 years</article-title>. <source>Pediatric Anesthesia</source>, <volume>18</volume>(<issue>8</issue>), <fpage>767</fpage>–<lpage>774</lpage>. <pub-id pub-id-type="doi">10.1111/j.1460-9592.2008.02655.x</pub-id>
+<pub-id pub-id-type="pmid">18613934</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0026"><mixed-citation publication-type="journal" id="ejp1936-cit-0026">
+<string-name name-style="western">
+<surname>Oberlander</surname>, <given-names>T. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Donnell</surname>, <given-names>M. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Montgomery</surname>, <given-names>C. J.</given-names>
+</string-name> (<year>1999</year>). <article-title>Pain in children with significant neurological impairment</article-title>. <source>Journal of Developmental and Behavioral Pediatrics: JDBP</source>, <volume>20</volume>(<issue>4</issue>), <fpage>235</fpage>–<lpage>243</lpage>. <pub-id pub-id-type="doi">10.1097/00004703-199908000-00006</pub-id>
+<pub-id pub-id-type="pmid">10475598</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0027"><mixed-citation publication-type="journal" id="ejp1936-cit-0027">
+<string-name name-style="western">
+<surname>Page</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKenzie</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bossuyt</surname>, <given-names>P. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boutron</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoffmann</surname>, <given-names>T. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mulrow</surname>, <given-names>C. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shamseer</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tetzlaff</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akl</surname>, <given-names>E. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brennan</surname>, <given-names>S. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chou</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glanville</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grimshaw</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hróbjartsson</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lalu</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loder</surname>, <given-names>E. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mayo‐Wilson</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McDonald</surname>, <given-names>S.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Moher</surname>, <given-names>D.</given-names>
+</string-name> (<year>2021</year>). <article-title>The PRISMA 2020 statement: an updated guideline for reporting systematic reviews</article-title>. <source>BMJ</source>, <volume>372</volume>, <fpage>71</fpage>. <pub-id pub-id-type="doi">10.1136/bmj.n71</pub-id>
+<pub-id pub-id-type="pmcid">PMC8005924</pub-id><pub-id pub-id-type="pmid">33782057</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0028"><mixed-citation publication-type="journal" id="ejp1936-cit-0028">
+<string-name name-style="western">
+<surname>Palese</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conforto</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meloni</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bordei</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Domenighini</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bulfone</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grassetti</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gonella</surname>, <given-names>S.</given-names>
+</string-name> (<year>2021</year>). <article-title>Assessing pain in children with autism spectrum disorders: findings from a preliminary validation study</article-title>. <source>Scandinavian Journal of Caring Sciences</source>, <volume>35</volume>(<issue>2</issue>), <fpage>457</fpage>–<lpage>467</lpage>. <pub-id pub-id-type="doi">10.1111/scs.12857</pub-id>
+<pub-id pub-id-type="pmid">32311779</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0042"><mixed-citation publication-type="journal" id="ejp1936-cit-0042">
+<string-name name-style="western">
+<surname>Redmann</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Furstein</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Myer</surname>, <given-names>C. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>de Alarcón</surname>, <given-names>A.</given-names>
+</string-name> (<year>2017</year>). <article-title>The use of the FLACC pain scale in pediatric patients undergoing adenotonsillectomy</article-title>. <source>International Journal of Pediatric Otorhinolaryngology</source>, <volume>92</volume>, <fpage>115</fpage>–<lpage>118</lpage>. <pub-id pub-id-type="doi">10.1016/j.ijporl.2016.11.016</pub-id>
+<pub-id pub-id-type="pmid">28012511</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0029"><mixed-citation publication-type="journal" id="ejp1936-cit-0029">
+<string-name name-style="western">
+<surname>Schechter</surname>, <given-names>N. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Finley</surname>, <given-names>G. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bright</surname>, <given-names>N. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laycock</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Forgeron</surname>, <given-names>P.</given-names>
+</string-name> (<year>2010</year>). <article-title>ChildKind: A global initiative to reduce pain in children</article-title>. <source>Pediatric Pain Letter</source>, <volume>12</volume>(<issue>3</issue>), <fpage>26</fpage>–<lpage>30</lpage>.</mixed-citation></ref><ref id="ejp1936-bib-0030"><mixed-citation publication-type="journal" id="ejp1936-cit-0030">
+<string-name name-style="western">
+<surname>Shrout</surname>, <given-names>P. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Fleiss</surname>, <given-names>J. L.</given-names>
+</string-name> (<year>1979</year>). <article-title>Intraclass correlations: uses in assessing rater reliability</article-title>. <source>Psychology Bullettin</source>, <volume>86</volume>(<issue>2</issue>), <fpage>420</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1037//0033-2909.86.2.420</pub-id><pub-id pub-id-type="pmid">18839484</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0031"><mixed-citation publication-type="journal" id="ejp1936-cit-0031">
+<string-name name-style="western">
+<surname>Solodiuk</surname>, <given-names>J. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scott‐Sutherland</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meyers</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Myette</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shusterman</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karian</surname>, <given-names>V. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harris</surname>, <given-names>S. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Curley</surname>, <given-names>M. A. Q.</given-names>
+</string-name> (<year>2010</year>). <article-title>Validation of the Individualized Numeric Rating Scale (INRS): a pain assessment tool for nonverbal children with intellectual disability</article-title>. <source>Pain</source>, <volume>150</volume>(<issue>2</issue>), <fpage>231</fpage>–<lpage>236</lpage>. <pub-id pub-id-type="doi">10.1016/j.pain.2010.03.016</pub-id>
+<pub-id pub-id-type="pmid">20363075</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0032"><mixed-citation publication-type="journal" id="ejp1936-cit-0032">
+<string-name name-style="western">
+<surname>Terstegen</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koot</surname>, <given-names>H. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Boer</surname>, <given-names>J. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tibboel</surname>, <given-names>D.</given-names>
+</string-name> (<year>2003</year>). <article-title>Measuring pain in children with cognitive impairment: pain response to surgical procedures</article-title>. <source>Pain</source>, <volume>103</volume>(<issue>1–2</issue>), <fpage>187</fpage>–<lpage>198</lpage>. <pub-id pub-id-type="doi">10.1016/S0304-3959(02)00453-0</pub-id>
+<pub-id pub-id-type="pmid">12749973</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0044"><mixed-citation publication-type="journal" id="ejp1936-cit-0044">
+<string-name name-style="western">
+<surname>Vittinghoff</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lönnqvist</surname>, <given-names>P.‐A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mossetti</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heschl</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simic</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Colovic</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dmytriiev</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hölzle</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zielinska</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kubica‐Cielinska</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lorraine‐Lichtenstein</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Budić</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karisik</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maria</surname>, <given-names>B. D. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smedile</surname>, <given-names>F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Morton</surname>
+<given-names>N. S.</given-names>
+</string-name> (<year>2018</year>). <article-title>Postoperative pain management in children: Guidance from the pain committee of the European Society for Paediatric Anaesthesiology (ESPA Pain Management Ladder Initiative)</article-title>. <source>Pediatric Anesthesia</source>, <volume>28</volume>(<issue>6</issue>), <fpage>493</fpage>–<lpage>506</lpage>. <pub-id pub-id-type="doi">10.1111/pan.13373</pub-id>
+<pub-id pub-id-type="pmid">29635764</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0040"><mixed-citation publication-type="journal" id="ejp1936-cit-0040">
+<string-name name-style="western">
+<surname>Voepel‐Lewis</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malviya</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Merkel</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tait</surname>, <given-names>A. R</given-names>
+</string-name> (<year>2003</year>). <article-title>Behavioral pain assessment and the face, legs, activity, cry and consolability instrument</article-title>. <source>Expert Review of Pharmacoeconomics &amp; Outcomes Research</source>, <volume>3</volume>(<issue>3</issue>), <fpage>317</fpage>–<lpage>325</lpage>. <pub-id pub-id-type="doi">10.1586/14737167.3.3.317</pub-id>
+<pub-id pub-id-type="pmid">19807379</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0033"><mixed-citation publication-type="journal" id="ejp1936-cit-0033">
+<string-name name-style="western">
+<surname>Voepel‐Lewis</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malviya</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tait</surname>, <given-names>A. R.</given-names>
+</string-name> (<year>2005</year>). <article-title>Validity of parent ratings as proxy measures of pain in children with cognitive impairment</article-title>. <source>Pain Management Nursing</source>, <volume>6</volume>(<issue>4</issue>), <fpage>168</fpage>–<lpage>174</lpage>. <pub-id pub-id-type="doi">10.1016/j.pmn.2005.08.004</pub-id>
+<pub-id pub-id-type="pmid">16337564</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0034"><mixed-citation publication-type="journal" id="ejp1936-cit-0034">
+<string-name name-style="western">
+<surname>Voepel‐Lewis</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Malviya</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tait</surname>, <given-names>A. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Merkel</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foster</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krane</surname>, <given-names>E. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Davis</surname>, <given-names>P. J.</given-names>
+</string-name> (<year>2008</year>). <article-title>A comparison of the clinical utility of pain assessment tools for children with cognitive impairment</article-title>. <source>Anesthesia &amp; Analgesia</source>, <volume>106</volume>(<issue>1</issue>), <fpage>72</fpage>–<lpage>78</lpage>. <pub-id pub-id-type="doi">10.1213/01.ane.0000287680.21212.d0</pub-id>
+<pub-id pub-id-type="pmid">18165556</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0035"><mixed-citation publication-type="journal" id="ejp1936-cit-0035">
+<string-name name-style="western">
+<surname>Voepel‐Lewis</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Merkel</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tait</surname>, <given-names>A. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trzcinka</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Malviya</surname>, <given-names>S.</given-names>
+</string-name> (<year>2002</year>). <article-title>The reliability and validity of the Face, Legs, Activity, Cry, Consolability observational tool as a measure of pain in children with cognitive impairment</article-title>. <source>Anesthesia &amp; Analgesia</source>, <volume>95</volume>(<issue>5</issue>), <fpage>1224</fpage>–<lpage>1229</lpage>. <pub-id pub-id-type="doi">10.1097/00000539-200211000-00020</pub-id>
+<pub-id pub-id-type="pmid">12401598</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0036"><mixed-citation publication-type="journal" id="ejp1936-cit-0036">
+<string-name name-style="western">
+<surname>Zabalia</surname>, <given-names>M.</given-names>
+</string-name> (<year>2013</year>). <article-title>Beyond misconceptions: assessing pain in children with mild to moderate intellectual disability</article-title>. <source>Frontiers in Public Health</source>, <volume>1</volume>, <fpage>23</fpage>. <pub-id pub-id-type="doi">10.3389/fpubh.2013.00023</pub-id>
+<pub-id pub-id-type="pmid">24350192</pub-id><pub-id pub-id-type="pmcid">PMC3854976</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0037"><mixed-citation publication-type="journal" id="ejp1936-cit-0037">
+<string-name name-style="western">
+<surname>Zanchi</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Massaro</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferrara</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montico</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>D’Osualdo</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rutigliano</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taddio</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vecchi Brumatti</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cozzi</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Barbi</surname>, <given-names>E.</given-names>
+</string-name> (<year>2017</year>). <article-title>Validation of the Italian version of the Non‐Communicating Children's Pain Checklist‐Postoperative Version</article-title>. <source>Italian Journal of Pediatrics</source>, <volume>43</volume>(<issue>1</issue>), <fpage>1</fpage>–<lpage>6</lpage>. <pub-id pub-id-type="doi">10.1186/s13052-017-0388-2</pub-id>
+<pub-id pub-id-type="pmid">28830498</pub-id><pub-id pub-id-type="pmcid">PMC5568299</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0038"><mixed-citation publication-type="journal" id="ejp1936-cit-0038">
+<string-name name-style="western">
+<surname>Zernikow</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wager</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hechler</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hasan</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rohr</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dobe</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meyer</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hübner‐Möhler</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wamsler</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Blankenburg</surname>, <given-names>M.</given-names>
+</string-name> (<year>2012</year>). <article-title>Characteristics of highly impaired children with severe chronic pain: a 5‐year retrospective study on 2249 pediatric pain patients</article-title>. <source>BMC Pediatrics</source>, <volume>12</volume>(<issue>1</issue>), <fpage>1</fpage>–<lpage>12</lpage>. <pub-id pub-id-type="doi">10.1186/1471-2431-12-54</pub-id>
+<pub-id pub-id-type="pmid">22591492</pub-id><pub-id pub-id-type="pmcid">PMC3404028</pub-id></mixed-citation></ref><ref id="ejp1936-bib-0039"><mixed-citation publication-type="journal" id="ejp1936-cit-0039">
+<string-name name-style="western">
+<surname>Zhou</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roberts</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Horgan</surname>, <given-names>L.</given-names>
+</string-name> (<year>2008</year>). <article-title>Association between self‐report pain ratings of child and parent, child and nurse and parent and nurse dyads: meta‐analysis</article-title>. <source>Journal of Advanced Nursing</source>, <volume>63</volume>(<issue>4</issue>), <fpage>334</fpage>–<lpage>342</lpage>. <pub-id pub-id-type="doi">10.1111/j.1365-2648.2008.04694.x</pub-id>
+<pub-id pub-id-type="pmid">18727759</pub-id></mixed-citation></ref></ref-list></back></article>

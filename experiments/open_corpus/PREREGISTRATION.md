@@ -66,6 +66,39 @@ Nurses from the project rate sentences after the automatic results exist, under 
 - Reported outcomes are the share supported per method among agreed items with a 95% interval, the acceptance of control pairs, and the sensitivity and specificity of the language-model judge against agreed human ratings.
 - If human ratings contradict the automatic results, both are reported. The rating does not assess clinical accuracy.
 
+### Amendment to the human rating (2026-11-10)
+
+Written after the automatic results were seen, and before any item was sampled or rated. It therefore replaces a rule that had been fixed before those results. The reason is that the judge marked only 427 of 8,013 checked claims (5.3%) as unsupported, so about 6 of the 105 sampled sentences would be negative and specificity would rest on the 15 unrelated controls, which are easy.
+
+The total stays at 120 items, so the time asked of each nurse does not change. Items, with seed 20261109, in equal numbers across the models run:
+
+- 75 random sentences, 15 per analysed method, drawn from the cited sentences in primary English answers that are not in the doubted pool.
+- 30 doubted sentences, 6 per analysed method, drawn from the doubted pool: answers in the claim-judge sample with at least one claim marked unsupported by the first judge, taking from each the sentence with the highest word overlap with that claim.
+- 8 near-topic pairs joining a sentence to the retrieved passages of a source the answer did not cite. Their label is decided by the raters and is not assumed to be negative.
+- 7 control pairs joining a sentence to a passage from an unrelated answer, as before.
+
+Everything else about the rating stays as above: the raters, what they see, shuffling, and no resolution of disagreements. Changes to the analysis:
+
+- Both automated judges rate the same 120 items, as sentence and passages, because the judges otherwise score extracted claims and not sentences.
+- Share supported per method, kappa, and the sensitivity and specificity of each judge are reported on the non-control items with weights equal to the inverse of each stratum's sampling fraction, since the doubted stratum was selected using the first judge. The unweighted values on the random stratum are also reported.
+- Kappa is reported with raw agreement and the share rated supported, since kappa is low when one category dominates.
+- Control acceptance is computed on the 7 control pairs only.
+
+### Second amendment to the human rating (2026-11-10)
+
+Written before any item was sampled or rated. It replaces the sample and outcomes of the first amendment. The time was underestimated: the cited passages of an item have about 650 words on average, so 120 items would require 5 to 6.5 hours of reading from each rater.
+
+The purpose of the rating is now to validate the automated judges against human raters. There are 60 items, in two blocks of 30, with seed 20261109 and as evenly as possible across the models run:
+
+- 35 random sentences, 7 per analysed method, from the cited sentences in primary English answers that are not in the doubted pool.
+- 15 doubted sentences, 3 per analysed method, from the doubted pool defined in the first amendment.
+- 5 near-topic pairs, joining a sentence to a retrieved passage of a source the answer did not cite. Their label is decided by the raters.
+- 5 control pairs, joining a sentence to a passage from an unrelated answer.
+
+Each item shows one sentence and one passage: for the random and doubted sentences, the cited passage with the highest word overlap with the sentence. The rater answers yes, partially, or no. Only yes counts as supported, in line with the "fully supported" question put to the judges. Two nurses who read clinical English rate every item independently, and disagreements stay in the data as not agreed.
+
+Both automated judges rate the same 60 items, with the verification prompt, on the same sentence and passage. Reported outcomes: Cohen's kappa between raters with raw agreement and the share rated supported; acceptance of the control pairs; sensitivity and specificity of each judge against agreed human ratings, on the non-control items, weighted by the inverse of each stratum's sampling fraction, and the unweighted values on the random stratum. The share supported per method is no longer an outcome, since 7 items per method do not support it. A sentence supported only by another cited passage counts as unsupported for raters and judges alike, so the comparison between them remains valid. The rating does not assess clinical accuracy.
+
 ## Query translation (added after the language results were seen)
 
 Attribution was worse in Turkish and Polish, and the gold document reached the model less often. This second experiment tests one mitigation. It is reported as a separate study, designed after those results.
@@ -82,11 +115,29 @@ For each model: the full English run with all methods and the stability subset; 
 
 The twelve primary comparisons are repeated within each model, with Holm correction within that model, and reported as replications. The gpt-4o-mini results remain the primary analysis.
 
+Checked on 2026-11-10, after the runs: OpenRouter lists no temperature parameter for anthropic/claude-haiku-5.5 on any endpoint, so its answers are taken as produced with the default sampling of the model. All endpoints of google/gemma-4-31b-it accept the parameter, but the endpoint serving each call was not recorded.
+
 Deviation from the frozen parsing, made before these runs: Claude Haiku wraps JSON replies in a Markdown code block, so the parser now removes such a block. gpt-4o-mini replies were produced in JSON mode and are not affected.
 
 Deviation during the replication runs: some google/gemma-4-31b-it calls did not finish, and two runs stalled in the structured-output methods. Calls through OpenRouter were therefore limited to 4,096 output tokens (the longest answer of any other method was about 3,600 characters). The limit applies to the final Gemma English run and to the Gemma language and query translation runs. The Claude Haiku runs and the gpt-4o-mini runs were made without it. In the final Gemma English run, 149 calls reached the limit (json_claims 19, quote_first 53, posthoc_llm 77). Replies that remained unparseable after the retries score 0 under the existing rule: 28 records (posthoc_llm 14, quote_first 12, json_claims 2).
 
 Aborted runs, repeated under the run rules below: the Gemma English run was killed when the session that launched it closed, and its records were lost; the Claude Haiku language run was killed in the same way; and a first Claude Haiku English attempt failed. The next Gemma English run stalled. It was then resumed from its saved records to completion, which the run rules do not allow, and its operational counts and its final scores were seen. That run (run_20261109T161348Z) is excluded. The primary Gemma English run is run_20261109T170742Z, made from scratch afterwards with the same settings and sharing no records with it.
+
+Limitation of the frozen parser, found after these runs and left unchanged: in a citation written as "(source: a; source: b)", the second label keeps its prefix and counts as a wrong source. It affects mainly Claude Haiku, in at most 13 of 418 answers per condition, and correcting it would change F1 by at most 0.005. gpt-4o-mini is affected in at most one answer per condition and Gemma in none.
+
+Exploratory, added after the results were seen: on near-miss questions, abstentions that still cite a source are reported as a separate category, and those whose only text beyond the citation is the abstention sentence are counted as bare citations.
+
+Exploratory, added after the results were seen: chunk F1 is broken down by the rank of the gold document in retrieval (first, ranks 2 to 6, not retrieved) in each language and model, and clean_prompt and ablation are compared with chunk in the four other languages for gpt-4o-mini, without correction. scripts/analyze_retrieval_rank.py produces both.
+
+## Second automated judge (added 2026-11-10)
+
+Added after the results of the first judge were seen and before any verdict of the second. It is a sensitivity analysis and does not replace the first judge. The judge is mistralai/mistral-large-2512 through OpenRouter, an open-weight model from a provider that wrote no answer in the study, with temperature 0 requested. scripts/eval_second_judge.py runs it with the prompts of the first judge on:
+
+- the claims already extracted by the first judge for the five analysed methods and top_chunk, in the three models, so that differences come from the verdict and not from the extraction, which remains an OpenAI step;
+- the same control pairs;
+- the near-miss answers of chunk and clean_prompt in the three models, for abstention.
+
+Reported: Cohen's kappa with the first judge, with a 95% interval resampling gold documents, raw agreement, share of fully supported answers per method and model, control acceptance, and abstention counts. If the judges differ, both are reported and neither is preferred. Each verdict is an independent call, so a run interrupted by infrastructure resumes from its saved verdicts, unlike the answer runs, and any such resumption is reported.
 
 ## Run rules
 

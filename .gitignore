@@ -49,3 +49,7 @@ Thumbs.db
 
 # Project-local notes
 TODO.txt
+
+# Rating forms and keys, published only after the raters finish
+experiments/open_corpus/rating/
+experiments/open_corpus/translation_review/

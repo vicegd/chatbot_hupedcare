@@ -1,0 +1,797 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="pne212107" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Paediatr Neonatal Pain</journal-id><journal-id journal-id-type="iso-abbrev">Paediatr Neonatal Pain</journal-id><journal-id journal-id-type="pmc-domain-id">4166</journal-id><journal-id journal-id-type="pmc-domain">pneopain</journal-id><journal-id journal-id-type="nlm-id">101777799</journal-id><journal-id journal-id-type="publisher-id">PNE2</journal-id><journal-title-group><journal-title>Paediatric &amp; Neonatal Pain</journal-title></journal-title-group><issn pub-type="epub">2637-3807</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10514777</article-id><article-id pub-id-type="pmcid-ver">PMC10514777.1</article-id><article-id pub-id-type="pmcaid">10514777</article-id><article-id pub-id-type="pmcaiid">10514777</article-id><article-id pub-id-type="pmid">37744281</article-id><article-id pub-id-type="doi">10.1002/pne2.12107</article-id><article-id pub-id-type="publisher-id">PNE212107</article-id><article-id pub-id-type="other">PNE-2022-10-0032.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Review Article</subject></subj-group></article-categories><title-group><article-title>Co‐occurring chronic pain and primary psychological disorders in adolescents: A scoping review</article-title><alt-title alt-title-type="left-running-head">Bateman et al.</alt-title></title-group><contrib-group><contrib id="pne212107-cr-0001" contrib-type="author"><name name-style="western"><surname>Bateman</surname><given-names initials="S">Sharon</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9975-8572</contrib-id><xref rid="pne212107-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pne212107-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="pne212107-cr-0002" contrib-type="author"><name name-style="western"><surname>Caes</surname><given-names initials="L">Line</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7355-0706</contrib-id><xref rid="pne212107-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="pne212107-cr-0003" contrib-type="author"><name name-style="western"><surname>Eccleston</surname><given-names initials="C">Christopher</given-names></name><xref rid="pne212107-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="pne212107-cr-0004" contrib-type="author"><name name-style="western"><surname>Noel</surname><given-names initials="M">Melanie</given-names></name><xref rid="pne212107-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="pne212107-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Jordan</surname><given-names initials="A">Abbie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1595-5574</contrib-id><xref rid="pne212107-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pne212107-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>a.l.jordan@bath.ac.uk</email></address></contrib></contrib-group><aff id="pne212107-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Psychology</named-content>
+<institution>University of Bath</institution>
+<city>Bath</city>
+<country country="GB">UK</country>
+</aff><aff id="pne212107-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Centre for Pain Research</named-content>
+<institution>University of Bath</institution>
+<city>Bath</city>
+<country country="GB">UK</country>
+</aff><aff id="pne212107-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Division of Psychology, Faculty of Natural Sciences</named-content>
+<institution>University of Stirling</institution>
+<city>Stirling</city>
+<country country="GB">UK</country>
+</aff><aff id="pne212107-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Psychology</named-content>
+<institution>University of Calgary</institution>
+<city>Calgary</city>
+<named-content content-type="country-part">Alberta</named-content>
+<country country="CA">Canada</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break />
+Abbie Jordan, Department of Psychology and Centre for Pain Research, University of Bath, Claverton Down, Bath, BA2 7AY, UK.<break />
+Email: <email>a.l.jordan@bath.ac.uk</email>
+<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>25</day><month>5</month><year>2023</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2023</year></pub-date><volume>5</volume><issue seq="20">3</issue><issue-id pub-id-type="pmc-issue-id">445801</issue-id><issue-id pub-id-type="doi">10.1111/pne2.v5.3</issue-id><fpage>57</fpage><lpage>65</lpage><history><date date-type="rev-recd"><day>21</day><month>3</month><year>2023</year></date><date date-type="received"><day>17</day><month>10</month><year>2022</year></date><date date-type="accepted"><day>25</day><month>4</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>25</day><month>05</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>23</day><month>09</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-09-25 02:25:16.130"><day>25</day><month>09</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. <italic toggle="yes">Paediatric and Neonatal Pain</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="PNE2-5-57.pdf" /><self-uri content-type="pdf" ns1:href="file:PNE2-5-57.pdf" /><abstract><title>Abstract</title><p>Long‐term health conditions, whether mental or physical, often co‐occur in adolescents. For instance, adolescents with chronic pain may experience co‐occurring primary psychological disorders. In this scoping review, we determine the influence of co‐occurring chronic pain and primary psychological disorders on adolescents' functioning. A systematic search of six databases was conducted to identify articles if they were: (1) peer‐reviewed; (2) reported original findings; (3) included participants aged 11–19 years, who experienced chronic pain (i.e., pain lasting 3 months or more) and had a co‐occurring diagnosis of a primary psychological disorder; and (4) assessed functioning. Searches returned 9864 articles after the removal of duplicates. A two‐phase abstract and full‐text screening process identified two eligible articles which compared emotional functioning (<italic toggle="no">n</italic> = 1) and social functioning (<italic toggle="no">n</italic> = 2) between groups of adolescents with co‐occurring chronic pain and primary psychological disorders with adolescents only reporting chronic pain. Overall findings revealed no differences in social functioning, but adolescents with co‐occurring chronic pain and a primary psychological disorder (depression and anxiety) reported worse emotional functioning compared with adolescents with chronic pain alone. This review confirms the limited research on the co‐occurrence of primary psychological disorders and chronic pain in adolescents by only identifying two eligible articles exploring the co‐occurrence of chronic pain with depression, anxiety, and/or attentional disorders.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="pne212107-kwd-0001">adolescence</kwd><kwd id="pne212107-kwd-0002">adolescents</kwd><kwd id="pne212107-kwd-0003">chronic pain</kwd><kwd id="pne212107-kwd-0004">co‐occurring</kwd><kwd id="pne212107-kwd-0005">functioning</kwd><kwd id="pne212107-kwd-0006">mental health disorder</kwd><kwd id="pne212107-kwd-0007">mental health symptoms</kwd><kwd id="pne212107-kwd-0008">psychological disorders</kwd><kwd id="pne212107-kwd-0009">psychological symptoms</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Pain Relief Foundation
+</institution><institution-id institution-id-type="doi">10.13039/501100000323</institution-id></institution-wrap></funding-source></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>Sir Halley Stewart Trust
+</institution><institution-id institution-id-type="doi">10.13039/501100000862</institution-id></institution-wrap></funding-source></award-group></funding-group><counts><fig-count count="1" /><table-count count="3" /><page-count count="9" /><word-count count="6511" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.4 mode:remove_FC converted:22.09.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="PNE212107-cit-2001">
+<string-name name-style="western">
+<surname>Bateman</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caes</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eccleston</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noel</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jordan</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Co‐occurring chronic pain and primary psychological disorders in adolescents: A scoping review</article-title>. <source>Paediatr Neonatal Pain</source>. <year>2023</year>;<volume>5</volume>:<fpage>57</fpage>‐<lpage>65</lpage>. doi:<pub-id pub-id-type="doi">10.1002/pne2.12107</pub-id>
+<pub-id pub-id-type="pmcid">PMC10514777</pub-id><pub-id pub-id-type="pmid">37744281</pub-id></mixed-citation>
+</p></notes></front><body id="pne212107-body-0001"><sec id="pne212107-sec-0001"><label>1</label><title>INTRODUCTION</title><p>As a developmental time‐point, adolescence comprises substantive changes in biological, social, and psychological functioning.<xref rid="pne212107-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="pne212107-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> The period of adolescence is typically considered to span the ages of 10–19 years,<xref rid="pne212107-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> although recent calls have been made to extend the period of adolescence from 10–24 years.<xref rid="pne212107-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="pne212107-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Beginning with the onset of puberty, the transition from childhood to adulthood involves physical, cognitive, social, emotional, and behavioral transformations, which some young people experience as challenging or distressing.<xref rid="pne212107-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="pne212107-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> These normative developmental transformations are often accompanied by adolescents' experience of psychological symptoms.<xref rid="pne212107-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Indeed, many psychological disorders begin in childhood or adolescence and increase with age.<xref rid="pne212107-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="pne212107-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> The World Health Organization (WHO)<xref rid="pne212107-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> estimates the incidence of primary (diagnosed DSM‐IV disorders) psychological disorders in adolescents to range from 10 to 20%, with depression and anxiety being the most commonly reported.</p><p>Living with primary psychological disorders is associated with a wide‐ranging and deleterious impact on the lives of some adolescents, with a substantial number reporting untreated psychological disorders persisting into adulthood.<xref rid="pne212107-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Approximately 50% of adolescents who experience psychological disorders will experience a recurrence of their initial disorder, or develop a different psychological disorder in adulthood.<xref rid="pne212107-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Additionally, adolescents who experience elevated psychological symptoms often develop co‐occurring psychological and physical health conditions. For example, adolescents who experience insomnia are also more likely to develop disorders such as depression, anxiety, and chronic pain in adolescence.<xref rid="pne212107-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Accumulating evidence emphasizes the co‐occurrence of chronic pain (pain that occurs for 3 months or longer<xref rid="pne212107-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>) and psychological disorders. For example, depression often co‐occurs with chronic pain in children and adolescents.<xref rid="pne212107-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> The co‐occurrence of chronic pain and psychological disorders was also found in a large nationally representative study of adolescents who experienced co‐occurring chronic pain and diagnosed anxiety.<xref rid="pne212107-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Interestingly, the above study found that adolescents were more likely to experience psychological disorders <italic toggle="yes">before</italic> the onset of chronic pain rather than following the onset of chronic pain.</p><p>Prevalence rates of chronic pain vary across studies, depending on the methods used. A systematic review identified rates of 11–38% of young people reporting an episode of recurrent or persistent pain<xref rid="pne212107-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> with elevated rates of pain reported in girls compared with boys. Adolescents with chronic pain often experience challenges to functioning, such as impaired developmental,<xref rid="pne212107-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> physical,<xref rid="pne212107-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> and social functioning.<xref rid="pne212107-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> For many young people, the experience of chronic pain is also associated with co‐occurring psychological symptoms, with adolescents who experience chronic pain being twice as likely to report high levels of emotional distress when compared to adolescents without chronic pain.<xref rid="pne212107-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> As such, a number of adolescents living with chronic pain may subsequently develop a primary psychological disorder. This is supported by evidence from Shelby et al.<xref rid="pne212107-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> who found that in a sample of adolescents (8–17 years old at baseline) with functional abdominal pain, 30% met diagnostic criteria for an anxiety disorder 4 years later, with heightened risk for the development of a primary psychological disorder continuing even when the chronic pain had resolved. Conversely, evidence of bi‐directional relationships reveals that some children and adolescents who experience poor psychological symptoms subsequently develop chronic pain in adulthood.<xref rid="pne212107-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="pne212107-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> These co‐occurring chronic pain and psychological symptoms often negatively impact adolescent functioning.</p><p>With regard to functioning, adolescents with co‐occurring chronic pain who report higher levels of psychological symptoms (e.g., depressive symptoms) often experience more impaired social functioning, functional disability, and increased school absenteeism than adolescents without elevated depressive symptoms.<xref rid="pne212107-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Furthermore, for adolescents who experience chronic pain, the addition of depression and anxiety symptoms are consistently associated with greater levels of disability.<xref rid="pne212107-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> Importantly, research has typically focused on adolescents with co‐occurring chronic pain and psychological symptoms whether clinically diagnosed or not. Despite the frequency of co‐occurring chronic pain and psychological disorders,<xref rid="pne212107-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="pne212107-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> little is known about the levels of functioning of adolescents with co‐occurring chronic pain and primary psychological disorders. In this scoping review, we aim to address this gap by identifying and summarizing the current evidence regarding the impact of co‐occurring chronic pain and primary psychological disorders on adolescent functioning. Additionally, we will use findings to outline a research strategy on how to advance this line of inquiry. We will focus on studies that report on adolescents aged 11–19 (to capture those of secondary school age in the English education system), who experience both chronic pain and primary psychological disorders, with a focus on the effects of co‐occurring presentation on functioning. Only articles that include explicit observations of adolescents with both chronic pain and primary psychological disorders (those fulfilling DSM‐5 criteria) will be included in our review.</p></sec><sec sec-type="methods" id="pne212107-sec-0002"><label>2</label><title>METHODS</title><p>A scoping review<xref rid="pne212107-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> was chosen to identify emerging evidence that informs practice in the field as well as knowledge gaps. Our review, guided by methodological frameworks authored by Arksey and O'Malley<xref rid="pne212107-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> and Peters et al.<xref rid="pne212107-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> was conducted to map and synthesize the literature regarding the functioning of adolescents with co‐occurring chronic pain and psychological symptoms. The scoping review protocol is available on the Open Science Framework at <ext-link ns1:href="https://osf.io/sjvq2/" ext-link-type="uri">https://osf.io/sjvq2/</ext-link>. The Arksey and O'Malley<xref rid="pne212107-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> methodological framework comprises five stages: (1) identification of a research question; (2) identification of relevant studies; (3) study selection; (4) charting the data; (5) collating, summarizing, and reporting the results. Additionally, and outside of the stages recommended by Arksey and O'Malley, the quality of the included articles was assessed using the “scientific merit appraisal method” developed by Alderfer et al.<xref rid="pne212107-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> (see Appendix <xref rid="pne212107-supitem-0001" ref-type="supplementary-material">S1</xref>) for full criteria and results. However, this assessment was not used in consideration of inclusion or exclusion of the articles in the review and was merely a tool for the authors to evaluate the included papers.</p><sec id="pne212107-sec-0003"><label>2.1</label><title>Stage 1: Identifying the research question</title><p>We asked: What is known about the functioning of adolescents with co‐occurring chronic pain and primary psychological disorders?</p></sec><sec id="pne212107-sec-0004"><label>2.2</label><title>Stage 2: Identifying relevant studies</title><p>The five key concepts to be covered by the search strategy were identified by the first author (S.B.) during a broad literature search. These concepts comprise: (1) <italic toggle="yes">adolescence</italic>; (2) <italic toggle="yes">co‐occurrence</italic>; (3) <italic toggle="yes">primary psychological disorder</italic>; (4) <italic toggle="yes">chronic pain</italic>; (5) <italic toggle="yes">patterns of functioning</italic>. The electronic literature search was conducted across six databases, Embase, PsycNET, PubMed, Web of Science (Core Collection), PsycINFO, and CINAHL with the last search conducted on 17th February 2020. To ensure that all five concepts were captured, two search strings were developed, string one: age, primary psychological disorder, chronic pain, and co‐occurrence and string two: age, primary psychological disorder, chronic pain, and function. Search terms for each string were selected to cover the relevant concepts. Table <xref rid="pne212107-tbl-0001" ref-type="table">1</xref> shows examples of search terms for each concept, the full list can be seen in Appendix <xref rid="pne212107-supitem-0002" ref-type="supplementary-material">S2</xref>.</p><table-wrap position="float" id="pne212107-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Search terms used to conduct a literature search.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Age</td><td align="left" valign="top" rowspan="1" colspan="1">Adolesc* OR Child OR Children OR “Late childhood” OR “Early adulthood”</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primary psychological disorder</td><td align="left" valign="top" rowspan="1" colspan="1">“Autism Spectrum Disorder” OR ASD OR * OR OCD OR PTSD</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Chronic pain</td><td align="left" valign="top" rowspan="1" colspan="1">“Chronic Pain” OR Pain OR “Long term pain” OR “Persistent pain”</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Co‐occurrence</td><td align="left" valign="top" rowspan="1" colspan="1">Co occur* OR Comorbid* OR Co morbid* OR “Dual Diagnosis”</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Function</td><td align="left" valign="top" rowspan="1" colspan="1">Function* OR Academi* OR School OR Social* OR Emotion*</td></tr></tbody></table><table-wrap-foot id="pne212107-ntgp-0001"><fn id="pne212107-note-0001"><p>
+<italic toggle="yes">Note</italic>: This table demonstrates an example of how the search terms for each string were used and is not a comprehensive presentation of the search terms used.</p></fn></table-wrap-foot></table-wrap><p>Searches were conducted in each database by first searching using string one followed by a separate search for string two. For each database, both searches were limited to the title and abstract fields, peer‐reviewed articles, original studies, and articles written in the English language. No publication date was specified. A total of 17 961 references were retrieved and uploaded to Endnote X9<xref rid="pne212107-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> and subsequently, to Covidence software (<ext-link ns1:href="http://www.covidence.org" ext-link-type="uri">www.Covidence.org</ext-link>). Duplicates were removed, (<italic toggle="yes">n</italic> = 8097), with the remaining 9864 references retained for the title and abstract screening, see Figure <xref rid="pne212107-fig-0001" ref-type="fig">1</xref> for the PRISMA diagram of the screening process.</p><fig position="float" fig-type="FIGURE" id="pne212107-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>PRISMA flow chart of scoping review search.</p></caption><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="PNE2-5-57-g001.jpg" /></fig></sec><sec id="pne212107-sec-0005"><label>2.3</label><title>Stage 3: Study selection</title><p>Covidence was used to screen the final selection of 9864 articles following a two‐step approach.</p></sec><sec id="pne212107-sec-0006"><label>2.4</label><title>Step One: Screening; abstract and title search</title><p>The screening was completed on the 9864 selected articles by the first author (S.B.). A total of 25% of the eligible articles at this stage were double‐screened by independently trained research assistants. Title and abstract screening were conducted using clear and well‐defined inclusion and exclusion criteria (See Table <xref rid="pne212107-tbl-0002" ref-type="table">2</xref> for inclusion and exclusion criteria). Articles were excluded at this stage if they: (1) included participants outside of the age range of 11–19 years; (2) did not provide a measure of functioning of adolescents who experience co‐occurring chronic pain and primary psychological disorder; (3) were not peer‐reviewed, or (4) did not report original empirical findings. A small number of conflicts <italic toggle="yes">n</italic> = 4, where a consensus could not be reached, were retained for full‐text screening. Despite an exhaustive search, the inter‐library loans service and contacting authors, a further <italic toggle="yes">n</italic> = 3 articles (see Appendix <xref rid="pne212107-supitem-0003" ref-type="supplementary-material">S3</xref>) had to be excluded as a full text could not be sourced. In line with guidance for systematic reviews from Siddaway et al.<xref rid="pne212107-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> the reasons for rejection were not retained at this stage; however, the number of rejected articles was noted (i.e., <italic toggle="yes">n</italic> = 9803), with the remaining <italic toggle="yes">n</italic> = 61 articles progressing to the full‐text review.</p><table-wrap position="float" id="pne212107-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Study inclusion criteria.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Peer‐reviewed articles.</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Reported on original findings.</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Full‐text articles were written in English.</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Included participants aged 11–19 years where separate data is reported for any age group within the age range 11–19.</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Included participants who experienced diagnosed primary psychological disorder and chronic pain, that lasted 3 months or more, including self‐report and parent‐report studies.</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Addressed concerns around functioning in adolescents who experience diagnosed primary psychological disorder and experience chronic pain (pain lasting 3 months or more that was continuous or intermittent).</td></tr></tbody></table></table-wrap></sec><sec id="pne212107-sec-0007"><label>2.5</label><title>Step Two: Screening; full‐text review</title><p>A full‐text review of eligible articles (<italic toggle="yes">n</italic> = 61) was conducted by the first author S.B., and trained research assistants. All articles were double screened with a further 50% screened, for added rigor, by the research assistant not involved in the initial double screening of the article. Conflicts were resolved by A.J. A total of <italic toggle="yes">n</italic> = 2 studies were found to be eligible for inclusion at this stage following confirmation of the inclusion criteria (see Table <xref rid="pne212107-tbl-0002" ref-type="table">2</xref>). Fifty‐nine articles were eliminated with the majority not meeting the criteria for participant eligibility of diagnosed primary psychological disorder and chronic pain (<italic toggle="yes">n</italic> = 47). Following confirmation of the eligible articles, a thorough backward citation search was conducted on each paper to ensure that eligible articles were not overlooked.</p></sec><sec id="pne212107-sec-0008"><label>2.6</label><title>Stage 4: Charting the data</title><p>A data extraction form was devised by the first author S.B. (Appendix <xref rid="pne212107-supitem-0004" ref-type="supplementary-material">S4</xref>) with data charted to show the following: (1) article details, for example, author, year and location of publication, study aims and objectives; (2) participant information e.g., sample size, age range, gender and culture, pain and /or psychological disorder; (3) study design, i.e., longitudinal, cross‐sectional, quantitative or qualitative; (4) the analytical approach/methods used; (5) methodology e.g., the assessment type; (6) outcomes or key findings; (7) interpretation of outcomes; and (8) any other relevant information.</p></sec><sec id="pne212107-sec-0009"><label>2.7</label><title>Quality assessment</title><p>The quality of the included articles was assessed using the ‘scientific merit appraisal method’ developed by Alderfer et al.<xref rid="pne212107-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> to allow for a rigorous assessment of published articles irrespective of their methodology (see Appendix <xref rid="pne212107-supitem-0001" ref-type="supplementary-material">S1</xref> for full criteria and results) and frequently used to record the quality of published papers in reviews.<xref rid="pne212107-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="pne212107-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> Although a quality assessment is outside of the Arksey and O'Malley<xref rid="pne212107-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> methodological framework used for this scoping review, the appraisal of quality provided a robust method to allow the direct comparison across articles. Articles were ranked by individual grading between 1 (low quality) and 3 (high quality) on rating criteria of 9, 11, and 16, respectively. The quality assessment was independently conducted by S.B. and trained research assistants. Articles were not excluded as a result of their quality assessment score and there were no disagreements regarding the quality of the included articles recorded.</p></sec></sec><sec sec-type="results" id="pne212107-sec-0010"><label>3</label><title>RESULTS</title><sec id="pne212107-sec-0011"><label>3.1</label><title>Stage 5: Collating, summarizing, and reporting the results</title><p>Two articles were included in this review and comprised participants from Taiwan, Wang et al.<xref rid="pne212107-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> and the USA, Kashikar‐Zuck et al.<xref rid="pne212107-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> Across the articles, the number of participants with co‐occurring pain and primary psychological disorders was recorded as <italic toggle="yes">n</italic> = 121, recruited from a community sample, mean age 13.9 years and were predominantly female 74.4% (Wang et al.) and <italic toggle="yes">n</italic> = 102, recruited from a specialist pain center, mean age 14.96 and were also predominantly female 87.3% (Kashikar‐Zuck et al.). Both articles adopted a quantitative approach and incorporated a cross‐sectional design using self‐report assessment surveys and an additional diagnostic psychiatric interview, following the Diagnostic and Statistical Manual of Mental Disorders (4th ed.; DSM‐IV<xref rid="pne212107-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>). A descriptive summary of the included articles can be seen in Table <xref rid="pne212107-tbl-0003" ref-type="table">3</xref>.</p><table-wrap position="float" id="pne212107-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Descriptive Summary of Included Articles.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Article attributes</th><th align="left" valign="bottom" rowspan="1" colspan="1">Kashikar‐Zuck et al., 2010</th><th align="left" valign="bottom" rowspan="1" colspan="1">Wang et al., 2007</th></tr></thead><tbody valign="top"><tr><td align="left" colspan="3" valign="top" rowspan="1">Sample</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Whole sample size</td><td align="left" valign="top" rowspan="1" colspan="1">102</td><td align="left" valign="top" rowspan="1" colspan="1">121</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Group of interest sample size</td><td align="left" valign="top" rowspan="1" colspan="1">102</td><td align="left" valign="top" rowspan="1" colspan="1">57</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Age range of article</td><td align="left" valign="top" rowspan="1" colspan="1">11–18</td><td align="left" valign="top" rowspan="1" colspan="1">12–15</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Mean age</td><td align="left" valign="top" rowspan="1" colspan="1">15</td><td align="left" valign="top" rowspan="1" colspan="1">13.8</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">% Females in whole sample</td><td align="left" valign="top" rowspan="1" colspan="1">(87.3%)</td><td align="left" valign="top" rowspan="1" colspan="1">(74.4%)</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">% Females with co‐occurring pain and mental health symptoms</td><td align="left" valign="top" rowspan="1" colspan="1">(87.3%)</td><td align="left" valign="top" rowspan="1" colspan="1">52%</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Recruited from</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Pain clinic</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Community</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Location</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Taiwan</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Methods</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Quantitative</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Design</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Cross‐sectional</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Assessment methods</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Self‐report</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Clinical evaluations</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Parent report</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">School report</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Pain conditions</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Chronic daily headache</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Fibromyalgia</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Mental health conditions</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Anxiety</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Depression</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Attentional disorders</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" colspan="3" valign="top" rowspan="1">Functioning domain assessed</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Social</td><td align="left" valign="top" rowspan="1" colspan="1">x</td><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr><tr><td style="padding-left:10%" align="left" valign="top" rowspan="1" colspan="1">Emotional</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1">x</td></tr></tbody></table></table-wrap><p>With respect to the overall research question, of identifying the nature of adolescent functioning, Wang et al.<xref rid="pne212107-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> focussed on examining the prevalence of primary psychological disorders, in participants with a chronic pain condition, to explore the effects on the varied patterns of functioning. In contrast, Kashikar‐Zuck et al.<xref rid="pne212107-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> focussed on exploring the relationships between chronic pain and functional difficulties, such as school absenteeism. Both articles focused on studying specific types of pain conditions, Juvenile Idiopathic Arthritis (JIA) in the case of the Kashikar‐Zuck et al.<xref rid="pne212107-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> article and chronic daily headache in the Wang et al.<xref rid="pne212107-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> paper (see Table <xref rid="pne212107-tbl-0003" ref-type="table">3</xref> for full overview).</p></sec><sec id="pne212107-sec-0012"><label>3.2</label><title>Assessment of co‐occurrence</title><p>Regarding measurement, Kashikar‐Zuck et al.<xref rid="pne212107-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> used the Children's Depression Inventory (CDI),<xref rid="pne212107-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> to assess adolescent self‐report of depression and the Kiddie Schedule for Affective Disorders and Schizophrenia (K‐SADS‐PL)<xref rid="pne212107-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="pne212107-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> to conduct the diagnostic semi‐structured psychiatric interview. The CDI has been validated for the age group 7–17 years, and the K‐SADS‐PL is a validated measure for the age group 7–17 years. In addition to the adolescent measures, parents provided a report of adolescent pain history, and school attendance was recorded via both parent report and school report in the Kashikar‐Zuck et al. article. Additionally, adolescents in this study reported their average pain duration as 35.77 months, and although the self‐report depressive symptoms on the CDI were mildly elevated in comparison to age norms, 25% of the participants reported scores above the clinical cut‐off (T‐score = 65) for depressive symptoms. Furthermore, 24% of adolescents met the criteria for an attentional disorder, and 19% met the criteria for a depressive disorder. In comparison, in the Wang et al.<xref rid="pne212107-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> paper, adolescents with a chronic daily headache diagnosis (experienced headaches for 2 hours or more per day, for 15 or more days per month) participated in diagnostic psychiatric interviews using the Structured Mini‐International Neuropsychiatric Interview‐Kid for children and adolescents (MINI‐Kid),<xref rid="pne212107-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> a validated measure for the age group 6–17 years. Furthermore, 67% of adolescents in this study reported symptoms of migraine or probable migraine, 55% experienced migraine without aura and 12% experienced migraine with and without aura. With regard to psychological symptoms, 47% had at least one depressive or anxiety disorder; the most frequent were major depression 21% and panic disorder 19%. The subsequent narrative part of the review will summarize the evidence on the identified functioning domains of emotional and social functioning.</p></sec><sec id="pne212107-sec-0013"><label>3.3</label><title>Domains of functioning</title><sec id="pne212107-sec-0014"><label>3.3.1</label><title>Social functioning</title><p>Social functioning was examined in both the Kashikar‐Zuck et al.<xref rid="pne212107-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> and the Wang et al.<xref rid="pne212107-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> articles.</p><p>Social functioning was operationalized as school attendance in the Kashikar‐Zuck et al.<xref rid="pne212107-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> article and the number of sick days (referred to as sick leave) taken in the Wang et al.<xref rid="pne212107-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> Although neither article included in this domain specified the need for a diagnosed psychological disorder in their inclusion criteria, both articles sought to examine the prevalence of co‐occurring chronic pain and clinical levels of psychological disorders and/or the impact of having co‐occurring symptoms on social functioning. However, only Kashikar‐Zuck et al.<xref rid="pne212107-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> included the explicit objective to assess social functioning in participants experiencing chronic pain and a psychological disorder, while Wang et al.<xref rid="pne212107-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> set out to investigate the prevalence and association of psychological disorders in adolescents with chronic pain.</p><p>Kashikar‐Zuck et al.<xref rid="pne212107-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> concluded that there were three separate primary psychological disorders prevalent in adolescents with chronic pain, notably depression, anxiety, and attentional disorders. The authors also identified an association between social functioning and school absenteeism. However, they concluded that for adolescents with chronic pain, the diagnosis of a primary psychological disorder did not significantly increase the number of school days absent when compared to those without a primary psychological disorder.</p><p>Wang et al.<xref rid="pne212107-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> reported the existence of two separate primary psychological disorders in their adolescent sample, depression, and anxiety. Results showed no difference in social functioning when comparing adolescents experiencing co‐occurring pain and primary psychological disorders with adolescents who experience chronic pain alone.</p><p>To conclude, both articles investigated the domain of social functioning and reported no significant differences between adolescents who experienced chronic pain and co‐occurring primary psychological disorders and those adolescents who experienced chronic pain alone.</p></sec><sec id="pne212107-sec-0015"><label>3.3.2</label><title>Emotional functioning</title><p>Whilst the evaluation of emotional functioning was not the primary aim of the Wang et al.<xref rid="pne212107-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> article, emotional functioning was examined as an adjunct to their primary objective. Wang et al.<xref rid="pne212107-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> identified suicide risk in participants with chronic daily headache (CDH), which we have operationalized as emotional functioning. In their study, Wang and colleagues reported that female participants who experienced CDH and additional co‐occurring primary psychological disorders (i.e., major depression and anxiety disorder) reported elevated levels of suicide risk as compared to participants with CDH alone.</p></sec></sec></sec><sec sec-type="discussion" id="pne212107-sec-0016"><label>4</label><title>DISCUSSION</title><p>In this review, we set out to identify and summarize the current evidence and any gaps in the literature regarding the impact of co‐occurring chronic pain and primary psychological disorders on adolescent functioning. We identified only two articles with a focus on co‐occurring chronic pain and primary psychological disorders, with an emphasis on functioning, highlighting a dearth in the literature. Specifically, we only included articles that reported independent results for adolescents in our selected age range (11–19 years) who experienced chronic pain and were also diagnosed with primary psychological disorders by diagnostic clinical interview. Both eligible studies adopted a cross‐sectional approach to studying the co‐occurrence of chronic pain and primary psychological disorders in adolescents. Regarding our objective to examine functioning, we found that one of the two eligible articles revealed that adolescents with co‐occurring chronic pain and primary psychological disorders reported poor emotional functioning, which was also worse for these adolescents when compared to adolescents with chronic pain alone. This finding is congruent with previous research that reported more impaired emotional functioning among adolescents who experience co‐occurring chronic pain and psychological symptoms.<xref rid="pne212107-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> However, it is important to note that Paschoal and colleagues<xref rid="pne212107-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> did not consider diagnosed primary psychological disorders specifically. Regarding social functioning, our findings reveal that neither eligible article found significant differences in social functioning between adolescents who experience chronic pain and primary psychological disorders and adolescents' pain alone. This finding is in contrast to articles exploring the impact of high levels of psychological symptoms (e.g., depressive symptoms) in adolescents with chronic pain (e.g., Kasikar‐Zuck et al.<xref rid="pne212107-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>; Al‐Khotani et al.<xref rid="pne212107-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>; Gauntlett‐Gilbert et al.<xref rid="pne212107-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>; Gauntlett‐Gilbert &amp; Eccleston,<xref rid="pne212107-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> Paschoal et al.<xref rid="pne212107-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>) who show worse social functioning than their peers with chronic pain alone.</p><p>Perhaps the most critical finding in our review concerns the lack of research surrounding the co‐occurrence of chronic pain and primary psychological disorders, meaning that little is known regarding the functioning of adolescents who experience both chronic pain and primary psychological disorders. Existing literature typically focuses on assessing the functioning of adolescents recruited from chronic pain clinics who report chronic pain and elevated levels of psychological symptoms via self‐report measures.<xref rid="pne212107-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="pne212107-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> Similarly, previous literature also reveals that adolescents recruited through mental health settings also report chronic pain symptoms<xref rid="pne212107-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>; however, there was no reference to functioning outside of pain‐related disability in this article. While research concerning elevated psychological symptoms helps provide some context, there are important differences between adolescents who experience symptom elevations and those who are diagnosed, meaning that adolescents who present in mental health settings with diagnosable psychological conditions and accompanying chronic pain are often not represented or identifiable in the literature. Chronic pain does not inoculate an individual against a primary psychological disorder, so we would expect up to 20% of adolescents with chronic pain to also have a history of, or a current, primary psychological disorder. Currently, it is not possible to identify this subpopulation and would undoubtedly make any investigations of sub‐groups and approaches to treatment or assessment of differential outcomes impossible.</p><p>Interestingly, during the screening process, we observed a variation in how the presence of psychological disorders was assessed. Our review only included articles that provided a diagnosis of primary psychological disorders, meaning that articles that considered elevated symptoms on a range of psychological assessment measures were excluded. Adhering to such a strict criterion provided a focused overview of the evidence of co‐occurrence of diagnosed conditions yet resulted in the exclusion of research focussed on co‐occurring symptoms. However, the exclusion of articles that discuss high or significantly high scores or scores above clinical cut‐offs of psychopathology (<italic toggle="yes">n</italic> = 9) reveals that research surrounding the co‐occurrence of chronic pain and primary psychological disorders in an adolescent population is being conducted, but the methods used to assess psychopathology are too varied and require reconsideration. Future research is needed to review how psychological measures are used in an adolescent chronic pain population and to formulate a strategy whereby we can ensure consistency and rigor when discussing diagnosed disorders and not elevated symptoms. Whilst we acknowledge that clinical interviews may produce more conservative estimates versus symptom measures, and might be onerous on research resources, the addition of clinical interviews to diagnose psychological disorders would be a valuable addition. For example, a recent study by Vehling et al.<xref rid="pne212107-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref> investigated cancer among a large well‐phenotyped sample of adults with age‐matched disease‐free controls. Participants were screened for psychological disorders and further assessed with a diagnostic clinical interview. The authors were then able to examine clinically relevant comorbidities, in this case, affective disorders, which revealed interesting results in that cancer may be associated with both increased and decreased prevalence rates for psychological disorders. The Vehling et al. study<xref rid="pne212107-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref> highlights that it is indeed possible to successfully conduct high‐quality, well‐defined studies with clear, rigorous assessment when assessing clinically relevant comorbidities.</p><p>Variety in methods used to assess primary psychological disorders also showcases how research surrounding psychopathology in a chronic pain population has understandably developed to foreground pain‐specific rather than general psychology, particularly since evidence highlights how adolescents who are not typically anxious report anxiety related to their pain.<xref rid="pne212107-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref> However, when we consider that the wider population of adolescents who experience at least one psychological disorder is currently 10–20%.<xref rid="pne212107-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Then, we assume that this figure would be consistent or even higher for those adolescents who also experience chronic pain. Pain‐related psychological functioning is, of course, important to consider, but perhaps in considering it so well, we are now occluding primary psychological disorders in the chronic pain population.</p><p>Furthermore, given our findings identified only depression and anxiety as primary psychological disorders to co‐occur with adolescent chronic pain and negatively impact functioning, further research is needed to explore a wider range of psychological disorders. Examples include autism, eating disorders, attention deficit hyperactivity disorder, and bipolar disorder. Moreover, focusing on Posttraumatic stress disorder (PTSD), evidence shows that in comparison to young people without chronic pain, those with chronic pain reported significantly higher PTSD symptoms, and those symptoms were clinically elevated and related to worse pain and functioning.<xref rid="pne212107-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> We suggest that by expanding the investigations to examine a wider range of psychological disorders, a more thorough understanding of the functioning experienced by adolescents who live with co‐occurring chronic pain and primary psychological disorders can be generated. At this point, we can only speculate as to the lack of research evidence regarding other co‐occurring primary psychological disorders. One potential reason could be the high prevalence of anxiety and depression that is often seen in the non‐pain adolescent population. Thus, the understanding of the co‐occurrence of these disorders is more readily embraced by researchers. Second, to avoid participant burden due to lengthy questionnaire batteries, researchers may use more familiar, frequently used measures to investigate known psychological disorders rather than more time‐intensive yet rigorous measures to assess for diagnosable psychological conditions (e.g., diagnostic clinical interviews that require training to administer). Regardless of the reason for this lack of variety in assessment measures, we recommend using assessment measures with clinical cut‐offs and or those with screening tools to enable branching, allowing those adolescents that screen high to be subsequently assessed for disorders, for instance, with diagnostic clinical interviews such as the Kiddie‐SADS.<xref rid="pne212107-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> We advocate for future exploration to determine the prevalence of primary psychological disorders in the adolescent chronic pain population and the surrounding challenges to functioning faced by adolescents who experience co‐occurring chronic pain and primary psychological disorders compared to those experiencing a single symptom. Until we gain greater insight into these co‐occurring conditions and patterns of functioning in adolescents, we will continue to provide the closest matched therapies and treatments to adolescents, which may or may not help in their unique situation. Work that could inform tailored treatments for other co‐occurring conditions shows how unified treatment protocols have been used to treat co‐occurring psychological disorders<xref rid="pne212107-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref> and have the potential to treat co‐occurring conditions, such as chronic pain and primary psychological disorders. Furthermore, transdiagnostic approaches that target common mechanisms across co‐occurring conditions have previously been shown to improve co‐occurring chronic pain, anxiety, and depression symptoms in several case studies and warrant further development to explore whether similar findings can be found in a wider variety of primary psychological disorders.<xref rid="pne212107-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="pne212107-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref> With respect to chronic pain, existing mutual maintenance models (e.g., depression,<xref rid="pne212107-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> and PTSD<xref rid="pne212107-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>) can be used to identify common underlying mechanisms and treatment targets (e.g., sleep disturbances).</p><p>Reflective of wider chronic pain and psychological research literature,<xref rid="pne212107-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212107-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> participants with co‐occurring symptoms included in the articles within this review were predominantly female. This dominance is often observed in chronic pain and psychological research literature. Beyond this female‐dominant literature, evidence also mainly stems from Western countries with a sample identifying as predominantly white. Consequently, the generalization of the findings might be limited, and further research is needed in more diverse samples. However, in this instance, the studies were conducted in the USA and Taiwan and did offer some diversity. Furthermore, whilst this review included a comprehensive search strategy, we recognize the difficulty in developing an entirely comprehensive search criterion and acknowledge that this could be a possible limitation of our review. Finally, regarding the design of future studies, we recommend that chronic pain and psychological research be focussed on longitudinal exploration. The lack of longitudinal research may result in missing key information surrounding the adolescent experience over time and which interventions or treatments are successful over time. In addition, future research should ensure that adolescents are recruited from both chronic pain and mental health clinics to ensure that we garner a greater understanding of any differences between the primary conditions.</p></sec><sec sec-type="conclusions" id="pne212107-sec-0017"><label>5</label><title>CONCLUSION</title><p>In conclusion, the current literature on co‐occurring chronic pain and primary psychological disorders in adolescence is limited, despite the increasing numbers of adolescents reporting these co‐occurring symptoms. Our review particularly highlights how the limited research being conducted on chronic pain and primary psychological disorders is not focussing on a clinical diagnosis for primary psychological disorders, and instead, most of the time relies on elevated scores on symptom measures. This is problematic, as we know adolescents are experiencing these symptoms at a clinical level, and failure to acknowledge these disorders may mean that they go untreated. Furthermore, although this review includes two articles, it is clear from our review that adolescents with these co‐occurring conditions face more challenges to emotional functioning in comparison to adolescents who experience chronic pain alone. It is also clear that the psychological disorders and the assessment measures used to investigate them are often limited to depression and anxiety, with little exploration of the different types of psychopathologies that many adolescents experience. Subsequently, research surrounding co‐occurring chronic pain and psychopathology needs to be expanded to include a rigorous assessment of common adolescent psychopathology, including self‐harm, conduct disorder, eating disorders, OCD, ADHD, PTSD, phobias, etc.</p></sec><sec sec-type="COI-statement" id="pne212107-sec-0019"><title>CONFLICT OF INTEREST STATEMENT</title><p>This work was undertaken by the named authors of the manuscript and was funded by the Pain Relief Foundation and the Sir Halley Stewart Trust. The views expressed within this report are those of the authors and not necessarily those of the Foundation or the Trust.</p><p>I can confirm that all authors have contributed substantially to the manuscript and have reviewed and agreed to the content. The authors report no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="pne212107-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Appendix S1.
+</p></caption><media ns1:href="PNE2-5-57-s003.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="pne212107-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Appendix S2.
+</p></caption><media ns1:href="PNE2-5-57-s004.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="pne212107-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Appendix S3.
+</p></caption><media ns1:href="PNE2-5-57-s002.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="pne212107-supitem-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Appendix S4.
+</p></caption><media ns1:href="PNE2-5-57-s001.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="pne212107-sec-0018"><title>ACKNOWLEDGMENTS</title><p>The first draft was written by Sharon Bateman and all listed authors are confirmed as contributing significantly to the review. The review was funded by the Pain Relief Foundation and the Sir Halley Stewart Trust. The views expressed within this report are those of the authors and not necessarily those of the Foundation or the Trust. The authors report no conflicts of interest.</p></ack><sec sec-type="data-availability" id="pne212107-sec-1018"><title>DATA AVAILABILITY STATEMENT</title><p>The data that supports the findings of this study are available in the supplementary material of this article.</p></sec><ref-list content-type="cited-references" id="pne212107-bibl-0001"><title>REFERENCES</title><ref id="pne212107-bib-0001"><label>1</label><mixed-citation publication-type="book" id="pne212107-cit-0001">
+<string-name name-style="western">
+<surname>Coleman</surname>
+<given-names>JC</given-names>
+</string-name>. <source>The Nature of Adolescence</source>. <edition designator="4">4th ed.</edition>
+<publisher-name>Routledge</publisher-name>; <year>2010</year>.</mixed-citation></ref><ref id="pne212107-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="pne212107-cit-0002">
+<string-name name-style="western">
+<surname>Sawyer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Azzopardi</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wickremarathne</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>The age of adolescence</article-title>. <source>Lancet</source>. <year>2018</year>;<volume>2</volume>:<fpage>223</fpage>‐<lpage>228</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2352-4642(18)30022-1</pub-id><pub-id pub-id-type="pmid">30169257</pub-id></mixed-citation></ref><ref id="pne212107-bib-0003"><label>3</label><mixed-citation publication-type="miscellaneous" id="pne212107-cit-0003">
+<collab collab-type="authors">World Health Organization</collab>
+. <article-title>Adolescent mental health</article-title>. <ext-link ns1:href="https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health" ext-link-type="uri">https://www.who.int/news‐room/fact‐sheets/detail/adolescent‐mental‐health</ext-link>. Accessed April 13, 2021.</mixed-citation></ref><ref id="pne212107-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="pne212107-cit-0004">
+<string-name name-style="western">
+<surname>Kinghorn</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shanaube</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Toska</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cluver</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bekker</surname>
+<given-names>LG</given-names>
+</string-name>. <article-title>Defining adolescence: priorities from a global health perspective</article-title>. <source>Lancet Child Adolesc Heal</source>. <year>2018</year>;<volume>2</volume>:<elocation-id>e10</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2352-4642(18)30096-8</pub-id><pub-id pub-id-type="pmid">30169271</pub-id></mixed-citation></ref><ref id="pne212107-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="pne212107-cit-0005">
+<string-name name-style="western">
+<surname>Dahl</surname>
+<given-names>RE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gunnar</surname>
+<given-names>MR</given-names>
+</string-name>. <article-title>Heightened stress responsiveness and emotional reactivity during pubertal maturation: implications for psychopathology</article-title>. <source>Dev Psychopathol</source>. <year>2009</year>;<volume>21</volume>:<fpage>1</fpage>‐<lpage>6</lpage>.<pub-id pub-id-type="pmid">19144219</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0954579409000017</pub-id></mixed-citation></ref><ref id="pne212107-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="pne212107-cit-0006">
+<string-name name-style="western">
+<surname>Steinberg</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>A social neuroscience perspective on adolescent risk‐taking</article-title>. <source>Dev Rev</source>. <year>2008</year>;<volume>28</volume>:<fpage>78</fpage>‐<lpage>106</lpage>.<pub-id pub-id-type="pmid">18509515</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.dr.2007.08.002</pub-id><pub-id pub-id-type="pmcid">PMC2396566</pub-id></mixed-citation></ref><ref id="pne212107-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="pne212107-cit-0007">
+<string-name name-style="western">
+<surname>Costello</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Copeland</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Angold</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Trends in psychopathology across the adolescent years: what changes when children become adolescents, and when adolescents become adults?</article-title>
+<source>J Child Psychol Psychiatry</source>. <year>2011</year>;<volume>52</volume>:<fpage>1015</fpage>‐<lpage>1025</lpage>.<pub-id pub-id-type="pmid">21815892</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1469-7610.2011.02446.x</pub-id><pub-id pub-id-type="pmcid">PMC3204367</pub-id></mixed-citation></ref><ref id="pne212107-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="pne212107-cit-0008">
+<string-name name-style="western">
+<surname>Kessler</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Angermeyer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anthony</surname>
+<given-names>JC</given-names>
+</string-name>, et al. <article-title>Lifetime prevalence and age‐of‐onset distributions of mental disorders in the World Health Organization's world mental health survey initiative</article-title>. <source>World Psychiatry</source>. <year>2007</year>;<volume>6</volume>:<fpage>168</fpage>‐<lpage>176</lpage>.<pub-id pub-id-type="pmid">18188442</pub-id><pub-id pub-id-type="pmcid">PMC2174588</pub-id></mixed-citation></ref><ref id="pne212107-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="pne212107-cit-0009">
+<string-name name-style="western">
+<surname>Patton</surname>
+<given-names>GC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coffey</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Romaniuk</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>The prognosis of common mental disorders in adolescents: a 14‐year prospective cohort study</article-title>. <source>Lancet</source>. <year>2014</year>;<volume>383</volume>:<fpage>1404</fpage>‐<lpage>1411</lpage>.<pub-id pub-id-type="pmid">24439298</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(13)62116-9</pub-id></mixed-citation></ref><ref id="pne212107-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="pne212107-cit-0010">
+<string-name name-style="western">
+<surname>Costello</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maughan</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Annual research review: optimal outcomes of child and adolescent mental illness</article-title>. <source>J Child Psychol Psychiatry</source>. <year>2015</year>;<volume>56</volume>:<fpage>324</fpage>‐<lpage>342</lpage>.<pub-id pub-id-type="pmid">25496295</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jcpp.12371</pub-id><pub-id pub-id-type="pmcid">PMC4557213</pub-id></mixed-citation></ref><ref id="pne212107-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="pne212107-cit-0011">
+<string-name name-style="western">
+<surname>Blank</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamers</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>AD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hickie</surname>
+<given-names>IB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Merikangas</surname>
+<given-names>KR</given-names>
+</string-name>. <article-title>Health correlates of insomnia symptoms and comorbid mental disorders in a nationally representative sample of US adolescents</article-title>. <source>Sleep</source>. <year>2015</year>;<volume>38</volume>:<fpage>197</fpage>‐<lpage>204A</lpage>.<pub-id pub-id-type="pmid">25325502</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.5665/sleep.4396</pub-id><pub-id pub-id-type="pmcid">PMC4288600</pub-id></mixed-citation></ref><ref id="pne212107-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="pne212107-cit-0012">
+<string-name name-style="western">
+<surname>Treede</surname>
+<given-names>R‐D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rief</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barke</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Chronic pain as a symptom or a disease: the IASP classification of chronic pain for the international classification of diseases (ICD‐11)</article-title>. <source>Pain</source>. <year>2019</year>;<volume>160</volume>:<fpage>19</fpage>‐<lpage>27</lpage>.<pub-id pub-id-type="pmid">30586067</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/j.pain.0000000000001384</pub-id></mixed-citation></ref><ref id="pne212107-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="pne212107-cit-0013">
+<string-name name-style="western">
+<surname>Soltani</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kopala‐Sibley</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noel</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>The Co‐occurrence of pediatric chronic pain and depression</article-title>. <source>Clin J Pain</source>. <year>2019</year>;<volume>35</volume>:<fpage>633</fpage>‐<lpage>643</lpage>.<pub-id pub-id-type="pmid">31094934</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/AJP.0000000000000723</pub-id></mixed-citation></ref><ref id="pne212107-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="pne212107-cit-0014">
+<string-name name-style="western">
+<surname>Tegethoff</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belardi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stalujanis</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meinlschmidt</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Comorbidity of mental disorders and chronic pain: chronology of onset in adolescents of a National Representative Cohort</article-title>. <source>J Pain</source>. <year>2015</year>;<volume>16</volume>:<fpage>1054</fpage>‐<lpage>1064</lpage>.<pub-id pub-id-type="pmid">26168877</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpain.2015.06.009</pub-id></mixed-citation></ref><ref id="pne212107-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="pne212107-cit-0015">
+<string-name name-style="western">
+<surname>King</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chambers</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huguet</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>The epidemiology of chronic pain in children and adolescents revisited: a systematic review</article-title>. <source>Pain</source>. <year>2011</year>;<volume>152</volume>:<fpage>2729</fpage>‐<lpage>2738</lpage>.<pub-id pub-id-type="pmid">22078064</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pain.2011.07.016</pub-id></mixed-citation></ref><ref id="pne212107-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="pne212107-cit-0016">
+<string-name name-style="western">
+<surname>Eccleston</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wastell</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crombez</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jordan</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Adolescent social development and chronic pain</article-title>. <source>Eur J Pain</source>. <year>2008</year>;<volume>12</volume>:<fpage>765</fpage>‐<lpage>774</lpage>.<pub-id pub-id-type="pmid">18248750</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ejpain.2007.11.002</pub-id></mixed-citation></ref><ref id="pne212107-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="pne212107-cit-0017">
+<string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>TM</given-names>
+</string-name>. <article-title>Physical activity and function in adolescents with chronic pain: a controlled study using actigraphy</article-title>. <source>J Pain</source>. <year>2012</year>;<volume>13</volume>:<fpage>121</fpage>‐<lpage>130</lpage>.<pub-id pub-id-type="pmid">22099608</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpain.2011.08.008</pub-id><pub-id pub-id-type="pmcid">PMC3539297</pub-id></mixed-citation></ref><ref id="pne212107-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="pne212107-cit-0018">
+<string-name name-style="western">
+<surname>Forgeron</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>King</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stinson</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Social functioning and peer relationships in children and adolescents with chronic pain: a systematic review</article-title>. <source>Pain Res Manag</source>. <year>2010</year>;<volume>15</volume>:<fpage>27</fpage>‐<lpage>41</lpage>.<pub-id pub-id-type="pmid">20195556</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2010/820407</pub-id><pub-id pub-id-type="pmcid">PMC2855293</pub-id></mixed-citation></ref><ref id="pne212107-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="pne212107-cit-0019">
+<string-name name-style="western">
+<surname>Eccleston</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crombez</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scotford</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clinch</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Connell</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Adolescent chronic pain: patterns and predictors of emotional distress in adolescents with chronic pain and their parents</article-title>. <source>Pain</source>. <year>2004</year>;<volume>108</volume>:<fpage>221</fpage>‐<lpage>229</lpage>.<pub-id pub-id-type="pmid">15030941</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pain.2003.11.008</pub-id></mixed-citation></ref><ref id="pne212107-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="pne212107-cit-0020">
+<string-name name-style="western">
+<surname>Shelby</surname>
+<given-names>GD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shirkey</surname>
+<given-names>KC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sherman</surname>
+<given-names>AL</given-names>
+</string-name>, et al. <article-title>Functional abdominal pain in childhood and Long‐term vulnerability to anxiety disorders</article-title>. <source>Pediatrics</source>. <year>2013</year>;<volume>132</volume>:<fpage>475</fpage>‐<lpage>482</lpage>.<pub-id pub-id-type="pmid">23940244</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1542/peds.2012-2191</pub-id><pub-id pub-id-type="pmcid">PMC3876748</pub-id></mixed-citation></ref><ref id="pne212107-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="pne212107-cit-0021">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsang</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Von Korff</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Association of headache with childhood adversity and mental disorder: cross‐national study</article-title>. <source>Br J Psychiatry</source>. <year>2009</year>;<volume>194</volume>:<fpage>111</fpage>‐<lpage>116</lpage>.<pub-id pub-id-type="pmid">19182169</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1192/bjp.bp.108.052159</pub-id><pub-id pub-id-type="pmcid">PMC2794248</pub-id></mixed-citation></ref><ref id="pne212107-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="pne212107-cit-0022">
+<string-name name-style="western">
+<surname>Scott</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Von Korff</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Angermeyer</surname>
+<given-names>MC</given-names>
+</string-name>, et al. <article-title>Association of childhood adversities and early‐onset mental disorders with adult‐onset chronic physical conditions</article-title>. <source>Arch Gen Psychiatry</source>. <year>2011</year>;<volume>68</volume>:<fpage>838</fpage>‐<lpage>844</lpage>.<pub-id pub-id-type="pmid">21810647</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archgenpsychiatry.2011.77</pub-id><pub-id pub-id-type="pmcid">PMC3402030</pub-id></mixed-citation></ref><ref id="pne212107-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="pne212107-cit-0023">
+<string-name name-style="western">
+<surname>Gauntlett‐Gilbert</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eccleston</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Disability in adolescents with chronic pain: patterns and predictors across different domains of functioning</article-title>. <source>Pain</source>. <year>2007</year>;<volume>13</volume>:<fpage>132</fpage>‐<lpage>141</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pain.2006.12.021</pub-id><pub-id pub-id-type="pmid">17267129</pub-id></mixed-citation></ref><ref id="pne212107-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="pne212107-cit-0024">
+<string-name name-style="western">
+<surname>Sinclair</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meredith</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strong</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feeney</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Personal and contextual factors affecting the functional ability of children and adolescents with chronic pain: a systematic review</article-title>. <source>J Dev Behav Pediatr</source>. <year>2016</year>;<volume>37</volume>:<fpage>327</fpage>‐<lpage>342</lpage>.<pub-id pub-id-type="pmid">27096569</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/DBP.0000000000000300</pub-id></mixed-citation></ref><ref id="pne212107-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="pne212107-cit-0025">
+<string-name name-style="western">
+<surname>Blaauw</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dyb</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hagen</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>The relationship of anxiety, depression and behavioral problems with recurrent headache in late adolescence – a young‐HUNT follow‐up study</article-title>. <source>J Headache Pain</source>. <year>2015</year>;<volume>16</volume>:<fpage>1</fpage>‐<lpage>7</lpage>.<pub-id pub-id-type="pmid">25595046</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1129-2377-16-10</pub-id><pub-id pub-id-type="pmcid">PMC4405520</pub-id></mixed-citation></ref><ref id="pne212107-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="pne212107-cit-0026">
+<string-name name-style="western">
+<surname>Munn</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peters</surname>
+<given-names>MDJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stern</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tufanaru</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McArthur</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aromataris</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Systematic review or scoping review? Guidance for authors when choosing between a systematic or scoping review approach</article-title>. <source>BMC Med Res Methodol</source>. <year>2018</year>;<volume>18</volume>:<fpage>1</fpage>‐<lpage>7</lpage>.<pub-id pub-id-type="pmid">30453902</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12874-018-0611-x</pub-id><pub-id pub-id-type="pmcid">PMC6245623</pub-id></mixed-citation></ref><ref id="pne212107-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="pne212107-cit-0027">
+<string-name name-style="western">
+<surname>Arksey</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Malley</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Scoping studies: towards a methodological framework</article-title>. <source>Int J Soc Res Methodol</source>. <year>2005</year>;<volume>8</volume>:<fpage>19</fpage>‐<lpage>32</lpage>.</mixed-citation></ref><ref id="pne212107-bib-0028"><label>28</label><mixed-citation publication-type="book" id="pne212107-cit-0028">
+<string-name name-style="western">
+<surname>Peters</surname>
+<given-names>MDJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Godfrey</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McInerney</surname>
+<given-names>P</given-names>
+</string-name>, et al. <part-title>Scoping reviews</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Aromataris</surname>
+<given-names>E</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Munn</surname>
+<given-names>Z</given-names>
+</string-name>
+</person-group>, eds. <source>Joanna Briggs Inst. Rev. Manual. ter</source>. <publisher-name>The Joanna Briggs Institute</publisher-name>; <year>2017</year>.</mixed-citation></ref><ref id="pne212107-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="pne212107-cit-0029">
+<string-name name-style="western">
+<surname>Alderfer</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Long</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lown</surname>
+<given-names>EA</given-names>
+</string-name>, et al. <article-title>Psychosocial adjustment of siblings of children with cancer: a systematic review</article-title>. <source>Psychooncology</source>. <year>2010</year>;<volume>19</volume>:<fpage>789</fpage>‐<lpage>805</lpage>.<pub-id pub-id-type="pmid">19862680</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/pon.1638</pub-id></mixed-citation></ref><ref id="pne212107-bib-0030"><label>30</label><mixed-citation publication-type="miscellaneous" id="pne212107-cit-0030">
+<collab collab-type="authors">The EndNote Team</collab>
+. <article-title>EndNote X9 2013</article-title>.</mixed-citation></ref><ref id="pne212107-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="pne212107-cit-0031">
+<string-name name-style="western">
+<surname>Siddaway</surname>
+<given-names>AP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wood</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hedges</surname>
+<given-names>LV</given-names>
+</string-name>. <article-title>How to do a systematic review: a best practice guide for conducting and reporting narrative reviews, meta‐analyses, and meta‐syntheses</article-title>. <source>Annu Rev Psychol</source>. <year>2019</year>;<volume>70</volume>:<fpage>747</fpage>‐<lpage>770</lpage>.<pub-id pub-id-type="pmid">30089228</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-psych-010418-102803</pub-id></mixed-citation></ref><ref id="pne212107-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="pne212107-cit-0032">
+<string-name name-style="western">
+<surname>Jones</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caes</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McMurtry</surname>
+<given-names>CM</given-names>
+</string-name>, et al. <article-title>Sociodevelopmental challenges faced by young people with chronic pain: a scoping review</article-title>. <source>J Pediatr Psychol</source>. <year>2021</year>;<volume>46</volume>:<fpage>219</fpage>‐<lpage>230</lpage>.<pub-id pub-id-type="pmid">33211876</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jpepsy/jsaa101</pub-id></mixed-citation></ref><ref id="pne212107-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="pne212107-cit-0033">
+<string-name name-style="western">
+<surname>Bakula</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharkey</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perez</surname>
+<given-names>MN</given-names>
+</string-name>, et al. <article-title>The relationship between parent distress and child quality of life in pediatric cancer: a meta‐analysis</article-title>. <source>J Pediatr Nurs</source>. <year>2020</year>;<volume>50</volume>:<fpage>14</fpage>‐<lpage>19</lpage>.<pub-id pub-id-type="pmid">31670136</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pedn.2019.09.024</pub-id></mixed-citation></ref><ref id="pne212107-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="pne212107-cit-0034">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S‐J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Juang</surname>
+<given-names>K‐D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuh</surname>
+<given-names>J‐L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>SR</given-names>
+</string-name>. <article-title>Psychiatric comorbidity and suicide risk in adolescents with chronic daily headache</article-title>. <source>Neurology</source>. <year>2007</year>;<volume>68</volume>:<fpage>1468</fpage>‐<lpage>1473</lpage>.<pub-id pub-id-type="pmid">17470748</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1212/01.wnl.0000260607.90634.d6</pub-id></mixed-citation></ref><ref id="pne212107-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="pne212107-cit-0035">
+<string-name name-style="western">
+<surname>Kashikar‐Zuck</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnston</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ting</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Relationship between school absenteeism and depressive symptoms among adolescents with juvenile fibromyalgia</article-title>. <source>J Pediatr Psychol</source>. <year>2010</year>;<volume>35</volume>:<fpage>996</fpage>‐<lpage>1004</lpage>.<pub-id pub-id-type="pmid">20360017</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jpepsy/jsq020</pub-id><pub-id pub-id-type="pmcid">PMC2940020</pub-id></mixed-citation></ref><ref id="pne212107-bib-0036"><label>36</label><mixed-citation publication-type="book" id="pne212107-cit-0036">
+<collab collab-type="authors">American Psychiatric Association</collab>
+. <source>Diagnostic and Statistical Manual of Mental Disorders (DSM‐IV)</source>. <edition designator="4">4th ed.</edition>
+<publisher-name>American Psychiatric Press</publisher-name>; <year>1994</year>.</mixed-citation></ref><ref id="pne212107-bib-0037"><label>37</label><mixed-citation publication-type="book" id="pne212107-cit-0037">
+<string-name name-style="western">
+<surname>Kovacs</surname>
+<given-names>M</given-names>
+</string-name>. <source>Children's Depression Inventory (CDI)</source>. <publisher-name>Multi‐Health Systems</publisher-name>; <year>1992</year>.</mixed-citation></ref><ref id="pne212107-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="pne212107-cit-0038">
+<string-name name-style="western">
+<surname>Chambers</surname>
+<given-names>WJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Puig‐Antich</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hirsch</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>The assessment of affective disorders in children and adolescents by semistructured interview. Test‐retest reliability of the schedule for affective disorders and schizophrenia for school‐age children, present episode version</article-title>. <source>Arch Gen Psychiatry</source>. <year>1985</year>;<volume>42</volume>:<fpage>696</fpage>‐<lpage>702</lpage>.<pub-id pub-id-type="pmid">4015311</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archpsyc.1985.01790300064008</pub-id></mixed-citation></ref><ref id="pne212107-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="pne212107-cit-0039">
+<string-name name-style="western">
+<surname>Kaufman</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Birmaher</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brent</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Schedule for affective disorders and schizophrenia for school‐age children‐present and lifetime version (K‐SADS‐PL): initial reliability and validity data</article-title>. <source>J Am Acad Child Adolesc Psychiatry</source>. <year>1997</year>;<volume>36</volume>:<fpage>980</fpage>‐<lpage>988</lpage>.<pub-id pub-id-type="pmid">9204677</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/00004583-199707000-00021</pub-id></mixed-citation></ref><ref id="pne212107-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="pne212107-cit-0040">
+<string-name name-style="western">
+<surname>Sheehan</surname>
+<given-names>DV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lecrubier</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sheehan</surname>
+<given-names>KH</given-names>
+</string-name>, et al. <article-title>The Mini‐international the development and validation of a structured diagnostic psychiatric interview for DSM‐IV and ICD‐10</article-title>. <source>J Clin Psychiatry</source>. <year>1998</year>;<volume>59</volume>:<fpage>22</fpage>‐<lpage>33</lpage>.<pub-id pub-id-type="pmid">9881538</pub-id></mixed-citation></ref><ref id="pne212107-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="pne212107-cit-0041">
+<string-name name-style="western">
+<surname>Paschoal</surname>
+<given-names>JKS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pinho</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Psychiatric symptoms may contribute to poor quality of life in adolescents with migraine</article-title>. <source>Pediatr Int</source>. <year>2013</year>;<volume>55</volume>:<fpage>741</fpage>‐<lpage>747</lpage>.<pub-id pub-id-type="pmid">23829487</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/ped.12178</pub-id></mixed-citation></ref><ref id="pne212107-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="pne212107-cit-0042">
+<string-name name-style="western">
+<surname>Al‐Khotani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naimi‐Akbar</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gjelset</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>The associations between psychosocial aspects and TMD‐pain related aspects in children and adolescents</article-title>. <source>J Headache Pain</source>. <year>2016</year>;<volume>17</volume>:<fpage>1</fpage>‐<lpage>10</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s10194-016-0622-0</pub-id><pub-id pub-id-type="pmcid">PMC4820412</pub-id><pub-id pub-id-type="pmid">27044436</pub-id></mixed-citation></ref><ref id="pne212107-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="pne212107-cit-0043">
+<string-name name-style="western">
+<surname>Gauntlett‐Gilbert</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kavirayani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clinch</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Physical and social functioning in adolescents with rheumatological conditions: a study of predictors</article-title>. <source>Acta Paediatr</source>. <year>2013</year>;<volume>102</volume>:<fpage>e131</fpage>‐<lpage>e136</lpage>.<pub-id pub-id-type="pmid">23190316</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/apa.12094</pub-id></mixed-citation></ref><ref id="pne212107-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="pne212107-cit-0044">
+<string-name name-style="western">
+<surname>Lewandowski</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>TM</given-names>
+</string-name>. <article-title>Parent–teen interactions as predictors of depressive symptoms in adolescents with headache</article-title>. <source>J Clin Psychol Med Settings</source>. <year>2009</year>;<volume>16</volume>:<fpage>331</fpage>‐<lpage>338</lpage>.<pub-id pub-id-type="pmid">19680791</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10880-009-9173-8</pub-id><pub-id pub-id-type="pmcid">PMC3569544</pub-id></mixed-citation></ref><ref id="pne212107-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="pne212107-cit-0045">
+<string-name name-style="western">
+<surname>Mangerud</surname>
+<given-names>WL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bjerkeset</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lydersen</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Indredavik</surname>
+<given-names>MS</given-names>
+</string-name>. <article-title>Chronic pain and pain‐related disability across psychiatric disorders in a clinical adolescent sample</article-title>. <source>BMC Psychiatry</source>. <year>2013</year>;<volume>13</volume>:<fpage>1</fpage>‐<lpage>10</lpage>.<pub-id pub-id-type="pmid">24139217</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-244X-13-272</pub-id><pub-id pub-id-type="pmcid">PMC3853574</pub-id></mixed-citation></ref><ref id="pne212107-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="pne212107-cit-0046">
+<string-name name-style="western">
+<surname>Vehling</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mehnert‐Theuerkauf</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Philipp</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Prevalence of mental disorders in patients with cancer compared to matched controls–secondary analysis of two nationally representative surveys</article-title>. <source>Acta Oncol (Madr)</source>. <year>2022</year>;<volume>61</volume>:<fpage>7</fpage>‐<lpage>13</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/0284186X.2021.1992008</pub-id><pub-id pub-id-type="pmid">34731069</pub-id></mixed-citation></ref><ref id="pne212107-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="pne212107-cit-0047">
+<string-name name-style="western">
+<surname>Caes</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fisher</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clinch</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tobias</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eccleston</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>The role of pain‐related anxiety in adolescents' disability and social impairment: ALSPAC data</article-title>. <source>Eur J Pain</source>. <year>2015</year>;<volume>19</volume>:<fpage>842</fpage>‐<lpage>851</lpage>.<pub-id pub-id-type="pmid">25380528</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ejp.611</pub-id></mixed-citation></ref><ref id="pne212107-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="pne212107-cit-0048">
+<string-name name-style="western">
+<surname>Noel</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holley</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Durkin</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patton</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>TM</given-names>
+</string-name>. <article-title>Posttraumatic stress disorder symptoms in youth with vs without chronic pain</article-title>. <source>Pain</source>. <year>2016</year>;<volume>157</volume>:<fpage>2277</fpage>‐<lpage>2284</lpage>.<pub-id pub-id-type="pmid">27276275</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/j.pain.0000000000000642</pub-id><pub-id pub-id-type="pmcid">PMC5028262</pub-id></mixed-citation></ref><ref id="pne212107-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="pne212107-cit-0049">
+<string-name name-style="western">
+<surname>Bolton</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haroz</surname>
+<given-names>EE</given-names>
+</string-name>, et al. <article-title>A transdiagnostic community‐based mental health treatment for comorbid disorders: development and outcomes of a randomized controlled trial among Burmese refugees in Thailand</article-title>. <source>PLoS Med</source>. <year>2014</year>;<volume>11</volume>:<elocation-id>e1001757</elocation-id>.<pub-id pub-id-type="pmid">25386945</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pmed.1001757</pub-id><pub-id pub-id-type="pmcid">PMC4227644</pub-id></mixed-citation></ref><ref id="pne212107-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="pne212107-cit-0050">
+<string-name name-style="western">
+<surname>Allen</surname>
+<given-names>LB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsao</surname>
+<given-names>JCII</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seidman</surname>
+<given-names>LC</given-names>
+</string-name>, et al. <article-title>A unified, transdiagnostic treatment for adolescents with chronic pain and comorbid anxiety and depression</article-title>. <source>Cogn Behav Pract</source>. <year>2012</year>;<volume>19</volume>:<fpage>56</fpage>‐<lpage>67</lpage>.<pub-id pub-id-type="pmid">28824271</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cbpra.2011.04.007</pub-id><pub-id pub-id-type="pmcid">PMC5560774</pub-id></mixed-citation></ref><ref id="pne212107-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="pne212107-cit-0051">
+<string-name name-style="western">
+<surname>Loades</surname>
+<given-names>ME</given-names>
+</string-name>. <article-title>Evidence‐based practice in the face of complexity and comorbidity: a case study of an adolescent with Asperger's syndrome, anxiety, depression, and chronic pain</article-title>. <source>J Child Adolesc Psychiatr Nurs</source>. <year>2015</year>;<volume>28</volume>:<fpage>73</fpage>‐<lpage>83</lpage>.<pub-id pub-id-type="pmid">25865961</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jcap.12108</pub-id></mixed-citation></ref><ref id="pne212107-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="pne212107-cit-0052">
+<string-name name-style="western">
+<surname>Holley</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noel</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palermo</surname>
+<given-names>TM</given-names>
+</string-name>. <article-title>Post‐traumatic stress symptoms in children and adolescents with chronic pain: a topical review of the literature and a proposed framework for future research</article-title>. <source>Eur J Pain</source>. <year>2016</year>;<volume>20</volume>:<fpage>1371</fpage>‐<lpage>1383</lpage>.<pub-id pub-id-type="pmid">27275585</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ejp.879</pub-id><pub-id pub-id-type="pmcid">PMC5912261</pub-id></mixed-citation></ref><ref id="pne212107-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="pne212107-cit-0053">
+<string-name name-style="western">
+<surname>Gobina</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Villberg</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Välimaa</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Prevalence of self‐reported chronic pain among adolescents: evidence from 42 countries and regions</article-title>. <source>Eur J Pain</source>. <year>2019</year>;<volume>23</volume>:<fpage>316</fpage>‐<lpage>326</lpage>.<pub-id pub-id-type="pmid">30098106</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ejp.1306</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,530 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="pan70157" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Paediatr Anaesth</journal-id><journal-id journal-id-type="iso-abbrev">Paediatr Anaesth</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9206575</journal-id><journal-id journal-id-type="publisher-id">PAN</journal-id><journal-title-group><journal-title>Paediatric Anaesthesia</journal-title></journal-title-group><issn pub-type="ppub">1155-5645</issn><issn pub-type="epub">1460-9592</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13054109</article-id><article-id pub-id-type="pmcid-ver">PMC13054109.1</article-id><article-id pub-id-type="pmcaid">13054109</article-id><article-id pub-id-type="pmcaiid">13054109</article-id><article-id pub-id-type="pmid">41795162</article-id><article-id pub-id-type="doi">10.1002/pan.70157</article-id><article-id pub-id-type="publisher-id">PAN70157</article-id><article-id pub-id-type="other">6695220</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Systematic Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Systematic Review</subject></subj-group></article-categories><title-group><article-title>The Analgesic Effect of Extended Reality (<styled-content style="fixed-case" toggle="no">XR</styled-content>) on Acute and Postoperative Pain in Children: A Systematic Review and Meta‐Analysis</article-title></title-group><contrib-group><contrib id="pan70157-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Meulenkamp‐Yilmaz</surname><given-names initials="L">Louise</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-6598-8898</contrib-id><xref rid="pan70157-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>m.meulenkamp@erasmusmc.nl</email></address></contrib><contrib id="pan70157-cr-0002" contrib-type="author"><name name-style="western"><surname>El Bardai</surname><given-names initials="S">Souraya</given-names></name><xref rid="pan70157-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pan70157-cr-0003" contrib-type="author"><name name-style="western"><surname>Hillegers</surname><given-names initials="MHJ">Manon H. J.</given-names></name><xref rid="pan70157-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pan70157-cr-0004" contrib-type="author"><name name-style="western"><surname>Legerstee</surname><given-names initials="J">Jeroen</given-names></name><xref rid="pan70157-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pan70157-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="pan70157-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="pan70157-cr-0005" contrib-type="author"><name name-style="western"><surname>Dierckx</surname><given-names initials="B">Bram</given-names></name><xref rid="pan70157-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pan70157-cr-0006" contrib-type="author"><name name-style="western"><surname>Staals</surname><given-names initials="L">Lonneke</given-names></name><xref rid="pan70157-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib></contrib-group><aff id="pan70157-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Child and Adolescent Psychiatry/Psychology</named-content>
+<institution>Erasmus MC Sophia Children's Hospital, University Medical Center Rotterdam</institution>
+<city>Rotterdam</city>
+<country country="NL">the Netherlands</country>
+</aff><aff id="pan70157-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Research Institute of Child Development and Education, University of Amsterdam</institution>
+<city>Amsterdam</city>
+<country country="NL">the Netherlands</country>
+</aff><aff id="pan70157-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Levvel Mental Health Center</institution>
+<city>Duivendrecht</city>
+<country country="NL">the Netherlands</country>
+</aff><aff id="pan70157-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Anesthesiology</named-content>
+<institution>Erasmus MC Sophia Children's Hospital, University Medical Center Rotterdam</institution>
+<city>Rotterdam</city>
+<country country="NL">the Netherlands</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break />
+Louise Meulenkamp‐Yilmaz (<email>m.meulenkamp@erasmusmc.nl</email>)<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>07</day><month>3</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>5</month><year>2026</year></pub-date><volume>36</volume><issue seq="30">5</issue><issue-id pub-id-type="pmc-issue-id">511088</issue-id><issue-id pub-id-type="doi">10.1002/pan.v36.5</issue-id><fpage>479</fpage><lpage>490</lpage><history><date date-type="rev-recd"><day>13</day><month>1</month><year>2026</year></date><date date-type="received"><day>17</day><month>9</month><year>2025</year></date><date date-type="accepted"><day>12</day><month>2</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>07</day><month>04</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>08</day><month>04</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-08 00:25:12.557"><day>08</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Pediatric Anesthesia</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="PAN-36-479.pdf" /><self-uri content-type="pdf" ns1:href="file:PAN-36-479.pdf" /><abstract><title>ABSTRACT</title><sec id="pan70157-sec-0001"><title>Background</title><p>Acute and postoperative pain in children is often undertreated, with effects on patient comfort and postoperative recovery. Extended reality (XR) interventions offer non‐pharmacological pain management by distracting patients from discomfort. While effective for procedural pain, its impact on prolonged pain episodes remains underexplored.</p></sec><sec id="pan70157-sec-0002"><title>Objectives</title><p>To systematically review and meta‐analyze findings from previous studies on the efficacy of XR interventions in managing acute and postoperative pain in children, compared to standard care.</p></sec><sec id="pan70157-sec-0003"><title>Eligibility Criteria</title><p>Studies involving children (≤ 18 years) with acute or postoperative pain were included if they compared XR interventions to standard care. Studies focusing on procedural or chronic pain were excluded.</p></sec><sec id="pan70157-sec-0004"><title>Methods</title><p>A systematic search was conducted on January 23, 2025, in MEDLINE, EMBASE, Web of Science, CINAHL, and PsycINFO for studies evaluating XR interventions for acute and postoperative pain in children, using validated pain measures. Pain outcomes were extracted for an exploratory meta‐analysis, with self‐report as the primary and observer‐report as the secondary outcome. Two reviewers independently extracted data and assessed study quality using CONSORT and TREND.</p></sec><sec id="pan70157-sec-0005"><title>Results</title><p>From 1793 records, nine studies were included, all evaluating virtual reality (VR) interventions. Seven focused on postoperative pain, two on acute pain. The primary meta‐analysis (<italic toggle="no">n</italic> = 6) showed a moderate but nonsignificant effect in self‐reported pain (SMD = −0.61; 95% CI, −1.58 to 0.36). The secondary meta‐analysis (<italic toggle="no">n</italic> = 6) for observer‐reported pain showed a large but nonsignificant effect (SMD = −1.04; 95% CI, −2.18 to 0.11).</p></sec><sec id="pan70157-sec-0006"><title>Conclusion</title><p>This meta‐analysis found no significant analgesic effect of VR on acute or postoperative pain in children. However, moderate effect sizes were observed, but the lack of statistical significance indicates that XR interventions require further investigation in pediatric pain management. Future research should prioritize pain as a primary endpoint and assess the effects of VR type, timing, and age on acute pain using validated measures.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="pan70157-kwd-0001">acute pain</kwd><kwd id="pan70157-kwd-0002">augmented reality (AR)</kwd><kwd id="pan70157-kwd-0003">child</kwd><kwd id="pan70157-kwd-0004">extended reality (XR)</kwd><kwd id="pan70157-kwd-0005">mixed reality (MR)</kwd><kwd id="pan70157-kwd-0006">pediatric patients</kwd><kwd id="pan70157-kwd-0007">postoperative pain</kwd><kwd id="pan70157-kwd-0008">virtual reality (VR)</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Vrienden van Sophia</institution></institution-wrap>
+</funding-source><award-id>WEL‐22‐04</award-id></award-group></funding-group><counts><fig-count count="1" /><table-count count="2" /><page-count count="12" /><word-count count="6500" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.3 mode:remove_FC converted:07.04.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="pan70157-body-0001"><sec id="pan70157-sec-0007"><label>1</label><title>Introduction</title><p>Effective management of acute and postoperative pain in children remains a significant challenge, with pain often undertreated despite advancements in surgical techniques and analgesic options [<xref rid="pan70157-bib-0001" ref-type="bibr">1</xref>, <xref rid="pan70157-bib-0002" ref-type="bibr">2</xref>]. Children commonly experience pain due to illness or medical procedures. Inadequate pain management can delay recovery, increase anxiety, and elevate the risk of chronic pain, all of which can negatively impact emotional well‐being and development [<xref rid="pan70157-bib-0003" ref-type="bibr">3</xref>, <xref rid="pan70157-bib-0004" ref-type="bibr">4</xref>, <xref rid="pan70157-bib-0005" ref-type="bibr">5</xref>]. Moreover, poorly managed pain can lead to fear, trauma, and avoidance of healthcare, further hindering treatment and long‐term health outcomes [<xref rid="pan70157-bib-0005" ref-type="bibr">5</xref>, <xref rid="pan70157-bib-0006" ref-type="bibr">6</xref>, <xref rid="pan70157-bib-0007" ref-type="bibr">7</xref>].</p><p>While analgesics such as nonsteroidal anti‐inflammatory drugs (NSAIDs) and opioids are commonly prescribed [<xref rid="pan70157-bib-0008" ref-type="bibr">8</xref>], side effects like gastrointestinal issues, respiratory depression, sedation and the potential for addiction are frequent concerns in children [<xref rid="pan70157-bib-0002" ref-type="bibr">2</xref>, <xref rid="pan70157-bib-0009" ref-type="bibr">9</xref>]. This highlights the need for exploring non‐pharmacological interventions. Emerging techniques like extended reality (XR) [<xref rid="pan70157-bib-0009" ref-type="bibr">9</xref>, <xref rid="pan70157-bib-0010" ref-type="bibr">10</xref>, <xref rid="pan70157-bib-0011" ref-type="bibr">11</xref>, <xref rid="pan70157-bib-0012" ref-type="bibr">12</xref>, <xref rid="pan70157-bib-0013" ref-type="bibr">13</xref>], video games [<xref rid="pan70157-bib-0014" ref-type="bibr">14</xref>], toys, and music therapy [<xref rid="pan70157-bib-0015" ref-type="bibr">15</xref>] offer effective alternatives for managing procedural pain by diverting attention from discomfort, and may therefore be suitable options for the treatment of acute or postoperative pain.</p><p>Immersive or XR technologies are increasingly used in the medical setting, including virtual reality (VR), augmented reality (AR), and mixed reality (MR) [<xref rid="pan70157-bib-0012" ref-type="bibr">12</xref>]. VR fully immerses users in a digital environment, AR overlays digital content onto the real world, and MR integrates both to create interactive experiences [<xref rid="pan70157-bib-0012" ref-type="bibr">12</xref>]. These immersive tools align well with children's cognitive and developmental stages, providing a rich and engaging environment that can capture their attention more effectively than traditional distractions. By immersing children in digital worlds, XR interventions enable them to fully engage, potentially enhancing the pain‐relieving effects [<xref rid="pan70157-bib-0009" ref-type="bibr">9</xref>, <xref rid="pan70157-bib-0010" ref-type="bibr">10</xref>, <xref rid="pan70157-bib-0011" ref-type="bibr">11</xref>, <xref rid="pan70157-bib-0012" ref-type="bibr">12</xref>, <xref rid="pan70157-bib-0013" ref-type="bibr">13</xref>, <xref rid="pan70157-bib-0014" ref-type="bibr">14</xref>, <xref rid="pan70157-bib-0015" ref-type="bibr">15</xref>]. Research indicates that XR technologies effectively reduce anxiety and short‐term procedural pain during medical procedures like blood withdrawal and wound dressing changes by shifting the child's focus from the procedure to nonthreatening stimuli such as interactive games and engaging visuals [<xref rid="pan70157-bib-0009" ref-type="bibr">9</xref>, <xref rid="pan70157-bib-0010" ref-type="bibr">10</xref>, <xref rid="pan70157-bib-0011" ref-type="bibr">11</xref>, <xref rid="pan70157-bib-0012" ref-type="bibr">12</xref>, <xref rid="pan70157-bib-0013" ref-type="bibr">13</xref>, <xref rid="pan70157-bib-0014" ref-type="bibr">14</xref>, <xref rid="pan70157-bib-0015" ref-type="bibr">15</xref>].</p><p>While XR has proven effective for short‐term procedural pain, its potential in managing more prolonged pain episodes, such as acute and postoperative pain remains underexplored. This systematic review and meta‐analysis evaluates the analgesic effect of XR interventions for the management of acute and post‐operative pain in children. The review aims to clarify the role of XR in pediatric pain management.</p></sec><sec sec-type="methods" id="pan70157-sec-0008"><label>2</label><title>Methods</title><p>A systematic review and meta‐analysis were conducted to evaluate the effectiveness of XR interventions in managing acute and postoperative pain in children. We followed the 2020 PRISMA guidelines to ensure transparency and completeness in the reporting of this review [<xref rid="pan70157-bib-0016" ref-type="bibr">16</xref>]. The PRISMA checklist (6 themes, 27 items) was used to guide the comprehensive reporting process, see Appendix <xref rid="pan70157-supitem-0001" ref-type="supplementary-material">S1</xref>. The review protocol was preregistered in PROSPERO, and the study is registered on the Open Science Framework (OSF) (<ext-link ns1:href="https://doi.org/10.17605/OSF.IO/CW9QN" ext-link-type="uri">https://doi.org/10.17605/OSF.IO/CW9QN</ext-link>).</p><sec id="pan70157-sec-0009"><label>2.1</label><title>Selection Criteria</title><p>We included intervention studies, both randomized and non‐randomized, that compared an XR intervention group (using VR, AR, MR, or 360° video) with a control group receiving standard or usual care. Studies were eligible if they reported on children or adolescents up to 18 years old experiencing acute or postoperative pain, and if pain was measured using validated age‐appropriate instruments. Studies were excluded if they lacked a control group, focused on procedural or chronic pain (pain persisting for at least three months), or did not provide extractable pain outcomes. Studies with missing data were excluded if authors did not respond to data requests. For the purposes of this review, acute pain is defined as pain that arises suddenly due to injury, surgery, illness, or trauma, typically of limited duration (usually less than 7 days, but it may extend up to 30 days) (International Association for the Study of Pain (IASP)) [<xref rid="pan70157-bib-0008" ref-type="bibr">8</xref>]. In this review, postoperative pain was explicitly mentioned as a search criterium, and defined as acute pain following surgical procedures [<xref rid="pan70157-bib-0008" ref-type="bibr">8</xref>].</p></sec><sec id="pan70157-sec-0010"><label>2.2</label><title>Search Strategy</title><p>An exhaustive search was conducted by a biomedical information specialist on [2024/11/04] to identify relevant articles published in English. The search encompassed the following electronic databases: MEDLINE, EMBASE, Web of Science, CINAHL, and PsycINFO. The search strategy employed specific terms related to XR, VR including 360° videos, AR, and MR, and acute and postoperative pain, focusing on “infant,” “child,” and “adolescent” populations. Different search strategies tailored to each database were developed to ensure comprehensive coverage of the literature. An update of the search was performed on January 23, 2025. A detailed overview of the search strategy is provided in Appendix <xref rid="pan70157-supitem-0002" ref-type="supplementary-material">S2</xref>.</p></sec><sec id="pan70157-sec-0011"><label>2.3</label><title>Study Selection</title><p>The study selection and data extraction were conducted using Covidence (Veritas Health Innovation, Melbourne, Australia) [<xref rid="pan70157-bib-0017" ref-type="bibr">17</xref>]. Data were reviewed independently by two authors (L.M. and S.E.B.) to ensure accuracy and consistency. Reviewers reached initial agreement on 75% of full‐text assessments; remaining discrepancies (25%) were resolved through discussion. In some cases, particularly when there was uncertainty about study eligibility or the appropriate timing of VR intervention relative to pain assessment, consensus was reached in consultation with an anesthesiologist (L.S.). Data analysis was conducted using IBM SPSS Statistics (version 28) by two authors (L.M. and B.D.). A meta‐analysis was performed when data from at least five studies were available.</p></sec><sec id="pan70157-sec-0012"><label>2.4</label><title>Data Extraction</title><p>To capture relevant information from all included studies, the following parameters were extracted if provided:
+<list list-type="simple" id="pan70157-list-0001"><list-item id="pan70157-li-0001"><label>–</label><p>Study ID: reference, first author, title, year, journal/source and country of origin.</p></list-item><list-item id="pan70157-li-0002"><label>–</label><p>Study methods: design, (validated/unvalidated) pain measurements instruments, self reported pain, or reported by others (parent, caregiver, health care professional).</p></list-item><list-item id="pan70157-li-0003"><label>–</label><p>Study participants: setting, sample size, age, gender, medical condition, effect on pain scores, pain severity (mild, moderate, severe) if available; type of pain (i.e., acute, postoperative, oncological or other), pain medication (analgesics), patient satisfaction, user experience of XR.</p></list-item><list-item id="pan70157-li-0004"><label>–</label><p>Study intervention: XR type, intervention content, duration and frequency of XR, timing of XR application and characteristics of the control group condition.</p></list-item><list-item id="pan70157-li-0005"><label>–</label><p>Study measure: main and secondary outcomes, adverse effects such as nausea and dizziness (if reported).</p></list-item></list>Means and standard deviations (SD) were extracted where available. If these were not provided, median and interquartile range (IQR) data were used. These were then converted into means and SDs using the method by [<xref rid="pan70157-bib-0018" ref-type="bibr">18</xref>] to facilitate comparison and analysis.</p></sec><sec id="pan70157-sec-0013"><label>2.5</label><title>Assessment of Study Quality</title><p>For the assessment of study quality in this systematic review, we used specific checklists corresponding to the study design of each included study. Randomized Controlled Trials (RCTs) were evaluated using the CONSORT 2025 (Consolidated Standards of Reporting Trials) checklist, which consists of 30 items [<xref rid="pan70157-bib-0019" ref-type="bibr">19</xref>]. This version includes refinements to existing items and new guidance on transparency, implementation, and equity‐related reporting. For non‐randomized but controlled trials, the TREND (Transparent Reporting of Evaluations with Nonrandomized Designs) checklist was used, consisting of 22 items [<xref rid="pan70157-bib-0020" ref-type="bibr">20</xref>]. Since these tools assess different study designs, the scores are not directly comparable; however, for clarity, we expressed adherence to each checklist as a percentage of the total applicable criteria met.</p><p>For CONSORT, a maximum score for each RCT was calculated by subtracting the number of not applicable (NA) items from the theoretical maximum of 30. Each item was equally weighted, with 0.5 points deducted for partially reported items when applicable. Similarly, for the TREND statement, a maximum score was determined by excluding nonrelevant items, and the percentage compliance was calculated by dividing the total score by the adjusted maximum.</p></sec><sec id="pan70157-sec-0014"><label>2.6</label><title>Synthesis of Results</title><p>The primary analysis focused on self‐reported pain scores from children, while the secondary analysis included observer‐reported pain scores, assessed by parents or healthcare professionals.</p><p>Initially, we aimed to analyze acute and postoperative pain separately. However, due to the limited number of acute pain studies, these outcomes were pooled. To explore potential sources of heterogeneity, sensitivity analyses were conducted based on pain type (acute vs. postoperative) and pain assessor (self‐reported vs. observer‐rated).</p><p>Standardized mean differences (SMDs) were calculated to quantify XR's effect on pain, by dividing the difference in pain scores between XR and control groups by the pooled standard deviation (SD) [<xref rid="pan70157-bib-0018" ref-type="bibr">18</xref>]. Cohen's rule of thumb was used to interpret the SMD: 0.2 was considered a small effect, 0.5 medium effect, and 0.8 large effect [<xref rid="pan70157-bib-0021" ref-type="bibr">21</xref>]. A random‐effects model was applied to account for heterogeneity due to variation in pain measurement instruments, XR interventions, and pain types (acute vs. postoperative). Heterogeneity was assessed using the <italic toggle="yes">I</italic>
+<sup>2</sup> statistic, with values ≥ 75% indicating substantial heterogeneity [<xref rid="pan70157-bib-0022" ref-type="bibr">22</xref>]. Publication bias was assessed using funnel plots [<xref rid="pan70157-bib-0023" ref-type="bibr">23</xref>].</p></sec></sec><sec sec-type="results" id="pan70157-sec-0015"><label>3</label><title>Results</title><p>The initial search yielded 1793 records, of which 1102 remained after duplicate removal. Following title and abstract screening, 96 full‐text articles were assessed, and 83 were excluded (including four without accessible full texts). An updated search on 23 January 2025 identified two additional eligible studies, resulting in a total of nine studies included in the meta‐analysis (Figure <xref rid="pan70157-fig-0001" ref-type="fig">1</xref>). The nine studies examined acute pain (<italic toggle="yes">n</italic> = 2) and postoperative pain (<italic toggle="yes">n</italic> = 7) across various surgeries. The evidence comprised eight randomized controlled trials and one quasi‐experimental pilot study. The sample included 1042 children aged 3–18 years. The characteristics and outcomes of the included studies, published between 2019 and 2024, are summarized in Table <xref rid="pan70157-tbl-0001" ref-type="table">1</xref>.</p><fig position="float" fig-type="FIGURE" id="pan70157-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>PRISMA flowchart.</p></caption><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="PAN-36-479-g001.jpg" /></fig><table-wrap position="float" id="pan70157-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Characteristics and results of included studies.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Author/year</th><th align="center" valign="bottom" rowspan="1" colspan="1">Number of participants</th><th align="center" valign="bottom" rowspan="1" colspan="1">Study design</th><th align="center" valign="bottom" rowspan="1" colspan="1">Participant age group</th><th align="center" valign="bottom" rowspan="1" colspan="1">VR equipment</th><th align="center" valign="bottom" rowspan="1" colspan="1">Timing of VR</th><th align="center" valign="bottom" rowspan="1" colspan="1">Intervention application</th><th align="center" valign="bottom" rowspan="1" colspan="1">Care as usual</th><th align="center" valign="bottom" rowspan="1" colspan="1">Outcome measure(s)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Type of pain</th><th align="center" valign="bottom" rowspan="1" colspan="1">Key findings</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Binay et al. 2022</td><td align="center" valign="top" rowspan="1" colspan="1">132</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">6–12 years</td><td align="center" valign="top" rowspan="1" colspan="1">VR goggles</td><td align="center" valign="top" rowspan="1" colspan="1">Before general or day surgery</td><td align="center" valign="top" rowspan="1" colspan="1">Educational Animation Group; Animated movie in a 3‐Dimensional environment which included all routine procedures of preoperative preparation and postoperative for the child and the parent in the pediatric surgery clinic (<italic toggle="yes">n</italic> = 44)</td><td align="center" valign="top" rowspan="1" colspan="1">Care as usual (<italic toggle="yes">n</italic> = 44)</td><td align="center" valign="top" rowspan="1" colspan="1">WBFPRS</td><td align="center" valign="top" rowspan="1" colspan="1">Post‐operative</td><td align="center" valign="top" rowspan="1" colspan="1">The study found that the VR intervention significantly reduced postoperative pain in pediatric patients (VR: mean 5.04, SD 0.66; control: mean 7.85, SD 1.11; <italic toggle="yes">p</italic> &lt; 0.001), with the WBFPRS showing a reduction as reported by the child</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Buyuk et al. 2021</td><td align="center" valign="top" rowspan="1" colspan="1">78</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">5–10 years</td><td align="center" valign="top" rowspan="1" colspan="1">A white‐colored VR BOX 3.000 with VR glasses (a headset with a screen covering)</td><td align="center" valign="top" rowspan="1" colspan="1">Before circumcision surgery</td><td align="center" valign="top" rowspan="1" colspan="1">In the VR program named Amazon, the child perceives him/herself to be walking among the trees in the Amazon forests. The other VR program gives the child a feeling of water skiing (<italic toggle="yes">n</italic> = 40)</td><td align="center" valign="top" rowspan="1" colspan="1">Care as usual (<italic toggle="yes">n</italic> = 38)</td><td align="center" valign="top" rowspan="1" colspan="1">WBFPRS</td><td align="center" valign="top" rowspan="1" colspan="1">Post‐operative</td><td align="center" valign="top" rowspan="1" colspan="1">The study found that the VR intervention before surgery significantly reduced postoperative pain in pediatric patients (VR: mean 1.18, SD 0.75; control: mean 3.16, SD 1.38; <italic toggle="yes">p</italic> &lt; 0.001), with the WBFPRS showing a reduction as reported by parents</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Eijlers et al. 2019</td><td align="center" valign="top" rowspan="1" colspan="1">191</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">4–12 years</td><td align="center" valign="top" rowspan="1" colspan="1">HTC Vive (HTC Corporation, Xindian, New Taipei, Taiwan) head‐mounted display</td><td align="center" valign="top" rowspan="1" colspan="1">Before Adenoidectomy and/or tonsillectomy, tympanostomy tubes, maxillofacial and dental procedures other ENT surgeries</td><td align="center" valign="top" rowspan="1" colspan="1">VRE exposed to a realistic child‐friendly immersive virtual version of the operating theater (<italic toggle="yes">n</italic> = 94). Accompanying parents can watch the video on a laptop at the same time, so that they can see what their children are watching</td><td align="center" valign="top" rowspan="1" colspan="1">Care as usual (<italic toggle="yes">n</italic> = 97)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>FPS‐R</p>
+<p>FLACC</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Post‐operative</td><td align="center" valign="top" rowspan="1" colspan="1">The study found no significant differences in postoperative pain levels between the VRE and control groups (VR: mean 1.92, SD 2.62; control: mean 1.92, SD 2.62; <italic toggle="yes">p</italic> = 1.00), as measured by the FPS‐R reported by the child</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Specht et al. 2023</td><td align="center" valign="top" rowspan="1" colspan="1">106</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">7–18 years</td><td align="center" valign="top" rowspan="1" colspan="1">The Oculus Go (Irvine, CA) headset was preloaded with the Nature Treks VR application which provides immersive audio‐visual environments to explore with different settings ranging from outer space to the deep sea</td><td align="center" valign="top" rowspan="1" colspan="1">Before general, spine, other orthopedic, or burn surgery</td><td align="center" valign="top" rowspan="1" colspan="1">The Nature Treks VR application provides children with immersive audio‐visual environments to explore with different settings ranging from outer space to the deep sea (<italic toggle="yes">n</italic> = 50)</td><td align="center" valign="top" rowspan="1" colspan="1">iPad 5 (Cupertino, CA), or newer, for postoperative distraction. These tablet devices are preloaded with educational games approved by UNC Child Life Specialists to appeal to a wide range of ages and interests (<italic toggle="yes">n</italic> = 56)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>WBFPRS</p>
+<p>FLACC</p>
+<p>VAS</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Post‐operative</td><td align="center" valign="top" rowspan="1" colspan="1">The study found no significant differences in postoperative pain levels between the VR and control groups (VR: mean 0.548, SD 1.71; control: mean 0.487, SD 1.12; <italic toggle="yes">p</italic> = 0.857), as measured by the FLACC, reported by the researcher</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Wu et al. 2022</td><td align="center" valign="top" rowspan="1" colspan="1">99</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">6–9 years</td><td align="center" valign="top" rowspan="1" colspan="1">A Head‐mounted display (CV1 PRO, NOLO VR, Beijing, China)</td><td align="center" valign="top" rowspan="1" colspan="1">Before ENT, penoplasty or other surgery</td><td align="center" valign="top" rowspan="1" colspan="1">The VR tool comprises a highly realistic virtual environment modeled according to the real operating room and medical personnel. The virtual environment is computer generated, interactive and child friendly. Accompanying parents can watch the video on a laptop at the same time, so that they can see what their children are watching (<italic toggle="yes">n</italic> = 54)</td><td align="center" valign="top" rowspan="1" colspan="1">Care as usual (<italic toggle="yes">n</italic> = 54)</td><td align="center" valign="top" rowspan="1" colspan="1">FLACC</td><td align="center" valign="top" rowspan="1" colspan="1">Post‐operative</td><td align="center" valign="top" rowspan="1" colspan="1">The study found no significant differences in postoperative pain levels between the VR and control groups (VR: mean 0.333, SD 0.76; control: mean 0.333, SD 0.76; <italic toggle="yes">p</italic> = 1.00), as measured by the FLACC, reported by the nurse</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Carbó et al. 2024</td><td align="center" valign="top" rowspan="1" colspan="1">241</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">3–12 years</td><td align="center" valign="top" rowspan="1" colspan="1">VR headset (Samsung Gear VR, Samsung Electronics, Seoul, South Korea)</td><td align="center" valign="top" rowspan="1" colspan="1">Before OST, general, maxillofacial, ophthalmology, ENT or combined surgery</td><td align="center" valign="top" rowspan="1" colspan="1">Children in the intervention group viewed a VR‐based educational video on the surgical process (<italic toggle="yes">n</italic> = 120)</td><td align="center" valign="top" rowspan="1" colspan="1">Care as usual (<italic toggle="yes">n</italic> = 121)</td><td align="center" valign="top" rowspan="1" colspan="1">WBFPRS</td><td align="center" valign="top" rowspan="1" colspan="1">Post‐operative pain</td><td align="center" valign="top" rowspan="1" colspan="1">The study found that the VR intervention before surgery significantly reduced postoperative pain, with lower pain scores in the VR group compared to the control group (VR: mean 0.2, SD 0.6; control: mean 0.6, SD 0.9; <italic toggle="yes">p</italic> &lt; 0.001), as measured by the WBFPRS, reported by the child</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Turgut et al. 2024</td><td align="center" valign="top" rowspan="1" colspan="1">70</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">4–10 years</td><td align="center" valign="top" rowspan="1" colspan="1">VR glasses (Oculus Go VR) The recordings of the tour video were taken with a Samsung Gear 360 camera</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Before endoscopy, hernia, hydrocele, hypospadias, undescended testicle, double J‐stent, cyst excision, or circumcision surgery (on the day of surgery and at least one hour before surgery)</p>
+<p>Postoperative (Following their surgery, children in the VR group also watched 360‐degree cartoons of their choice during the first nursing procedures after the effect of the anesthesia wore off)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Children in the VR group watched a 360‐degree video tour of the entire operating theater area for one‐and‐a‐half‐minute. In this video, a nurse explained the preoperative and postoperative processes for the day of the surgery (<italic toggle="yes">n</italic> = 35)</td><td align="center" valign="top" rowspan="1" colspan="1">Care as Usual (<italic toggle="yes">n</italic> = 35)</td><td align="center" valign="top" rowspan="1" colspan="1">WBFPRS</td><td align="center" valign="top" rowspan="1" colspan="1">Post‐operative pain</td><td align="center" valign="top" rowspan="1" colspan="1">The study found no significant differences in postoperative pain levels between the VR and control groups (VR: mean 3.2, SD 0.99; control: mean 3.46, SD 1.07; <italic toggle="yes">p</italic> = 0.300), as measured by the WBFPRS, reported by the child</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Butt et al. 2022</td><td align="center" valign="top" rowspan="1" colspan="1">110</td><td align="center" valign="top" rowspan="1" colspan="1">RCT</td><td align="center" valign="top" rowspan="1" colspan="1">13–17 years</td><td align="center" valign="top" rowspan="1" colspan="1">The Oculus Go headset (Facebook Technologies LLC., released 2018, Oculus Go, Android 7.1.2), which had the Take‐Pause software predownloaded by Take Pause Inc.</td><td align="center" valign="top" rowspan="1" colspan="1">During acute pain episode (emergency department)</td><td align="center" valign="top" rowspan="1" colspan="1">Children were given 2 min to become accustomed with the headset and make necessary adjustments according to their level of comfort. Once familiar with the device, the child logged onto the Take‐Pause software and participated in the mindfulness exercise for 3 min (<italic toggle="yes">n</italic> = 55)</td><td align="center" valign="top" rowspan="1" colspan="1">Patients were allowed to play any game or games of their choice on an iPad for 5 min. The iPad was predownloaded with age‐appropriate gaming applications from the Apple App store (Apple Inc., iOS 10.2, updated 2017) (<italic toggle="yes">n</italic> = 55)</td><td align="center" valign="top" rowspan="1" colspan="1">WBFPRS</td><td align="center" valign="top" rowspan="1" colspan="1">Acute pain</td><td align="center" valign="top" rowspan="1" colspan="1">The study found no significant reduction in pain scores between the VR and iPad groups, as there was no statistically significant difference in pain levels post‐intervention (VR: mean 3.58, SD 3.1; control: mean 3.55, SD 3.3; <italic toggle="yes">p</italic> = 0.690), as measured by the WBFPRS, reported by the child</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Diaz et al. 2019</td><td align="center" valign="top" rowspan="1" colspan="1">15</td><td align="center" valign="top" rowspan="1" colspan="1">Pilot study (quasi‐experimental)</td><td align="center" valign="top" rowspan="1" colspan="1">8–18 years</td><td align="center" valign="top" rowspan="1" colspan="1">The Google Daydream VR. The VR consisted of a headset that wears like a pair of goggles and a screen from a Google Pixel cell phone inside the headset</td><td align="center" valign="top" rowspan="1" colspan="1">During acute pain episode (emergency department)</td><td align="center" valign="top" rowspan="1" colspan="1">VR for 15 min after intravenous administration (<italic toggle="yes">n</italic> = 8). The VR interventions included applications such as Wonderglade (interactive mini‐games), Ocean Rift (ocean exploration), Karts Sprint (car racing), Ace Fishing (3D fishing adventure), and The Turning Forest (storytelling with a magical forest). The headset blocked the participant's view of their real surroundings</td><td align="center" valign="top" rowspan="1" colspan="1">Standard care at the acute care hospital consisted of intravenous narcotics every 30 min as needed for up to three doses (<italic toggle="yes">n</italic> = 7)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>NRS</p>
+<p>FLACC</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Acute pain</td><td align="center" valign="top" rowspan="1" colspan="1">The study found no significant reduction in observed pain scores compared to the control group (VR: mean 5.71, SD 2.75; control: mean 5.25, SD 2.25; <italic toggle="yes">p</italic> = 0.73), as measured by the FLACC scale, reported by the child</td></tr></tbody></table><table-wrap-foot id="pan70157-ntgp-0001"><fn id="pan70157-note-0001"><p>Abbreviations: ENT, ear, nose and throat; FLACC, Face, Legs, Activity, Cry, Consolability; FPS‐R, Faces pain Scale‐Revised; NRS, Numeric Rating Scale; OST, orthopedic surgery and/or traumatology; RCT, randomized controlled trial; SD, standard deviation; VAS, Visual Analog Scale; WBFPRS, Wong‐Baker Faces Pain Rating Scale.</p></fn></table-wrap-foot></table-wrap><p>VR distraction was used for acute pain [<xref rid="pan70157-bib-0024" ref-type="bibr">24</xref>], while interactive VR games targeted acute pain in sickle cell crisis specifically [<xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>], both in the emergency department. Postoperative pain studies covered a range of surgeries, including urological, ENT, orthopedic, and others [<xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>, <xref rid="pan70157-bib-0027" ref-type="bibr">27</xref>, <xref rid="pan70157-bib-0028" ref-type="bibr">28</xref>, <xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>, <xref rid="pan70157-bib-0030" ref-type="bibr">30</xref>, <xref rid="pan70157-bib-0031" ref-type="bibr">31</xref>, <xref rid="pan70157-bib-0032" ref-type="bibr">32</xref>]. However, it is important to note that most of these studies primarily used VR for preoperative education and preparation. These preoperative VR interventions aimed to reduce pain and anxiety by providing an immersive experience of the surgical process, such as an immersive VR version of the operating theater [<xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>, <xref rid="pan70157-bib-0028" ref-type="bibr">28</xref>, <xref rid="pan70157-bib-0030" ref-type="bibr">30</xref>, <xref rid="pan70157-bib-0031" ref-type="bibr">31</xref>, <xref rid="pan70157-bib-0032" ref-type="bibr">32</xref>]. A few studies used VR for immersive distraction, with programs such as <italic toggle="yes">Amazon</italic> (featuring activities like water skiing and forest walking) [<xref rid="pan70157-bib-0027" ref-type="bibr">27</xref>] and <italic toggle="yes">Nature Treks</italic> (exploring diverse environments) [<xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>].</p><p>Control groups received CAU, which varied across studies. In acute pain settings, CAU included passive tablet‐based distraction [<xref rid="pan70157-bib-0024" ref-type="bibr">24</xref>] or standard pharmacological management for sickle cell crisis [<xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>]. In postoperative studies, CAU generally consisted of conventional preoperative education delivered verbally, in writing, or both [<xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>, <xref rid="pan70157-bib-0027" ref-type="bibr">27</xref>, <xref rid="pan70157-bib-0028" ref-type="bibr">28</xref>, <xref rid="pan70157-bib-0030" ref-type="bibr">30</xref>, <xref rid="pan70157-bib-0031" ref-type="bibr">31</xref>, <xref rid="pan70157-bib-0032" ref-type="bibr">32</xref>], with some protocols limited to written information and consent only [<xref rid="pan70157-bib-0032" ref-type="bibr">32</xref>] or waiting without parental presence [<xref rid="pan70157-bib-0031" ref-type="bibr">31</xref>]. One study provided non‐immersive tablet games unrelated to analgesia [<xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>].</p><p>All studies used validated, age‐appropriate pain assessment tools, including the Wong‐Baker Faces Pain Rating Scale (WBFPRS) [<xref rid="pan70157-bib-0024" ref-type="bibr">24</xref>, <xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>, <xref rid="pan70157-bib-0027" ref-type="bibr">27</xref>, <xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>, <xref rid="pan70157-bib-0031" ref-type="bibr">31</xref>, <xref rid="pan70157-bib-0032" ref-type="bibr">32</xref>], Faces Pain Scale‐Revised (FPS‐R) [<xref rid="pan70157-bib-0028" ref-type="bibr">28</xref>], Numerical Rating Scale (NRS) [<xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>], Visual Analog Scale (VAS) [<xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>], and the FLACC scale [<xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>, <xref rid="pan70157-bib-0028" ref-type="bibr">28</xref>, <xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>, <xref rid="pan70157-bib-0030" ref-type="bibr">30</xref>]. The WBFPRS and FPS‐R were primarily used for younger children, while the NRS and VAS were applied to older children.</p><sec id="pan70157-sec-0016"><label>3.1</label><title>Study Quality Assessment</title><p>The CONSORT 2025 checklist applied to RCTs, scores ranged from 72% to 82%, with an average of 76%. Common limitations included missing allocation concealment, lack of access to full protocols, and incomplete reporting of harms. For the TREND checklist, used for non‐randomized studies, scores ranged from 63% to 70%, with common gaps including missing allocation concealment, trial registration, group analyses, and harms reporting. See Table <xref rid="pan70157-tbl-0002" ref-type="table">2</xref>. Despite these gaps, most studies provided sufficient methodological details to ensure transparency and reproducibility.</p><table-wrap position="float" id="pan70157-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Quality assessment.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Autho<bold>r</bold>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Checklist</th><th align="center" valign="bottom" rowspan="1" colspan="1">Quality‐score</th><th align="center" valign="bottom" rowspan="1" colspan="1">Reporting gaps</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Binay et al. 2022</td><td align="center" valign="top" rowspan="1" colspan="1">CONSORT</td><td align="center" valign="top" rowspan="1" colspan="1">78%</td><td align="center" valign="top" rowspan="1" colspan="1">Minor gaps: allocation concealment and additional analyses. No report of allocation concealment</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Buyuk et al. 2021</td><td align="center" valign="top" rowspan="1" colspan="1">CONSORT</td><td align="center" valign="top" rowspan="1" colspan="1">72%</td><td align="center" valign="top" rowspan="1" colspan="1">Minor gaps: title missing “RCT,” missing the protocol and statistical analyses and additional analyses. Also missing the descript of changes to trial protocol, reporting harms, stopping guidelines, details of patient in the design and the blinding method</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Eijlers et al. 2019</td><td align="center" valign="top" rowspan="1" colspan="1">CONSORT</td><td align="center" valign="top" rowspan="1" colspan="1">75%</td><td align="center" valign="top" rowspan="1" colspan="1">Missing protocol access and harms reporting, no data sharing, blinding details, patient involvement, or post hoc analysis description. Allocation concealment is partly clarified</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Specht et al. 2023</td><td align="center" valign="top" rowspan="1" colspan="1">CONSORT</td><td align="center" valign="top" rowspan="1" colspan="1">80%</td><td align="center" valign="top" rowspan="1" colspan="1">Minor gaps: title missing “RCT,” additional analyses method not described, no data sharing statement, no harms explanation, unclear allocation concealment and handling of missing data. Strengths: clear blinding and randomization grouping</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Wu et al. 2019</td><td align="center" valign="top" rowspan="1" colspan="1">CONSORT</td><td align="center" valign="top" rowspan="1" colspan="1">75%</td><td align="center" valign="top" rowspan="1" colspan="1">Missing recruitment dates, data sharing, patient involvement, and pre‐specified analyses; harms were reported, but not defined. Strengths: clear blinding, group allocation, and handling of missing data</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Carbó et al. 2024</td><td align="center" valign="top" rowspan="1" colspan="1">CONSORT</td><td align="center" valign="top" rowspan="1" colspan="1">82%</td><td align="center" valign="top" rowspan="1" colspan="1">Missing allocation concealment and protocol access and harms reporting (low‐risk VR intervention)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Turgut et al. 2024</td><td align="center" valign="top" rowspan="1" colspan="1">CONSORT</td><td align="center" valign="top" rowspan="1" colspan="1">74%</td><td align="center" valign="top" rowspan="1" colspan="1">Missing protocol access and harms reporting, no data sharing, blinding details, patient involvement, or post hoc analysis description. Allocation concealment and adherence/fidelity only partially addressed. No reporting on concomitant care or missing data handling</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Butt et al. 2022</td><td align="center" valign="top" rowspan="1" colspan="1">TREND</td><td align="center" valign="top" rowspan="1" colspan="1">70%</td><td align="center" valign="top" rowspan="1" colspan="1">Missing allocation concealment, trial registration, group analyses, protocol access, and harms reporting (low‐risk VR intervention). Open science not described</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Diaz et al. 2019</td><td align="center" valign="top" rowspan="1" colspan="1">TREND</td><td align="center" valign="top" rowspan="1" colspan="1">63%</td><td align="center" valign="top" rowspan="1" colspan="1">Pilot study; missing allocation concealment and detailed analysis methods. Nothing is mentioned about the blinding and the handling of missing data. Open science is not described</td></tr></tbody></table></table-wrap></sec><sec id="pan70157-sec-0017"><label>3.2</label><title>Extended Reality and Pain Management</title><p>Six of the nine studies were included in both the primary and secondary exploratory meta‐analyses (<italic toggle="yes">n</italic> = 6), with three studies reporting both self‐reported and observer‐reported pain. Data from both acute [<xref rid="pan70157-bib-0024" ref-type="bibr">24</xref>, <xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>] and postoperative pain [<xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>, <xref rid="pan70157-bib-0027" ref-type="bibr">27</xref>, <xref rid="pan70157-bib-0028" ref-type="bibr">28</xref>, <xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>, <xref rid="pan70157-bib-0030" ref-type="bibr">30</xref>, <xref rid="pan70157-bib-0031" ref-type="bibr">31</xref>, <xref rid="pan70157-bib-0032" ref-type="bibr">32</xref>] were combined. Given the limited number of acute pain studies (<italic toggle="yes">n</italic> = 2) and the presence of an outlying study in the postoperative pain group [<xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>], a sensitivity analysis was conducted to assess the robustness of findings for both acute and postoperative pain. Study characteristics of included trials are summarized in Table <xref rid="pan70157-tbl-0001" ref-type="table">1</xref>.</p></sec><sec id="pan70157-sec-0018"><label>3.3</label><title>Meta‐Analysis</title><p>The primary meta‐analysis (<italic toggle="yes">n</italic> = 6) on self‐reported pain showed a moderate weighted effect size (SMD = −0.61; 95% CI, −1.582 to 0.360; <italic toggle="yes">p</italic> = 0.22, <italic toggle="yes">I</italic>
+<sup>2</sup> = 0.97), indicating no statistically significant difference between the XR intervention and CAU. The secondary meta‐analysis (<italic toggle="yes">n</italic> = 6) on observer‐reported pain showed a large weighted effect size (SMD = −1.04; 95% CI, −2.18 to 0.11; <italic toggle="yes">p</italic> = 0.08, <italic toggle="yes">I</italic>
+<sup>2</sup> = 0.97), but the result was not statistically significant. All corresponding forest plots for these analyses are presented in Appendix <xref rid="pan70157-supitem-0003" ref-type="supplementary-material">S3</xref>.</p></sec><sec id="pan70157-sec-0019"><label>3.4</label><title>Sensitivity and Subgroup Analyses</title><p>High heterogeneity was observed in both primary and secondary analyses (<italic toggle="yes">I</italic>
+<sup>2</sup> = 97%), reflecting substantial methodological variability across studies. To explore this, sensitivity analyses were performed excluding one study [<xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>] that reported both patient‐ and observer‐reported pain outcomes and therefore overlapped across both analyses.</p><p>Exclusion of study 24 reduced heterogeneity and yielded a smaller, still nonsignificant effect in the primary analysis (SMD = −0.18; 95% CI, −0.44 to 0.09; <italic toggle="yes">p</italic> = 0.18; <italic toggle="yes">I</italic>
+<sup>2</sup> = 0.57). In the secondary analysis, exclusion of study 24 resulted in a larger, yet still nonsignificant effect (SMD = −0.52; 95% CI, −1.25 to 0.22; <italic toggle="yes">p</italic> = 0.17; <italic toggle="yes">I</italic>
+<sup>2</sup> = 0.92).</p><p>Subgroup analysis for acute pain was not feasible due to an insufficient number of studies. For postoperative pain, pooled exploratory analyses showed marked differences for patient‐ and observer‐reported outcomes. With all studies included, the effect size for patient‐reported pain was SMD = −0.18 (95% CI, −0.52 to 0.89; <italic toggle="yes">p</italic> = 0.61; <italic toggle="yes">I</italic>
+<sup>2</sup> = 0.94), while the observer‐reported effect was SMD = −1.04 (95% CI, −2.43 to 0.34; <italic toggle="yes">p</italic> = 0.14; <italic toggle="yes">I</italic>
+<sup>2</sup> = 0.98).</p><p>To further explore these findings, postoperative subgroup sensitivity analyses were conducted excluding study 24. For the patient‐reported outcome, the effect size was SMD = −0.26 (95% CI, −0.60 to 0.07; <italic toggle="yes">p</italic> = 0.12; <italic toggle="yes">I</italic>
+<sup>2</sup> = 0.69), and for the observer‐reported outcome, SMD = −0.52 (95% CI, −1.25 to 0.22; <italic toggle="yes">p</italic> = 0.17; <italic toggle="yes">I</italic>
+<sup>2</sup> = 0.92). Although heterogeneity was reduced, results remained nonsignificant and inconsistent. All corresponding forest plots for these analyses are presented in Appendix <xref rid="pan70157-supitem-0003" ref-type="supplementary-material">S3</xref>.</p></sec><sec id="pan70157-sec-0020"><label>3.5</label><title>Publication Bias</title><p>The funnel plots shows some asymmetry, but with the small number of included studies it is difficult to draw firm conclusions about publication bias, see Appendix <xref rid="pan70157-supitem-0004" ref-type="supplementary-material">S4</xref>. The observed asymmetry could be due to true heterogeneity between studies, random variation, or potential publication bias. Given the limited number of studies, further statistical tests such as Egger's test or trim‐and‐fill were not performed.</p></sec></sec><sec sec-type="discussion" id="pan70157-sec-0021"><label>4</label><title>Discussion</title><p>This systematic review and exploratory meta‐analysis examined whether XR has an analgesic effect on acute and postoperative pain in children, based on nine studies with a total of 1042 participants. No statistically significant reduction in self‐reported pain was found, while observer‐reported outcomes showed moderate but nonsignificant effect sizes [<xref rid="pan70157-bib-0024" ref-type="bibr">24</xref>, <xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>, <xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>, <xref rid="pan70157-bib-0027" ref-type="bibr">27</xref>, <xref rid="pan70157-bib-0028" ref-type="bibr">28</xref>, <xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>, <xref rid="pan70157-bib-0030" ref-type="bibr">30</xref>, <xref rid="pan70157-bib-0031" ref-type="bibr">31</xref>, <xref rid="pan70157-bib-0032" ref-type="bibr">32</xref>]. Given the limited number of studies, high heterogeneity of the data, and diverse interventions used, the results should be interpreted with caution.</p><p>The observed heterogeneity is likely due to several factors. In all but three studies [<xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>, <xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>, <xref rid="pan70157-bib-0028" ref-type="bibr">28</xref>], pain was assessed as a secondary outcome and studies were primarily powered for anxiety or preparatory effects, limiting the ability to detect clinically meaningful analgesic effects (&gt; 1 point pain reduction). Additionally, the lack of acute pain studies involving XR interventions and the predominance of preoperative VR interventions (with only one postoperative study using VR after surgery, rather than only before) [<xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>] contributed to the observed heterogeneity. The use of varied VR technologies, ranging from 360° videos to immersive VR, also added to the variability in results.</p><p>Despite these differences, the interventions employed in these studies share a common underlying technology‐based approach. Pooling these interventions allowed for an evaluation of XR as a broad class of non‐pharmacological analgesic interventions, rather than focusing on any single intervention. This broader exploratory approach provides valuable insights into the potential of XR technologies in pediatric pain management.</p><p>Although clinical heterogeneity raises concerns about the appropriateness of combining such diverse studies in a meta‐analysis, it is important to note that conducting a meta‐analysis is justified when the aim is to explore the overall effectiveness of an intervention across diverse real‐world settings. In this case, a random‐effects model was employed to account for variability between studies, and heterogeneity was explicitly reported to acknowledge that true effects may vary across different contexts.</p><p>Synthesis of heterogeneous evidence in this way is particularly important in emerging fields, such as pediatric XR‐based pain management, where studies are often small, context‐specific, and lack uniformity. Pooling the data increases statistical power, enhances the precision of effect estimates, and helps identify consistent patterns of benefit. This approach not only highlights trends in the existing body of research but also lays the groundwork for future, more targeted studies to further refine the understanding of XR's role in pediatric pain management.</p><p>However, as with many emerging fields, variability in study design, including differences in pain assessment timing, informants, and context, presents a challenge for interpreting findings. Most of the postoperative studies measured pain shortly after surgery, often during nursing care or in the recovery ward [<xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>, <xref rid="pan70157-bib-0027" ref-type="bibr">27</xref>, <xref rid="pan70157-bib-0028" ref-type="bibr">28</xref>, <xref rid="pan70157-bib-0030" ref-type="bibr">30</xref>, <xref rid="pan70157-bib-0031" ref-type="bibr">31</xref>, <xref rid="pan70157-bib-0032" ref-type="bibr">32</xref>]. Additionally, the majority of these studies primarily applied VR preoperatively to reduce anxiety and prepare patients for surgery, rather than using it to address postoperative pain [<xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>, <xref rid="pan70157-bib-0028" ref-type="bibr">28</xref>, <xref rid="pan70157-bib-0030" ref-type="bibr">30</xref>, <xref rid="pan70157-bib-0031" ref-type="bibr">31</xref>, <xref rid="pan70157-bib-0032" ref-type="bibr">32</xref>]. Only one study applied VR after surgery during the pain episode itself, with repeated short‐interval pain measures, yet reported no analgesic effect [<xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>].</p><p>A recent study [<xref rid="pan70157-bib-0033" ref-type="bibr">33</xref>] further supports the impact of timing, showing that VR interventions given both before and after surgery may lead to different outcomes, depending on when they are administered. VR content ranged from relaxing or educational to interactive distraction, yet analgesic co‐interventions were inconsistently documented, limiting interpretation of VR's additive effect [<xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>, <xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>, <xref rid="pan70157-bib-0031" ref-type="bibr">31</xref>]. One high‐quality outlier study (78% quality score) reported large effects, suggesting that timing of VR exposure and participant characteristics, such as type of surgery or pain history, may influence outcomes [<xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>]. The inclusion of diverse VR technologies (e.g., immersive VR vs. 360° video) may have different effects on pain relief and potentially cause cybersickness [<xref rid="pan70157-bib-0034" ref-type="bibr">34</xref>], but this was not consistently addressed in the included studies. In acute pain settings, VR was applied briefly and primarily for distraction [<xref rid="pan70157-bib-0024" ref-type="bibr">24</xref>, <xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>]. Notably, Diaz‐Hennessey et al.'s [<xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>] study focused on children with sickle cell disease, whose recurrent pain and coping mechanisms may differ from children with first‐time acute pain, highlighting the need to explore in future studies pain history as a moderating factor.</p><p>Pain was typically assessed shortly after intervention, potentially missing delayed effects. As some interventions may exert cumulative or longer‐term benefits, immediate assessments alone could underestimate their true impact. Observer‐reported pain reductions were generally larger than self‐reported ones, although the use of VR headsets may obscure behavioral pain cues critical for accurate observer ratings, potentially biasing results; therefore, self‐report remains the gold standard, especially in children aged six and older [<xref rid="pan70157-bib-0024" ref-type="bibr">24</xref>, <xref rid="pan70157-bib-0025" ref-type="bibr">25</xref>, <xref rid="pan70157-bib-0026" ref-type="bibr">26</xref>, <xref rid="pan70157-bib-0029" ref-type="bibr">29</xref>].</p><p>The findings of this review highlight the need for further focused research on XR interventions for pain management in pediatric populations. While XR shows potential in some studies, its overall effectiveness remains inconclusive at the individual level. Future studies should investigate the effects of XR based on the type of pain (acute vs. postoperative), the timing of interventions (preoperative vs. postoperative), and the specific XR technology used (immersive vs. 360‐degree VR). A notable gap exists in the literature regarding XR's impact on acute pain, and many postoperative studies have focused more on anxiety reduction rather than pain management. Furthermore, more research is needed to explore adverse events like cybersickness and their impact on postoperative pain. To enhance future studies, pain reduction should be prioritized as the primary outcome, with consistent reporting across diverse patient populations and interventions.</p><p>In conclusion, current evidence does not conclusively support XR's analgesic efficacy in acute or postoperative pain in children. This highlights the urgent need for well‐powered, methodologically rigorous trials that focus on pain as a primary outcome. Additionally, future studies should evaluate XR interventions during active pain episodes rather than only preparatory use.</p><p>Additional resources, including data tables, search strategies, and further analyses, are presented in the <xref rid="pan70157-supitem-0001" ref-type="supplementary-material">Supporting Information</xref>.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="pan70157-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix S1:</bold> pan70157‐sup‐0001‐AppendixS1.docx.</p></caption><media ns1:href="PAN-36-479-s003.docx" position="float" orientation="portrait" /></supplementary-material><supplementary-material id="pan70157-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix S2:</bold> pan70157‐sup‐0002‐AppendixS2.docx.</p></caption><media ns1:href="PAN-36-479-s002.docx" position="float" orientation="portrait" /></supplementary-material><supplementary-material id="pan70157-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix S3:</bold> pan70157‐sup‐0003‐AppendixS3.docx.</p></caption><media ns1:href="PAN-36-479-s001.docx" position="float" orientation="portrait" /></supplementary-material><supplementary-material id="pan70157-supitem-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix S4:</bold> pan70157‐sup‐0004‐AppendixS4.docx.</p></caption><media ns1:href="PAN-36-479-s004.docx" position="float" orientation="portrait" /></supplementary-material></sec></body><back><sec sec-type="data-availability" id="pan70157-sec-0023"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="pan70157-bibl-0001"><title>References</title><ref id="pan70157-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="pan70157-cit-0001">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Cabedo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Valero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Alcón</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Gomar</surname>
+</string-name>, “<article-title>Prevalence and Characterization of Postoperative Pain in the Postanaesthesia Care Unit</article-title>,” <source>Revista Española de Anestesiología y Reanimación</source>
+<volume>64</volume>, no. <issue>7</issue> (<year>2017</year>): <fpage>375</fpage>–<lpage>383</lpage>. English, Spanish, <pub-id pub-id-type="doi">10.1016/j.redar.2016.11.006</pub-id>.<pub-id pub-id-type="pmid">28363327</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="pan70157-cit-0002">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Ding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Li</surname>
+</string-name>, et al., “<article-title>Investigation of Single‐Dose Thoracic Paravertebral Analgesia for Postoperative Pain Control After Thoracoscopic Lobectomy – A Randomized Controlled Trial</article-title>,” <source>International Journal of Surgery</source>
+<volume>57</volume> (<year>2018</year>): <fpage>8</fpage>–<lpage>14</lpage>, <pub-id pub-id-type="doi">10.1016/j.ijsu.2018.07.006</pub-id>.<pub-id pub-id-type="pmid">30056127</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="pan70157-cit-0003">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zieliński</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Morawska‐Kochman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zatoński</surname>
+</string-name>, “<article-title>Pain Assessment and Management in Children in the Postoperative Period: A Review of the Most Commonly Used Postoperative Pain Assessment Tools, New Diagnostic Methods and the Latest Guidelines for Postoperative Pain Therapy in Children</article-title>,” <source>Advances in Clinical and Experimental Medicine</source>
+<volume>29</volume>, no. <issue>3</issue> (<year>2020</year>): <fpage>365</fpage>–<lpage>374</lpage>, <pub-id pub-id-type="doi">10.17219/acem/112600</pub-id>.<pub-id pub-id-type="pmid">32129952</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="pan70157-cit-0004">
+<string-name name-style="western">
+<given-names>Z. N.</given-names>
+<surname>Kain</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. C.</given-names>
+<surname>Mayes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Caldwell‐Andrews</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. E.</given-names>
+<surname>Karas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>McClain</surname>
+</string-name>, “<article-title>Preoperative Anxiety, Postoperative Pain, and Behavioral Recovery in Young Children Undergoing Surgery</article-title>,” <source>Pediatrics</source>
+<volume>118</volume>, no. <issue>2</issue> (<year>2006</year>): <fpage>651</fpage>–<lpage>658</lpage>, <pub-id pub-id-type="doi">10.1542/peds.2005-2920</pub-id>.<pub-id pub-id-type="pmid">16882820</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="pan70157-cit-0005">
+<string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Chorney</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Z. N.</given-names>
+<surname>Kain</surname>
+</string-name>, “<article-title>Behavioral Analysis of Children's Response to Induction of Anesthesia</article-title>,” <source>Anesthesia and Analgesia</source>
+<volume>109</volume>, no. <issue>5</issue> (<year>2009</year>): <fpage>1434</fpage>–<lpage>1440</lpage>, <pub-id pub-id-type="doi">10.1213/ane.0b013e3181b412cf</pub-id>.<pub-id pub-id-type="pmid">19713262</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="pan70157-cit-0006">
+<string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Wong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. S.</given-names>
+<surname>Chia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. M.</given-names>
+<surname>Yam</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. R.</given-names>
+<surname>Teodoro</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. W.</given-names>
+<surname>Lau</surname>
+</string-name>, “<article-title>Willingness to Donate Blood Samples for Genetic Research: A Survey From a Community in Singapore</article-title>,” <source>Clinical Genetics</source>
+<volume>65</volume>, no. <issue>1</issue> (<year>2004</year>): <fpage>45</fpage>–<lpage>51</lpage>, <pub-id pub-id-type="doi">10.1111/j..2004.00192.x</pub-id>.<pub-id pub-id-type="pmid">15032974</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="pan70157-cit-0007">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Inal</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kelleci</surname>
+</string-name>, “<article-title>Distracting Children During Blood Draw: Looking Through Distraction Cards Is Effective in Pain Relief of Children During Blood Draw</article-title>,” <source>International Journal of Nursing Practice</source>
+<volume>18</volume>, no. <issue>2</issue> (<year>2012</year>): <fpage>210</fpage>–<lpage>219</lpage>, <pub-id pub-id-type="doi">10.1111/j.1440-172X.2012.02016.x</pub-id>. Erratum in: Int J Nurs Pract. 2012 Oct;18(5):518.<pub-id pub-id-type="pmid">22435986</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0008"><label>8</label><mixed-citation publication-type="miscellaneous" id="pan70157-cit-0008">
+<collab collab-type="authors">International Association for the Study of Pain (IASP)</collab>
+, <article-title>“Acute Pain,”</article-title> accessed December 11, 2025, <ext-link ns1:href="https://www.iasp-pain.org/resources/topics/acute-pain/" ext-link-type="uri">https://www.iasp‐pain.org/resources/topics/acute‐pain/</ext-link>.</mixed-citation></ref><ref id="pan70157-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="pan70157-cit-0009">
+<string-name name-style="western">
+<given-names>A. S.</given-names>
+<surname>Won</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bailey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bailenson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Tataru</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. A.</given-names>
+<surname>Yoon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Golianu</surname>
+</string-name>, “<article-title>Immersive Virtual Reality for Pediatric Pain</article-title>,” <source>Children (Basel)</source>
+<volume>4</volume>, no. <issue>7</issue> (<year>2017</year>): <elocation-id>52</elocation-id>, <pub-id pub-id-type="doi">10.3390/children4070052</pub-id>.<pub-id pub-id-type="pmid">28644422</pub-id>
+<pub-id pub-id-type="pmcid">PMC5532544</pub-id></mixed-citation></ref><ref id="pan70157-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="pan70157-cit-0010">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Eijlers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. M. W. J.</given-names>
+<surname>Utens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Staals</surname>
+</string-name>, et al., “<article-title>Systematic Review and Meta‐Analysis of Virtual Reality in Pediatrics: Effects on Pain and Anxiety</article-title>,” <source>Anesthesia and Analgesia</source>
+<volume>129</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>1344</fpage>–<lpage>1353</lpage>, <pub-id pub-id-type="doi">10.1213/ANE.0000000000004165</pub-id>.<pub-id pub-id-type="pmid">31136330</pub-id>
+<pub-id pub-id-type="pmcid">PMC6791566</pub-id></mixed-citation></ref><ref id="pan70157-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="pan70157-cit-0011">
+<string-name name-style="western">
+<given-names>F. Q.</given-names>
+<surname>Tas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A. M.</given-names>
+<surname>van Eijk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Staals</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Legerstee</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Dierckx</surname>
+</string-name>, “<article-title>Virtual Reality in Pediatrics, Effects on Pain and Anxiety: A Systematic Review and Meta‐Analysis Update</article-title>,” <source>Paediatric Anaesthesia</source>
+<volume>32</volume>, no. <issue>12</issue> (<year>2022</year>): <fpage>1292</fpage>–<lpage>1304</lpage>, <pub-id pub-id-type="doi">10.1111/pan.14546</pub-id>.<pub-id pub-id-type="pmid">35993398</pub-id>
+<pub-id pub-id-type="pmcid">PMC9804813</pub-id></mixed-citation></ref><ref id="pan70157-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="pan70157-cit-0012">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Andrews</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. K.</given-names>
+<surname>Southworth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. N. A.</given-names>
+<surname>Silva</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Silva</surname>
+</string-name>, “<article-title>Extended Reality in Medical Practice</article-title>,” <source>Current Treatment Options in Cardiovascular Medicine</source>
+<volume>21</volume>, no. <issue>4</issue> (<year>2019</year>): <elocation-id>18</elocation-id>, <pub-id pub-id-type="doi">10.1007/s11936-019-0722-7</pub-id>.<pub-id pub-id-type="pmid">30929093</pub-id>
+<pub-id pub-id-type="pmcid">PMC6919549</pub-id></mixed-citation></ref><ref id="pan70157-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="pan70157-cit-0013">
+<string-name name-style="western">
+<given-names>R. T.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. J.</given-names>
+<surname>Clarke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Mayer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Cunningham</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Matthews</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Zucco</surname>
+</string-name>, “<article-title>Mixed Reality Interaction and Presentation Techniques for Medical Visualisations</article-title>,” <source>Advances in Experimental Medicine and Biology</source>
+<volume>1260</volume> (<year>2020</year>): <fpage>123</fpage>–<lpage>139</lpage>, <pub-id pub-id-type="doi">10.1007/978-3-030-47483-6_7</pub-id>.<pub-id pub-id-type="pmid">33211310</pub-id></mixed-citation></ref><ref id="pan70157-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="pan70157-cit-0014">
+<string-name name-style="western">
+<given-names>K. A.</given-names>
+<surname>Mifflin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hackmann</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Chorney</surname>
+</string-name>, “<article-title>Streamed Video Clips to Reduce Anxiety in Children During Inhaled Induction of Anesthesia</article-title>,” <source>Anesthesia and Analgesia</source>
+<volume>115</volume>, no. <issue>5</issue> (<year>2012</year>): <fpage>1162</fpage>–<lpage>1167</lpage>, <pub-id pub-id-type="doi">10.1213/ANE.0b013e31824d5224</pub-id>.<pub-id pub-id-type="pmid">23051880</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="pan70157-cit-0015">
+<string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Aitken</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wilson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Coury</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Moursi</surname>
+</string-name>, “<article-title>The Effect of Music Distraction on Pain, Anxiety and Behavior in Pediatric Dental Patients</article-title>,” <source>Pediatric Dentistry</source>
+<volume>24</volume>, no. <issue>2</issue> (<year>2002</year>): <fpage>114</fpage>–<lpage>118</lpage>.<pub-id pub-id-type="pmid">11991313</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="pan70157-cit-0016">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Page</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>McKenzie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Bossuyt</surname>
+</string-name>, et al., “<article-title>The PRISMA 2020 Statement: An Updated Guideline for Reporting Systematic Reviews</article-title>,” <source>BMJ</source>
+<volume>372</volume> (<year>2021</year>): <elocation-id>n71</elocation-id>, <pub-id pub-id-type="doi">10.1136/bmj.n71</pub-id>.<pub-id pub-id-type="pmid">33782057</pub-id>
+<pub-id pub-id-type="pmcid">PMC8005924</pub-id></mixed-citation></ref><ref id="pan70157-bib-0017"><label>17</label><mixed-citation publication-type="miscellaneous" id="pan70157-cit-0017">
+<collab collab-type="authors">Covidence</collab>
+, <article-title>“How to Conduct a Systematic Review: From Beginning to End,”</article-title> (n.d.), <ext-link ns1:href="https://www.covidence.org/blog/how-to-conduct-a-systematic-review-from-beginning-to-end/" ext-link-type="uri">https://www.covidence.org/blog/how‐to‐conduct‐a‐systematic‐review‐from‐beginning‐to‐end/</ext-link>.</mixed-citation></ref><ref id="pan70157-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="pan70157-cit-0018">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Liu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Tong</surname>
+</string-name>, “<article-title>Estimating the Sample Mean and Standard Deviation From the Sample Size, Median, Range and/or Interquartile Range</article-title>,” <source>BMC Medical Research Methodology</source>
+<volume>14</volume> (<year>2014</year>): <elocation-id>135</elocation-id>, <pub-id pub-id-type="doi">10.1186/1471-2288-14-135</pub-id>.<pub-id pub-id-type="pmid">25524443</pub-id>
+<pub-id pub-id-type="pmcid">PMC4383202</pub-id></mixed-citation></ref><ref id="pan70157-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="pan70157-cit-0019">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hopewell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Chan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. S.</given-names>
+<surname>Collins</surname>
+</string-name>, et al., “<article-title>CONSORT 2025 Explanation and Elaboration: Updated Guideline for Reporting Randomised Trials</article-title>,” <source>BMJ</source>
+<volume>389</volume> (<year>2025</year>): <elocation-id>e081124</elocation-id>, <pub-id pub-id-type="doi">10.1136/bmj-2024-081124</pub-id>.<pub-id pub-id-type="pmid">40228832</pub-id>
+<pub-id pub-id-type="pmcid">PMC11995452</pub-id></mixed-citation></ref><ref id="pan70157-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="pan70157-cit-0020">
+<string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Des Jarlais</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Lyles</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Crepaz</surname>
+</string-name>, and <collab collab-type="authors">TREND Group</collab>
+, “<article-title>Improving the Reporting Quality of Nonrandomized Evaluations of Behavioral and Public Health Interventions: The TREND Statement</article-title>,” <source>American Journal of Public Health</source>
+<volume>94</volume>, no. <issue>3</issue> (<year>2004</year>): <fpage>361</fpage>–<lpage>366</lpage>, <pub-id pub-id-type="doi">10.2105/ajph.94.3.361</pub-id>.<pub-id pub-id-type="pmid">14998794</pub-id>
+<pub-id pub-id-type="pmcid">PMC1448256</pub-id></mixed-citation></ref><ref id="pan70157-bib-0021"><label>21</label><mixed-citation publication-type="book" id="pan70157-cit-0021">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cohen</surname>
+</string-name>, <source>Statistical Power Analysis for the Behavioral Sciences</source>, <edition designator="2">2nd ed.</edition> (<publisher-name>Lawrence Erlbaum Associates</publisher-name>, <year>1988</year>).</mixed-citation></ref><ref id="pan70157-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="pan70157-cit-0022">
+<string-name name-style="western">
+<given-names>W. G.</given-names>
+<surname>Melsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Bootsma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Rovers</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Bonten</surname>
+</string-name>, “<article-title>The Effects of Clinical and Statistical Heterogeneity on the Predictive Values of Results From Meta‐Analyses</article-title>,” <source>Clinical Microbiology and Infection</source>
+<volume>20</volume>, no. <issue>2</issue> (<year>2014</year>): <fpage>123</fpage>–<lpage>129</lpage>, <pub-id pub-id-type="doi">10.1111/1469-0691.12494</pub-id>.<pub-id pub-id-type="pmid">24320992</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="pan70157-cit-0023">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Egger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Davey Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Schneider</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Minder</surname>
+</string-name>, “<article-title>Bias in Meta‐Analysis Detected by a Simple, Graphical Test</article-title>,” <source>BMJ</source>
+<volume>315</volume>, no. <issue>7109</issue> (<year>1997</year>): <fpage>629</fpage>–<lpage>634</lpage>, <pub-id pub-id-type="doi">10.1136/bmj.315.7109.629</pub-id>.<pub-id pub-id-type="pmid">9310563</pub-id>
+<pub-id pub-id-type="pmcid">PMC2127453</pub-id></mixed-citation></ref><ref id="pan70157-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="pan70157-cit-0024">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Butt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kabariti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Likourezos</surname>
+</string-name>, et al., “<article-title>Take‐Pause: Efficacy of Mindfulness‐Based Virtual Reality as an Intervention in the Pediatric Emergency Department</article-title>,” <source>Academic Emergency Medicine</source>
+<volume>29</volume>, no. <issue>3</issue> (<year>2022</year>): <fpage>270</fpage>–<lpage>277</lpage>, <pub-id pub-id-type="doi">10.1111/acem.14412</pub-id>.<pub-id pub-id-type="pmid">34741370</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="pan70157-cit-0025">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Diaz‐Hennessey</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. R.</given-names>
+<surname>O'Shea</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>King</surname>
+</string-name>, “<article-title>Virtual Reality: Augmenting the Acute Pain Experience in Children</article-title>,” <source>Pediatric Nursing</source>
+<volume>45</volume>, no. <issue>3</issue> (<year>2019</year>): <fpage>122</fpage>–<lpage>127</lpage>.</mixed-citation></ref><ref id="pan70157-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="pan70157-cit-0026">
+<string-name name-style="western">
+<given-names>Ş.</given-names>
+<surname>Binay Yaz</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Bal</surname>
+</string-name>, “<article-title>The Effects of Designing an Educational Animation Movie in Virtual Reality on Preoperative Fear and Postoperative Pain in Pediatric Patients: A Randomized Controlled Trial</article-title>,” <source>Journal of Perianesthesia Nursing</source>
+<volume>37</volume>, no. <issue>3</issue> (<year>2022</year>): <fpage>357</fpage>–<lpage>364</lpage>, <pub-id pub-id-type="doi">10.1016/j.jopan.2021.04.015</pub-id>.<pub-id pub-id-type="pmid">35177320</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="pan70157-cit-0027">
+<string-name name-style="western">
+<given-names>E. T.</given-names>
+<surname>Buyuk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Odabasoglu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Uzsen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Koyun</surname>
+</string-name>, “<article-title>The Effect of Virtual Reality on Children's Anxiety, Fear, and Pain Levels Before Circumcision</article-title>,” <source>Journal of Pediatric Urology</source>
+<volume>17</volume>, no. <issue>4</issue> (<year>2021</year>): <fpage>567.e1</fpage>–<lpage>567.e8</lpage>, <pub-id pub-id-type="doi">10.1016/j.jpurol.2021.04.008</pub-id>.<pub-id pub-id-type="pmid">34006462</pub-id></mixed-citation></ref><ref id="pan70157-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="pan70157-cit-0028">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Eijlers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Dierckx</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Staals</surname>
+</string-name>, et al., “<article-title>Virtual Reality Exposure Before Elective Day Care Surgery to Reduce Anxiety and Pain in Children: A Randomised Controlled Trial</article-title>,” <source>European Journal of Anaesthesiology</source>
+<volume>36</volume>, no. <issue>10</issue> (<year>2019</year>): <fpage>728</fpage>–<lpage>737</lpage>, <pub-id pub-id-type="doi">10.1097/EJA.0000000000001059</pub-id>.<pub-id pub-id-type="pmid">31356373</pub-id>
+<pub-id pub-id-type="pmcid">PMC6738544</pub-id></mixed-citation></ref><ref id="pan70157-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="pan70157-cit-0029">
+<string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Specht</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. R.</given-names>
+<surname>Buse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Phelps</surname>
+</string-name>, et al., “<article-title>Virtual Reality After Surgery‐A Method to Decrease Pain After Surgery in Pediatric Patients</article-title>,” <source>American Surgeon</source>
+<volume>89</volume>, no. <issue>4</issue> (<year>2023</year>): <fpage>596</fpage>–<lpage>602</lpage>, <pub-id pub-id-type="doi">10.1177/00031348211032204</pub-id>.<pub-id pub-id-type="pmid">34275343</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="pan70157-cit-0030">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Guo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Feng</surname>
+</string-name>, “<article-title>Virtual Reality in Preoperative Preparation of Children Undergoing General Anesthesia: A Randomized Controlled Study</article-title>,” <source>Anaesthesiologie</source>
+<volume>71</volume>, no. <issue>Suppl 2</issue> (<year>2022</year>): <fpage>204</fpage>–<lpage>211</lpage>. English, <pub-id pub-id-type="doi">10.1007/s00101-022-01177-w</pub-id>.<pub-id pub-id-type="pmid">35925196</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="pan70157-cit-0031">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Carbó</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Tresandí</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Tril</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Fernández‐Rodríguez</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Carrero</surname>
+</string-name>, “<article-title>Usefulness of a Virtual Reality Educational Program for Reducing Preoperative Anxiety in Children: A Randomised, Single‐Centre Clinical Trial</article-title>,” <source>European Journal of Anaesthesiology</source>
+<volume>41</volume>, no. <issue>9</issue> (<year>2024</year>): <fpage>657</fpage>–<lpage>667</lpage>, <pub-id pub-id-type="doi">10.1097/EJA.0000000000002032</pub-id>.<pub-id pub-id-type="pmid">38916221</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="pan70157-cit-0032">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Turgut</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Özcan İlçe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Öztürk</surname>
+</string-name>, “<article-title>The Effect of Immersive Virtual Reality Application on Anxiety, Pain, and Parental Satisfaction in the Perioperative Process of Children: A Randomized Controlled Trial</article-title>,” <source>Pain Management Nursing</source>
+<volume>25</volume>, no. <issue>6</issue> (<year>2024</year>): <fpage>584</fpage>–<lpage>590</lpage>, <pub-id pub-id-type="doi">10.1016/j.pmn.2024.06.002</pub-id>.<pub-id pub-id-type="pmid">38955550</pub-id>
+</mixed-citation></ref><ref id="pan70157-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="pan70157-cit-0033">
+<string-name name-style="western">
+<given-names>S. K.</given-names>
+<surname>Mersin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Dizer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Tuna</surname>
+</string-name>, “<article-title>Effect of Preoperative Virtual Reality Cartoon Viewing on Postoperative Pain and Anxiety in Children Undergoing Tonsillectomy and Adenoidectomy: A Randomized Controlled Trial</article-title>,” <source>PLoS One</source>
+<volume>20</volume>, no. <issue>9</issue> (<year>2025</year>): <elocation-id>e0331793</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0331793</pub-id>.<pub-id pub-id-type="pmid">40934240</pub-id>
+<pub-id pub-id-type="pmcid">PMC12425227</pub-id></mixed-citation></ref><ref id="pan70157-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="pan70157-cit-0034">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Saredakis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Szpak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Birckhead</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. A. D.</given-names>
+<surname>Keage</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rizzo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Loetscher</surname>
+</string-name>, “<article-title>Factors Associated With Virtual Reality Sickness in Head‐Mounted Displays: A Systematic Review and Meta‐Analysis</article-title>,” <source>Frontiers in Human Neuroscience</source>
+<volume>14</volume> (<year>2020</year>): <elocation-id>96</elocation-id>, <pub-id pub-id-type="doi">10.3389/fnhum.2020.00096</pub-id>.<pub-id pub-id-type="pmid">32300295</pub-id>
+<pub-id pub-id-type="pmcid">PMC7145389</pub-id></mixed-citation></ref></ref-list></back></article>

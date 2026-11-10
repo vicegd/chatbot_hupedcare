@@ -1,0 +1,1867 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="papr70034" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Pain Pract</journal-id><journal-id journal-id-type="iso-abbrev">Pain Pract</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101130835</journal-id><journal-id journal-id-type="publisher-id">PAPR</journal-id><journal-title-group><journal-title>Pain Practice</journal-title></journal-title-group><issn pub-type="ppub">1530-7085</issn><issn pub-type="epub">1533-2500</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11983359</article-id><article-id pub-id-type="pmcid-ver">PMC11983359.1</article-id><article-id pub-id-type="pmcaid">11983359</article-id><article-id pub-id-type="pmcaiid">11983359</article-id><article-id pub-id-type="pmid">40207462</article-id><article-id pub-id-type="doi">10.1111/papr.70034</article-id><article-id pub-id-type="publisher-id">PAPR70034</article-id><article-id pub-id-type="other">PPR-2024-0734.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Review</subject></subj-group></article-categories><title-group><article-title>Neurosurgical management for chronic and end‐of‐life pain in children: A systematic review</article-title><alt-title alt-title-type="right-running-head">Neurosurgical care in pediatric pain</alt-title><alt-title alt-title-type="left-running-head">Abdelmageed et al.</alt-title></title-group><contrib-group><contrib id="papr70034-cr-0001" contrib-type="author"><name name-style="western"><surname>Abdelmageed</surname><given-names initials="S">Sunny</given-names></name><degrees>BS</degrees><xref rid="papr70034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="papr70034-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="papr70034-cr-0002" contrib-type="author"><name name-style="western"><surname>Villalba</surname><given-names initials="N">Nicole</given-names></name><degrees>BA</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0001-0430-2669</contrib-id><xref rid="papr70034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="papr70034-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="papr70034-cr-0003" contrib-type="author"><name name-style="western"><surname>Bae</surname><given-names initials="G">Gloria</given-names></name><degrees>BA</degrees><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5459-5845</contrib-id><xref rid="papr70034-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="papr70034-cr-0004" contrib-type="author"><name name-style="western"><surname>Mossner</surname><given-names initials="JM">James M.</given-names></name><degrees>MD</degrees><xref rid="papr70034-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="papr70034-cr-0005" contrib-type="author"><name name-style="western"><surname>Adelhoefer</surname><given-names initials="SJ">Siegfried J.</given-names></name><degrees>BA</degrees><xref rid="papr70034-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="papr70034-cr-0006" contrib-type="author"><name name-style="western"><surname>Aravagiri</surname><given-names initials="K">Kannan</given-names></name><degrees>MD</degrees><xref rid="papr70034-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="papr70034-cr-0007" contrib-type="author"><name name-style="western"><surname>Shah</surname><given-names initials="RD">Ravi D.</given-names></name><degrees>MD</degrees><xref rid="papr70034-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="papr70034-cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Raskin</surname><given-names initials="JS">Jeffrey S.</given-names></name><degrees>MS, MD</degrees><xref rid="papr70034-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="papr70034-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>jraskin@luriechildrens.org</email></address></contrib></contrib-group><aff id="papr70034-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Division of Pediatric Neurosurgery</named-content>
+<institution>Ann and Robert H. Lurie Children's Hospital of Chicago</institution>
+<city>Chicago</city>
+<named-content content-type="country-part">Illinois</named-content>
+<country country="US">USA</country>
+</aff><aff id="papr70034-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Neurosurgery</named-content>
+<institution>Northwestern University Feinberg School of Medicine</institution>
+<city>Chicago</city>
+<named-content content-type="country-part">Illinois</named-content>
+<country country="US">USA</country>
+</aff><aff id="papr70034-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Chicago Medical School</named-content>
+<institution>Rosalind Franklin University of Medicine and Science</institution>
+<city>North Chicago</city>
+<named-content content-type="country-part">Illinois</named-content>
+<country country="US">USA</country>
+</aff><aff id="papr70034-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Faculty of Medicine</named-content>
+<institution>Charité–Universitätsmedizin Berlin</institution>
+<city>Berlin</city>
+<country country="DE">Germany</country>
+</aff><aff id="papr70034-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Division of Pediatric Anesthesiology</named-content>
+<institution>Ann and Robert H. Lurie Children's Hospital of Chicago</institution>
+<city>Chicago</city>
+<named-content content-type="country-part">Illinois</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break />
+Jeffrey S. Raskin, Department of Neurological Surgery, Division of Pediatric Neurosurgery, Ann &amp; Robert H. Lurie Children's Hospital, Northwestern University Feinberg School of Medicine, 225 E Chicago Ave, Chicago, IL 60611, USA.<break />
+Email: <email>jraskin@luriechildrens.org</email>
+<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>10</day><month>4</month><year>2025</year></pub-date><pub-date pub-type="ppub"><month>6</month><year>2025</year></pub-date><volume>25</volume><issue seq="30">5</issue><issue-id pub-id-type="pmc-issue-id">486344</issue-id><issue-id pub-id-type="doi">10.1111/papr.v25.5</issue-id><elocation-id>e70034</elocation-id><pub-history><event event-type="pmc-release"><date><day>10</day><month>04</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>11</day><month>04</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-04-11 00:25:35.220"><day>11</day><month>04</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Pain Practice</italic> published by Wiley Periodicals LLC on behalf of World Institute of Pain.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="PAPR-25-0.pdf" /><self-uri content-type="pdf" ns1:href="file:PAPR-25-0.pdf" /><abstract><title>Abstract</title><sec id="papr70034-sec-0001"><title>Introduction</title><p>Chronic and end‐of‐life pain in children is underreported and undermanaged. Current guidelines for pediatric chronic pain include medical and interventional modalities; however, the inclusion of neurosurgical treatments is uncommon and inconsistent. This systematic review presents the literature, and we provide recommendations for the role of neurosurgical procedures in treating chronic and end‐of‐life pain in children.</p></sec><sec id="papr70034-sec-0002"><title>Methods</title><p>A systematic review was conducted in accordance with the Preferred Reporting Items for Systematic Review and Meta‐analyses (PRISMA) guidelines using three databases: PubMed, Embase, and Scopus. We included 40 studies presenting neurosurgical procedures for the treatment of chronic and end‐of‐life pain in children.</p></sec><sec id="papr70034-sec-0003"><title>Results</title><p>Thirty‐one (77.5%) manuscripts focused on the treatment of neuropathic pain, five (12.5%) focused on nociceptive pain, and four (10%) treated mixed pain conditions. The most common neurosurgical procedure was intrathecal opioid therapy via pump placement (29.3%), followed by spinal cord stimulation (26.8%). Neuropathic pain syndromes were primarily treated with neurostimulation (58%), demonstrating good efficacy. Ablative procedures (40%) were most effective for nociceptive pain syndromes. Both chordotomy and intrathecal pumps provided subjective pain relief for mixed pain syndromes. The quantification of procedural efficacy, including pain outcomes and grading scales, varied significantly across studies.</p></sec><sec id="papr70034-sec-0004"><title>Conclusion</title><p>Neurosurgical treatments for chronic pediatric pain are safe, although broad efficacy cannot be determined due to sparse literature and inadequately quantified pain responses. Guidelines for escalating chronic and end‐of‐life pain management in pediatric patients should be updated to include neurosurgical treatments and appropriate outcome scales. Focused research on appropriate patients, available neurosurgical therapies, and pediatric outcomes is warranted.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="papr70034-kwd-0001">analgesia</kwd><kwd id="papr70034-kwd-0002">intrathecal</kwd><kwd id="papr70034-kwd-0003">neurosurgical procedures</kwd><kwd id="papr70034-kwd-0004">pediatric pain</kwd><kwd id="papr70034-kwd-0005">spinal cord</kwd><kwd id="papr70034-kwd-0006">stimulation</kwd></kwd-group><counts><fig-count count="3" /><table-count count="4" /><page-count count="14" /><word-count count="8100" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>June 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.4 mode:remove_FC converted:10.04.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="PAPR70034-cit-2001">
+<string-name name-style="western">
+<surname>Abdelmageed</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Villalba</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bae</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mossner</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adelhoefer</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aravagiri</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Neurosurgical management for chronic and end‐of‐life pain in children: A systematic review</article-title>. <source>Pain Pract</source>. <year>2025</year>;<volume>25</volume>:<elocation-id>e70034</elocation-id>. <pub-id pub-id-type="doi">10.1111/papr.70034</pub-id>
+<pub-id pub-id-type="pmid">40207462</pub-id>
+<pub-id pub-id-type="pmcid">PMC11983359</pub-id></mixed-citation>
+</p></notes></front><body id="papr70034-body-0001"><sec id="papr70034-sec-0005"><title>INTRODUCTION</title><p>Chronic pain, defined as persistent or recurring pain lasting longer than 3 months, has high morbidity and long‐lasting quality of life impact.<xref rid="papr70034-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> In pediatric populations, chronic pain of any type is estimated to impact between 11% and 38% of individuals, with approximately 5% of those with chronic pain experiencing significant impacts in daily functioning.<xref rid="papr70034-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Chronic pain has noticeable impacts on a child's future development and can lead to education delays or long‐lasting psychological harm.<xref rid="papr70034-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="papr70034-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>
+</p><p>Pediatric chronic pain requires interdisciplinary pain management by a team of healthcare professionals from various disciplines. Treatment approaches include physical therapy, occupational therapy, psychological support, and medication.<xref rid="papr70034-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Initially, conservative medical management focuses on nonopioid medications, often evolving to opioid therapies of increasing strength. When these conservative measures fail, interventional procedures are often introduced. Common regional and neuraxial injections are considerably less invasive than neurosurgical procedures.<xref rid="papr70034-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="papr70034-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> These techniques demonstrate a safety and efficacy profile for pediatric chronic pain similar to those in adults.<xref rid="papr70034-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> However, neurosurgical interventions in the pediatric population are less well studied and are not currently included in chronic or end‐of‐life pain management guidelines.<xref rid="papr70034-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><p>The neurosurgical treatment of pain can be categorized into three groups: neurostimulation, ablative techniques, and targeted drug delivery through intrathecal pumps.<xref rid="papr70034-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> These neurosurgical modalities have been shown to vary in efficacy for different types of pain. Understanding the fundamental primary pain generators for chronic and end‐of‐life pain is essential to optimize neurosurgical therapy. Pain is often defined by its pathophysiology, and common types include nociceptive (ie, originating from nociceptors in the musculoskeletal system), neuropathic (ie, originating from the central nervous system), and mixed. Nociplastic pain is an alteration of perception pain syndrome (eg, fibromyalgia) and is not covered in this review.<xref rid="papr70034-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+</p><p>Comprehensive reviews of the neurosurgical treatment of pain in adults stipulate indications and outcomes across procedures and pain syndromes; however, this is entirely lacking for children.<xref rid="papr70034-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> We systematically review the existing literature regarding the neurosurgical treatment of chronic and end‐of‐life pain in pediatric populations and provide recommendations for neurosurgical procedures in practice.</p></sec><sec sec-type="methods" id="papr70034-sec-0006"><title>METHODS</title><sec id="papr70034-sec-0007"><title>Study selection</title><p>A systematic review was conducted in accordance with the Preferred Reviews and Meta‐analyses (PRISMA) 2020 guidelines to determine the role of neurosurgical procedures in the treatment of chronic pain in pediatric patients.<xref rid="papr70034-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Keywords associated with chronic pain, pediatric patients, and neurosurgical procedures were searched on November 27, 2023, through PubMed MEDLINE (National Library of Medicine), Embase (Elsevier), and Scopus (Elsevier). A full list of search terms is listed in Table <xref rid="papr70034-supitem-0001" ref-type="supplementary-material">S1</xref>. No date, language, or article type restrictions were applied. This protocol was prospectively registered on PROSPERO.<xref rid="papr70034-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+</p><p>All publications from the initial search were imported into EndNote (Clarivate Analytics, Philadelphia, PA), and duplicates were excluded. The deduplicated articles were screened for relevance by title and abstract by two authors (SA and GB). Articles progressing to full‐text review were screened for final inclusion according to the following predetermined inclusion criteria: (1) published in or translated into the English language, (2) available full text, (3) pediatric population (&lt;25 years of age) with chronic pain, (4) neurosurgical therapy for the primary purpose of pain control, and (5) provided outcomes of neurosurgical procedures. The outcomes of treatment included complication rates and efficacy determined by improvement in pain scales. Articles were screened independently by two reviewers (SA and GB) through Rayyan (<ext-link ns1:href="https://rayyan.qcri.org/" ext-link-type="uri">https://rayyan.qcri.org/</ext-link>). All disagreements were discussed and resolved by the reviewers.</p></sec><sec id="papr70034-sec-0008"><title>Data extraction</title><p>Data from included studies were extracted independently and cross‐checked for accuracy by authors (SA and GB). Article information including bibliographic data, study design, number of patients, condition, type of pain, procedure, and outcomes—efficacy and complications—were reviewed.</p></sec><sec id="papr70034-sec-0009"><title>Type of pain</title><p>Studies were grouped into three categories based on the type of pain (neuropathic, nociceptive, or mixed). The type of pain was determined in the following tiered system: (1) reported within the study manuscript, (2) pain condition with known etiology, and (3) classified by authors through standard definitions of pain types. Any manuscript needing to be classified by authors was reviewed by a senior author (JSR) for accuracy.</p></sec><sec id="papr70034-sec-0010"><title>Pain outcomes</title><p>The primary outcome was efficacy of the neurosurgical procedure to treat pain. Efficacy was determined for studies that reported numerical pain scores pre‐ and postoperatively. Treatment was determined effective if there was a ≥50% reduction in the numeric pain score and ineffective if there was a &lt;50% reduction. Studies that did not report a numeric pain score or had missing data were classified as “not quantified.” Subjective data on the effect on pain control were collected, but these data were not used to determine efficacy. Secondary outcomes included both intraoperative and postoperative complications. Descriptive analysis was performed in Excel.</p></sec><sec id="papr70034-sec-0011"><title>Risk of bias and quality evaluation</title><p>Critical appraisal of all included studies was conducted by assessing the risk of bias using the Risk Of Bias In Non‐Randomized Studies—of Interventions (ROBINS‐I) tool and quality using the Grading of Study Design Quality framework as described in another study.<xref rid="papr70034-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="papr70034-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Two reviewers (SA, GB) assessed the risk of bias and quality of each study independently, and disagreements were resolved by a third reviewer (NV).</p></sec></sec><sec sec-type="results" id="papr70034-sec-0012"><title>RESULTS</title><p>A total of 3492 articles were identified: 990 from PubMed, 915 from Scopus, and 1587 from Embase. 858 duplicate articles were removed, and 2634 articles were screened by title and abstract. After initial title and abstract screening, 139 full‐text articles were assessed for eligibility and 40 articles were found to be eligible (Figure <xref rid="papr70034-supitem-0001" ref-type="supplementary-material">S1</xref>).<xref rid="papr70034-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="papr70034-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="papr70034-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="papr70034-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="papr70034-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="papr70034-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="papr70034-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="papr70034-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="papr70034-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="papr70034-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="papr70034-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="papr70034-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="papr70034-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="papr70034-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="papr70034-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="papr70034-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="papr70034-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="papr70034-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="papr70034-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="papr70034-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="papr70034-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="papr70034-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="papr70034-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="papr70034-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>, <xref rid="papr70034-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>, <xref rid="papr70034-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="papr70034-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="papr70034-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="papr70034-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="papr70034-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="papr70034-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="papr70034-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>, <xref rid="papr70034-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="papr70034-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="papr70034-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="papr70034-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>, <xref rid="papr70034-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> Study characteristics are reported in Table <xref rid="papr70034-tbl-0001" ref-type="table">1</xref>. The study periods ranged from 1992 to 2023. The majority of studies were case reports (72.5%) followed by case series (12.5%), retrospective cohorts (10%), prospective cohorts (2.5%), and randomized clinical trials (2.5%). The number of patients in each study ranged from 1 to 88. In total, there were 281 pediatric participants with chronic pain who received neurosurgical treatment. The overall risk of bias in this study was serious, and the overall quality of evidence was low due to the prevalence of case reports and lack of randomized control trials included.</p><table-wrap position="float" id="papr70034-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Study characteristics.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Study</th><th align="left" valign="bottom" rowspan="1" colspan="1">Country</th><th align="left" valign="bottom" rowspan="1" colspan="1">Study design (<italic toggle="yes">n</italic>)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Follow‐up period</th><th align="left" valign="bottom" rowspan="1" colspan="1">Pain diagnosis</th><th align="left" valign="bottom" rowspan="1" colspan="1">Procedure</th><th align="left" valign="bottom" rowspan="1" colspan="1">Pain outcomes</th><th align="left" valign="bottom" rowspan="1" colspan="1">Complications</th><th align="left" valign="bottom" rowspan="1" colspan="1">Time to surgery decision</th><th align="left" valign="bottom" rowspan="1" colspan="1">Quality/risk of bias</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Reddy et al<xref rid="papr70034-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">10 days</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain</td><td align="left" valign="top" rowspan="1" colspan="1">Percutaneous cordotomy</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Steel et al<xref rid="papr70034-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">UK</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (2)</td><td align="left" valign="top" rowspan="1" colspan="1">12 weeks, 36 months</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain</td><td align="left" valign="top" rowspan="1" colspan="1">Open thoracic anterolateral cordotomy</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, functional status, medication use</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">2 months</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kanpolat et al<xref rid="papr70034-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Turkey</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">60 months</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS‐I</td><td align="left" valign="top" rowspan="1" colspan="1">DREZotomy</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">Transient ipsilateral lower extremity ataxia (2 months)</td><td align="left" valign="top" rowspan="1" colspan="1">19 months</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Iglesias et al., 2022<xref rid="papr70034-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Argentina</td><td align="left" valign="top" rowspan="1" colspan="1">Case series (3)</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified, 4 months, unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain</td><td align="left" valign="top" rowspan="1" colspan="1">Lumbosacral DREZotomy</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, quality of life</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified, 4 months, 19 months</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">D'Angelo et al<xref rid="papr70034-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">1 year</td><td align="left" valign="top" rowspan="1" colspan="1">Erythromelalgia</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">2 weeks</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Collins et al<xref rid="papr70034-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Retrospective study (11)</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief</td><td align="left" valign="top" rowspan="1" colspan="1">Catheter occlusion by tumor causing tachyphylaxis</td><td align="left" valign="top" rowspan="1" colspan="1">2 weeks‐6 months</td><td align="left" valign="top" rowspan="1" colspan="1">B/Moderate</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Galloway et al<xref rid="papr70034-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">5 months</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, functional status, quality of life</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Aram et al<xref rid="papr70034-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Retrospective study (25)</td><td align="left" valign="top" rowspan="1" colspan="1">4–240 days</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain, abdominal surgery, trauma</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, medication use</td><td align="left" valign="top" rowspan="1" colspan="1">Cellulitis at catheter exit site, accidental dislodgement</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">B/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Stanton‐Hicks &amp; Kapural<xref rid="papr70034-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">9 months</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS‐I</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">2 months</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Farid &amp; Heiner<xref rid="papr70034-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">2 months</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">7 weeks</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kajiume et al<xref rid="papr70034-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Japan</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">109 days</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump<xref rid="papr70034-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, quality of life</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">57 days</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Moens et al<xref rid="papr70034-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Belgium</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">3 months</td><td align="left" valign="top" rowspan="1" colspan="1">Pain due to arachnoiditis ossificans</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief</td><td align="left" valign="top" rowspan="1" colspan="1">Transient loss of appetite, metallic taste</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bengali et al<xref rid="papr70034-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">5 months</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer Pain</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, quality of life</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Abolhasan Gharehdaghi et al<xref rid="papr70034-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Iran</td><td align="left" valign="top" rowspan="1" colspan="1">Randomized clinical trial (88)</td><td align="left" valign="top" rowspan="1" colspan="1">14 days</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump<xref rid="papr70034-note-0003" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">VRS score, VAS score, DN4 score</td><td align="left" valign="top" rowspan="1" colspan="1">Nausea, vomiting</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">A/Moderate</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Tubic<xref rid="papr70034-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">12 weeks</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS‐I</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">NRS score, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">Transient itching on stomach, nausea, stomach irritation</td><td align="left" valign="top" rowspan="1" colspan="1">2 months</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bentley et al<xref rid="papr70034-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">3 months</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump + midline myelotomy</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Rodriguez‐Lopez et al<xref rid="papr70034-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Spain</td><td align="left" valign="top" rowspan="1" colspan="1">Case series (6)</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump + spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, functional status, medication use, pain relief</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">5 weeks</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kim et al<xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case series (14)</td><td align="left" valign="top" rowspan="1" colspan="1">22 months +/− 18 months</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable pain</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump, spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VNS score, functional status, medication use</td><td align="left" valign="top" rowspan="1" colspan="1">Seroma, post‐dural puncture headache, pump erosion through skin, vomiting</td><td align="left" valign="top" rowspan="1" colspan="1">6–58 months</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Ivanishvili et al<xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">UK</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">5 months</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain</td><td align="left" valign="top" rowspan="1" colspan="1">Stereotactic mesencephalotomy</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, medication use</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">6 months</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kato et al<xref rid="papr70034-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Japan</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">3 months</td><td align="left" valign="top" rowspan="1" colspan="1">Trigeminal neuralgia</td><td align="left" valign="top" rowspan="1" colspan="1">Rhizotomy</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief</td><td align="left" valign="top" rowspan="1" colspan="1">Transient Mild sensory disturbance (tinnitus, hearing loss, left nystagmus)</td><td align="left" valign="top" rowspan="1" colspan="1">8 months</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Perides et al<xref rid="papr70034-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">UK</td><td align="left" valign="top" rowspan="1" colspan="1">Retrospective study (63)</td><td align="left" valign="top" rowspan="1" colspan="1">12.4 months +/1.2 months</td><td align="left" valign="top" rowspan="1" colspan="1">Dystonic pain</td><td align="left" valign="top" rowspan="1" colspan="1">Deep brain stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">NRS score, PPP, medication use</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">B/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mol &amp; Roumen<xref rid="papr70034-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Netherlands</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">12 months</td><td align="left" valign="top" rowspan="1" colspan="1">Anterior cutaneous nerve entrapment syndrome</td><td align="left" valign="top" rowspan="1" colspan="1">Dorsal root ganglion stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">NRS score</td><td align="left" valign="top" rowspan="1" colspan="1">Severe pain at battery site improved with relocation</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pinckard‐Dover et al<xref rid="papr70034-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">30 months</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS‐I</td><td align="left" valign="top" rowspan="1" colspan="1">Dorsal root ganglion stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">2 years</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Graca et al<xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case series (5)</td><td align="left" valign="top" rowspan="1" colspan="1">3–48 months</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS‐I</td><td align="left" valign="top" rowspan="1" colspan="1">Dorsal root ganglion stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">NRS score, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">1–5 years</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Vles et al<xref rid="papr70034-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Netherlands</td><td align="left" valign="top" rowspan="1" colspan="1">Prospective study (17)</td><td align="left" valign="top" rowspan="1" colspan="1">6–9 months</td><td align="left" valign="top" rowspan="1" colspan="1">Spastic pain</td><td align="left" valign="top" rowspan="1" colspan="1">Radiofrequency lesion of dorsal root ganglia</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score</td><td align="left" valign="top" rowspan="1" colspan="1">Transient increase in pain</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">B/Moderate</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Apiliogullari et al<xref rid="papr70034-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Turkey</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">6 months</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS‐I</td><td align="left" valign="top" rowspan="1" colspan="1">Pulsed radiofrequency to dorsal root ganglia</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">1 month</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Delavallee et al<xref rid="papr70034-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Belgium</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">15 months</td><td align="left" valign="top" rowspan="1" colspan="1">Trigeminal neuralgia</td><td align="left" valign="top" rowspan="1" colspan="1">Motor cortex stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, medication use</td><td align="left" valign="top" rowspan="1" colspan="1">Superficial wound infection</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Stubberud et al<xref rid="papr70034-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Norway</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">3 years</td><td align="left" valign="top" rowspan="1" colspan="1">Headache</td><td align="left" valign="top" rowspan="1" colspan="1">Occipital nerve stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">5 years</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Borius &amp; Valade<xref rid="papr70034-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">France</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">12 months</td><td align="left" valign="top" rowspan="1" colspan="1">Headache</td><td align="left" valign="top" rowspan="1" colspan="1">Occipital nerve stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, quality of life</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">6 months</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Olsson et al<xref rid="papr70034-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Sweden</td><td align="left" valign="top" rowspan="1" colspan="1">Retrospective case study (7)</td><td align="left" valign="top" rowspan="1" colspan="1">1–3 years</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS‐I</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">Subcutaneous infection</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">B/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Patel et al<xref rid="papr70034-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">2 years</td><td align="left" valign="top" rowspan="1" colspan="1">Erythromelalgia</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">NRS score, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Dones et al<xref rid="papr70034-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Italy</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">1 year</td><td align="left" valign="top" rowspan="1" colspan="1">Lymphangioma</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">4 years</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Tyagi et al<xref rid="papr70034-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">10 months</td><td align="left" valign="top" rowspan="1" colspan="1">Recurrent tethered cord syndrome</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Fan et al<xref rid="papr70034-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">China</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">12 months</td><td align="left" valign="top" rowspan="1" colspan="1">Erythromelalgia</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, medication use</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hale &amp; Cheng<xref rid="papr70034-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">3 years</td><td align="left" valign="top" rowspan="1" colspan="1">Neurogenic thoracic outlet syndrome</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, functional status, medication use</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">1 year</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bakr et al<xref rid="papr70034-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case series (12)</td><td align="left" valign="top" rowspan="1" colspan="1">12 months</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS, spinal cord injury, hyperpathia, lumbago, urogenic pain, neuralgia</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, medication use, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">Transient intraoperative CSF leak</td><td align="left" valign="top" rowspan="1" colspan="1">1–6 years</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Schatmeyer et al<xref rid="papr70034-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">USA</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">6 months</td><td align="left" valign="top" rowspan="1" colspan="1">CRPS</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, quality of life</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Toriya et al<xref rid="papr70034-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Russia</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">6 months</td><td align="left" valign="top" rowspan="1" colspan="1">Erythromelalgia</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, functional status</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Zuo et al<xref rid="papr70034-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">China</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">2 months</td><td align="left" valign="top" rowspan="1" colspan="1">Erythromelalgia</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS score, functional status, medication use</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">1 year</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Delye et al<xref rid="papr70034-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Belgium</td><td align="left" valign="top" rowspan="1" colspan="1">Case report (1)</td><td align="left" valign="top" rowspan="1" colspan="1">7 weeks</td><td align="left" valign="top" rowspan="1" colspan="1">Erythromelalgia</td><td align="left" valign="top" rowspan="1" colspan="1">Deep brain stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">Pain relief, medication use</td><td align="left" valign="top" rowspan="1" colspan="1">None</td><td align="left" valign="top" rowspan="1" colspan="1">Unspecified</td><td align="left" valign="top" rowspan="1" colspan="1">E/Serious</td></tr></tbody></table><table-wrap-foot id="papr70034-ntgp-0002"><fn id="papr70034-note-0002"><p>Abbreviations: CSF, cerebrospinal fluid; CRPS, chronic regional pain syndrome; CRPS‐I, chronic regional pain syndrome type 1; DN4, Douleur Neuropathique 4; DREZ, dorsal root entry zone; NRS, Numeric Rating Scale; PPP, Pediatric Pain Profile; VAS, Visual Analogue Scale; VNS, Verbal Numeric Scale; VRS, Verbal Rating Scale; UK, United Kingdom; USA, United States of America.</p></fn><fn id="papr70034-note-0003"><label>
+<sup>a</sup>
+</label><p>Intrathecal injection.</p></fn></table-wrap-foot></table-wrap><sec id="papr70034-sec-0013"><title>Pain diagnoses and neurosurgical procedures</title><p>Of the 40 studies, 31 (77.5%) reported a neuropathic type of pain,<xref rid="papr70034-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="papr70034-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="papr70034-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="papr70034-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="papr70034-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="papr70034-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="papr70034-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="papr70034-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="papr70034-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="papr70034-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="papr70034-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="papr70034-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="papr70034-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="papr70034-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="papr70034-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="papr70034-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="papr70034-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>, <xref rid="papr70034-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="papr70034-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="papr70034-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="papr70034-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="papr70034-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="papr70034-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="papr70034-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>, <xref rid="papr70034-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="papr70034-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="papr70034-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="papr70034-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>, <xref rid="papr70034-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> 5 (12.5%) reported a nociceptive pain,<xref rid="papr70034-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="papr70034-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="papr70034-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="papr70034-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> and 4 (10%) reported a mixed pain (Table <xref rid="papr70034-tbl-0002" ref-type="table">2</xref>).<xref rid="papr70034-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="papr70034-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="papr70034-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="papr70034-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> The most common diagnoses were intractable cancer pain and complex regional pain syndrome (CRPS). Both diagnoses were found in 10 (25%) articles each (Figure <xref rid="papr70034-fig-0001" ref-type="fig">1</xref>).<xref rid="papr70034-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="papr70034-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="papr70034-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="papr70034-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="papr70034-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="papr70034-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="papr70034-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="papr70034-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="papr70034-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="papr70034-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="papr70034-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="papr70034-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="papr70034-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="papr70034-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="papr70034-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="papr70034-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="papr70034-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="papr70034-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref> Of the 41 neurosurgical procedures for pain reported in all studies, the intrathecal pump was the most commonly used (29.3%),<xref rid="papr70034-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="papr70034-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="papr70034-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="papr70034-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="papr70034-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="papr70034-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="papr70034-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="papr70034-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="papr70034-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="papr70034-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="papr70034-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> followed by spinal cord stimulation (SCS) (26.8%),<xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="papr70034-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="papr70034-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="papr70034-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="papr70034-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="papr70034-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="papr70034-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>, <xref rid="papr70034-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="papr70034-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="papr70034-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="papr70034-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> dorsal root ganglion (DRG) stimulation (7.3%),<xref rid="papr70034-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="papr70034-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> cite cordotomy (4.9%),<xref rid="papr70034-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="papr70034-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> occipital nerve stimulation (ONS) (4.9%),<xref rid="papr70034-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>, <xref rid="papr70034-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> lesioning of the dorsal root entry zone (DREZotomy) (4.9%),<xref rid="papr70034-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="papr70034-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> deep brain stimulation (DBS) (4.9%),<xref rid="papr70034-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="papr70034-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> and other procedures (intrathecal pump + SCS, mesencephalotomy, motor cortex stimulation (MCS), intrathecal pump + midline myelotomy, rhizotomy, pulsed radiofrequency of DRG, and radiofrequency lesion of DRG) each at 2.4% (Figure <xref rid="papr70034-fig-0002" ref-type="fig">2</xref>).<xref rid="papr70034-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="papr70034-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="papr70034-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="papr70034-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="papr70034-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>, <xref rid="papr70034-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+</p><table-wrap position="float" id="papr70034-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Pain diagnoses reported in studies.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Neuropathic pain (<italic toggle="yes">n</italic> = 31)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Nociceptive pain (<italic toggle="yes">n</italic> = 5)</th><th align="left" valign="bottom" rowspan="1" colspan="1">Mixed pain (<italic toggle="yes">n</italic> = 4)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">CRPS (<italic toggle="yes">n</italic> = 10)</td><td align="left" valign="top" rowspan="1" colspan="1">Arachnoiditis ossificans (<italic toggle="yes">n</italic> = 1)</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain (<italic toggle="yes">n</italic> = 3)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain (<italic toggle="yes">n</italic> = 6)</td><td align="left" valign="top" rowspan="1" colspan="1">Intractable cancer pain (<italic toggle="yes">n</italic> = 1)</td><td align="left" rowspan="9" valign="top" colspan="1">Other<xref rid="papr70034-note-0005" ref-type="table-fn">
+<sup>a</sup>
+</xref> (<italic toggle="yes">n</italic> = 1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Erythromelalgia (<italic toggle="yes">n</italic> = 6)</td><td align="left" valign="top" rowspan="1" colspan="1">Dystonic pain (<italic toggle="yes">n</italic> = 1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Trigeminal neuralgia (<italic toggle="yes">n</italic> = 2)</td><td align="left" valign="top" rowspan="1" colspan="1">Spastic pain (<italic toggle="yes">n</italic> = 1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Other<xref rid="papr70034-note-0005" ref-type="table-fn">
+<sup>a</sup>
+</xref> (<italic toggle="yes">n</italic> = 2)</td><td align="left" rowspan="6" valign="top" colspan="1">Headache (<italic toggle="yes">n</italic> = 1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Anterior cutaneous nerve entrapment syndrome (<italic toggle="yes">n</italic> = 1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Headache (<italic toggle="yes">n</italic> = 1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lymphangioma (<italic toggle="yes">n</italic> = 1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Neurogenic thoracic outlet syndrome (<italic toggle="yes">n</italic> = 1)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Recurrent tethered cord syndrome (<italic toggle="yes">n</italic> = 1)</td></tr></tbody></table><table-wrap-foot id="papr70034-ntgp-0003"><fn id="papr70034-note-0004"><p>Abbreviations: CRPS, chronic regional pain syndrome.</p></fn><fn id="papr70034-note-0005"><label>
+<sup>a</sup>
+</label><p>Heterogeneous etiologies of pain.</p></fn></table-wrap-foot></table-wrap><fig position="float" fig-type="FIGURE" id="papr70034-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Funnel plot of pain diagnoses reported in the included studies, from most commonly (top) to least commonly (bottom) reported. ACNES, anterior cutaneous nerve entrapment syndrome; CRPS, chronic regional pain syndrome; NTOS, neurogenic thoracic outlet syndrome. *other includes studies (Aram 2001, Bakr 2022, and Kim 2018) including patients with multiple etiologies of chronic pain these include cancer/metastatic disease, hematologic conditions, severe trauma causing lasting injury, chronic low back pain, spinal cord injury, musculoskeletal conditions, cerebral palsy.</p></caption><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="PAPR-25-0-g001.jpg" /></fig><fig position="float" fig-type="FIGURE" id="papr70034-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Funnel plot of neurosurgical procedures for pain reported in the included studies, from most commonly (top) to least commonly (bottom) reported. DREZ, dorsal root entry zone; DRG, dorsal root ganglion; MM, midline myelotomy.</p></caption><graphic position="anchor" id="jats-graphic-3" orientation="portrait" ns1:href="PAPR-25-0-g002.jpg" /></fig></sec><sec id="papr70034-sec-0014"><title>Pain outcomes</title><p>Reported pain outcomes across studies were heterogeneous, with both qualitative and quantitative measures used (Table <xref rid="papr70034-tbl-0003" ref-type="table">3</xref>). The most common methods for reporting pain outcomes were qualitative measures, including pain relief (47.5%) and functional status (47.5%). Six quantitative assessments were used, with the Visual Analogue Scale (VAS) being the most frequent (40.0%), followed by the Numeric Rating Scale (NRS) (12.5%), the Karnofsky Performance Scale (5.0%), the Verbal Rating Scale (VRS) (2.5%), the Verbal Numeric Scale (VNS) (2.5%), and Douleur Neuropathique (DN4) (2.5%).</p><table-wrap position="float" id="papr70034-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Pain outcomes reported in studies.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Pain outcome</th><th align="left" valign="bottom" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> (%)</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Visual Analogue Scale (VAS)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">16 (40.0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Numeric Rating Scale (NRS)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">5 (12.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Verbal Rating Scale (VRS)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1 (2.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Verbal Numeric Scale (VNS)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1 (2.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Douleur Neuropathique 4 (DN4)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">1 (2.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Karnofsky Performance Scale</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">2 (5.0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pain relief</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">19 (47.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Functional status (mobility, activity, strength)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">19 (47.5%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Quality of life</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">6 (15.0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pain medication use</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">12 (30.0%)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mood (depression, anxiety)</td><td align="char" char="(" valign="top" rowspan="1" colspan="1">4 (10.0%)</td></tr></tbody></table></table-wrap><p>The efficacy of neurosurgical pain treatments is reported in Figure <xref rid="papr70034-fig-0003" ref-type="fig">3</xref>. Neuropathic pain was treated with 32 procedures across 31 studies. SCS was the most common neurosurgical procedure reported in 35.5% (11/31) of studies.<xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="papr70034-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="papr70034-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="papr70034-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="papr70034-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="papr70034-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="papr70034-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>, <xref rid="papr70034-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="papr70034-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="papr70034-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="papr70034-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> Of these studies, 8 reported effective treatment while 1 did not report improved results (Table <xref rid="papr70034-tbl-0004" ref-type="table">4</xref>).<xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="papr70034-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="papr70034-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="papr70034-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="papr70034-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="papr70034-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>, <xref rid="papr70034-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="papr70034-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="papr70034-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> The remaining 2 studies reported significant improvement in pain relief and quality of life but did not provide numeric scores for a measurable outcome.<xref rid="papr70034-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="papr70034-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref> Other forms of treatment for neuropathic pain that were determined to be effective included intrathecal pump (<italic toggle="yes">n</italic> = 4),<xref rid="papr70034-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="papr70034-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="papr70034-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="papr70034-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> DREZotomy (<italic toggle="yes">n</italic> = 2),<xref rid="papr70034-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="papr70034-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> DRG stimulation (<italic toggle="yes">n</italic> = 1),<xref rid="papr70034-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> intrathecal pump + SCS (<italic toggle="yes">n</italic> = 1),<xref rid="papr70034-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> DBS (<italic toggle="yes">n</italic> = 1),<xref rid="papr70034-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> and pulsed radiofrequency of DRG (<italic toggle="yes">n</italic> = 1) (Table <xref rid="papr70034-tbl-0004" ref-type="table">4</xref>).<xref rid="papr70034-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> There were 10 studies that did not provide numeric pain scores but reported overall improvement in quality of life and pain relief after treatment of neuropathic pain, including intrathecal pump (<italic toggle="yes">n</italic> = 4),<xref rid="papr70034-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="papr70034-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="papr70034-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="papr70034-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> SCS (<italic toggle="yes">n</italic> = 2),<xref rid="papr70034-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="papr70034-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref> DRG stimulation (<italic toggle="yes">n</italic> = 1),<xref rid="papr70034-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> MCS (<italic toggle="yes">n</italic> = 1),<xref rid="papr70034-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> ONS (<italic toggle="yes">n</italic> = 1),<xref rid="papr70034-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> and rhizotomy (<italic toggle="yes">n</italic> = 1).<xref rid="papr70034-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref> There were 4 studies that reported ineffective treatment of chronic neuropathic pain, including intrathecal pump (<italic toggle="yes">n</italic> = 2),<xref rid="papr70034-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> SCS (<italic toggle="yes">n</italic> = 1),<xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> and DRG stimulation (<italic toggle="yes">n</italic> = 1) (Table <xref rid="papr70034-tbl-0004" ref-type="table">4</xref>).<xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="papr70034-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Efficacy of neurosurgical procedures reported in the included studies. The first column (dark blue, left) indicates the type of pain (neuropathic, nociceptive, or mixed) and the number of neurosurgical procedures by study employed. The middle column (light blue, middle) reports the type of procedure. The last column (right) reports the efficacy, with effective indicated in green, not quantified in yellow, and not effective in red. Efficacy was determined using only quantitative measures of pain control, defining effectiveness as a ≥50% reduction in the numeric pain score. DBS = deep brain stimulation; DREZ, dorsal root entry zone; PRF, pulsed radiofrequency; SCS, spinal cord stimulation.</p></caption><graphic position="anchor" id="jats-graphic-5" orientation="portrait" ns1:href="PAPR-25-0-g003.jpg" /></fig><table-wrap position="float" id="papr70034-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Preoperative and postoperative pain scores.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" colspan="6" valign="bottom" rowspan="1">Intrathecal pump</th></tr><tr><th align="left" colspan="6" valign="bottom" rowspan="1">Neuropathic pain</th></tr><tr><th align="left" valign="bottom" rowspan="1" colspan="1">Study</th><th align="left" valign="bottom" rowspan="1" colspan="1">Procedure</th><th align="left" valign="bottom" rowspan="1" colspan="1">Assessment</th><th align="left" valign="bottom" rowspan="1" colspan="1">Preoperative Pain Score</th><th align="left" valign="bottom" rowspan="1" colspan="1">Postoperative Pain Score</th><th align="left" valign="bottom" rowspan="1" colspan="1">Effective?</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Galloway et al<xref rid="papr70034-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">0–3</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Stanton‐Hicks &amp; Kapural<xref rid="papr70034-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">5</td><td align="left" valign="top" rowspan="1" colspan="1">4</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Farid &amp; Heiner<xref rid="papr70034-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">NRS</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">0–2</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Abolhasan Gharehdaghi et al<xref rid="papr70034-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">7 +/−0.25</td><td align="left" valign="top" rowspan="1" colspan="1">1 +/−0.12</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kim et al<xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">VNS</td><td align="left" valign="top" rowspan="1" colspan="1">7.9</td><td align="left" valign="top" rowspan="1" colspan="1">5.9</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Tubic<xref rid="papr70034-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump</td><td align="left" valign="top" rowspan="1" colspan="1">NRS</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" colspan="6" valign="top" rowspan="1">Ablative techniques</td></tr><tr><td align="left" style="padding-left:10%" colspan="6" valign="top" rowspan="1">Neuropathic pain</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Kanpolat et al<xref rid="papr70034-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">DREZotomy</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">9</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Iglesias et al., 2022<xref rid="papr70034-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Lumbosacral DREZotomy</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">0.67</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Apiliogullari et al<xref rid="papr70034-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Pulsed radiofrequency to dorsal root ganglion</td><td align="left" valign="top" rowspan="1" colspan="1">VAS<xref rid="papr70034-note-0007" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">100</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:10%" colspan="6" valign="top" rowspan="1">Nociceptive pain</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Vles et al<xref rid="papr70034-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Radiofrequency lesion of dorsal root ganglion</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">8.39</td><td align="left" valign="top" rowspan="1" colspan="1">4.17</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Ivanishvili et al<xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Stereotactic mesencephalotomy</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" colspan="6" valign="top" rowspan="1">Neuromodulation</td></tr><tr><td align="left" style="padding-left:10%" colspan="6" valign="top" rowspan="1">Neuropathic pain</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Patel et al<xref rid="papr70034-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">NRS</td><td align="left" valign="top" rowspan="1" colspan="1">10</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Dones et al<xref rid="papr70034-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">9</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Tyagi et al<xref rid="papr70034-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Kim et al<xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VNS</td><td align="left" valign="top" rowspan="1" colspan="1">7.5</td><td align="left" valign="top" rowspan="1" colspan="1">3.8</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Fan et al<xref rid="papr70034-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Hale &amp; Cheng<xref rid="papr70034-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">NRS</td><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="left" valign="top" rowspan="1" colspan="1">0–2</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Bakr et al<xref rid="papr70034-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">9.2</td><td align="left" valign="top" rowspan="1" colspan="1">2.9</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Toriya et al<xref rid="papr70034-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">2–4</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Zuo et al<xref rid="papr70034-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">6</td><td align="left" valign="top" rowspan="1" colspan="1">2–3</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Mol &amp; Roumen<xref rid="papr70034-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Dorsal root ganglion stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">NRS</td><td align="left" valign="top" rowspan="1" colspan="1">8</td><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Graca et al<xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Dorsal root ganglion stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">NRS</td><td align="left" valign="top" rowspan="1" colspan="1">9.4</td><td align="left" valign="top" rowspan="1" colspan="1">5.2</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" style="padding-left:10%" colspan="6" valign="top" rowspan="1">Nociceptive pain</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Perides et al<xref rid="papr70034-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Deep brain stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">NRS</td><td align="left" valign="top" rowspan="1" colspan="1">7.3</td><td align="left" valign="top" rowspan="1" colspan="1">2.3</td><td align="left" valign="top" rowspan="1" colspan="1">Yes, <italic toggle="yes">p</italic> &lt; 0.001</td></tr><tr><td align="left" colspan="6" valign="top" rowspan="1">Mixed procedures</td></tr><tr><td align="left" style="padding-left:10%" colspan="6" valign="top" rowspan="1">Neuropathic pain</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Rodriguez‐Lopez et al<xref rid="papr70034-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump + spinal cord stimulation</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">7.7</td><td align="left" valign="top" rowspan="1" colspan="1">0.3</td><td align="left" valign="top" rowspan="1" colspan="1">Yes</td></tr><tr><td align="left" style="padding-left:10%" colspan="6" valign="top" rowspan="1">Mixed pain</td></tr><tr><td align="left" style="padding-left:15%" valign="top" rowspan="1" colspan="1">Bentley et al<xref rid="papr70034-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Intrathecal pump + midline myelotomy</td><td align="left" valign="top" rowspan="1" colspan="1">VAS</td><td align="left" valign="top" rowspan="1" colspan="1">9</td><td align="left" valign="top" rowspan="1" colspan="1">7</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr></tbody></table><table-wrap-foot id="papr70034-ntgp-0004"><fn id="papr70034-note-0006"><p>Abbreviations: DREZ, dorsal root entry zone; NRS, Numeric Rating Scale; VAS, Visual Analogue Scale; VNS, Verbal Numeric Scale.</p></fn><fn id="papr70034-note-0007"><label>
+<sup>a</sup>
+</label><p>100 mm VAS.</p></fn></table-wrap-foot></table-wrap><p>Nociceptive pain was treated with 5 different neurosurgical procedures across 5 studies.<xref rid="papr70034-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="papr70034-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="papr70034-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="papr70034-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> Two studies, one using an intrathecal opioid pump and the other using ONS, reported subjective pain relief but did not provide numeric pain scores.<xref rid="papr70034-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="papr70034-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> The remaining 3 studies provided pain scores and were determined to be effective in their treatment of chronic pain with stereotactic mesencephalotomy, DBS, and radiofrequency lesion of the DRG (Table <xref rid="papr70034-tbl-0004" ref-type="table">4</xref>).<xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="papr70034-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="papr70034-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>
+</p><p>Lastly, in the treatment of mixed pain, 2 studies reporting on cordotomy and 1 study using an intrathecal opioid pump reported subjective pain relief but did not quantify pain using a numeric score.<xref rid="papr70034-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="papr70034-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="papr70034-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> In one study, combination therapy with an intrathecal opioid pump and midline myelotomy was determined to be not effective in the treatment of chronic pain (Table <xref rid="papr70034-tbl-0004" ref-type="table">4</xref>).<xref rid="papr70034-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>
+</p></sec><sec id="papr70034-sec-0015"><title>Complications</title><p>Overall, complications were minimal; see Table <xref rid="papr70034-tbl-0001" ref-type="table">1</xref>. The most common complication of ablative techniques was sensory complications. Difficulty with the pump or catheter system or medication side effects was the most common complication of intrathecal pumps. Infection was the most common complication of neurostimulation.</p></sec></sec><sec sec-type="discussion" id="papr70034-sec-0016"><title>DISCUSSION</title><p>Chronic pain is undertreated and underreported in pediatric populations.<xref rid="papr70034-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Chronic pain reduces quality of life and can affect the developmental trajectory in children.<xref rid="papr70034-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="papr70034-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Treatment protocols for chronic pain typically evolve from non‐interventional medication regimens and physical therapy to regional and neuraxial injections and finally to neurosurgical procedures. Studying pain sensation in children can differ from that in adults, and this suggests that chronic pain in children should be addressed with even more vigor.<xref rid="papr70034-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref> Neurosurgical pain procedures in children are less widely applied with limited literature and absent guidelines. Contributors to a lack of evidence and application of neurosurgical pain procedures in children include ethical considerations, a lack of FDA‐approved indications, adult hardware, and limited infrastructure in institutions dedicated to treating children. There is also a lack of reliable, standardized assessments of pre‐ and postoperative pain in children. A recent review discussing interventional procedures for chronic pain in children provides a comprehensive overview of regional, and neuraxial techniques yet exclude neurosurgical therapies apart from one case report of SCS.<xref rid="papr70034-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> To our knowledge, this is the first comprehensive review of neurosurgical treatments for chronic pain in children.</p><p>Pain can be classified into three main categories: neuropathic, nociceptive, and mixed.<xref rid="papr70034-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref> The quality and the region of the pain syndrome define the treatment. CRPS, intractable cancer pain, erythromelalgia, and trigeminal neuralgia predominantly exhibit neuropathic characteristics.<xref rid="papr70034-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref> Nociceptive pain is more commonly associated with conditions like dystonic pain and spastic pain.<xref rid="papr70034-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> This differentiation aids in tailoring interventions to the specific pain mechanisms underlying each condition, improving treatment outcomes.</p><p>Neurostimulation reduces pain by interfering with the transmission of pain through tactile or electrical stimulation.<xref rid="papr70034-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Examples of neurostimulators include SCS, peripheral nerve stimulation (PNS), MCS, DBS, and ONS. In adults, SCS and PNS are recognized as effective management options for chronic pain.<xref rid="papr70034-bib-0057" ref-type="bibr">
+<sup>57</sup>
+</xref> Intracranial stimulation, such as MCS, DBS, or ONS, may be pursued when less invasive methods have proven ineffective. MCS holds promise in treating central pain syndromes such as thalamic pain syndrome, while DBS may be employed for various nociceptive and neuropathic pain states.<xref rid="papr70034-bib-0058" ref-type="bibr">
+<sup>58</sup>
+</xref>
+</p><p>Originally, we intended to explore the use of neurosurgical procedures for chronic and end‐of‐life pain in children and create standardized treatment guidelines, similar to those developed in adults. However, the use of heterogeneous non‐standardized pain measures made it difficult to compare the efficacy of neurosurgical procedures across studies. Therefore, we determined efficacy using only quantitative measures of pain control, defining effectiveness as a ≥50% reduction in the numeric pain score. Here, we present a focused review describing the available evidence of the neurosurgical treatment of chronic pain for children, as a first step towards standardized pain guidelines.</p><sec id="papr70034-sec-0017"><title>Neuropathic pain</title><p>Neuropathic pain, characterized by hyperalgesia, allodynia, and paresthesia, originates as a result of damage or dysfunction of the central or peripheral nervous system.<xref rid="papr70034-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref> Neuropathic pain typically responds well to neurostimulation.<xref rid="papr70034-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref> Overall, 58% of the papers treating neuropathic pain utilized neurostimulation, with the majority reporting good efficacy.<xref rid="papr70034-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="papr70034-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="papr70034-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref>, <xref rid="papr70034-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>, <xref rid="papr70034-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>, <xref rid="papr70034-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="papr70034-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="papr70034-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="papr70034-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="papr70034-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="papr70034-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>, <xref rid="papr70034-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="papr70034-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="papr70034-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="papr70034-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>, <xref rid="papr70034-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> Only one study reported non‐efficacy utilizing neurostimulation.<xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> Graca and colleagues utilized DRG stimulation for CRPS‐I, reporting efficacy in 60% of patients (3/5) with a reduction in NRS score ranging from 50% to 100%, while the other two patients had no response at all.<xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> One additional case report utilized DRG stimulation for CRPS‐I and reported a 100% reduction in pain.<xref rid="papr70034-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> SCS was most commonly employed (35.5%) with all but 1 manuscript reporting efficacy.<xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="papr70034-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="papr70034-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="papr70034-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="papr70034-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="papr70034-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="papr70034-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref>, <xref rid="papr70034-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="papr70034-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>, <xref rid="papr70034-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="papr70034-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> DRG stimulation was rarer (9.7%) and may require further research to determine optimal patient selection.<xref rid="papr70034-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="papr70034-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="papr70034-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> ONS and MCS were each used in only one case report, which reported subjective improvement in pain but did not quantify the effect.<xref rid="papr70034-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>, <xref rid="papr70034-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+</p><p>Neurostimulation should be considered for the treatment of chronic pediatric pain of neuropathic origin. This treatment option is particularly appealing in these patients due to its reversibility and absence of permanent damage. Ablative techniques may precipitate neuropathic pain and therefore may not represent an optimal treatment.<xref rid="papr70034-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> However, our study found that 12.9% of manuscripts treating neuropathic pain utilized ablative techniques and noted objective or subjective improvement.<xref rid="papr70034-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="papr70034-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="papr70034-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="papr70034-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Sensory complications were noted following these procedures in 40% of patients with resolution over 3 months. Appropriate ablative techniques can be considered for neuropathic pediatric pain, although the higher risk of neuropathic pain or lack of efficacy should be considered and may not be suitable for candidates with a long‐life expectancy.<xref rid="papr70034-bib-0059" ref-type="bibr">
+<sup>59</sup>
+</xref>
+</p><p>Intrathecal pumps were used in 32.3% of papers for neuropathic pain, with variable efficacy.<xref rid="papr70034-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="papr70034-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="papr70034-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="papr70034-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="papr70034-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="papr70034-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="papr70034-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="papr70034-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="papr70034-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Two papers reported non‐efficacy.<xref rid="papr70034-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Complications such as device difficulties (eg, pump size, catheter blocking, catheter dislodgement), medication effects (eg, nausea, vomiting, sedation, respiratory depression, gastrointestinal issues), and surgical complications (eg, wound healing, post‐dural puncture headache) were reported.<xref rid="papr70034-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="papr70034-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> Intrathecal pumps can be used to improve drug delivery and were most utilized for cancer pain.</p></sec><sec id="papr70034-sec-0018"><title>Nociceptive pain</title><p>Nociceptive pain occurs in response to transduction by activated nociceptors and continues via transmission along pain tracts, modulation within the CNS, and is ultimately perceived. Nociceptors, classified by their response profiles, can be activated by mechanical, thermal, and chemical stimuli.</p><p>Neurostimulation was used in 40% of manuscripts (2/5) to treat nociceptive pain, one using DBS demonstrated efficacy, while the other using ONS worsened the pain until the device was explanted.<xref rid="papr70034-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="papr70034-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> More research is needed to determine if neurostimulation is an effective treatment for nociceptive pediatric pain.</p><p>Ablative therapy was used in 40% of papers (2/5) to treat nociceptive pain; both demonstrated efficacy.<xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="papr70034-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> Stereotactic mesencephalotomy was used for refractory head and neck pain secondary to a cervical cord glioblastoma and demonstrated a reduction in VAS score from 10 to 0.<xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> In adults, intractable cancer pain of the head and neck is a primary indication for stereotactic mesencephalotomy; application in children is extremely uncommon. In this case, the patient was able to remain pain‐free and leave the hospital for 5 months following this procedure.<xref rid="papr70034-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> DRG radiofrequency ablation was used for the treatment of spastic pain in 17 children with cerebral palsy with a reduction in average VAS score from 8.39 to 4.17.<xref rid="papr70034-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> Although many papers using rhizotomy were identified for the treatment of hypertonia, demonstrating a significant reduction in nociceptive pain, they were not included in this study because their primary purpose was for muscle tone control.<xref rid="papr70034-bib-0060" ref-type="bibr">
+<sup>60</sup>
+</xref>, <xref rid="papr70034-bib-0061" ref-type="bibr">
+<sup>61</sup>
+</xref>, <xref rid="papr70034-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref> Ablative procedures are effective for nociceptive pain control in pediatric patients and should be considered for medically refractory cases.</p><p>An intrathecal bupivacaine pump was used in one case series for the treatment of rapidly progressive pain due to arachnoiditis ossificans secondary to chemotherapy.<xref rid="papr70034-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> The patient experienced a metallic taste and loss of appetite, which resolved over time. Intrathecal pumps can be used in nociceptive pain, though side effects may occur.</p></sec><sec id="papr70034-sec-0019"><title>Mixed pain</title><p>Mixed pain is the result of overlapping primary pain generators and includes nociceptive and neuropathic characteristics. This chronic pain was the least commonly reported (10% of manuscripts).<xref rid="papr70034-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="papr70034-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="papr70034-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="papr70034-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> Neurostimulation was not reported for the treatment of mixed pain. Two papers reported the use of cordotomy both for intractable cancer pain and reported immediate and significant improvement in their pain.<xref rid="papr70034-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="papr70034-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Malignant pain with a life expectancy of &lt;2 years is the primary indication for cordotomy in adults.<xref rid="papr70034-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> One paper used intrathecal pumps in 25 children for various indications including end‐stage malignancy, extensive abdominal surgery, and trauma, noting a substantial reduction in pain and elimination or reduction of the need for supplemental opioids.<xref rid="papr70034-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Finally, one paper reported the use of midline myelotomy and an intrathecal pump for the treatment of intractable cancer pain.<xref rid="papr70034-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> They reported pain relief from the midline myelotomy for 2 months and then, unfortunately, a complete return of their pain and only a moderate reduction in pain following intrathecal pump insertion (VAS score 9–7).</p><p>Mixed pain is complex, and reports of treatment in pediatric patients are extremely rare. Both intrathecal pumps and ablative techniques demonstrate subjective efficacy; however, combining therapeutic modalities did not appear to increase efficacy. A combination of neurostimulation with ablative or intrathecal pumps may provide relief in refractory patients. More research is required to discern optimal treatment strategies.</p></sec><sec id="papr70034-sec-0020"><title>Considerations</title><p>It is important to acknowledge differing viewpoints within the pediatric chronic pain community regarding the use of interventional procedures. Some experts argue that these should be a last resort after all other conservative measures have been exhausted due to concerns about the potential risks and long‐term impacts on a child. Our findings suggest that neurosurgical interventions may offer significant relief in cases where chronic pain severely impacts the child's quality of life. The decision to proceed with any neurosurgical intervention should take into account the individual needs of the patient and involve interdisciplinary discussions with both the patient and their family. The timing to proceed with neurosurgical intervention varied significantly, ranging from 2 weeks to 5 years (see Table <xref rid="papr70034-tbl-0001" ref-type="table">1</xref>). Intrathecal pain pumps were typically the quickest intervention, with time to decision in as little as 2 weeks following presentation. By contrast, ablative and neuromodulatory techniques took longer (4 months‐5 years), perhaps due to the perceived invasiveness of these techniques. Several factors contributed to these delays, most notably the desire to exhaust all non‐interventional pain management strategies due to safety concerns and the desire to avoid procedural intervention. Additional delays were caused by patient‐specific factors, such as neutropenia or thrombocytopenia, which required medical stabilization before neurosurgical intervention could proceed. In some cases, lengthy delays were due to limited access to interventional specialists and extended referral times. Neurosurgical intervention should be integrated in discussions of pain management early in the treatment process. Many patients experienced significant pain resolution shortly after intervention, suggesting that earlier and improved access to neurosurgical procedures could lead to faster pain control, improved outcomes, and reduced psychiatric complications associated with prolonged pain.</p></sec><sec id="papr70034-sec-0021"><title>Limitations</title><p>There are several limitations to this study. Most of the manuscripts identified were case reports, which limits generalizability. The considerable heterogeneity among included studies in terms of design, patient demographics, and outcome measures limited the ability to perform meta‐analyses and necessitated a narrative synthesis. Quality assessment revealed variability in study quality, predominantly case reports, with a lack of high‐quality randomized controlled trials. Short follow‐up periods in many studies may underestimate long‐term treatment effects. Despite efforts to minimize bias, inherent biases may exist in the included studies, potentially influencing findings. Non‐standardized measures or no numerical measures of pain control limit the ability to compare efficacy across studies. While providing valuable insights, future research should address these limitations to better inform clinical practice regarding neurosurgical interventions for pediatric chronic pain management.</p></sec></sec><sec sec-type="conclusions" id="papr70034-sec-0022"><title>CONCLUSIONS</title><p>Neurosurgical treatments are safe for chronic and end‐of‐life pain syndromes in children. Broad efficacy cannot be determined due to sparse literature and inadequately quantified pain responses. Neuropathic pain appears to be best treated with neurostimulation, nociceptive pain with ablative techniques and possibly neurostimulation techniques, and mixed pain with intrathecal pumps and/or ablative techniques. Guidelines for escalating chronic and end‐of‐life pain management in pediatric patients should be updated to include neurosurgical treatments and appropriate outcome scales. Focused research on appropriate patients, available neurosurgical therapies, and pediatric outcomes is warranted.</p></sec><sec id="papr70034-sec-0023"><title>AUTHOR CONTRIBUTIONS</title><p>SA contributed to study conception, completed data acquisition, analysis, and interpretation, and drafted the manuscript. NV completed data visualization and drafted the manuscript. GB completed data acquisition, analysis, and interpretation, and drafted the manuscript. JMM completed data analysis and revised the manuscript. SJA drafted the manuscript. KA and RDS critically revised the manuscript. JSR contributed to study conception, supervised the study, and revised the manuscript. All authors reviewed and approved the submitted manuscript.</p></sec><sec id="papr70034-sec-0024"><title>FUNDING INFORMATION</title><p>There was no specific funding received for the completion of this manuscript.</p></sec><sec sec-type="COI-statement" id="papr70034-sec-0025"><title>CONFLICT OF INTEREST STATEMENT</title><p>Jeffrey S. Raskin is a paid consultant to Iota, Synergia, BlackRock Neurotech, and Medtronic. The other authors have no potential conflicts of interest to disclose.</p></sec><sec id="papr70034-sec-0028"><title>PATIENT CONSENT STATEMENT</title><p>Not applicable.</p></sec><sec id="papr70034-sec-0029"><title>PERMISSION TO REPRODUCE MATERIAL FROM OTHER SOURCES</title><p>Not applicable.</p></sec><sec id="papr70034-sec-0030"><title>CLINICAL TRIAL REGISTRATION</title><p>Not applicable.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="papr70034-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Data S1.
+</p></caption><media ns1:href="PAPR-25-0-s001.docx" position="float" orientation="portrait" /></supplementary-material></sec></body><back><sec sec-type="data-availability" id="papr70034-sec-0027"><title>DATA AVAILABILITY STATEMENT</title><p>All data supporting the findings of this study are available within this paper or supplementary materials.</p></sec><ref-list content-type="cited-references" id="papr70034-bibl-0001"><title>REFERENCES</title><ref id="papr70034-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="papr70034-cit-0001">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hillner</surname>
+<given-names>BE</given-names>
+</string-name>. <article-title>The cost of pain</article-title>. <source>JAMA Netw Open</source>. <year>2019</year>;<volume>2</volume>(<issue>4</issue>):<elocation-id>e191532</elocation-id>. <pub-id pub-id-type="doi">10.1001/jamanetworkopen.2019.1532</pub-id>
+<pub-id pub-id-type="pmid">30951152</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="papr70034-cit-0002">
+<string-name name-style="western">
+<surname>Tutelman</surname>
+<given-names>PR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langley</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chambers</surname>
+<given-names>CT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parker</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Finley</surname>
+<given-names>GA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chapman</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Epidemiology of chronic pain in children and adolescents: a protocol for a systematic review update</article-title>. <source>BMJ Open</source>. <year>2021</year>;<volume>11</volume>(<issue>2</issue>):<elocation-id>e043675</elocation-id>. <pub-id pub-id-type="doi">10.1136/bmjopen-2020-043675</pub-id>
+<pub-id pub-id-type="pmcid">PMC7888311</pub-id><pub-id pub-id-type="pmid">33593785</pub-id></mixed-citation></ref><ref id="papr70034-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="papr70034-cit-0003">
+<string-name name-style="western">
+<surname>Mathews</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Pain in children: neglected, unaddressed and mismanaged</article-title>. <source>Indian J Palliat Care</source>. <year>2011</year>;<volume>17</volume>(<issue>Suppl</issue>):<fpage>S70</fpage>–<lpage>S73</lpage>. <pub-id pub-id-type="doi">10.4103/0973-1075.76247</pub-id>
+<pub-id pub-id-type="pmid">21811376</pub-id>
+<pub-id pub-id-type="pmcid">PMC3140088</pub-id></mixed-citation></ref><ref id="papr70034-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="papr70034-cit-0004">
+<string-name name-style="western">
+<surname>Odell</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Logan</surname>
+<given-names>DE</given-names>
+</string-name>. <article-title>Pediatric pain management: the multidisciplinary approach</article-title>. <source>J Pain Res</source>. <year>2013</year>;<volume>6</volume>:<fpage>785</fpage>–<lpage>790</lpage>. <pub-id pub-id-type="doi">10.2147/jpr.S37434</pub-id>
+<pub-id pub-id-type="pmid">24250232</pub-id>
+<pub-id pub-id-type="pmcid">PMC3829620</pub-id></mixed-citation></ref><ref id="papr70034-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="papr70034-cit-0005">
+<string-name name-style="western">
+<surname>Sola</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pulido</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Neurosurgical treatment of pain</article-title>. <source>Brain Sci</source>. <year>2022</year>;<volume>12</volume>(<issue>11</issue>):<elocation-id>1584</elocation-id>. <pub-id pub-id-type="doi">10.3390/brainsci12111584</pub-id>
+<pub-id pub-id-type="pmid">36421909</pub-id>
+<pub-id pub-id-type="pmcid">PMC9688870</pub-id></mixed-citation></ref><ref id="papr70034-bib-0006"><label>6</label><mixed-citation publication-type="book" id="papr70034-cit-0006">
+<string-name name-style="western">
+<surname>Anekar</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hendrix</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cascella</surname>
+<given-names>M</given-names>
+</string-name>. <source>WHO Analgesic Ladder</source>. <publisher-loc>Tampa/St. Petersburg, FL</publisher-loc>: <publisher-name>StatPearls Publishing</publisher-name>; <year>2024</year>. <ext-link ns1:href="https://www.ncbi.nlm.nih.gov/books/NBK554435/" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/books/NBK554435/</ext-link>
+</mixed-citation></ref><ref id="papr70034-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="papr70034-cit-0007">
+<string-name name-style="western">
+<surname>Shah</surname>
+<given-names>RD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cappiello</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suresh</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Interventional procedures for chronic pain in children and adolescents: a review of the current evidence</article-title>. <source>Pain Pract</source>. <year>2016</year>;<volume>16</volume>(<issue>3</issue>):<fpage>359</fpage>–<lpage>369</lpage>. <pub-id pub-id-type="doi">10.1111/papr.12285</pub-id>
+<pub-id pub-id-type="pmid">25753547</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="papr70034-cit-0008">
+<string-name name-style="western">
+<surname>Walker</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>Pain in children: recent advances and ongoing challenges</article-title>. <source>Br J Anaesth</source>. <year>2008</year>;<volume>101</volume>(<issue>1</issue>):<fpage>101</fpage>–<lpage>110</lpage>. <pub-id pub-id-type="doi">10.1093/bja/aen097</pub-id>
+<pub-id pub-id-type="pmid">18430745</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="papr70034-cit-0009">
+<string-name name-style="western">
+<surname>Kela</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kakarala</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hassan</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belavadi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gudigopuram</surname>
+<given-names>SVR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raguthu</surname>
+<given-names>CC</given-names>
+</string-name>, et al. <article-title>Chronic pain: a complex condition with a multi‐tangential approach</article-title>. <source>Cureus</source>. <year>2021</year>;<volume>13</volume>(<issue>11</issue>):<elocation-id>e19850</elocation-id>. <pub-id pub-id-type="doi">10.7759/cureus.19850</pub-id>
+<pub-id pub-id-type="pmid">34963858</pub-id>
+<pub-id pub-id-type="pmcid">PMC8703086</pub-id></mixed-citation></ref><ref id="papr70034-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="papr70034-cit-0010">
+<string-name name-style="western">
+<surname>Page</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKenzie</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bossuyt</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boutron</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoffmann</surname>
+<given-names>TC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mulrow</surname>
+<given-names>CD</given-names>
+</string-name>, et al. <article-title>The PRISMA 2020 statement: an updated guideline for reporting systematic reviews</article-title>. <source>BMJ</source>. <year>2021</year>;<volume>372</volume>:<elocation-id>n71</elocation-id>. <pub-id pub-id-type="doi">10.1136/bmj.n71</pub-id>
+<pub-id pub-id-type="pmid">33782057</pub-id>
+<pub-id pub-id-type="pmcid">PMC8005924</pub-id></mixed-citation></ref><ref id="papr70034-bib-0011"><label>11</label><mixed-citation publication-type="book" id="papr70034-cit-0011">
+<string-name name-style="western">
+<surname>Bae</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abdelmageed</surname>
+<given-names>S</given-names>
+</string-name>. <source>Neurosurgical Treatments for Pediatric Chronic Pain: A systematic review</source>. <publisher-loc>York</publisher-loc>: <publisher-name>PROSPERO</publisher-name>; <year>2024</year>. CRD42024521065. <ext-link ns1:href="https://www.crd.york.ac.uk/prospero/display_record.php?ID=CRD42024521065" ext-link-type="uri">https://www.crd.york.ac.uk/prospero/display_record.php?ID=CRD42024521065</ext-link>
+</mixed-citation></ref><ref id="papr70034-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="papr70034-cit-0012">
+<string-name name-style="western">
+<surname>Sterne</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hernán</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reeves</surname>
+<given-names>BC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Savović</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berkman</surname>
+<given-names>ND</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Viswanathan</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>ROBINS‐I: a tool for assessing risk of bias in non‐randomised studies of interventions</article-title>. <source>BMJ</source>. <year>2016</year>;<volume>355</volume>:<elocation-id>i4919</elocation-id>. <pub-id pub-id-type="doi">10.1136/bmj.i4919</pub-id>
+<pub-id pub-id-type="pmid">27733354</pub-id>
+<pub-id pub-id-type="pmcid">PMC5062054</pub-id></mixed-citation></ref><ref id="papr70034-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="papr70034-cit-0013">
+<string-name name-style="western">
+<surname>Shlobin</surname>
+<given-names>NA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoffman</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clark</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hopkins</surname>
+<given-names>BS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kesavabhotla</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dahdaleh</surname>
+<given-names>NS</given-names>
+</string-name>. <article-title>Social media in neurosurgery: a systematic review</article-title>. <source>World Neurosurg</source>. <year>2021</year>;<volume>149</volume>:<fpage>38</fpage>–<lpage>50</lpage>. <pub-id pub-id-type="doi">10.1016/j.wneu.2021.01.135</pub-id>
+<pub-id pub-id-type="pmid">33556595</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="papr70034-cit-0014">
+<string-name name-style="western">
+<surname>Reddy</surname>
+<given-names>GD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okhuysen‐Cawley</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harsh</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Viswanathan</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Percutaneous CT‐guided cordotomy for the treatment of pediatric cancer pain</article-title>. <source>J Neurosurg Pediatr</source>. <year>2013</year>;<volume>12</volume>(<issue>1</issue>):<fpage>93</fpage>–<lpage>96</lpage>. <pub-id pub-id-type="doi">10.3171/2013.4.Peds12474</pub-id>
+<pub-id pub-id-type="pmid">23682820</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="papr70034-cit-0015">
+<string-name name-style="western">
+<surname>Steel</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirkman</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>DNP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aquilina</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Open thoracic anterolateral cordotomy for pain relief in children: report of 2 cases</article-title>. <source>J Neurosurg Pediatr</source>. <year>2017</year>;<volume>20</volume>(<issue>3</issue>):<fpage>278</fpage>–<lpage>283</lpage>. <pub-id pub-id-type="doi">10.3171/2017.5.Peds17119</pub-id>
+<pub-id pub-id-type="pmid">28686123</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="papr70034-cit-0016">
+<string-name name-style="western">
+<surname>Kanpolat</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Al‐Beyati</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ugur</surname>
+<given-names>HC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akpinar</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kahilogullari</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bozkurt</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>A curative treatment option for complex regional pain syndrome (CRPS) type I: dorsal root entry zone operation (report of two cases)</article-title>. <source>Turk Neurosurg</source>. <year>2014</year>;<volume>24</volume>(<issue>1</issue>):<fpage>127</fpage>–<lpage>130</lpage>. <pub-id pub-id-type="doi">10.5137/1019-5149.Jtn.7997-13.0</pub-id>
+<pub-id pub-id-type="pmid">24535809</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="papr70034-cit-0017">
+<string-name name-style="western">
+<surname>Iglesias</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pérez Zabala</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Argañaraz</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mantese</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Lumbosacral DREZotomy for oncologic pain treatment: a case‐based review</article-title>. <source>Childs Nerv Syst</source>. <year>2023</year>;<volume>39</volume>(<issue>1</issue>):<fpage>41</fpage>–<lpage>45</lpage>. <pub-id pub-id-type="doi">10.1007/s00381-022-05622-4</pub-id>
+<pub-id pub-id-type="pmid">35970942</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="papr70034-cit-0018">
+<string-name name-style="western">
+<surname>D'Angelo</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohen</surname>
+<given-names>IT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brandom</surname>
+<given-names>BW</given-names>
+</string-name>. <article-title>Continuous epidural infusion of bupivacaine and fentanyl for erythromelalgia in an adolescent</article-title>. <source>Anesth Analg</source>. <year>1992</year>;<volume>74</volume>(<issue>1</issue>):<fpage>142</fpage>–<lpage>144</lpage>.<pub-id pub-id-type="pmid">1734777</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="papr70034-cit-0019">
+<string-name name-style="western">
+<surname>Collins</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grier</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sethna</surname>
+<given-names>NF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilder</surname>
+<given-names>RT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berde</surname>
+<given-names>CB</given-names>
+</string-name>. <article-title>Regional anesthesia for pain associated with terminal pediatric malignancy</article-title>. <source>Pain</source>. <year>1996</year>;<volume>65</volume>(<issue>1</issue>):<fpage>63</fpage>–<lpage>69</lpage>. <pub-id pub-id-type="doi">10.1016/0304-3959(95)00193-x</pub-id>
+<pub-id pub-id-type="pmid">8826491</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="papr70034-cit-0020">
+<string-name name-style="western">
+<surname>Galloway</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Staats</surname>
+<given-names>PS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bowers</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>Intrathecal analgesia for children with cancer via implanted infusion pumps</article-title>. <source>Med Pediatr Oncol</source>. <year>2000</year>;<volume>34</volume>(<issue>4</issue>):<fpage>265</fpage>–<lpage>267</lpage>. <pub-id pub-id-type="doi">10.1002/(sici)1096-911x(200004)34:4&lt;265::aid-mpo8&gt;3.0.co;2-1</pub-id>
+<pub-id pub-id-type="pmid">10742065</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="papr70034-cit-0021">
+<string-name name-style="western">
+<surname>Aram</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krane</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kozloski</surname>
+<given-names>LJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yaster</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Tunneled epidural catheters for prolonged analgesia in pediatric patients</article-title>. <source>Anesth Analg</source>. <year>2001</year>;<volume>92</volume>(<issue>6</issue>):<fpage>1432</fpage>–<lpage>1438</lpage>. <pub-id pub-id-type="doi">10.1097/00000539-200106000-00016</pub-id>
+<pub-id pub-id-type="pmid">11375820</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="papr70034-cit-0022">
+<string-name name-style="western">
+<surname>Stanton‐Hicks</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kapural</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>An effective treatment of severe complex regional pain syndrome type 1 in a child using high doses of intrathecal ziconotide</article-title>. <source>J Pain Symptom Manage</source>. <year>2006</year>;<volume>32</volume>(<issue>6</issue>):<fpage>509</fpage>–<lpage>511</lpage>. <pub-id pub-id-type="doi">10.1016/j.jpainsymman.2006.08.002</pub-id>
+<pub-id pub-id-type="pmid">17157748</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="papr70034-cit-0023">
+<string-name name-style="western">
+<surname>Farid</surname>
+<given-names>IS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heiner</surname>
+<given-names>EJ</given-names>
+</string-name>. <article-title>Intrathecal local anesthetic infusion as a treatment for complex regional pain syndrome in a child</article-title>. <source>Anesth Analg</source>. <year>2007</year>;<volume>104</volume>(<issue>5</issue>):<fpage>1078</fpage>–<lpage>1180</lpage>. <pub-id pub-id-type="doi">10.1213/01.ane.0000260563.39299.9c</pub-id>
+<pub-id pub-id-type="pmid">17456655</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="papr70034-cit-0024">
+<string-name name-style="western">
+<surname>Kajiume</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sera</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakanuno</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ogura</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karakawa</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kobayakawa</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Continuous intravenous infusion of ketamine and lidocaine as adjuvant analgesics in a 5‐year‐old patient with neuropathic cancer pain</article-title>. <source>J Palliat Med</source>. <year>2012</year>;<volume>15</volume>(<issue>6</issue>):<fpage>719</fpage>–<lpage>722</lpage>. <pub-id pub-id-type="doi">10.1089/jpm.2011.0097</pub-id>
+<pub-id pub-id-type="pmid">22401313</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="papr70034-cit-0025">
+<string-name name-style="western">
+<surname>Moens</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Smedt</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mariën</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brouns</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Intrathecal bupivacaine for arachnoiditis ossificans: a case report</article-title>. <source>Clin Neurol Neurosurg</source>. <year>2013</year>;<volume>115</volume>(<issue>7</issue>):<fpage>1162</fpage>–<lpage>1163</lpage>. <pub-id pub-id-type="doi">10.1016/j.clineuro.2012.09.017</pub-id>
+<pub-id pub-id-type="pmid">23040246</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="papr70034-cit-0026">
+<string-name name-style="western">
+<surname>Bengali</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gulur</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>The use of an intrathecal pump to manage intractable cancer pain in a pediatric patient: a case report</article-title>. <source>J Pediatr Hematol Oncol</source>. <year>2014</year>;<volume>36</volume>(<issue>3</issue>):<fpage>e162</fpage>–<lpage>e164</lpage>. <pub-id pub-id-type="doi">10.1097/MPH.0b013e31828e5dca</pub-id>
+<pub-id pub-id-type="pmid">23652866</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="papr70034-cit-0027">
+<string-name name-style="western">
+<surname>Abolhasan Gharehdaghi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shahverdi</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Niktoreh Mofrad</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faranoush</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebadi</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Does a single dose of adenosine in epidural space reduce cancer‐related neuropathic pain? A randomized clinical trial</article-title>. Research Article. <source>Int J Cancer Manag</source>. <year>2018</year>;<volume>11</volume>(<issue>5</issue>):<elocation-id>e61872</elocation-id>. <pub-id pub-id-type="doi">10.5812/ijcm.61872</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="papr70034-cit-0028">
+<string-name name-style="western">
+<surname>Tubic</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Epidural anesthesia to effectively manage pain and facilitate rehabilitation in a pediatric case of complex regional pain syndrome</article-title>. <source>Pain Manag Case Rep</source>. <year>2018</year>;<volume>2</volume>(<issue>6</issue>):<fpage>209</fpage>–<lpage>212</lpage>. <pub-id pub-id-type="doi">10.36076/pmcr.2018/2/209</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="papr70034-cit-0029">
+<string-name name-style="western">
+<surname>Bentley</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Viswanathan</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenberg</surname>
+<given-names>WS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patil</surname>
+<given-names>PG</given-names>
+</string-name>. <article-title>Treatment of medically refractory cancer pain with a combination of intrathecal neuromodulation and neurosurgical ablation: case series and literature review</article-title>. <source>Pain Med</source>. <year>2014</year>;<volume>15</volume>(<issue>9</issue>):<fpage>1488</fpage>–<lpage>1495</lpage>. <pub-id pub-id-type="doi">10.1111/pme.12481</pub-id>
+<pub-id pub-id-type="pmid">24931480</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="papr70034-cit-0030">
+<string-name name-style="western">
+<surname>Rodriguez‐Lopez</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fernandez‐Baena</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barroso</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yáñez‐Santos</surname>
+<given-names>JA</given-names>
+</string-name>. <article-title>Complex regional pain syndrome in children: a multidisciplinary approach and invasive techniques for the Management of Nonresponders</article-title>. <source>Pain Pract</source>. <year>2015</year>;<volume>15</volume>(<issue>8</issue>):<fpage>e81</fpage>–<lpage>e89</lpage>. <pub-id pub-id-type="doi">10.1111/papr.12317</pub-id>
+<pub-id pub-id-type="pmid">26095620</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="papr70034-cit-0031">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gamble</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwartz</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cucchiaro</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>Neuromodulation in pediatrics: case series</article-title>. <source>Clin J Pain</source>. <year>2018</year>;<volume>34</volume>(<issue>11</issue>):<fpage>983</fpage>–<lpage>990</lpage>. <pub-id pub-id-type="doi">10.1097/ajp.0000000000000632</pub-id>
+<pub-id pub-id-type="pmid">29794496</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="papr70034-cit-0032">
+<string-name name-style="western">
+<surname>Ivanishvili</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pujara</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Honey</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Honey</surname>
+<given-names>CR</given-names>
+</string-name>. <article-title>Stereotactic mesencephalotomy for palliative care pain control: a case report, literature review and plea to rediscover this operation</article-title>. <source>Br J Neurosurg</source>. <year>2016</year>;<volume>30</volume>(<issue>4</issue>):<fpage>444</fpage>–<lpage>447</lpage>. <pub-id pub-id-type="doi">10.3109/02688697.2015.1133805</pub-id>
+<pub-id pub-id-type="pmid">26760110</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="papr70034-cit-0033">
+<string-name name-style="western">
+<surname>Kato</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sawamura</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abe</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Trigeminal neuralgia caused by a cerebellopontine‐angle lipoma: case report</article-title>. <source>Surg Neurol</source>. <year>1995</year>;<volume>44</volume>(<issue>1</issue>):<fpage>33</fpage>–<lpage>35</lpage>. <pub-id pub-id-type="doi">10.1016/0090-3019(95)00056-9</pub-id>
+<pub-id pub-id-type="pmid">7482251</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="papr70034-cit-0034">
+<string-name name-style="western">
+<surname>Perides</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gimeno</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lumsden</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ashkan</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Deep brain stimulation reduces pain in children with dystonia, including in dyskinetic cerebral palsy</article-title>. <source>Dev Med Child Neurol</source>. <year>2020</year>;<volume>62</volume>(<issue>8</issue>):<fpage>917</fpage>–<lpage>925</lpage>. <pub-id pub-id-type="doi">10.1111/dmcn.14555</pub-id>
+<pub-id pub-id-type="pmid">32386250</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="papr70034-cit-0035">
+<string-name name-style="western">
+<surname>Mol</surname>
+<given-names>FMU</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roumen</surname>
+<given-names>RMH</given-names>
+</string-name>. <article-title>DRG spinal cord stimulation as solution for patients with severe pain due to anterior cutaneous nerve entrapment syndrome: a case series</article-title>. <source>Neuromodulation</source>. <year>2018</year>;<volume>21</volume>(<issue>3</issue>):<fpage>317</fpage>–<lpage>319</lpage>. <pub-id pub-id-type="doi">10.1111/ner.12692</pub-id>
+<pub-id pub-id-type="pmid">28940994</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="papr70034-cit-0036">
+<string-name name-style="western">
+<surname>Pinckard‐Dover</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palmer</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petersen</surname>
+<given-names>EA</given-names>
+</string-name>. <article-title>A review of Neuromodulation for treatment of complex regional pain syndrome in pediatric patients and novel use of dorsal root ganglion stimulation in an adolescent patient with 30‐month follow‐up</article-title>. <source>Neuromodulation</source>. <year>2021</year>;<volume>24</volume>(<issue>4</issue>):<fpage>634</fpage>–<lpage>638</lpage>. <pub-id pub-id-type="doi">10.1111/ner.13257</pub-id>
+<pub-id pub-id-type="pmid">32856364</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="papr70034-cit-0037">
+<string-name name-style="western">
+<surname>Graca</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Austell</surname>
+<given-names>BT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sremac</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lubenow</surname>
+<given-names>TR</given-names>
+</string-name>. <article-title>Dorsal root ganglion stimulation therapy in pediatric patients: a case series</article-title>. <source>Pain Med Case Rep</source>. <year>2021</year>;<volume>5</volume>(<issue>8</issue>):<fpage>385</fpage>–<lpage>388</lpage>. <pub-id pub-id-type="doi">10.36076/pmcr.2021.5.385</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="papr70034-cit-0038">
+<string-name name-style="western">
+<surname>Vles</surname>
+<given-names>GF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vles</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Kleef</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Zundert</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Staal</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weber</surname>
+<given-names>WE</given-names>
+</string-name>, et al. <article-title>Percutaneous radiofrequency lesions adjacent to the dorsal root ganglion alleviate spasticity and pain in children with cerebral palsy: pilot study in 17 patients</article-title>. <source>BMC Neurol</source>. <year>2010</year>;<volume>10</volume>:<elocation-id>52</elocation-id>. <pub-id pub-id-type="doi">10.1186/1471-2377-10-52</pub-id>
+<pub-id pub-id-type="pmid">20569438</pub-id>
+<pub-id pub-id-type="pmcid">PMC2909941</pub-id></mixed-citation></ref><ref id="papr70034-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="papr70034-cit-0039">
+<string-name name-style="western">
+<surname>Apiliogullari</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aydin</surname>
+<given-names>BK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Onal</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirac</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Celik</surname>
+<given-names>JB</given-names>
+</string-name>. <article-title>Pulsed radiofrequency of dorsal root ganglia for the treatment of complex regional pain syndrome in an adolescent with poliomyelitis sequel: a case report</article-title>. <source>Pain Med</source>. <year>2015</year>;<volume>16</volume>(<issue>7</issue>):<fpage>1369</fpage>–<lpage>1372</lpage>. <pub-id pub-id-type="doi">10.1111/pme.12710</pub-id>
+<pub-id pub-id-type="pmid">25688583</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="papr70034-cit-0040">
+<string-name name-style="western">
+<surname>Delavallee</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rooijakkers</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koerts</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raftopoulos</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Motor cortex stimulation in a three‐year‐old child with trigeminal neuropathic pain caused by a malignant glioma in the cerebellopontine angle: case report</article-title>. <source>Neurosurgery</source>. <year>2011</year>;<volume>69</volume>(<issue>2</issue>):<fpage>e494</fpage>–<lpage>e496</lpage>. <pub-id pub-id-type="doi">10.1227/NEU.0b013e318218cf6f</pub-id>
+<pub-id pub-id-type="pmid">21792145</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="papr70034-cit-0041">
+<string-name name-style="western">
+<surname>Stubberud</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheema</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tronvik</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matharu</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Nutcracker syndrome mimicking new daily persistent headache: a case report</article-title>. <source>Cephalalgia</source>. <year>2020</year>;<volume>40</volume>(<issue>9</issue>):<fpage>1008</fpage>–<lpage>1011</lpage>. <pub-id pub-id-type="doi">10.1177/0333102420918554</pub-id>
+<pub-id pub-id-type="pmid">32295399</pub-id>
+<pub-id pub-id-type="pmcid">PMC7691626</pub-id></mixed-citation></ref><ref id="papr70034-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="papr70034-cit-0042">
+<string-name name-style="western">
+<surname>Borius</surname>
+<given-names>PY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valade</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>A new treatment option for children with refractory chronic paroxysmal hemicranias: occipital nerve stimulation</article-title>. <source>Pediatr Neurol</source>. <year>2021</year>;<volume>125</volume>:<fpage>18</fpage>–<lpage>19</lpage>. <pub-id pub-id-type="doi">10.1016/j.pediatrneurol.2021.09.010</pub-id>
+<pub-id pub-id-type="pmid">34624605</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="papr70034-cit-0043">
+<string-name name-style="western">
+<surname>Olsson</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meyerson</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Linderoth</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Spinal cord stimulation in adolescents with complex regional pain syndrome type I (CRPS‐I)</article-title>. <source>Eur J Pain</source>. <year>2008</year>;<volume>12</volume>(<issue>1</issue>):<fpage>53</fpage>–<lpage>59</lpage>. <pub-id pub-id-type="doi">10.1016/j.ejpain.2007.02.007</pub-id>
+<pub-id pub-id-type="pmid">17889577</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="papr70034-cit-0044">
+<string-name name-style="western">
+<surname>Patel</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cucchiaro</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>The complexity of pain management in patients with erythromelalgia</article-title>. <source>A A Case Rep</source>. <year>2015</year>;<volume>5</volume>(<issue>9</issue>):<fpage>151</fpage>–<lpage>153</lpage>. <pub-id pub-id-type="doi">10.1213/xaa.0000000000000201</pub-id>
+<pub-id pub-id-type="pmid">26528699</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="papr70034-cit-0045">
+<string-name name-style="western">
+<surname>Dones</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zanin</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marongiu</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levi</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiapparini</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rizzi</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Severe pain and edema due to a widespread Lymphangioma: disappearance of symptoms and reduction of lesion with spinal cord stimulation</article-title>. <source>World Neurosurg</source>. <year>2016</year>;<volume>93</volume>:<fpage>487</fpage>. <pub-id pub-id-type="doi">10.1016/j.wneu.2016.06.129</pub-id>
+<pub-id pub-id-type="pmid">27402439</pub-id></mixed-citation></ref><ref id="papr70034-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="papr70034-cit-0046">
+<string-name name-style="western">
+<surname>Tyagi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kloepping</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shah</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Spinal cord stimulation for recurrent tethered cord syndrome in a pediatric patient: case report</article-title>. <source>J Neurosurg Pediatr</source>. <year>2016</year>;<volume>18</volume>(<issue>1</issue>):<fpage>105</fpage>–<lpage>110</lpage>. <pub-id pub-id-type="doi">10.3171/2015.12.Peds14645</pub-id>
+<pub-id pub-id-type="pmid">26942269</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="papr70034-cit-0047">
+<string-name name-style="western">
+<surname>Fan</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bu</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wen</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ma</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Spinal cord stimulation in the treatment of pediatric Erythromelalgia</article-title>. <source>World Neurosurg</source>. <year>2020</year>;<volume>142</volume>:<fpage>388</fpage>–<lpage>390</lpage>. <pub-id pub-id-type="doi">10.1016/j.wneu.2020.06.231</pub-id>
+<pub-id pub-id-type="pmid">32652278</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="papr70034-cit-0048">
+<string-name name-style="western">
+<surname>Hale</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Spinal cord stimulation for neurogenic thoracic outlet syndrome: a case report</article-title>. <source>A A Pract</source>. <year>2020</year>;<volume>14</volume>(<issue>6</issue>):<elocation-id>e01194</elocation-id>. <pub-id pub-id-type="doi">10.1213/xaa.0000000000001194</pub-id>
+<pub-id pub-id-type="pmid">32224698</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="papr70034-cit-0049">
+<string-name name-style="western">
+<surname>Bakr</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knight</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shlobin</surname>
+<given-names>NA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Budnick</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Desai</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hill</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Spinal cord stimulation for treatment of chronic neuropathic pain in adolescent patients: a single‐institution series, systematic review, and individual participant data meta‐analysis</article-title>. <source>Neurosurg Focus</source>. <year>2022</year>;<volume>53</volume>(<issue>4</issue>):<elocation-id>e13</elocation-id>. <pub-id pub-id-type="doi">10.3171/2022.7.Focus22330</pub-id>
+<pub-id pub-id-type="pmid">36183181</pub-id></mixed-citation></ref><ref id="papr70034-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="papr70034-cit-0050">
+<string-name name-style="western">
+<surname>Schatmeyer</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dodin</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kinsman</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garcia</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Spinal cord stimulator for the treatment of central neuropathic pain secondary to cervical syringomyelia: illustrative case</article-title>. <source>J Neurosurg Case Lessons</source>. <year>2022</year>;<volume>4</volume>(<issue>6</issue>):<elocation-id>CASE22226</elocation-id>. <pub-id pub-id-type="doi">10.3171/case22226</pub-id>
+<pub-id pub-id-type="pmid">36088568</pub-id>
+<pub-id pub-id-type="pmcid">PMC9706329</pub-id></mixed-citation></ref><ref id="papr70034-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="papr70034-cit-0051">
+<string-name name-style="western">
+<surname>Toriya</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vissarionov</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Savina</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baindurashvili</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Surgical treatment of a patient with erythromelalgia (Mitchell's syndrome) using invasive spinal cord stimulation: a clinical case</article-title>. <source>Pediatr Traumatol</source>. <year>2022</year>;<volume>10</volume>:<fpage>197</fpage>–<lpage>205</lpage>. <pub-id pub-id-type="doi">10.17816/PTORS108045</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="papr70034-cit-0052">
+<string-name name-style="western">
+<surname>Zuo</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Su</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>
+<given-names>X</given-names>
+</string-name>. <article-title>Case report: spinal cord stimulation in the treatment of pediatric erythromelalgia</article-title>. <source>Front Neurol</source>. <year>2023</year>;<volume>14</volume>:<elocation-id>1143241</elocation-id>. <pub-id pub-id-type="doi">10.3389/fneur.2023.1143241</pub-id>
+<pub-id pub-id-type="pmid">37273700</pub-id>
+<pub-id pub-id-type="pmcid">PMC10233004</pub-id></mixed-citation></ref><ref id="papr70034-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="papr70034-cit-0053">
+<string-name name-style="western">
+<surname>Delye</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lagae</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vermylen</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuttin</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Thalamic stimulation as a treatment for primary erythromelalgia: technical case report</article-title>. <source>Neurosurgery</source>. <year>2005</year>;<volume>57</volume>(<issue>4 Suppl</issue>):<elocation-id>e404</elocation-id>. <pub-id pub-id-type="doi">10.1227/01.neu.0000176703.27632.6d</pub-id>
+<pub-id pub-id-type="pmid">16234658</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="papr70034-cit-0054">
+<string-name name-style="western">
+<surname>Sava</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lebel</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leslie</surname>
+<given-names>DS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drosos</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berde</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Becerra</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Challenges of functional imaging research of pain in children</article-title>. <source>Mol Pain</source>. <year>2009</year>;<volume>5</volume>:<elocation-id>30</elocation-id>. <pub-id pub-id-type="doi">10.1186/1744-8069-5-30</pub-id>
+<pub-id pub-id-type="pmid">19531255</pub-id>
+<pub-id pub-id-type="pmcid">PMC2702328</pub-id></mixed-citation></ref><ref id="papr70034-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="papr70034-cit-0055">
+<string-name name-style="western">
+<surname>Nijs</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leysen</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adriaenssens</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aguilar Ferrándiz</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Devoogdt</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tassenoy</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Pain following cancer treatment: guidelines for the clinical classification of predominant neuropathic, nociceptive and central sensitization pain</article-title>. <source>Acta Oncol</source>. <year>2016</year>;<volume>55</volume>(<issue>6</issue>):<fpage>659</fpage>–<lpage>663</lpage>. <pub-id pub-id-type="doi">10.3109/0284186x.2016.1167958</pub-id>
+<pub-id pub-id-type="pmid">27142228</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="papr70034-cit-0056">
+<string-name name-style="western">
+<surname>Cavalli</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mammana</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicoletti</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bramanti</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazzon</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>The neuropathic pain: an overview of the current treatment and future therapeutic approaches</article-title>. <source>Int J Immunopathol Pharmacol</source>. <year>2019</year>;<volume>33</volume>:<elocation-id>2058738419838383</elocation-id>. <pub-id pub-id-type="doi">10.1177/2058738419838383</pub-id>
+<pub-id pub-id-type="pmid">30900486</pub-id>
+<pub-id pub-id-type="pmcid">PMC6431761</pub-id></mixed-citation></ref><ref id="papr70034-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="papr70034-cit-0057">
+<string-name name-style="western">
+<surname>Hofmeister</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Memedovich</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saini</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dowsett</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lorenzetti</surname>
+<given-names>DL</given-names>
+</string-name>, et al. <article-title>Effectiveness of Neurostimulation Technologies for the Management of chronic pain: a systematic review</article-title>. <source>Neuromodulation</source>. <year>2020</year>;<volume>23</volume>(<issue>2</issue>):<fpage>150</fpage>–<lpage>157</lpage>. <pub-id pub-id-type="doi">10.1111/ner.13020</pub-id>
+<pub-id pub-id-type="pmid">31310417</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="papr70034-cit-0058">
+<string-name name-style="western">
+<surname>Bittar</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kar‐Purkayastha</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Owen</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bear</surname>
+<given-names>RE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>SY</given-names>
+</string-name>, et al. <article-title>Deep brain stimulation for pain relief: a meta‐analysis</article-title>. <source>J Clin Neurosci</source>. <year>2005</year>;<volume>12</volume>(<issue>5</issue>):<fpage>515</fpage>–<lpage>519</lpage>. <pub-id pub-id-type="doi">10.1016/j.jocn.2004.10.005</pub-id>
+<pub-id pub-id-type="pmid">15993077</pub-id>
+</mixed-citation></ref><ref id="papr70034-bib-0059"><label>59</label><mixed-citation publication-type="book" id="papr70034-cit-0059">
+<string-name name-style="western">
+<surname>Loeser</surname>
+<given-names>J</given-names>
+</string-name>. <part-title>Introduction: ablative neurosurgical operations</part-title>. In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Bonica</surname>
+<given-names>J</given-names>
+</string-name>
+</person-group>, editor. <source>The Management of Pain</source>. <publisher-loc>Amsterdam</publisher-loc>: <publisher-name>Lea and Febiger</publisher-name>; <year>1990</year>. p. <fpage>2040</fpage>–<lpage>2043</lpage>.</mixed-citation></ref><ref id="papr70034-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="papr70034-cit-0060">
+<string-name name-style="western">
+<surname>Abdel Ghany</surname>
+<given-names>WA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nada</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mahran</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aboud</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mahran</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nasef</surname>
+<given-names>MAA</given-names>
+</string-name>, et al. <article-title>Combined anterior and posterior lumbar Rhizotomy for treatment of mixed dystonia and spasticity in children with cerebral palsy</article-title>. <source>Neurosurgery</source>. <year>2016</year>;<volume>79</volume>(<issue>3</issue>):<fpage>336</fpage>–<lpage>344</lpage>. <pub-id pub-id-type="doi">10.1227/neu.0000000000001271</pub-id>
+<pub-id pub-id-type="pmid">27244465</pub-id>
+<pub-id pub-id-type="pmcid">PMC4974062</pub-id></mixed-citation></ref><ref id="papr70034-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="papr70034-cit-0061">
+<string-name name-style="western">
+<surname>Tedroff</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hägglund</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Long‐term effects of selective dorsal rhizotomy in children with cerebral palsy: a systematic review</article-title>. <source>Dev Med Child Neurol</source>. <year>2020</year>;<volume>62</volume>(<issue>5</issue>):<fpage>554</fpage>–<lpage>562</lpage>. <pub-id pub-id-type="doi">10.1111/dmcn.14320</pub-id>
+<pub-id pub-id-type="pmid">31342516</pub-id>
+<pub-id pub-id-type="pmcid">PMC7187377</pub-id></mixed-citation></ref><ref id="papr70034-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="papr70034-cit-0062">
+<string-name name-style="western">
+<surname>Peck</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Urits</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kassem</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cornett</surname>
+<given-names>EM</given-names>
+</string-name>, et al. <article-title>Interventional approaches to pain and spasticity related to cerebral palsy</article-title>. <source>Psychopharmacol Bull</source>. <year>2020</year>;<volume>50</volume>(<issue>4 Suppl 1</issue>):<fpage>108</fpage>–<lpage>120</lpage>.<pub-id pub-id-type="pmid">33633421</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.64719/pb.4385</pub-id><pub-id pub-id-type="pmcid">PMC7901135</pub-id></mixed-citation></ref></ref-list></back></article>

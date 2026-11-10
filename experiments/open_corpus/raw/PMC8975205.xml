@@ -1,0 +1,578 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="pne212066" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Paediatr Neonatal Pain</journal-id><journal-id journal-id-type="iso-abbrev">Paediatr Neonatal Pain</journal-id><journal-id journal-id-type="pmc-domain-id">4166</journal-id><journal-id journal-id-type="pmc-domain">pneopain</journal-id><journal-id journal-id-type="nlm-id">101777799</journal-id><journal-id journal-id-type="publisher-id">PNE2</journal-id><journal-title-group><journal-title>Paediatric &amp; Neonatal Pain</journal-title></journal-title-group><issn pub-type="epub">2637-3807</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8975205</article-id><article-id pub-id-type="pmcid-ver">PMC8975205.1</article-id><article-id pub-id-type="pmcaid">8975205</article-id><article-id pub-id-type="pmcaiid">8975205</article-id><article-id pub-id-type="pmid">35548555</article-id><article-id pub-id-type="doi">10.1002/pne2.12066</article-id><article-id pub-id-type="publisher-id">PNE212066</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Review Articles</subject></subj-group></article-categories><title-group><article-title>Comprehensive pain management strategy for infants with moderate to severe osteogenesis imperfecta in the perinatal period</article-title><alt-title alt-title-type="left-running-head">CARROLL et al.</alt-title></title-group><contrib-group><contrib id="pne212066-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Carroll</surname><given-names initials="RS">Ricki S.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9221-4879</contrib-id><xref rid="pne212066-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pne212066-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="pne212066-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>ricki.carroll@nemours.org</email></address></contrib><contrib id="pne212066-cr-0002" contrib-type="author"><name name-style="western"><surname>Donenfeld</surname><given-names initials="P">Perri</given-names></name><xref rid="pne212066-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pne212066-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="pne212066-cr-0003" contrib-type="author"><name name-style="western"><surname>McGreal</surname><given-names initials="C">Cristina</given-names></name><xref rid="pne212066-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="pne212066-cr-0004" contrib-type="author"><name name-style="western"><surname>Franzone</surname><given-names initials="JM">Jeanne M.</given-names></name><xref rid="pne212066-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pne212066-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="pne212066-cr-0005" contrib-type="author"><name name-style="western"><surname>Kruse</surname><given-names initials="RW">Richard W.</given-names></name><xref rid="pne212066-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="pne212066-cr-0006" contrib-type="author"><name name-style="western"><surname>Preedy</surname><given-names initials="C">Catherine</given-names></name><xref rid="pne212066-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="pne212066-cr-0007" contrib-type="author"><name name-style="western"><surname>Costa</surname><given-names initials="J">Joanna</given-names></name><xref rid="pne212066-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pne212066-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="pne212066-cr-0008" contrib-type="author"><name name-style="western"><surname>Dirnberger</surname><given-names initials="DR">Daniel R.</given-names></name><xref rid="pne212066-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="pne212066-cr-0009" contrib-type="author"><name name-style="western"><surname>Bober</surname><given-names initials="MB">Michael B.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6178-1264</contrib-id><xref rid="pne212066-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pne212066-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib></contrib-group><aff id="pne212066-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Sidney Kimmel Medical College at Thomas Jefferson University</institution>
+<city>Philadelphia</city>
+<named-content content-type="country-part">Pennsylvania</named-content>
+<country country="US">USA</country>
+</aff><aff id="pne212066-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Division of Palliative Medicine</named-content>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>Nemours Children’s Hospital Delaware</institution>
+<city>Wilmington</city>
+<named-content content-type="country-part">Delaware</named-content>
+<country country="US">USA</country>
+</aff><aff id="pne212066-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Division of Orthogenetics</named-content>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>Nemours Children’s Hospital Delaware</institution>
+<city>Wilmington</city>
+<named-content content-type="country-part">Delaware</named-content>
+<country country="US">USA</country>
+</aff><aff id="pne212066-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Neonatal‐Perinatal Medicine</named-content>
+<named-content content-type="organisation-division">Department of Pediatrics</named-content>
+<institution>Nemours Children’s Hospital Delaware</institution>
+<city>Wilmington</city>
+<named-content content-type="country-part">Delaware</named-content>
+<country country="US">USA</country>
+</aff><aff id="pne212066-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Orthopaedic Surgery</named-content>
+<institution>Nemours Children’s Hospital Delaware</institution>
+<city>Wilmington</city>
+<named-content content-type="country-part">Delaware</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break />
+Ricki S. Carroll, 1600 Rockland Road, Wilmington, DE 19803, USA.<break />
+Email: <email>ricki.carroll@nemours.org</email>
+<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>04</day><month>12</month><year>2021</year></pub-date><pub-date pub-type="collection"><month>12</month><year>2021</year></pub-date><volume>3</volume><issue seq="30">4</issue><issue-id pub-id-type="pmc-issue-id">404473</issue-id><issue-id pub-id-type="doi">10.1111/pne2.v3.4</issue-id><fpage>156</fpage><lpage>162</lpage><history><date date-type="rev-recd"><day>16</day><month>11</month><year>2021</year></date><date date-type="received"><day>24</day><month>6</month><year>2021</year></date><date date-type="accepted"><day>18</day><month>11</month><year>2021</year></date></history><pub-history><event event-type="pmc-release"><date><day>04</day><month>12</month><year>2021</year></date></event><event event-type="pmc-live"><date><day>10</day><month>05</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-05-11 23:25:30.460"><day>11</day><month>05</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2021 The Authors. <italic toggle="yes">Paediatric and Neonatal Pain</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="PNE2-3-156.pdf" /><self-uri content-type="pdf" ns1:href="file:PNE2-3-156.pdf" /><abstract id="pne212066-abs-0001"><title>Abstract</title><p>Osteogenesis imperfecta (OI) is a rare genetic heterogeneous disorder that causes increased bone fragility and recurrent fractures. For infants with OI and diffuse fractures, pain management, which is nuanced and specific for this population, is of the utmost importance to their neonatal care. Through experience at our center, we have developed a standard approach that has been successful in optimizing survival for these infants during this tenuous period. In this paper, we outline our multidisciplinary approach to pain management for infants with moderate to severe OI during the neonatal period, with emphasis on promotion of fracture healing and adequate pain control.</p></abstract><kwd-group><kwd id="pne212066-kwd-0001">fracture management</kwd><kwd id="pne212066-kwd-0002">neonatal pain</kwd><kwd id="pne212066-kwd-0003">osteogenesis imperfecta</kwd><kwd id="pne212066-kwd-0004">pain management</kwd><kwd id="pne212066-kwd-0005">pamidronate</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>National Institutes of Health
+</institution><institution-id institution-id-type="doi">10.13039/100000002</institution-id></institution-wrap></funding-source><award-id>U54‐GM104941</award-id></award-group></funding-group><counts><fig-count count="3" /><table-count count="0" /><page-count count="7" /><word-count count="4848" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2021</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.1.5 mode:remove_FC converted:10.05.2022</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="pne212066-cit-1001">
+<string-name name-style="western">
+<surname>Carroll</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Donenfeld</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGreal</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Comprehensive pain management strategy for infants with moderate to severe osteogenesis imperfecta in the perinatal period</article-title>. <source>Paediatr Neonatal Pain</source>. <year>2021</year>;<volume>3</volume>:<fpage>156</fpage>–<lpage>162</lpage>. doi:<pub-id pub-id-type="doi">10.1002/pne2.12066</pub-id>
+<pub-id pub-id-type="pmcid">PMC8975205</pub-id><pub-id pub-id-type="pmid">35548555</pub-id></mixed-citation>
+</p></notes></front><body id="pne212066-body-0001"><sec id="pne212066-sec-0001"><label>1</label><title>INTRODUCTION</title><p>Osteogenesis imperfecta (OI), also known as “brittle bone disease,” is a rare heterogeneous genetic disorder characterized by recurrent fractures and increased bone instability and fragility. It has an estimated prevalence of 1 in 15 000‐20 000 births.<xref rid="pne212066-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="pne212066-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> In 1979, Dr David Sillence developed a classification system for OI that includes four basic types that can be distinguished on the basis of clinical features.<xref rid="pne212066-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref> Type I OI, or mild OI, is the most common form of OI and has the mildest presentation with, generally, typical height, no long bone deformities, and the lowest fracture rates. Type II is the most severe form of OI and is classically known as lethal in the perinatal period. Type III is the most severe form of OI in children surviving the neonatal period. Type III OI, or severe OI, is characterized by extreme short stature, growth plate abnormalities, and progressive limb and spine deformities secondary to multiple fractures. Type IV OI, or moderate OI, is an intermediate form between Type I and Type III.<xref rid="pne212066-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> In approximately 90% of patients with OI, an autosomal dominant mutation in one of the genes encoding type 1 collagen (<italic toggle="yes">COL1A1</italic> or <italic toggle="yes">COL1A2</italic>) has been identified.<xref rid="pne212066-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="pne212066-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> However, with recent advances in understanding the molecular basis of OI, multiple other genetic causes have been identified and the number of subtypes has been expanded to 16.<xref rid="pne212066-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="pne212066-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="pne212066-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+</p><p>The most severe types of OI can often be difficult to distinguish from each other by in utero ultrasonography. This can make it exceedingly difficult to prognosticate survival probability prenatally. In addition, heightened diagnostic awareness and improved treatments, particularly in severe forms, have increased the number of individuals living with OI.<xref rid="pne212066-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Advancements in technology and the option for life‐sustaining interventions have allowed more infants with “lethal” OI to survive, with no comprehensive guide for how to care for them if or when they do. This points to both the challenge with the historic OI classification system and a shifting prognostic landscape for these infants. From our experience, patient selection is almost impossible prenatally, and medical futility is only applicable when ventilation is not possible, which cannot be fully assessed without a trial of respiratory support with adequate pain management. The infants discussed in this article could ultimately be categorized as having Types II, III, or IV, which we will refer to as moderate to severe OI. Perinatal care for any infant with moderate to severe OI should include conversations with the family to elicit their goals and hopes for their child. This paper will focus on life‐sustaining interventions, although modifications could always be made to align with a family's goals for their infant.</p><p>The Osteogenesis Imperfecta team, in conjunction with the neonatology team, at Nemours Children's Hospital in Wilmington, Delaware, has significant experience caring for infants with OI in the moderate to severe spectrum in our neonatal intensive care unit (NICU). Our OI team includes a geneticist, a complex care and palliative care pediatrician, orthopedic surgeons, a genetic counselor, a nurse practitioner, a social worker, and a physical therapist. Our team pairs with the neonatal ICU team to offer the infant comprehensive care. Below, we share our approach to pain management for infants with moderate to severe OI from a multidisciplinary perspective, focused on pharmaceutical, neonatal, and orthopedic needs during this time period. Our success in caring for these infants has highlighted the importance of a standardized clinical method that focuses on adequate pain control and the promotion of fracture healing.</p></sec><sec id="pne212066-sec-0002"><label>2</label><title>PHARMACOLOGIC MANAGEMENT</title><sec id="pne212066-sec-0003"><label>2.1</label><title>Analgesia</title><p>There is no doubt that birth is a traumatic experience for any baby. In infants with OI, this is made even more traumatic by the occurrence of fractures. The mode of delivery does not seem to affect fracture burden, with essentially equivalent numbers of infants sustaining birth fractures through vaginal delivery and cesarean section.<xref rid="pne212066-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212066-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> However, the likelihood of fractures is affected by the severity of the infant's OI, with at least 90% of newborns with Type III OI and 50% of newborns with Type IV OI experiencing at least one fracture directly related to delivery.<xref rid="pne212066-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212066-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Fractures not only cause discomfort but also can have a direct impact on an infant's respiratory status and overall clinical picture.<xref rid="pne212066-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="pne212066-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="pne212066-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Therefore, adequate pain control is imperative to both survival and well‐being of infants with OI.</p><p>Assessing an infant's pain level can be challenging; however, there are many validated pain tools established for infants who experience long‐term pain.<xref rid="pne212066-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="pne212066-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> There is no one scale that is best for infants with OI; what is most important is that one is implemented and that scores are followed to ensure adequate analgesia is reached.<xref rid="pne212066-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="pne212066-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="pne212066-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> As‐needed opioids can be used initially following birth, while obtaining images, evaluating fracture burden, and assessing the infant's comfort level. However, an opioid infusion is generally required for adequate pain control during the first few days to weeks of life, depending on the number of and type of fractures present.<xref rid="pne212066-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="pne212066-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> This is especially important if rib fractures are present, not only for comfort but also to decrease respiratory splinting and promote respiratory efficiency. Additional as‐needed doses of opioids should be used whenever pain scores are elevated or the infant is being moved during this initial period of time.</p><p>At approximately 7‐10 days of life, we expect to see woven bone formation at the site of birth fractures develop into a visible callous and stabilize the fracture site. Around this time, infants will typically begin moving their extremities more and showing signs of recovery. Once there is evidence of fracture healing clinically, weaning the opioid infusion can begin, with an ultimate goal of discontinuation. Premedication continues to be beneficial prior to movement that could cause discomfort, including when obtaining images, changing positions, or engaging in physical or occupational therapy. Pain assessment tool scores should continue to be followed to ensure pain is well controlled during this time of healing. Once scheduled opioids have been successfully weaned and discontinued, pain can usually be well controlled with as‐needed acetaminophen. Nonpharmacological measures are also strongly encouraged, including music therapy, environmental modifications, and skin‐to‐skin parental holding. In our experience, long‐term daily opioids are not typically required for these infants. As‐needed opioids are reserved for new significant events, such as a substantial long bone fracture or multiple rib fractures. When opioids are required, dosing is weight based and dependent on the infant's prior exposure and current needs, as is true for any infant.</p></sec><sec id="pne212066-sec-0004"><label>2.2</label><title>Pamidronate</title><p>Pamidronate is a nitrogen‐containing bisphosphonate that inhibits bone resorption and is widely used to improve bone density and stability in children with moderate to severe OI. Although its mechanisms of antiresorptive action are incompletely understood, pamidronate binds to hydroxyapatite and may directly block its dissolution. In addition, bisphosphonates are internalized into osteoclasts, where they disrupt production of key proteins essential for osteoclast activity. The beneficial effects of these treatments initiated in infancy are known to include fracture reduction<xref rid="pne212066-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>; improved growth in infancy<xref rid="pne212066-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="pne212066-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>; improvements in vertebral shape, size, and bone mineral density; and improved gross motor function.<xref rid="pne212066-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Furthermore, Antoniazzi et al<xref rid="pne212066-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> and Plotkin et al<xref rid="pne212066-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> reported the elimination of signs of bone pain in infants and children, such as crying with handling, within a week of starting bisphosphonate therapy. In the immediate newborn period, once acute fracture pain has dissipated, management of more generalized bone pain is important; therefore, we advocate starting the first pamidronate cycle as soon as is practical.</p><p>At our center, we have adopted the protocol reported by Glorieux et al,<xref rid="pne212066-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> namely pamidronate diluted in normal saline (0.1 mg:1 mL NS at maximum concentration), infused over 4 hours. In the first 2 years of life, we administer 0.5 mg/kg/d for 3 consecutive days, cycled every 8 weeks. In severely affected infants in the NICU who have umbilical venous access, we aim to give the first pamidronate course prior to umbilical catheter removal (roughly 7‐10 days), to reduce the risk of early fractures from peripheral line placement. The primary adverse effect of pamidronate is a febrile acute phase reaction that can be seen during the first cycle and possibly mediated by tumor necrosis factor‐alpha (TNF‐α).<xref rid="pne212066-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> To minimize this risk, as described by Munns et al,<xref rid="pne212066-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> on the first day of the first infusion, we decrease the dose to 25% (0.125 mg/kg), and, on days 2 and 3 of this first infusion, we decrease the dose to 50% (0.25 mg/kg). We also give premedication with acetaminophen before each dose during the first cycle.</p><p>Due to the inhibition of calcium release from bone, hypocalcemia is a known potential side effect of pamidronate therapy and requires close monitoring during and following bisphosphonate therapy. For this reason, it is important that age‐appropriate calcium intake is established before proceeding with treatment. We typically delay the first infusion until an infant is receiving stable enteral or parenteral nutrition with adequate calcium intake. During this first cycle, we follow ionized calcium prior to each daily dose of pamidronate. Despite these precautions, hypocalcemia can occur but is often transient.<xref rid="pne212066-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> In our experience, hypocalcemia may be more severe among infants born prematurely. It may be necessary for enteral or intravenous calcium supplementation to be given during pamidronate therapy for up to 72 hours after infusion. We monitor ionized calcium in all infants following their first cycle until levels begin to rise approximately 72 hours following the final infusion. If supplementation is necessary, we monitor calcium until it is stable in the normal range for age.</p><p>Adverse respiratory events have also been reported, associated with the first cycle of pamidronate. In a report by Munns et al,<xref rid="pne212066-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> 4 of 59 (7%) infants with severe OI and preexisting respiratory compromise developed respiratory distress during the initial pamidronate cycle. These respiratory issues were well managed with bronchodilators. The subsequent cycles of pamidronate did not exacerbate the infants' respiratory status. Accordingly, we defer cycle initiation in infants with acute respiratory instability.</p></sec></sec><sec id="pne212066-sec-0005"><label>3</label><title>NUTRITIONAL CONSIDERATIONS</title><p>Optimal enteral nutrition should be achieved and maintained as early as possible, to support bone strength and growth and provide the necessary substrates for fracture healing. Nutritional goals include the provision of calcium and phosphorus at optimal ratios parenterally until early supplementation is possible as well as the early initiation and advancement of enteral feedings. We target lower volume and calorie delivery for patients with OI and other skeletal dysplasias to avoid excessive adiposity. These infants have decreased activity and caloric demand and have limited skeletal growth compared with age‐matched controls. Caloric delivery equivalent to unaffected infants will result in excessive fat deposition, abdominal competition, and excessive fluid retention, all of which may compromise respiratory efforts and lead to higher respiratory support requirements. In addition, avoiding fluid overload will help mitigate the use of loop diuretics, which contributes to excessive calcium and phosphorus losses. We have found that achieving an average weight accrual of 5‐10 g/d is an appropriate growth target for infants with the most severe forms of OI. This can typically be achieved by maintaining a target of approximately 100‐110 mL/kg/d, providing 75‐80 kcal/kg/d.</p></sec><sec id="pne212066-sec-0006"><label>4</label><title>RESPIRATORY AND HEMODYNAMIC MONITORING</title><p>Many of these patients will require respiratory support for survival of the neonatal period, including endotracheal intubation and mechanical ventilation.<xref rid="pne212066-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="pne212066-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> The care team should anticipate this requirement and be proactive about intubation early in the course of respiratory failure. Every effort should be made to ensure first‐pass success when it comes to intubation; this includes adequate sedation and empiric neuromuscular blockade. Video laryngoscopy (VL) is recommended to mitigate neck extension and optimize visualization, if those resources and experienced personnel are available. The infant with OI is not the patient on whom to attempt VL for the first time. If VL is not an option, the infant with OI can be successfully and safely intubated by careful standard direct laryngoscopy technique. A fear of cervical fracture is no reason not to provide the necessary respiratory support, if appropriate precautions are taken.</p><p>In the early newborn period, when laboratory sampling is needed more often, and when hemodynamic instability is most likely, maintaining umbilical venous and arterial access is recommended immediately following birth. This allows for invasive continuous hemodynamic monitoring rather than frequent handling for vital sign evaluation. Furthermore, heel‐stick and peripheral blood sampling increases the risk of fractures from extremity manipulation, heel massage, and excessive manual pressure. For the same reason, maintaining central venous access is preferred over repeated peripheral IV placement.</p><p>Once the infant is stable, invasive hemodynamic monitoring can be discontinued. There is great concern around the use of blood pressure cuffs in patients with OI, which is understandable as case reports have described fracture events.<xref rid="pne212066-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="pne212066-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="pne212066-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> However, in a study by Sullivan et al<xref rid="pne212066-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> of 37 patients, including 12 with severe OI and 7 with moderate OI, who underwent 98 procedures, there were no iatrogenic fractures resulting from blood pressure cuff or tourniquet use. Given this, while at our hospital we try our best to avoid the use of both of these interventions when not necessary, if at any point either of these tools is required for continued optimal care of the infant, we will not hesitate to use either of these techniques. Similarly, we try our best to avoid blood sampling and to have stable, long‐term intravenous access whenever possible; however, when peripheral access or blood sampling is required, careful attention to avoiding joint hyperextension, hyperflexion, and manual pressure is important. Having a low threshold for the use of preprocedure sedation and analgesia will improve procedural success, avoid infant agitation, and minimize the risk of fractures.</p></sec><sec id="pne212066-sec-0007"><label>5</label><title>FRACTURES</title><sec id="pne212066-sec-0008"><label>5.1</label><title>Fracture mitigation</title><p>Fracture mitigation should pervade all aspects of care, beginning at birth. A sign is placed above the infant's bed to indicate to others the fracture risk with handling. Newborns are placed on an egg crate mattress in the delivery room and remain on one throughout the hospital course. While having the parents hold their baby is strongly encouraged, we recommend the infant be moved on, and remain on, an egg crate mattress or pillow in the parents' arms, especially during this first week of life. This allows the infant to be moved en bloc and minimizes axial or torsional stresses on the extremities or trunk, thereby minimizing pain and facilitating healing. When lifting or moving the infant off of the egg crate, great care is taken to use large surface areas and wide‐open hands instead of pincer grasps, to decrease chance of fractures.<xref rid="pne212066-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="pne212066-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> Other fracture mitigation considerations in daily care include the use of loose‐fitting clothing, such as sleep sacks, and avoiding sleeves that require arm manipulation and twisting to don and remove; strict adherence to clustering hands‐on care, including position changes and diaper changes; and avoiding unnecessary movement, such as daily weights.<xref rid="pne212066-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="pne212066-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> We generally weigh these infants two or three times per week in the early course, and as little as once per week as the infant becomes more stable and minor weight changes are less likely to affect management.</p></sec><sec id="pne212066-sec-0009"><label>5.2</label><title>Fracture management</title><p>Despite careful handling and optimized medical care, fractures may still occur. The management of these fractures is a fundamental feature of neonatal OI care and pain management. An audible or palpable snap of the bone may be heard or felt in some instances, but not for the majority of fractures in this age group. Additional signs of a fracture include sudden onset of discomfort, unexplained fussiness, lack of movement of an extremity, swelling, and ecchymosis.</p><p>Assessment of a neonatal fracture includes a clinical examination of the area of concern, including an evaluation for the above noted signs of a fracture. Fracture assessment also includes an examination of the soft tissue envelope, as it would be quite unusual to encounter threatening of the skin with a fracture in an infant with moderate to severe OI. The examination is focused on evaluation for newly apparent or worsened deformity, presence of instability or crepitus at the fracture site, evaluation of blood flow to the distal aspect of the affected extremity, and movement of the fingers or toes distal to the suspected fracture site. We recommend avoiding reflexively obtaining radiographs of the area of interest. Such radiographs incur radiation exposure and discomfort associated with positioning, and they do not alter the treatment for the suspected fracture, provided the above assessment has demonstrated a closed injury with a reassuring neonatal neurovascular examination.</p><p>For fractures that occur beyond the first 7‐10 days of life, the initial line of treatment to improve comfort is positioning of the affected extremity on a pillow or soft protective surface and avoiding movement of the extremity. Additional immobilization may be achieved with a lightweight soft wrap for the extremity. In our experience, a wrap of multiple layers of cotton undercast padding provides adequate stability in a neonate and is lightweight (Figures <xref rid="pne212066-fig-0001" ref-type="fig">1</xref> and <xref rid="pne212066-fig-0002" ref-type="fig">2</xref>). We prefer to use the cotton material (not synthetic), as it will tear if undue tension is applied. As the infant grow, additional stability may be achieved with an overlying wrap of a flexible cohesive bandage (such as CoFlex<sup>®</sup>, Andover Healthcare, Salisbury, MA, USA) or the addition of a lightweight splint (Figure <xref rid="pne212066-fig-0003" ref-type="fig">3</xref>). It is important that an experienced member of the care team or family member with proper education place a potentially compressive wrap, such as flexible cohesive bandage, to avoid it being applied too tightly and jeopardizing circulation to the affected extremity. Following immobilization, capillary refill of the digits must be examined and routinely checked. In addition to providing immobilization and comfort, these types of lightweight soft wraps serve as a reminder of the fracture to the care team and family and may be removed when discomfort with transfers has abated and spontaneous movement of the affected extremity has resumed. There is little to no role for heavy plaster or fiberglass casts for fracture management in the neonate with OI. Although infants with moderate to severe deformity with bowing and recurrent fractures of the extremities may require realignment and intramedullary rodding of the long bones during the early childhood years, surgical intervention does not play a role in the management of the vast majority of fractures in the neonatal period.</p><fig position="float" fig-type="FIGURE" id="pne212066-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>a, 4‐month‐old girl with a cotton wrap on the left upper extremity for a presumed left upper extremity fracture. b, Left upper extremity radiograph from 8 days of age; radiographs of the left upper extremity were not pursued with fracture at 4 months of age; wrap was removed approximately 10 days following the fracture with resumption of baseline comfort level and movement and use of the left upper extremity. Photograph used with parental consent</p></caption><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="PNE2-3-156-g001.jpg" /></fig><fig position="float" fig-type="FIGURE" id="pne212066-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Patient with severe osteogenesis imperfecta as a neonate with a left lower extremity cotton wrap (a) and once discharged home from the neonatal intensive care unit with a right upper extremity cotton wrap and a swathe (b). Photograph used with parental consent</p></caption><graphic position="anchor" id="jats-graphic-3" orientation="portrait" ns1:href="PNE2-3-156-g003.jpg" /></fig><fig position="float" fig-type="FIGURE" id="pne212066-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>a &amp; b, Two views of the right femur in a 20‐day‐old girl with moderate osteogenesis imperfecta and a right femur fracture. c, Soft wrap immobilization with overlying flexible cohesive bandage and a foam wrap around the lower trunk to complete a soft spica wrap. d, Right femur radiograph 4 weeks later when soft spica wrap was removed</p></caption><graphic position="anchor" id="jats-graphic-5" orientation="portrait" ns1:href="PNE2-3-156-g002.jpg" /></fig></sec></sec><sec id="pne212066-sec-0010"><label>6</label><title>FAMILY SUPPORT</title><p>Having an infant with OI can be accompanied by a wide range of emotions. Partnering with the parents and allowing them to be an integral part of the care team is essential. With such a significant, life‐altering diagnosis, the importance of proper and early positive bonding cannot be understated. Allowing the parents to hold their infant at the bedside is one of the most effective ways to promote and develop bonding. Use of an egg crate mattress or pillow allows for safe transfer from bed to lap and back early in the infant's course, and we encourage this as much as possible. We involve our supportive services from early on, including social work and spiritual services. When a family is grappling with medical decisions around life‐sustaining technology or needing an additional layer of support, we will involve our palliative care team.</p><p>The care of an infant with OI involves a multidisciplinary and specialized team. Education and support are offered through each discipline. Education for the parents on how to handle their infant is often provided by the bedside nurses, who have had extensive experience with this patient population. Physical therapists are available to assist with positioning for holding. If an infant can take feeds by mouth and a mother is interested in breast feeding, a lactation consultant will pair with a physical therapist to ensure safe and comfortable positioning for nursing. Closer to discharge, our orthopedic team provides education around splinting and fracture care at home.</p><p>Finally, for many families, we find that having an OI community is immensely helpful. With permission, we often try to connect families who have been through similar circumstances in hopes that they can be a support to one another. We also encourage families to connect with groups on social media and through the Osteogenesis Imperfecta Foundation.</p></sec><sec sec-type="conclusions" id="pne212066-sec-0011"><label>7</label><title>CONCLUSION</title><p>Infants with severe OI have unique and specific care needs in the perinatal period that require a multidisciplinary team approach. Published guidance on optimal management during the first few weeks of life for infants with OI has been limited to date. In this paper, we outline the care plan and pain management considerations for an infant with moderate to severe OI in the first few weeks of life. Future literature is needed focusing on care beyond this period of time.</p></sec><sec sec-type="COI-statement" id="pne212066-sec-0013"><title>CONFLICT OF INTEREST</title><p>Drs. Bober and Carroll are investigators for Biomarin, Pfizer, QED, and Ascendis. Dr Bober also serves as a consultant for these companies. Drs. Franzone and Kruse are consultants for Orthopediatrics. For Jeanne M. Franzone: This work was supported by an Institutional Development Award (IDeA) from the National Institute of General Medical Sciences of the National Institutes of Health, Bethesda, MD [grant number: U54‐<ext-link ext-link-type="pmc:entrez-nucleotide" ns1:href="GM104941">GM104941</ext-link>] (PI: Binder‐Macleod). No competing financial interests exist for the rest of the authors on this paper.</p></sec></body><back><ack id="pne212066-sec-0012"><title>ACKNOWLEDGEMENTS</title><p>We thank all the patients and families that we have had the honor of caring for over the past decade.</p></ack><ref-list content-type="cited-references" id="pne212066-bibl-0001"><title>REFERENCES</title><ref id="pne212066-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="pne212066-cit-0001">
+<string-name name-style="western">
+<surname>Forlino</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marini</surname>
+<given-names>JC</given-names>
+</string-name>. <article-title>Osteogenesis imperfecta</article-title>. <source>Lancet</source>. <year>2016</year>;<volume>387</volume>(<issue>10028</issue>):<fpage>1657</fpage>‐<lpage>1671</lpage>. doi:<pub-id pub-id-type="doi">10.1016/S0140-6736(15)00728-X</pub-id>
+<pub-id pub-id-type="pmid">26542481</pub-id><pub-id pub-id-type="pmcid">PMC7384887</pub-id></mixed-citation></ref><ref id="pne212066-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="pne212066-cit-0002">
+<string-name name-style="western">
+<surname>Van Dijk</surname>
+<given-names>FS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sillence</surname>
+<given-names>DO</given-names>
+</string-name>. <article-title>Osteogenesis imperfecta: clinical diagnosis, nomenclature and severity assessment</article-title>. <source>Am J Med Genet A</source>. <year>2014</year>;<volume>164A</volume>(<issue>6</issue>):<fpage>1470</fpage>‐<lpage>1481</lpage>. doi:<pub-id pub-id-type="doi">10.1002/ajmg.a.36545</pub-id>
+<pub-id pub-id-type="pmid">24715559</pub-id><pub-id pub-id-type="pmcid">PMC4314691</pub-id></mixed-citation></ref><ref id="pne212066-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="pne212066-cit-0003">
+<string-name name-style="western">
+<surname>Sillence</surname>
+<given-names>DO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Senn</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Danks</surname>
+<given-names>DM</given-names>
+</string-name>. <article-title>Genetic heterogeneity in osteogenesis imperfecta</article-title>. <source>J Med Genet</source>. <year>1979</year>;<volume>16</volume>(<issue>2</issue>):<fpage>101</fpage>‐<lpage>116</lpage>. doi:<pub-id pub-id-type="doi">10.1136/jmg.16.2.101</pub-id>
+<pub-id pub-id-type="pmid">458828</pub-id><pub-id pub-id-type="pmcid">PMC1012733</pub-id></mixed-citation></ref><ref id="pne212066-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="pne212066-cit-0004">
+<string-name name-style="western">
+<surname>Pargas</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Franzone</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rogers</surname>
+<given-names>KJ</given-names>
+</string-name>, et al. <article-title>Cervical kyphosis: a predominant feature of patients with osteogenesis imperfecta type 5</article-title>. <source>Bone Rep</source>. <year>2020</year>;<volume>13</volume>:<elocation-id>100735</elocation-id>. doi:<pub-id pub-id-type="doi">10.1016/j.bonr.2020.100735</pub-id>
+<pub-id pub-id-type="pmid">33304945</pub-id><pub-id pub-id-type="pmcid">PMC7718132</pub-id></mixed-citation></ref><ref id="pne212066-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="pne212066-cit-0005">
+<string-name name-style="western">
+<surname>Van Dijk</surname>
+<given-names>FS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Byers</surname>
+<given-names>PH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dalgleish</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>EMQN best practice guidelines for the laboratory diagnosis of osteogenesis imperfecta</article-title>. <source>Eur J Hum Genet</source>. <year>2012</year>;<volume>20</volume>(<issue>1</issue>):<fpage>11</fpage>‐<lpage>19</lpage>. doi:<pub-id pub-id-type="doi">10.1038/ejhg.2011.141</pub-id>
+<pub-id pub-id-type="pmid">21829228</pub-id><pub-id pub-id-type="pmcid">PMC3234509</pub-id></mixed-citation></ref><ref id="pne212066-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="pne212066-cit-0006">
+<string-name name-style="western">
+<surname>Cho</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>KE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>SK</given-names>
+</string-name>, et al. <article-title>A single recurrent mutation in the 5′‐UTR of IFITM5 causes osteogenesis imperfecta type V</article-title>. <source>Am J Hum Genet</source>. <year>2012</year>;<volume>91</volume>(<issue>2</issue>):<fpage>343</fpage>‐<lpage>348</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ajhg.2012.06.005</pub-id>
+<pub-id pub-id-type="pmid">22863190</pub-id><pub-id pub-id-type="pmcid">PMC3415533</pub-id></mixed-citation></ref><ref id="pne212066-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="pne212066-cit-0007">
+<string-name name-style="western">
+<surname>Bacon</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crowley</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Developments in rare bone diseases and mineral disorders</article-title>. <source>Ther Adv Chronic Dis</source>. <year>2018</year>;<volume>9</volume>(<issue>1</issue>):<fpage>51</fpage>‐<lpage>60</lpage>. doi:<pub-id pub-id-type="doi">10.1177/2040622317739538</pub-id>
+<pub-id pub-id-type="pmid">29344330</pub-id><pub-id pub-id-type="pmcid">PMC5761943</pub-id></mixed-citation></ref><ref id="pne212066-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="pne212066-cit-0008">
+<string-name name-style="western">
+<surname>Singer</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ogston</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paterson</surname>
+<given-names>CR</given-names>
+</string-name>. <article-title>Mortality in various types of osteogenesis imperfecta</article-title>. <source>J Insur Med</source>. <year>2001</year>;<volume>33</volume>(<issue>3</issue>):<fpage>216</fpage>‐<lpage>220</lpage>.<pub-id pub-id-type="pmid">11558400</pub-id></mixed-citation></ref><ref id="pne212066-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="pne212066-cit-0009">
+<string-name name-style="western">
+<surname>Bellur</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jain</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cuthbertson</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Cesarean delivery is not associated with decreased at‐birth fracture rates in osteogenesis imperfecta</article-title>. <source>Genet Med</source>. <year>2016</year>;<volume>18</volume>(<issue>6</issue>):<fpage>570</fpage>‐<lpage>576</lpage>. doi:<pub-id pub-id-type="doi">10.1038/gim.2015.131</pub-id>
+<pub-id pub-id-type="pmid">26426884</pub-id><pub-id pub-id-type="pmcid">PMC4818203</pub-id></mixed-citation></ref><ref id="pne212066-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="pne212066-cit-0010">
+<string-name name-style="western">
+<surname>Cubert</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>EY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mack</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pepin</surname>
+<given-names>MG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Byers</surname>
+<given-names>PH</given-names>
+</string-name>. <article-title>Osteogenesis imperfecta: mode of delivery and neonatal outcome</article-title>. <source>Obstet Gynecol</source>. <year>2001</year>;<volume>97</volume>(<issue>1</issue>):<fpage>66</fpage>‐<lpage>69</lpage>. doi:<pub-id pub-id-type="doi">10.1016/s0029-7844(00)01100-5</pub-id>
+<pub-id pub-id-type="pmid">11152910</pub-id></mixed-citation></ref><ref id="pne212066-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="pne212066-cit-0011">
+<string-name name-style="western">
+<surname>Sinikumpu</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ojaniemi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lehenkari</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Serlo</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Severe osteogenesis imperfecta Type‐III and its challenging treatment in newborn and preschool children. A Systematic Review</article-title>. <source>Injury</source>. <year>2015</year>;<volume>46</volume>(<issue>8</issue>):<fpage>1440</fpage>‐<lpage>1446</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.injury.2015/04.021</pub-id>
+<pub-id pub-id-type="pmid">25943292</pub-id></mixed-citation></ref><ref id="pne212066-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="pne212066-cit-0012">
+<string-name name-style="western">
+<surname>McCarthy</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watkins</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shub</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walker</surname>
+<given-names>SP</given-names>
+</string-name>. <article-title>Intrapartum fetal pain management in lethal osteogenesis imperfecta</article-title>. <source>Prenat Diagn</source>. <year>2012</year>;<volume>32</volume>(<issue>10</issue>):<fpage>1013</fpage>‐<lpage>1015</lpage>. doi:<pub-id pub-id-type="doi">10.1002/pd.3935</pub-id>
+<pub-id pub-id-type="pmid">22753020</pub-id></mixed-citation></ref><ref id="pne212066-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="pne212066-cit-0013">
+<string-name name-style="western">
+<surname>Doctor</surname>
+<given-names>PN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sood</surname>
+<given-names>BG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Natarajan</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Misra</surname>
+<given-names>VK</given-names>
+</string-name>. <article-title>Rib fracture in a term newborn with respiratory distress</article-title>. <source>Neoreviews</source>. <year>2021</year>;<volume>22</volume>(<issue>8</issue>):<elocation-id>e559‐e563</elocation-id>. doi:<pub-id pub-id-type="doi">10.1542/neo.22-8-e559</pub-id>
+<pub-id pub-id-type="pmid">34341165</pub-id></mixed-citation></ref><ref id="pne212066-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="pne212066-cit-0014">
+<string-name name-style="western">
+<surname>Giordano</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edobor</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deindl</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Pain and sedation scales for neonatal and pediatric patients in a preverbal stage of development: a systematic review</article-title>. <source>JAMA Pediatr</source>. <year>2019</year>;<volume>173</volume>(<issue>12</issue>):<fpage>1186</fpage>‐<lpage>1197</lpage>. doi:<pub-id pub-id-type="doi">10.1001/jamapediatrics.2019.3351</pub-id>
+<pub-id pub-id-type="pmid">31609437</pub-id></mixed-citation></ref><ref id="pne212066-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="pne212066-cit-0015">
+<string-name name-style="western">
+<surname>Olsson</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahl</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bengtsson</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>The use and reporting of neonatal pain scales: a systematic review of randomized trials</article-title>. <source>Pain</source>. <year>2021</year>;<volume>162</volume>(<issue>2</issue>):<fpage>353</fpage>‐<lpage>360</lpage>. doi:<pub-id pub-id-type="doi">10.1097/j.pain.0000000000002046</pub-id>
+<pub-id pub-id-type="pmid">32826760</pub-id><pub-id pub-id-type="pmcid">PMC7808360</pub-id></mixed-citation></ref><ref id="pne212066-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="pne212066-cit-0016">
+<string-name name-style="western">
+<surname>McLean</surname>
+<given-names>KR</given-names>
+</string-name>. <article-title>Osteogenesis imperfecta</article-title>. <source>Neonatal Netw</source>. <year>2004</year>;<volume>23</volume>(<issue>2</issue>):<fpage>7</fpage>‐<lpage>14</lpage>. doi:<pub-id pub-id-type="doi">10.1891/0730-0832.23.2.7</pub-id>
+<pub-id pub-id-type="pmid">15077856</pub-id></mixed-citation></ref><ref id="pne212066-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="pne212066-cit-0017">
+<string-name name-style="western">
+<surname>Nghiem</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Louli</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Treherne</surname>
+<given-names>SC</given-names>
+</string-name>, et al. <article-title>Pain experiences of children and adolescents with osteogenesis imperfecta: an integrative review</article-title>. <source>Clin J Pain</source>. <year>2017</year>;<volume>33</volume>(<issue>3</issue>):<fpage>271</fpage>‐<lpage>280</lpage>. doi:<pub-id pub-id-type="doi">10.1097/AJP.0000000000000395</pub-id>
+<pub-id pub-id-type="pmid">27258996</pub-id></mixed-citation></ref><ref id="pne212066-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="pne212066-cit-0018">
+<string-name name-style="western">
+<surname>Zack</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Franck</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Devile</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clark</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Fracture and non‐fracture pain in children with osteogenesis imperfecta</article-title>. <source>Acta Paediatr</source>. <year>2005</year>;<volume>94</volume>(<issue>9</issue>):<fpage>1238</fpage>‐<lpage>1242</lpage>. doi:<pub-id pub-id-type="doi">10.1111/j.1651-2227.2005.tb02082.x</pub-id>
+<pub-id pub-id-type="pmid">16203674</pub-id></mixed-citation></ref><ref id="pne212066-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="pne212066-cit-0019">
+<string-name name-style="western">
+<surname>Hackley</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Merritt</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Osteogenesis imperfecta in the neonate</article-title>. <source>Adv Neonatal Care</source>. <year>2008</year>;<volume>8</volume>(<issue>1</issue>):<fpage>21</fpage>‐<lpage>30</lpage>. doi:<pub-id pub-id-type="doi">10.1097/01.ANC.0000311013.71510.41</pub-id>
+<pub-id pub-id-type="pmid">18300735</pub-id></mixed-citation></ref><ref id="pne212066-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="pne212066-cit-0020">
+<string-name name-style="western">
+<surname>Antoniazzi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zamboni</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lauriola</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Donadi</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adami</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tato</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Early bisphosphonate treatment in infants with severe osteogenesis imperfecta</article-title>. <source>J Pediatr</source>. <year>2006</year>;<volume>149</volume>(<issue>2</issue>):<fpage>174</fpage>‐<lpage>179</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.jpeds.2006.03.013</pub-id>
+<pub-id pub-id-type="pmid">16887429</pub-id></mixed-citation></ref><ref id="pne212066-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="pne212066-cit-0021">
+<string-name name-style="western">
+<surname>Zeitlin</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rauch</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Plotkin</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glorieux</surname>
+<given-names>FH</given-names>
+</string-name>. <article-title>Height and weight development during four years of therapy with cyclical intravenous pamidronate in children and adolescents with osteogenesis imperfecta types I, III, and IV</article-title>. <source>Pediatrics</source>. <year>2003</year>;<volume>111</volume>(<issue>5 Pt 1</issue>):<fpage>1030</fpage>‐<lpage>1036</lpage>. doi:<pub-id pub-id-type="doi">10.1542/peds.111.5.1030</pub-id>
+<pub-id pub-id-type="pmid">12728084</pub-id></mixed-citation></ref><ref id="pne212066-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="pne212066-cit-0022">
+<string-name name-style="western">
+<surname>Munns</surname>
+<given-names>CF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rauch</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Travers</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glorieux</surname>
+<given-names>FH</given-names>
+</string-name>. <article-title>Effects of intravenous pamidronate treatment in infants with osteogenesis imperfecta: clinical and histomorphometric outcome</article-title>. <source>J Bone Miner Res</source>. <year>2005</year>;<volume>20</volume>(<issue>7</issue>):<fpage>1235</fpage>‐<lpage>1243</lpage>. doi:<pub-id pub-id-type="doi">10.1359/JBMR.050213</pub-id>
+<pub-id pub-id-type="pmid">15940378</pub-id></mixed-citation></ref><ref id="pne212066-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="pne212066-cit-0023">
+<string-name name-style="western">
+<surname>Plotkin</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rauch</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bishop</surname>
+<given-names>NJ</given-names>
+</string-name>, et al. <article-title>Pamidronate treatment of severe osteogenesis imperfecta in children under 3 years of age</article-title>. <source>J Clin Endocrinol Metab</source>. <year>2000</year>;<volume>85</volume>(<issue>5</issue>):<fpage>1846</fpage>‐<lpage>1850</lpage>. doi:<pub-id pub-id-type="doi">10.1210/jcem.85.5.6584</pub-id>
+<pub-id pub-id-type="pmid">10843163</pub-id></mixed-citation></ref><ref id="pne212066-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="pne212066-cit-0024">
+<string-name name-style="western">
+<surname>Glorieux</surname>
+<given-names>FH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bishop</surname>
+<given-names>NJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Plotkin</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chabot</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lanoue</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Travers</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Cyclic administration of pamidronate in children with severe osteogenesis imperfecta</article-title>. <source>N Engl J Med</source>. <year>1998</year>;<volume>339</volume>(<issue>14</issue>):<fpage>947</fpage>‐<lpage>952</lpage>. doi:<pub-id pub-id-type="doi">10.1056/NEJM199810013391402</pub-id>
+<pub-id pub-id-type="pmid">9753709</pub-id></mixed-citation></ref><ref id="pne212066-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="pne212066-cit-0025">
+<string-name name-style="western">
+<surname>Munns</surname>
+<given-names>CF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rauch</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mier</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glorieux</surname>
+<given-names>FH</given-names>
+</string-name>. <article-title>Respiratory distress with pamidronate treatment in infants with severe osteogenesis imperfecta</article-title>. <source>Bone</source>. <year>2004</year>;<volume>35</volume>(<issue>1</issue>):<fpage>231</fpage>‐<lpage>234</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.bone.2004.03.008</pub-id>
+<pub-id pub-id-type="pmid">15207762</pub-id></mixed-citation></ref><ref id="pne212066-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="pne212066-cit-0026">
+<string-name name-style="western">
+<surname>Chien</surname>
+<given-names>YH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chu</surname>
+<given-names>SY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hsu</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hwu</surname>
+<given-names>WL</given-names>
+</string-name>. <article-title>Pamidronate treatment of severe osteogenesis imperfecta in a newborn infant</article-title>. <source>J Inherit Metab Dis</source>. <year>2002</year>;<volume>25</volume>(<issue>7</issue>):<fpage>593</fpage>‐<lpage>595</lpage>. doi:<pub-id pub-id-type="doi">10.1023/a:1022099425316</pub-id>
+<pub-id pub-id-type="pmid">12638943</pub-id></mixed-citation></ref><ref id="pne212066-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="pne212066-cit-0027">
+<string-name name-style="western">
+<surname>Tam</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schauer</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Members of the Brittle Bone Disorders Consortium. A multicenter study to evaluate pulmonary function in osteogenesis imperfecta</article-title>. <source>Clin Genet</source>. <year>2018</year>;<volume>94</volume>(<issue>6</issue>):<fpage>502</fpage>‐<lpage>511</lpage>. doi:<pub-id pub-id-type="doi">10.1111/cge.13440</pub-id>
+<pub-id pub-id-type="pmid">30152014</pub-id><pub-id pub-id-type="pmcid">PMC6235719</pub-id></mixed-citation></ref><ref id="pne212066-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="pne212066-cit-0028">
+<string-name name-style="western">
+<surname>Dinges</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ortner</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bollag</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Landau</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Osteogenesis imperfecta: cesarean deliveries in identical twins</article-title>. <source>Int J Obstet Anesth</source>. <year>2015</year>;<volume>24</volume>(<issue>1</issue>):<fpage>64</fpage>‐<lpage>68</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ijoa.2014.07.006</pub-id>
+<pub-id pub-id-type="pmid">25433579</pub-id></mixed-citation></ref><ref id="pne212066-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="pne212066-cit-0029">
+<string-name name-style="western">
+<surname>Gornik‐Wlaszczuk</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Majewski</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szczygiel</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dusiel</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Anaesthesia in children with osteogenesis imperfecta ‐ report of 14 general anaesthetics in three children</article-title>. <source>Anaesthesiol Intensive Ther</source>. <year>2013</year>;<volume>45</volume>(<issue>2</issue>):<fpage>85</fpage>‐<lpage>88</lpage>. doi:<pub-id pub-id-type="doi">10.5603/AIT.2013.0019</pub-id>
+<pub-id pub-id-type="pmid">23877901</pub-id></mixed-citation></ref><ref id="pne212066-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="pne212066-cit-0030">
+<string-name name-style="western">
+<surname>Kostopanagiotou</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coussi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsaroucha</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Voros</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Anaesthesia using a laryngeal mask airway in a patient with osteogenesis imperfecta</article-title>. <source>Anaesthesia</source>. <year>2000</year>;<volume>55</volume>(<issue>5</issue>):<fpage>506</fpage>. doi:<pub-id pub-id-type="doi">10.1046/j.1365-2044.2000.01425-28.x</pub-id>
+<pub-id pub-id-type="pmid">10792892</pub-id></mixed-citation></ref><ref id="pne212066-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="pne212066-cit-0031">
+<string-name name-style="western">
+<surname>Sullivan</surname>
+<given-names>BT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Margalit</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garg</surname>
+<given-names>VS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Njoku</surname>
+<given-names>DB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sponseller</surname>
+<given-names>PD</given-names>
+</string-name>. <article-title>Incidence of fractures from perioperative blood pressure cuff use, tourniquet use, and patient positioning in osteogenesis imperfecta</article-title>. <source>J Pediatr Orthop</source>. <year>2019</year>;<volume>39</volume>(<issue>1</issue>):<elocation-id>e68‐e70</elocation-id>. doi:<pub-id pub-id-type="doi">10.1097/BPO.0000000000001105</pub-id>
+<pub-id pub-id-type="pmid">29189536</pub-id></mixed-citation></ref></ref-list></back></article>

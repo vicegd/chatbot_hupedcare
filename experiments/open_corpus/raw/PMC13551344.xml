@@ -1,0 +1,1112 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="pne270044" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Paediatr Neonatal Pain</journal-id><journal-id journal-id-type="iso-abbrev">Paediatr Neonatal Pain</journal-id><journal-id journal-id-type="pmc-domain-id">4166</journal-id><journal-id journal-id-type="pmc-domain">pneopain</journal-id><journal-id journal-id-type="nlm-id">101777799</journal-id><journal-id journal-id-type="publisher-id">PNE2</journal-id><journal-title-group><journal-title>Paediatric &amp; Neonatal Pain</journal-title></journal-title-group><issn pub-type="epub">2637-3807</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13551344</article-id><article-id pub-id-type="pmcid-ver">PMC13551344.1</article-id><article-id pub-id-type="pmcaid">13551344</article-id><article-id pub-id-type="pmcaiid">13551344</article-id><article-id pub-id-type="pmid">42713151</article-id><article-id pub-id-type="doi">10.1002/pne2.70044</article-id><article-id pub-id-type="publisher-id">PNE270044</article-id><article-id pub-id-type="other">6310406</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Review Article</subject></subj-group></article-categories><title-group><article-title>Pain Management During Neonatal Blood Sampling: An Overview of Systematic Reviews</article-title></title-group><contrib-group><contrib id="pne270044-cr-0001" contrib-type="author"><name name-style="western"><surname>Lord</surname><given-names initials="LG">Libby G.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0007-2562-2905</contrib-id><xref rid="pne270044-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pne270044-cr-0002" contrib-type="author"><name name-style="western"><surname>Harding</surname><given-names initials="JE">Jane E.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2697-1422</contrib-id><xref rid="pne270044-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pne270044-cr-0003" contrib-type="author"><name name-style="western"><surname>Crowther</surname><given-names initials="CA">Caroline A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9079-4451</contrib-id><xref rid="pne270044-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pne270044-cr-0004" contrib-type="author" corresp="yes"><name name-style="western"><surname>Lin</surname><given-names initials="L">Luling</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8448-1504</contrib-id><xref rid="pne270044-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>luling.lin@auckland.ac.nz</email></address></contrib></contrib-group><aff id="pne270044-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Liggins Institute, University of Auckland</institution>
+<city>Auckland</city>
+<country country="NZ">New Zealand</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break />
+Luling Lin (<email>luling.lin@auckland.ac.nz</email>)<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>08</day><month>9</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2026</year></pub-date><volume>8</volume><issue seq="70">3</issue><issue-id pub-id-type="pmc-issue-id">517203</issue-id><issue-id pub-id-type="doi">10.1002/pne2.v8.3</issue-id><elocation-id>e70044</elocation-id><history><date date-type="rev-recd"><day>31</day><month>7</month><year>2026</year></date><date date-type="received"><day>20</day><month>11</month><year>2025</year></date><date date-type="accepted"><day>13</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>08</day><month>09</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>09</day><month>09</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-09 15:10:38.920"><day>09</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Paediatric and Neonatal Pain</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="PNE2-8-e70044.pdf" /><self-uri content-type="pdf" ns1:href="file:PNE2-8-e70044.pdf" /><abstract><title>ABSTRACT</title><p>This overview of systematic reviews aimed to identify effective pain management strategies for neonatal blood sampling. Searches were conducted in four databases from 2014 to April 2026. Eligible studies were systematic reviews including randomized or quasi‐randomized controlled trials assessing pain management in neonates during blood sampling. Reviews were required to have searched at least two databases within the past 10 years, reported their search strategy, and conducted a risk‐of‐bias assessment. The search identified 2463 records; 22 reviews (13 Cochrane and two non‐Cochrane pairwise reviews, and seven network meta‐analyses) met inclusion criteria. Interventions evaluated included opioids, paracetamol, topical anesthetics, breastfeeding or breastmilk, sucrose, music medicine, acupuncture, and other non‐pharmacological methods. Sucrose with or without non‐nutritive sucking was effective in reducing pain scores during heel pricks in preterm and term neonates (mean difference −1.74, 95% confidence interval [−2.11, −1.37], moderate‐certainty). Skin‐to‐skin contact also reduced pain scores compared with control (mean difference −3.47 [−5.55, −1.38], moderate‐certainty). Recent network meta‐analyses generally supported parent‐led interventions and oral sweet solutions as the most effective strategies. Breastfeeding, supplemental breastmilk, acupuncture, and light reduction were promising but require further evidence. For other interventions, evidence was insufficient to draw conclusions. Evidence from systematic reviews and network meta‐analyses indicates that sucrose and skin‐to‐skin contact effectively reduce procedural pain in neonates. Parent‐led and other non‐pharmacological interventions, including breastfeeding, also appear beneficial and should increasingly be considered part of family‐centred neonatal pain care where feasible.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="pne270044-kwd-0001">breast feeding</kwd><kwd id="pne270044-kwd-0002">infant</kwd><kwd id="pne270044-kwd-0003">kangaroo‐mother care method</kwd><kwd id="pne270044-kwd-0004">newborn</kwd><kwd id="pne270044-kwd-0005">pain</kwd><kwd id="pne270044-kwd-0006">prevention and control</kwd><kwd id="pne270044-kwd-0007">sucrose</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Health Research Council of New Zealand</institution><institution-id institution-id-type="doi">10.13039/501100001505</institution-id></institution-wrap>
+</funding-source><award-id>19/690</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Aotearoa Foundation</institution><institution-id institution-id-type="doi">10.13039/501100021732</institution-id></institution-wrap>
+</funding-source><award-id>9909494</award-id></award-group></funding-group><counts><fig-count count="1" /><table-count count="2" /><page-count count="21" /><word-count count="12400" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.7 mode:remove_FC converted:08.09.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="pne270044-body-0001"><sec id="pne270044-sec-0001"><label>1</label><title>Introduction</title><p>Neonatal hypoglycaemia is a common condition affecting up to 15% of newborns [<xref rid="pne270044-bib-0001" ref-type="bibr">1</xref>]. Severe or symptomatic episodes have been associated with poorer neurodevelopmental outcomes in later childhood [<xref rid="pne270044-bib-0002" ref-type="bibr">2</xref>, <xref rid="pne270044-bib-0003" ref-type="bibr">3</xref>]. Standard clinical practice is to monitor blood glucose concentrations in at‐risk neonates to determine treatment needs [<xref rid="pne270044-bib-0004" ref-type="bibr">4</xref>]. Blood samples for this purpose are usually collected by heel prick [<xref rid="pne270044-bib-0004" ref-type="bibr">4</xref>].</p><p>Heel pricks are painful [<xref rid="pne270044-bib-0005" ref-type="bibr">5</xref>, <xref rid="pne270044-bib-0006" ref-type="bibr">6</xref>] and pain may be associated with adverse neurodevelopment in preterm neonates [<xref rid="pne270044-bib-0007" ref-type="bibr">7</xref>]. Further, neonates at risk of hypoglycaemia typically undergo multiple tests. One study reported medians of 9 (range 1–22) tests in at‐risk infants [<xref rid="pne270044-bib-0008" ref-type="bibr">8</xref>], and another reported means of 7.8 in hypoglycaemic infants and 3.8 in those who were not [<xref rid="pne270044-bib-0009" ref-type="bibr">9</xref>].</p><p>As painful blood sampling procedures are currently unavoidable, strategies to minimize neonatal pain are essential. Increasing emphasis has been placed on parent‐led and other non‐pharmacological approaches that support the biopsychosocial and emotional wellbeing of both infants and families [<xref rid="pne270044-bib-0010" ref-type="bibr">10</xref>]. However, the implementation of these interventions may be influenced by healthcare system, organizational, and clinical practice factors [<xref rid="pne270044-bib-0011" ref-type="bibr">11</xref>]. This overview therefore reviewed systematic reviews of pain management for neonates during blood sampling to identify effective strategies.</p><p>Since neonates are non‐verbal, pain must be assessed using physiological or behavioral indicators [<xref rid="pne270044-bib-0012" ref-type="bibr">12</xref>]. Validated scales include the Premature Neonate Pain Profile (PIPP) [<xref rid="pne270044-bib-0013" ref-type="bibr">13</xref>, <xref rid="pne270044-bib-0014" ref-type="bibr">14</xref>], the Neonatal Pain Scale (NIPS) [<xref rid="pne270044-bib-0015" ref-type="bibr">15</xref>], the Douleur Aiguë Nouveau‐né (DAN) scale [<xref rid="pne270044-bib-0016" ref-type="bibr">16</xref>], the Neonatal Facial Coding System (NFCS) [<xref rid="pne270044-bib-0017" ref-type="bibr">17</xref>] and the Neonatal Pain, Agitation and Sedation Scale (N‐PASS) [<xref rid="pne270044-bib-0018" ref-type="bibr">18</xref>].</p><p>Pain may be measured during the procedure (reactivity) or after it (response), or as a physiological change from baseline. Indicators include heart rate, respiratory rate, oxygen saturation, blood pressure, cerebral oxygenation (near‐infrared spectroscopy), brain activity (electroencephalography), and hormonal responses such as salivary cortisol [<xref rid="pne270044-bib-0019" ref-type="bibr">19</xref>, <xref rid="pne270044-bib-0020" ref-type="bibr">20</xref>].</p></sec><sec sec-type="methods" id="pne270044-sec-0002"><label>2</label><title>Methods</title><p>This overview of systematic reviews followed Chapter V of the Cochrane Handbook for Systematic Reviews of Interventions [<xref rid="pne270044-bib-0021" ref-type="bibr">21</xref>] and was registered prospectively on PROSPERO (CRD42023474078). The protocol is available in Appendix <xref rid="pne270044-supitem-0001" ref-type="supplementary-material">S1</xref>.</p><p>We searched Ovid MEDLINE, Ovid Embase, CINAHL Complete and the Cochrane Database of Systematic Reviews from inception to 27 August 2025 and updated on 20 April 2026 (Appendix <xref rid="pne270044-supitem-0001" ref-type="supplementary-material">S2</xref> for search strategies). Eligible systematic reviews included only evidence from randomized controlled trials (RCTs) and/or quasi‐RCTs, reported their search strategy, searched at least two databases, assessed risk‐of‐bias, and conducted searches after 2013. No language restrictions were applied. Both Cochrane and non‐Cochrane reviews were included if they involved neonates (up to 28 days of age or study defined) undergoing blood sampling, with any pain‐reducing intervention (pharmacological or non‐pharmacological) compared with standard care, placebo, or no intervention. The primary outcome was validated composite pain scores (Appendix <xref rid="pne270044-supitem-0001" ref-type="supplementary-material">S3</xref>) during or after the procedure. Secondary outcomes included physiological measures, adverse effects, parent or clinician satisfaction, and cost of the intervention (review‐defined). Network meta‐analyses (NMAs) were additionally considered because of their increasing prominence in neonatal pain research and their ability to provide comparative estimates across multiple interventions. Although NMAs may include intervention‐versus‐intervention comparisons beyond the original scope of direct intervention‐versus‐control comparisons, they were included if they incorporated at least one comparison between an intervention and standard care, placebo, or no intervention in neonatal procedural pain populations. Given the substantial overlap in primary trials between the pairwise systematic reviews and NMAs, NMA findings were interpreted narratively as complementary comparative evidence providing treatment rankings.</p><p>Two reviewers (LL and LGL) independently screened titles, abstracts, and full‐text articles in Covidence [<xref rid="pne270044-bib-0022" ref-type="bibr">22</xref>]. Overlapping reviews were resolved by prioritizing Cochrane reviews for methodological rigor. For skin‐to‐skin contact, the 2017 Cochrane review was supplemented with newer trials from the recent search. Data were extracted independently into prespecified forms: one for systematic reviews and another for additional primary trials. Extracted data included outcomes, search methods, interventions, analyses, subgroups, risk of bias, GRADE assessment, funding, inclusion criteria, number and location of studies, and procedure types. Where meta‐analysis was absent, narrative synthesis was used. Certainty of evidence was assessed using GRADE [<xref rid="pne270044-bib-0023" ref-type="bibr">23</xref>], extracted from the reviews or reassessed when not reported. We also reviewed the study authors' interpretation of the magnitude of effect, using recommendations from the Cochrane Handbook [<xref rid="pne270044-bib-0024" ref-type="bibr">24</xref>].</p><p>Methodological quality of the systematic reviews was appraised independently by two reviewers using AMSTAR2 [<xref rid="pne270044-bib-0025" ref-type="bibr">25</xref>], assessing domains including research question clarity, protocol specification, duplicate processes, search strategy, study description, risk‐of‐bias handling, funding reporting, synthesis methods, and conflicts of interest. Discrepancies were resolved through discussion. Methodological quality was not formally assessed for the included NMAs because existing appraisal tools may not adequately capture methodological considerations specific to NMAs. Instead, characteristics of the included NMAs, including network characteristics, risk of bias assessments, and certainty of evidence assessments, were described narratively.</p><p>Meta‐analysis was performed in RevMan 5.4 using a random‐effects model. Mean differences (MDs) or standardized mean differences (SMDs) with 95% confidence intervals (CIs) were reported for continuous outcomes, and relative risks (RRs) for dichotomous outcomes. A <italic toggle="yes">p</italic> value &lt; 0.05 was considered statistically significant. Narrative summaries were provided where meta‐analysis was not feasible.</p></sec><sec sec-type="results" id="pne270044-sec-0003"><label>3</label><title>Results</title><p>The search identified 2463 records. After removing duplicates, 1718 titles/abstracts and 142 full texts were screened. Twenty‐two reviews met the inclusion criteria including 13 Cochrane [<xref rid="pne270044-bib-0026" ref-type="bibr">26</xref>, <xref rid="pne270044-bib-0027" ref-type="bibr">27</xref>, <xref rid="pne270044-bib-0028" ref-type="bibr">28</xref>, <xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>, <xref rid="pne270044-bib-0030" ref-type="bibr">30</xref>, <xref rid="pne270044-bib-0031" ref-type="bibr">31</xref>, <xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>, <xref rid="pne270044-bib-0033" ref-type="bibr">33</xref>, <xref rid="pne270044-bib-0034" ref-type="bibr">34</xref>, <xref rid="pne270044-bib-0035" ref-type="bibr">35</xref>, <xref rid="pne270044-bib-0036" ref-type="bibr">36</xref>, <xref rid="pne270044-bib-0037" ref-type="bibr">37</xref>] and two non‐Cochrane [<xref rid="pne270044-bib-0038" ref-type="bibr">38</xref>, <xref rid="pne270044-bib-0039" ref-type="bibr">39</xref>] pairwise reviews, and seven NMAs [<xref rid="pne270044-bib-0040" ref-type="bibr">40</xref>, <xref rid="pne270044-bib-0041" ref-type="bibr">41</xref>, <xref rid="pne270044-bib-0042" ref-type="bibr">42</xref>, <xref rid="pne270044-bib-0043" ref-type="bibr">43</xref>, <xref rid="pne270044-bib-0044" ref-type="bibr">44</xref>, <xref rid="pne270044-bib-0045" ref-type="bibr">45</xref>, <xref rid="pne270044-bib-0046" ref-type="bibr">46</xref>] (Figure <xref rid="pne270044-fig-0001" ref-type="fig">1</xref>), that included 8–105 RCTs with 506–7049 participants. Interventions assessed included opioids, paracetamol, topical anesthetics, breastfeeding or breast milk, sucrose, music, acupuncture, and other non‐pharmacological approaches (Table <xref rid="pne270044-tbl-0001" ref-type="table">1</xref> for pairwise reviews and Appendix <xref rid="pne270044-supitem-0001" ref-type="supplementary-material">S1</xref> for NMAs). Only skin‐to‐skin contact had sufficient data for meta‐analysis beyond the 2017 Cochrane review.</p><fig position="float" fig-type="FIGURE" id="pne270044-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>PRISMA flow diagram of selected systematic reviews.</p></caption><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="PNE2-8-e70044-g001.webp" /></fig><table-wrap position="float" id="pne270044-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Characteristics of included reviews.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Author/year</th><th align="center" valign="bottom" rowspan="1" colspan="1">Intervention</th><th align="center" valign="bottom" rowspan="1" colspan="1">Date of search</th><th align="center" valign="bottom" rowspan="1" colspan="1">Number of included trials (design, publication years and procedures)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Number of participants in included trials</th><th align="center" valign="bottom" rowspan="1" colspan="1">Study risk of bias assessments</th><th align="center" valign="bottom" rowspan="1" colspan="1">AMSTAR 2 rating</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Bertol 2025</td><td align="center" valign="top" rowspan="1" colspan="1">Human milk odor</td><td align="center" valign="top" rowspan="1" colspan="1">July 2025</td><td align="center" valign="top" rowspan="1" colspan="1">8 RCTs</td><td align="center" valign="top" rowspan="1" colspan="1">451</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Bias from randomization process: 8 RCT low, 0 RCT some concern, 0 RCT high risk</p>
+<p>Bias due to deviations from intended interventions: 6 RCT low, 2 RCT unclear risk, 0 RCT high risk</p>
+<p>Bias due to missing outcome data: 8 RCT low, 0 RCT some concern, 0 RCT high risk</p>
+<p>Bias in measurement of the outcomes: 6 RCT low, 0 RCT some concern, 2 RCT high risk</p>
+<p>Bias in selection of the reported result: 8 RCT low, 0 RCT some concern, 0 RCT high risk</p>
+<p>Overall risk of bias: 6 RCT low, 0 RCT some concern, 2 RCT high risk</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Moderate</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bueno 2026</td><td align="center" valign="top" rowspan="1" colspan="1">Sucrose</td><td align="center" valign="top" rowspan="1" colspan="1">July 2025</td><td align="center" valign="top" rowspan="1" colspan="1">29 RCTs (all are venepuncture, including cross‐over and cluster RCTs)</td><td align="center" valign="top" rowspan="1" colspan="1">2764</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Sequence generation: 29 RCT low, 0 RCT unclear risk, 0 RCT high risk</p>
+<p>Allocation concealment: 15 RCT low risk, 14 RCT unclear risk, 0 RCT high risk</p>
+<p>Blinding (participants and personnel): 12 RCT low risk, 15 RCT unclear risk, 2 RCT high risk</p>
+<p>Blinding (outcome assessors): 24 RCT low risk, 4 RCT unclear risk, 1 RCT high risk</p>
+<p>Incomplete outcome data: 29 RCT low, 0 RCT unclear risk, 0 RCT high risk</p>
+<p>Selective reporting: 7 RCT low risk, 22 RCT unclear risk, 0 RCT high risk</p>
+<p>Other: 22 RCT low risk, 3 RCT unclear risk, 2 RCT high risk</p>
+<p>Overall: Not reported</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cabano 2025</td><td align="center" valign="top" rowspan="1" colspan="1">Acupuncture</td><td align="center" valign="top" rowspan="1" colspan="1">August 2023</td><td align="center" valign="top" rowspan="1" colspan="1">11 RCTs (only 7 compare acupuncture to placebo or no treatment so are eligible for our review, these all focus on heel lance)</td><td align="center" valign="top" rowspan="1" colspan="1">521</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Sequence generation: 4 RCT low risk, 4 RCT unclear risk, 0 RCT high risk</p>
+<p>Allocation concealment: 7 RCT low risk, 1 RCT unclear risk, 0 RCT high risk</p>
+<p>Blinding (participants and personnel): 4 RCT low risk, 4 RCT unclear risk, 0 RCT high risk</p>
+<p>Blinding (outcome assessors): 5 RCT low risk, 3 RCT unclear risk, 0 RCT high risk</p>
+<p>Incomplete outcome data: 6 RCT low risk, 1 RCT unclear risk, 1 RCT high risk</p>
+<p>Selective reporting: 2 RCT low risk, 6 RCT unclear risk, 0 RCT high risk</p>
+<p>Other: 7 RCT low risk, 0 RCT unclear risk, 1 RCT high risk</p>
+<p>Overall: Not reported</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Costa 2022</td><td align="center" valign="top" rowspan="1" colspan="1">Music‐based interventions</td><td align="center" valign="top" rowspan="1" colspan="1">July 2021</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>39 RCTs (only 10 involving blood sampling)</p>
+<p>2003–2021</p>
+<p>7 heel prick</p>
+<p>2 venipuncture</p>
+<p>1 “blood sampling”</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">595</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Joanna Briggs Institute Critical Appraisal Checklist for Randomized Controlled Trials was used rather than Cochrane Risk of Bias, further breakdown of different aspects of the checklist can be found in the supplement of Costa et al. [<xref rid="pne270044-bib-0039" ref-type="bibr">39</xref>].</p>
+<p>Overall: 8 RCT low risk, 1 RCT moderate risk, 1 RCT high risk</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Critically low</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Foster 2017</td><td align="center" valign="top" rowspan="1" colspan="1">Topical anesthesia</td><td align="center" valign="top" rowspan="1" colspan="1">May 2016</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>8 RCTs</p>
+<p>1995–2008</p>
+<p>3 heel prick</p>
+<p>3 venipuncture</p>
+<p>2 other (lumbar puncture, injection)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">506</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Sequence generation: 4 RCT low risk, 4 RCT unclear risk, 0 RCT high risk</p>
+<p>Allocation concealment: 8 RCT low risk, 0 RCT unclear risk, 0 RCT high risk</p>
+<p>Blinding (participants and personnel): 7 RCT low risk, 0 RCT unclear risk, 1 RCT high risk</p>
+<p>Blinding (outcome assessors): 5 RCT low risk, 2 RCT unclear risk, 0 RCT high risk, 1 RCT not assessed</p>
+<p>Incomplete outcome data: 6 RCT low risk, 2 RCT unclear risk, 0 RCT high risk</p>
+<p>Selective reporting: 1 RCT low risk, 7 RCT unclear risk, 0 RCT high risk</p>
+<p>Other: 7 RCT low risk, 0 RCT unclear risk, 1 RCT high risk</p>
+<p>Overall: Not reported</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Moderate</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Johnston 2017</td><td align="center" valign="top" rowspan="1" colspan="1">Skin‐to‐skin contact</td><td align="center" valign="top" rowspan="1" colspan="1">February 2017</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>25 RCTs and quasi‐RCTs</p>
+<p>2000–2015</p>
+<p>19 heel prick</p>
+<p>1 heel prick and venipuncture</p>
+<p>5 other (injection, “vaccination”, tape removal)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">2001</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Sequence generation: 14 RCT low risk, 10 RCT unclear risk, 1 RCT high risk</p>
+<p>Allocation concealment: 9 RCT low risk, 15 RCT unclear risk, 1 RCT high risk</p>
+<p>Blinding (participants and personnel, outcome assessors): 6 RCT low risk, 12 RCT unclear risk, 7 RCT high risk</p>
+<p>Incomplete outcome data: 18 RCT low risk, 6 RCT unclear risk, 1 RCT high risk</p>
+<p>Selective reporting: 21 RCT low risk, 2 RCT unclear risk, 2 RCT high risk</p>
+<p>Other: 13 RCT low risk, 7 RCT unclear risk, 4 RCT high risk</p>
+<p>1 RCT not reported</p>
+<p>Overall: Not reported</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Moderate</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kinoshita 2023</td><td align="center" valign="top" rowspan="1" colspan="1">Opioids (primarily morphine, fentanyl and remifentanil)</td><td align="center" valign="top" rowspan="1" colspan="1">December 2021</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>13 RCTs and quasi‐RCTs</p>
+<p>1991–2021</p>
+<p>2 heel prick</p>
+<p>1 heel prick and ROP exam</p>
+<p>10 other (ROP exam or laser treatment, central catheter placement, routine care procedures and tracheal suction, lumbar puncture)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">823</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Sequence generation: 8 studies low risk, 5 studies unclear risk, 0 studies high risk</p>
+<p>Allocation concealment: 11 studies low risk, 2 studies unclear risk, 0 studies high risk</p>
+<p>Blinding (participants and personnel): 7 studies low risk, 2 studies unclear risk, 4 studies high risk</p>
+<p>Blinding (outcome assessors): 11 study low risk, 2 studies unclear risk, 0 studies high risk</p>
+<p>Incomplete outcome data: 12 studies low risk, 1 study unclear risk, 0 studies high risk</p>
+<p>Selective reporting: 8 studies low risk, 5 studies unclear risk, 0 studies high risk</p>
+<p>Other: 10 studies low risk, 3 studies unclear risk, 0 studies high risk</p>
+<p>Overall: Not reported</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Ohlsson 2020</td><td align="center" valign="top" rowspan="1" colspan="1">Paracetamol (acetaminophen)</td><td align="center" valign="top" rowspan="1" colspan="1">May 2016</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>9 RCTs</p>
+<p>5 heel prick</p>
+<p>1998–2009</p>
+<p>4 other (Eye examination)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">728</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Sequence generation: 9 RCT low risk</p>
+<p>Allocation concealment: 8 RCT low risk, 1 RCT unclear risk</p>
+<p>Blinding (participants and personnel): 8 RCT low risk, 1 RCT unclear risk</p>
+<p>Blinding (outcome assessors): 9 RCT low risk</p>
+<p>Incomplete outcome data: 9 RCT low risk, 1 RCT high risk</p>
+<p>Selective reporting: 2 RCT low risk, 7 RCT unclear risk</p>
+<p>Other: 9 RCT low risk</p>
+<p>Overall: 9 RCT low</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pillai Riddell 2023</td><td align="center" valign="top" rowspan="1" colspan="1">Nonpharmacological, excluding kangaroo care, sucrose, breastfeeding/breast milk, music.</td><td align="center" valign="top" rowspan="1" colspan="1">July 2022</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>105 RCTs conducted in neonates (preterm or full term)</p>
+<p>1982–2015</p>
+<p>63 heel prick</p>
+<p>15 venipuncture</p>
+<p>3 unspecified blood sampling procedure</p>
+<p>25 other (vaccine/vitamin needle, diaper change, endotracheal suctioning, weighing, ROP screening, peripheral cannulation, orogastric tube insertion)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1" /><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Sequence generation: 80 RCT low risk, 19 RCT unclear risk, 6 RCT high risk</p>
+<p>Allocation concealment: 30 RCT low risk, 56 RCT unclear risk, 19 RCT high risk</p>
+<p>Blinding (participants and personnel): 18 RCT low risk, 28 RCT unclear risk, 59 RCT high risk</p>
+<p>Blinding (outcome assessors): 29 RCT low risk, 32 RCT unclear risk, 44 RCT high risk</p>
+<p>Incomplete outcome data: 78 RCT low risk, 16 RCT unclear risk, 11 RCT high risk</p>
+<p>Selective reporting: 26 RCT low risk, 79 RCT unclear risk, 0 RCT high risk</p>
+<p>Other: 98 RCT low risk, 3 RCT unclear risk, 4 RCT high risk</p>
+<p>Overall: 1 RCT low risk, 25 RCT unclear risk, 79 RCT high risk</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Shah 2023</td><td align="center" valign="top" rowspan="1" colspan="1">Breastfeeding or breast milk</td><td align="center" valign="top" rowspan="1" colspan="1">August 2022</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>66 RCT</p>
+<p>1997–2022</p>
+<p>39 heel prick</p>
+<p>11 venipuncture</p>
+<p>16 other (vaccination, ROP exam, suctioning, tape removal)</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">&gt; 6200</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Sequence generation: 40 RCT low risk, 24 RCT unclear risk, 2 RCT high risk</p>
+<p>Allocation concealment: 36 RCT low risk, 21 RCT unclear risk, 9 RCT high risk</p>
+<p>Blinding (participants and personnel): 21 RCT low risk, 24 RCT unclear risk, 21 RCT high risk</p>
+<p>Blinding (outcome assessors): 33 RCT low risk, 14 RCT unclear risk, 19 RCT high risk</p>
+<p>Incomplete outcome data: 59 RCT low risk, 2 RCT unclear risk, 5 RCT high risk</p>
+<p>Selective reporting: 61 RCT low risk, 1 RCT unclear risk, 4 RCT high risk</p>
+<p>Other: 2 RCT low risk, 64 RCT unclear risk, 0 RCT high risk</p>
+<p>Overall: Not reported</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Stevens 2016</td><td align="center" valign="top" rowspan="1" colspan="1">Sucrose</td><td align="center" valign="top" rowspan="1" colspan="1">February 2016</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>74 RCTs</p>
+<p>1993–2016</p>
+<p>38 heel prick</p>
+<p>9 venipuncture</p>
+<p>1 heel prick and venipuncture</p>
+<p>1 arterial puncture</p>
+<p>25 other (injection, bladder catheterisation, tube insertion, ROP exam, circumcision, multiple painful procedures)</p>
+<p>Extracted the 2 venipuncture studies with eligible outcomes</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">7049</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Sequence generation: 2 RCT low risk, 0 RCT unclear risk, 0 RCT high risk</p>
+<p>Allocation concealment: 2 RCT low risk, 0 RCT unclear risk, 0 RCT high risk</p>
+<p>Blinding (participants and personnel): 1 RCT low risk, 1 RCT unclear, 0 RCT high risk</p>
+<p>Blinding (outcome assessors): 1 RCT low risk, 1 RCT unclear, 0 RCT high risk</p>
+<p>Incomplete outcome data: 2 RCT low risk, 0 RCT unclear risk, 0 RCT high risk</p>
+<p>Selective reporting: 0 RCT low risk, 2 RCT unclear risk, 0 RCT high risk</p>
+<p>Other: 2 RCT low risk, 0 RCT unclear risk, 0 RCT high risk</p>
+<p>Overall: Not reported</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Yamada 2023</td><td align="center" valign="top" rowspan="1" colspan="1">Sucrose for heel prick</td><td align="center" valign="top" rowspan="1" colspan="1">February 2022</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>55 RCT</p>
+<p>1995–2021</p>
+<p>51 heel prick</p>
+<p>1 heel prick and venipuncture</p>
+<p>4 multiple painful procedures</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">6273</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Sequence generation: 35 RCT low risk, 20 RCT unclear risk, 0 RCT high risk</p>
+<p>Allocation concealment: 24 RCT low risk, 18 RCT unclear risk, 13 RCT high risk</p>
+<p>Blinding (participants and personnel): 25 RCT low risk, 10 RCT unclear risk, 20 RCT high risk</p>
+<p>Blinding (outcome assessors): 25 RCT low risk, 10 RCT unclear risk, 20 RCT high risk</p>
+<p>Incomplete outcome data: 44 RCT low risk, 7 RCT unclear risk, 4 RCT high risk</p>
+<p>Selective reporting: 13 RCT low risk, 41 RCT unclear risk, 1 RCT high risk</p>
+<p>Other: 53 RCT low risk, 2 RCT unclear risk, 0 RCT high risk</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr></tbody></table><table-wrap-foot id="pne270044-ntgp-0001"><fn id="pne270044-note-0001"><p>Abbreviations: RCT, randomized controlled trial; ROP, retinopathy of prematurity.</p></fn></table-wrap-foot></table-wrap><p>Based on AMSTAR2, eight reviews were high quality [<xref rid="pne270044-bib-0026" ref-type="bibr">26</xref>, <xref rid="pne270044-bib-0027" ref-type="bibr">27</xref>, <xref rid="pne270044-bib-0030" ref-type="bibr">30</xref>, <xref rid="pne270044-bib-0031" ref-type="bibr">31</xref>, <xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>, <xref rid="pne270044-bib-0033" ref-type="bibr">33</xref>, <xref rid="pne270044-bib-0034" ref-type="bibr">34</xref>, <xref rid="pne270044-bib-0035" ref-type="bibr">35</xref>], two moderate [<xref rid="pne270044-bib-0028" ref-type="bibr">28</xref>, <xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>], one low [<xref rid="pne270044-bib-0038" ref-type="bibr">38</xref>] and one critically low [<xref rid="pne270044-bib-0039" ref-type="bibr">39</xref>] (Table <xref rid="pne270044-tbl-0002" ref-type="table">2</xref>). Two reviews could not be assessed due to lack of relevant or usable data [<xref rid="pne270044-bib-0036" ref-type="bibr">36</xref>, <xref rid="pne270044-bib-0037" ref-type="bibr">37</xref>].</p><table-wrap position="float" id="pne270044-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Results of assessment of the methodological quality of systematic reviews using AMSTAR2.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Review ID</th><th align="center" valign="bottom" rowspan="1" colspan="1">Research questions and inclusion criteria include the components of PICO?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Review methods established prior to conduct of review and any significant protocol deviations reported?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Explanation of selection of study designs for inclusion?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Comprehensive literature search strategy?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Study selection performed in duplicate?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Data extraction performed in duplicate?</th><th align="center" valign="bottom" rowspan="1" colspan="1">List of excluded studies provided, and inclusions justified?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Description of included studies in adequate detail</th><th align="center" valign="bottom" rowspan="1" colspan="1">Satisfactory technique for assessing risk‐of‐bias of included studies?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Reported on sources of funding for included studies?</th><th align="center" valign="bottom" rowspan="1" colspan="1">If meta‐analysis performed, appropriate methods used for statistical combination of results?</th><th align="center" valign="bottom" rowspan="1" colspan="1">If meta‐analysis performed, was potential impact of RoB in individual studies on results of meta‐analysis/other evidence synthesis assessed?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Accounted for RoB in individual studies when interpreting/discussing results of review?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Provided satisfactory explanation and discussion of heterogeneity in results</th><th align="center" valign="bottom" rowspan="1" colspan="1">If meta‐analysis performed, was adequate investigation into publication bias carried out and likely impact on results discussed?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Potential conflicts of interest of review authors reported (including funding)?</th><th align="center" valign="bottom" rowspan="1" colspan="1">Overall</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Bertol 2026</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Partial Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Low</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bueno 2026</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cabano 2025</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Costa 2022</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Partial Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">Partial yes</td><td align="center" valign="top" rowspan="1" colspan="1">Partial yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">N/A</td><td align="center" valign="top" rowspan="1" colspan="1">N/A</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">N/A</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Critically low</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Foster 2017</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Moderate</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Johnston 2017</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Partial Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Moderate</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kinoshita 2023</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Ohlsson 2020</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Partial Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pillai Riddell 2023</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Partial Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Shah 2023</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Stevens 2016</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">No</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Yamada 2023</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Partial Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">Yes</td><td align="center" valign="top" rowspan="1" colspan="1">High</td></tr></tbody></table><table-wrap-foot id="pne270044-ntgp-0002"><fn id="pne270044-note-0002"><p>Abbreviation: RoB, risk of bias.</p></fn></table-wrap-foot></table-wrap><p>The <styled-content style="fixed-case" toggle="no">NMAs</styled-content> incorporated both direct and indirect comparisons using Bayesian or frequentist approaches, with treatment ranking methods such as <styled-content style="fixed-case" toggle="no">SUCRA</styled-content> or P‐scores. Risk of bias assessments were conducted using the Cochrane Risk of Bias tool. However, six of the seven <styled-content style="fixed-case" toggle="no">NMAs</styled-content> applied <styled-content style="fixed-case" toggle="no">ROB</styled-content> 2 at the study level by assigning overall study judgments, rather than conducting outcome‐specific assessments as recommended by <styled-content style="fixed-case" toggle="no">ROB</styled-content> 2 guidance [<xref rid="pne270044-bib-0047" ref-type="bibr">47</xref>]. Most reviews reported predominantly low risk or some concerns, although several identified substantial proportions of studies at high risk of bias. Certainty of evidence assessments were variably undertaken using <styled-content style="fixed-case" toggle="no">GRADE</styled-content> for <styled-content style="fixed-case" toggle="no">NMA</styled-content> or <styled-content style="fixed-case" toggle="no">CINeMA</styled-content> frameworks, with certainty ranging from high to very low across interventions and outcomes, while three <styled-content style="fixed-case" toggle="no">NMAs</styled-content> did not formally assess certainty of evidence. In general, evidence certainty was downgraded because of imprecision, inconsistency, heterogeneity, incoherence, and within‐study bias, with only a limited number of interventions supported by moderate‐ or high‐certainty evidence (Appendix <xref rid="pne270044-supitem-0001" ref-type="supplementary-material">S4</xref>).</p><sec id="pne270044-sec-0004"><label>3.1</label><title>Effective Interventions</title><sec id="pne270044-sec-0005"><label>3.1.1</label><title>Sucrose</title><sec id="pne270044-sec-0006"><label>3.1.1.1</label><title>Primary Outcome</title><sec id="pne270044-sec-0007"><label>3.1.1.1.1</label><title>Heel Prick [<xref rid="pne270044-bib-0035" ref-type="bibr">35</xref>]</title><p>
+<italic toggle="yes">During Procedure:</italic> No data reported.</p><p>
+<italic toggle="yes">After Procedure:</italic> In preterm and term neonates, sucrose with or without nonnutritive sucking likely reduced PIPP scores at 30 s (MD −1.74, 95% CI [−2.11, −1.37], moderate‐certainty) and 60 s (MD –2.14 [−3.34, −0.94], moderate‐certainty) compared to control. In subgroup analysis, this effect was seen for preterm infants at 30 s (MD –1.88 [−2.32, −1.44], low‐certainty), but there was little to no effect in term infants at 30 s (MD −0.87 [−1.8, 0.06], low‐certainty).</p><p>The evidence is very uncertain about the effect of sucrose with or without nonnutritive sucking on DAN scores at 30 s after heel lancing in term neonates (MD –1.90 [−8.58, 4.78]).</p><p>Compared to water, sucrose with or without nonnutritive sucking likely reduced NIPS score immediately after heel prick in term neonates (MD −2.00 [−2.42, −1.58], moderate‐certainty).</p><p>The earlier Cochrane review by Stevens et al. [<xref rid="pne270044-bib-0034" ref-type="bibr">34</xref>] included heel prick studies prior to the updated review by Yamada et al. [<xref rid="pne270044-bib-0035" ref-type="bibr">35</xref>], with narrative reporting from five additional studies comparing sucrose to control. All reported reduced pain with sucrose: one showed lower NIPS scores 1 min after the procedure in preterm neonates, three reported reduced behavioral scores (facial expressions and presence of cry), and one found reduced mean PIPP scores.</p></sec><sec id="pne270044-sec-0008"><label>3.1.1.1.2</label><title>Venipuncture [<xref rid="pne270044-bib-0026" ref-type="bibr">26</xref>]</title><p>
+<italic toggle="yes">During Procedure:</italic> In both preterm and term neonates, sucrose (with or without nonnutritive sucking) probably reduces pain intensity scores during and shortly after venepuncture (SMD −0.82 [−1.02, −0.63], moderate‐certainty).</p><p>
+<italic toggle="yes">After Procedure:</italic> Sucrose with nonnutritive sucking resulted in lower pain intensity scores 1 min after venepuncture (MD −9.15, [−9.91, −8.39], high‐certainty). Sucrose with or without nonnutritive sucking resulted in lower pain intensity scores (measured by NIPS and PIPP) at 1 min after venepuncture in two studies. The evidence is uncertain about the effect of sucrose (20%–24%) without nonnutritive sucking on pain intensity scores 2 min after venepuncture (SMD −0.99, [−1.31, −0.68], very low‐certainty).</p></sec></sec><sec id="pne270044-sec-0009"><label>3.1.1.2</label><title>Secondary Outcomes</title><sec id="pne270044-sec-0010"><label>3.1.1.2.1</label><title>Heel Prick [<xref rid="pne270044-bib-0035" ref-type="bibr">35</xref>]</title><p>Evidence suggests that sucrose compared to control results in little to no difference in heart rate (MD 2.21 bpm [−3.95, 8.37]), respiratory rate (MD –1.00 rpm [−7.64, 5.64]), oxygen saturation (MD –5.00% [−12.79, 2.79]), or nociceptive‐specific brain activity (mean weight by EEG MD 0.02 [−0.05, 0.09]) during heel prick. Evidence is very uncertain regarding the effect of sucrose compared to control on the percentage change in heart rate 1 min after lancing (MD 0.90 [−5.81, 7.61]).</p><p>Compared to the control group, evidence is very uncertain about the effect of sucrose on total crying time after lancing in term infants (MD –30.74 s [−40.73, −20.74]). Sucrose may reduce the time from the start of vocalization until a 5 s quiet interval compared to control (MD –53.18 [−76.90, −39.46], low‐certainty). Evidence is very uncertain about the effect of sucrose compared to control on the time from the start of vocalization until before the first inspiration (MD –5.00 [−17.40, −7.40]). The Stevens et al. [<xref rid="pne270044-bib-0034" ref-type="bibr">34</xref>] review also reported narrative findings from six additional studies, all indicating improved behavioral outcomes in those receiving sucrose compared to water or routine care (e.g., shorter cry duration, reduced facial action and increased quiet sleep).</p><p>Adverse effects were reported in ten studies in the Yamada et al. [<xref rid="pne270044-bib-0035" ref-type="bibr">35</xref>] systematic review, with no difference between sucrose and placebo groups. Those reported included choking, oxygen desaturation, spitting up, vomiting, and abdominal distension, but all resolved spontaneously. One study in the Yamada et al. [<xref rid="pne270044-bib-0035" ref-type="bibr">35</xref>] systematic review reported no difference in blood glucose concentrations between sucrose and water groups. Review authors concluded that adverse events were rare and minor.</p></sec><sec id="pne270044-sec-0011"><label>3.1.1.2.2</label><title>Venipuncture [<xref rid="pne270044-bib-0034" ref-type="bibr">34</xref>]</title><p>Two studies suggested that sucrose compared to control may result in little to no effect on the duration of crying (24%–30% sucrose, MD –16.50 [−71.41, 38.41], 50% sucrose, MD –14.00 [−51.79, 23.79]) with very uncertain evidence.</p></sec></sec></sec><sec id="pne270044-sec-0012"><label>3.1.2</label><title>Skin‐To‐Skin</title><p>Where not otherwise referenced, data are from the Cochrane systematic review of skin‐to‐skin contact for pain management for neonates during painful procedures [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>]. The characteristics of individual trials were presented in Appendix <xref rid="pne270044-supitem-0001" ref-type="supplementary-material">S5</xref>.</p><sec id="pne270044-sec-0013"><label>3.1.2.1</label><title>Primary Outcome: Composite Pain Scores</title><p>
+<italic toggle="yes">During the Procedure:</italic> Wang [<xref rid="pne270044-bib-0048" ref-type="bibr">48</xref>] found that skin‐to‐skin contact reduced PIPP during heel prick compared to control (MD −2.82 [−3.38, −2.26], high‐certainty evidence).</p><p>In the Johnston et al. [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>] Cochrane review, one RCT reported reduced pain during heel prick in the skin‐to‐skin group compared to control, but raw data were not provided [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>]. Two RCTs not included in the Cochrane review [<xref rid="pne270044-bib-0049" ref-type="bibr">49</xref>] were meta‐analyzed and the results showed that skin‐to‐skin compared to control likely reduces NFCS during heel prick (MD −0.89 [−1.16, −0.61]), moderate‐certainty evidence (Appendix <xref rid="pne270044-supitem-0001" ref-type="supplementary-material">S6</xref>).</p><p>
+<italic toggle="yes">After the Procedure:</italic> The Johnston et al. [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>] Cochrane review, updated with findings from Shukla [<xref rid="pne270044-bib-0050" ref-type="bibr">50</xref>] reported that skin‐to‐skin contact compared to no treatment or control likely leads to a large reduction in PIPP at 30 s after heel prick (MD −3.47 [−5.55, −1.38], moderate‐certainty, Appendix <xref rid="pne270044-supitem-0001" ref-type="supplementary-material">S6</xref>). The Cochrane review also included an RCT that reported PIPP at 30 s favoring the skin‐to‐skin group compared to control, but data were presented on an ordinal scale so could not be included in the meta‐analysis.</p><p>The Johnston et al. [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>] Cochrane review suggested that skin‐to‐skin contact compared to no treatment may result in little to no difference in PIPP score at 60 s (MD −0.33 [−2.62, 1.97], low‐certainty) and 90 s (MD −0.77 [−1.69, 3.22], moderate‐certainty) after heel prick but probably increased PIPP score at 120 s after heel prick (MD 1.41 [−0.37, 3.19], moderate‐certainty). Additionally, an RCT reported reduced PIPP at 1 and 2 min after the painful procedure, but it could not be added to the meta‐analysis as no standard deviations were reported.</p><p>In the Johnston et al. [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>] Cochrane review, one RCT reported reduced pain during recovery in the skin‐to‐skin group compared to control, but raw data were not provided. Two RCTs not included in the Cochrane review, Ding et al. [<xref rid="pne270044-bib-0049" ref-type="bibr">49</xref>] and Fu [<xref rid="pne270044-bib-0051" ref-type="bibr">51</xref>] were meta‐analyzed and showed that skin‐to‐skin compared to control likely reduced NFCS 30 s after heel prick (MD −0.78 [−0.95, −0.60], moderate‐certainty) (Appendix <xref rid="pne270044-supitem-0001" ref-type="supplementary-material">S6</xref>).</p><p>Two additional RCTs Liao 2020 [<xref rid="pne270044-bib-0052" ref-type="bibr">52</xref>] and Shi 2017 [<xref rid="pne270044-bib-0053" ref-type="bibr">53</xref>] using NIPS scores after heel prick were meta‐analyzed and showed that skin‐to‐skin contact reduces NIPS score after heel prick compared to control (MD −1.24 [−1.48, −1.00], moderate‐certainty).</p><p>
+<italic toggle="yes">Unclear whether during or after procedure:</italic> In the Johnston et al. [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>] Cochrane review, one RCT reported that DAN values favored skin‐to‐skin contact compared to control but did not report raw data. A more recent RCT not included in the Cochrane review also reported that skin‐to‐skin contact likely reduced DAN values compared to control (MD −1.54 [−1.85, −1.23], moderate‐certainty) [<xref rid="pne270044-bib-0054" ref-type="bibr">54</xref>].</p></sec><sec id="pne270044-sec-0014"><label>3.1.2.2</label><title>Secondary Outcomes</title><sec id="pne270044-sec-0015"><label>3.1.2.2.1</label><title>Heart Rate</title><p>The evidence in the Johnston et al. [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>] Cochrane review is very uncertain about the effect of skin‐to‐skin contact on heart rate during the painful procedure compared to control or additional swaddling (MD –10.78 bpm [−13.63, −7.93]). Several RCTs in the review also reported heart rate data during the painful procedure that could not be included in the meta‐analysis. Two trials found no difference between the skin‐to‐skin and control groups, whilst one found lower maximum heart rate and one lower median heart rates in the skin‐to‐skin group.</p><p>According to the Johnston et al. [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>] Cochrane review, skin‐to‐skin contact compared to control resulted in little to no difference in heart rate following the painful procedure (MD 0.08 bpm [−4.39, 4.55], high‐certainty). Again, several RCTs did not provide sufficient data to be included in the meta‐analysis, so they were reported narratively. One reported lower heart rate in the skin‐to‐skin group compared to control, and one reported reduced time to return to baseline heart rate after blood sampling.</p></sec><sec id="pne270044-sec-0016"><label>3.1.2.2.2</label><title>Oxygen Saturation</title><p>According to the Johnston et al. [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>] Cochrane review, skin‐to‐skin contact compared to control may increase oxygen saturation during the painful procedure at 30 s (MD 1.73% [−0.53, 3.99], low‐certainty), but evidence is very uncertain at 60 s (MD 2.17% [−0.12, 4.46]). Of the additional RCTs, one reported no significant difference in oxygen saturation and two found no statistically significant difference in the change in oxygen saturation between groups after heel prick, but none provide sufficient data for meta‐analysis.</p></sec><sec id="pne270044-sec-0017"><label>3.1.2.2.3</label><title>Cortisol</title><p>Compared with the control group, one study in the Johnston et al. [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>] Cochrane review found higher salivary cortisol concentrations in the group that received 80 min of skin‐to‐skin contact but lower concentrations in the group that received 30 min.</p></sec><sec id="pne270044-sec-0018"><label>3.1.2.2.4</label><title>Duration of Crying</title><p>According to the Johnston et al. [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>] Cochrane review, skin‐to‐skin contact compared to control likely reduced the duration of crying during heel prick (MD −34.16 s [−42.86, −25.45], moderate‐certainty). Two other heel prick RCTs did not provide sufficient data for meta‐analysis but found significantly reduced levels of crying with skin‐to‐skin contact.</p></sec></sec></sec></sec><sec id="pne270044-sec-0019"><label>3.2</label><title>Promising Interventions</title><sec id="pne270044-sec-0020"><label>3.2.1</label><title>Breastfeeding [<xref rid="pne270044-bib-0033" ref-type="bibr">33</xref>]</title><sec id="pne270044-sec-0021"><label>3.2.1.1</label><title>Primary Outcome</title><p>Compared to no intervention, breastfeeding likely results in a large reduction in NIPS score (MD –2.53 [−3.46, −1.60], moderate‐certainty). It also may result in a large reduction in NFCS score (MD –4.20 [−5.14, −3.26], low‐certainty) and a reduction in DAN score (MD –1.87 [−4.61, 0.86], low‐certainty). However, breastfeeding may result in little to no difference in PIPP score compared to no intervention (MD –0.49 [−2.39, 1.41], low‐certainty). Compared to placebo, it may lead to a large reduction in PIPP score (MD –5.95 [−7.42, −4.48], low‐certainty) and a large reduction in DAN score (MD –6.24 [−7.38, −5.10], low‐certainty).</p></sec><sec id="pne270044-sec-0022"><label>3.2.1.2</label><title>Secondary Outcomes</title><p>Compared to control, breastfeeding may result in a reduction in heart rate (MD –5.56 bpm [−16.34, 5.22], low‐certainty). Breastfeeding may result in a reduction in heart rate change during the painful procedure (MD –12.89 bpm [−19.93, −5.85], low‐certainty) compared to no intervention, but little to no difference in oxygen saturation (MD 0.64% [0.21, 1.08], low‐certainty) or oxygen saturation change (MD –0.04% [−1.32, 1.24], low‐certainty).</p><p>Two RCTs lacking standard deviations were not suitable for meta‐analysis because standard deviations were not provided; this suggested breastfeeding may reduce heart rate changes with little or no effect on oxygen saturation.</p><p>Breastfeeding may reduce systolic blood pressure change compared to no intervention (MD –5.48 mmHg [−12.28, 1.32], low‐certainty), but there was little to no difference in diastolic blood pressure change (MD –0.92 mmHg [−5.58, 3.74], low‐certainty).</p><p>Breastfeeding may increase the latency to first cry (MD 8.82 s [7.98, −9.66], low certainty) and reduce the duration of first cry (MD –18.00 s [−25.80, −10.20], low‐certainty) and likely reduce the duration of crying (MD –36.23 s [−55.57, −16.89], moderate‐certainty).</p><p>Carbajal et al. [<xref rid="pne270044-bib-0055" ref-type="bibr">55</xref>] reported that there was no difference in the number of neonates with effective sucking between the breastfeeding and placebo groups 48–72 h after venipuncture.</p></sec></sec><sec id="pne270044-sec-0023"><label>3.2.2</label><title>Supplemental Breast Milk [<xref rid="pne270044-bib-0033" ref-type="bibr">33</xref>]</title><sec id="pne270044-sec-0024"><label>3.2.2.1</label><title>Primary Outcome</title><p>Compared to one or two doses of water, supplemental breast milk may reduce NFCS score at 2 min (MD –0.84 [−1.09, −0.59], MD –0.59 [−0.83, −0.35] respectively, both low‐certainty). Compared to water, supplemental breast milk may reduce NFCS score at 3 min (MD –0.86 [−2.24, 0.52], low‐certainty) but had little to no effect on body pain score (MD 0.48 [−0.38, 1.34], low‐certainty). “Body pain score” appears to refer to the Infant Body Coding System, which scores movement as present or absent in the hands, feet, arms, legs, head and torso [<xref rid="pne270044-bib-0056" ref-type="bibr">56</xref>].</p><p>Compared to no intervention, supplemental breast milk may reduce DAN score (MD −1.00 [−2.15, 0.15], low‐certainty) but had little to no effect on NIPS score (MD −0.30 [−1.60, 1.00], low‐certainty) and N‐PASS score (−0.45 [−0.55, −0.35], low‐certainty).</p></sec><sec id="pne270044-sec-0025"><label>3.2.2.2</label><title>Secondary Outcomes</title><p>Compared to no intervention, supplemental breast milk may reduce heart rate (MD −20.00 bpm [−28.74, −11.26], low‐certainty), and respiratory rate (MD −10.90 rpm [−14.70, −7.10], low‐certainty), and increase oxygen saturation (MD 6.00% [4.07, 7.93], low‐certainty). No RCTs reported on these outcomes for supplemental breast milk compared to placebo.</p><p>Compared to no intervention, supplemental breast milk may result in less change in heart rate (MD –4.81 bpm [−6.28, −3.35], low‐certainty) and less change in oxygen saturation change (MD –4.90% [−5.98, −3.82], low‐certainty). Compared to placebo, supplemental breast milk likely results in reduced heart rate change (MD –3.13 bpm [−9.51, 3.26], moderate‐certainty) and may result in little to no difference in oxygen saturation change (MD –0.92% [−2.47, 0.63], low‐certainty). Two RCTs reported heart rate change but lacked data for meta‐analysis; one found reduced heart rate change with colostrum on a pacifier versus placebo, and the other found no difference between supplemental breast milk and no intervention. Another RCT found no difference in oxygen saturation change between supplemental breast milk and control but provided no data.</p><p>Compared to placebo, supplemental breast milk may result in little to no effect in systolic blood pressure change (MD 1.10 mmHg [−2.93, 5.13], low‐certainty) and diastolic blood pressure change (MD −0.50 mmHg [−5.18, 4.18], low‐certainty).</p><p>Supplemental breastmilk may increase the duration of crying compared to no intervention (MD 36.70 s [0.60, 72.80], low‐certainty) but likely reduced the duration of crying compared to placebo (MD –8.67 s [−12.32, −5.02], moderate‐certainty). It may increase the percentage of time crying compared to placebo (MD 9.00 [−1.99, 19.99], low‐certainty). An additional RCT reported narratively found no difference in the percentage of time crying between the group given colostrum (via pacifier or syringe) and the control group.</p><p>One study in the Shah et al. [<xref rid="pne270044-bib-0033" ref-type="bibr">33</xref>] systematic review reported no difference in desaturation, nausea, regurgitation, vomiting, bradycardia, or tachycardia between supplemental breast milk and placebo.</p></sec></sec><sec id="pne270044-sec-0026"><label>3.2.3</label><title>Acupuncture [<xref rid="pne270044-bib-0027" ref-type="bibr">27</xref>]</title><sec id="pne270044-sec-0027"><label>3.2.3.1</label><title>Primary Outcome</title><p>Acupuncture may reduce pain compared to no intervention during the painful procedure (SMD −0.56, [−0.75, −0.37], low‐certainty), up to 10 min after the procedure (SMD –0.58 [−0.82, −0.34], low‐certainty) and 1–2 h after the procedure (MD –1.29 [−2.07, −0.51], low‐certainty).</p></sec><sec id="pne270044-sec-0028"><label>3.2.3.2</label><title>Secondary Outcomes</title><p>Acupuncture may result in little to no difference in any harms compared to no intervention (RR 0.35, [0.01, 8.31], low‐certainty).</p></sec></sec><sec id="pne270044-sec-0029"><label>3.2.4</label><title>Light Reduction [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>These interventions aimed to reduce environmental light exposure through direct or indirect light shielding to minimize stress and pain responses.</p><sec id="pne270044-sec-0030"><label>3.2.4.1</label><title>Primary Outcome</title><p>In preterm neonates, light reduction likely reduced pain reactivity (SMD –0.71 [−1.08, −0.34], moderate‐certainty) and improved immediate pain regulation compared to a no‐treatment control (SMD –1.16 [−1.53, −0.78], moderate‐certainty).</p></sec></sec><sec id="pne270044-sec-0031"><label>3.2.5</label><title>Breast Milk Odor [<xref rid="pne270044-bib-0038" ref-type="bibr">38</xref>]</title><sec id="pne270044-sec-0032"><label>3.2.5.1</label><title>Primary Outcome</title><p>In preterm neonates, breast milk odor may reduce pain scores compared with no odor stimulation (SMD −0.95 [−1.45, −0.45]; low‐certainty). The effect was observed in both venipuncture (MD −3.19 [−4.15, −2.24]) and heel prick procedures (MD −0.58 [−0.89, −0.27]).</p></sec><sec id="pne270044-sec-0033"><label>3.2.5.2</label><title>Secondary Outcomes</title><p>In preterm neonates, breast milk odor may increase oxygen saturation (MD 2.4 [0.68, 4.12]; low‐certainty) and may reduce heart rate (MD −9.26 [−14.28, −4.24]; moderate‐certainty).</p></sec></sec></sec><sec id="pne270044-sec-0034"><label>3.3</label><title>Interventions With Inconclusive Evidence</title><sec id="pne270044-sec-0035"><label>3.3.1</label><title>Opioids [<xref rid="pne270044-bib-0030" ref-type="bibr">30</xref>]</title><p>Of the seven included RCTs that compared opioid use (primarily morphine, fentanyl and remifentanil) to control, only one was a blood sampling study and another included both heel prick and retinopathy of prematurity screening.</p><sec id="pne270044-sec-0036"><label>3.3.1.1</label><title>Primary Outcome</title><p>
+<italic toggle="yes">During the Procedure:</italic> Compared to placebo, opioids likely result in a large reduction in PIPP/PIPP‐R scores during the painful procedure (MD –2.58 [−3.12, −2.03], moderate‐certainty).</p><p>
+<italic toggle="yes">After the Procedure:</italic> The evidence is very uncertain about the effect of opioids on PIPP/PIPP‐R 1–2 h after the procedure (MD −0.83, [−2.42, 0.75]). Opioids may result in little to no effect in DAN score 1–2 h after the procedure (MD –0.20 [−2.21, 1.81], low‐certainty).</p></sec><sec id="pne270044-sec-0037"><label>3.3.1.2</label><title>Secondary Outcomes</title><p>Compared to placebo, opioids may increase episodes of apnoea (RR 3.15 [1.08, 9.16], low‐certainty). The evidence is very uncertain about the effect of opioids on the rate of severe apnoea requiring resuscitation (RR 7.44 [0.42, 132.95]), episodes of bradycardia (RR 3.19 [0.14, 72.69]), episodes of desaturation (RR 1.82 [0.72, 4.58]), and hypotension (RR not estimable due to no events).</p></sec></sec><sec id="pne270044-sec-0038"><label>3.3.2</label><title>Paracetamol [<xref rid="pne270044-bib-0031" ref-type="bibr">31</xref>]</title><sec id="pne270044-sec-0039"><label>3.3.2.1</label><title>Primary Outcome</title><p>Compared to placebo, paracetamol may increase the difference in PIPP score between baseline and the heel prick period (MD 1.40 [−0.45, 3.25], low‐certainty). Paracetamol may result in little to no difference in maximum PIPP or NIPS within 3 min of heel prick (MD 1.48 [−0.11, 3.07], MD 0.85 [−0.14, 1.84] respectively, both low‐certainty).</p></sec><sec id="pne270044-sec-0040"><label>3.3.2.2</label><title>Secondary Outcomes</title><p>Compared to placebo, paracetamol may increase the difference in oxygen saturation between baseline and the heel prick period (MD 2.60% [−0.58, 5.78], low‐certainty). It may have little to no effect on the difference in heart rate between baseline and heel prick (MD 1.90 bpm [−4.74, 8.54], low‐certainty).</p><p>Paracetamol may result in little to no difference in duration of crying compared to placebo (MD 8 s [−19, 35], low‐certainty).</p></sec></sec><sec id="pne270044-sec-0041"><label>3.3.3</label><title>Opical Anesthetics [<xref rid="pne270044-bib-0028" ref-type="bibr">28</xref>]</title><sec id="pne270044-sec-0042"><label>3.3.3.1</label><title>EMLA</title><p>
+<italic toggle="yes">Primary Outcome:</italic> Several RCTs reported the effect of a eutectic mixture of local anesthetics (EMLA) on pain scores, but due to differences in outcomes these could not be combined. Compared to placebo, EMLA may result in little to no effect in PIPP (MD 0.27 [−1.45, 1.99], low‐certainty) or NIPS score (MD 0.27 [−0.75, 1.29], low‐certainty).</p><p>One RCT also used PIPP score and reported no statistically significant difference between EMLA applied for 30 or 60 min and placebo during heel lancing, but the data could not be meta‐analyzed due to use of a modified scale for neonates &lt; 28 weeks' gestation. Another RCT reported lower NFCS scores in the EMLA group than the placebo group at 0–15 s after venepuncture, but no difference by 60–70 s.</p><p>
+<italic toggle="yes">Secondary Outcomes:</italic> One RCT reported no significant difference in total cry duration between EMLA and placebo groups but did not report raw data. EMLA may result in a large increase in short‐lasting skin reactions compared to placebo (RR 1.65 [1.24, 2.19], low‐certainty).</p></sec><sec id="pne270044-sec-0043"><label>3.3.3.2</label><title>Amethocaine</title><p>
+<italic toggle="yes">Primary Outcome:</italic> Two RCTs assessed neonates during venipuncture and reported a greater proportion of neonates with little or no pain response (NFCS ≤ 10 in 5 s) with amethocaine compared to placebo.</p><p>
+<italic toggle="yes">Secondary Outcomes:</italic> One RCT reported no significant difference in cry duration between amethocaine and placebo groups. Two RCTs reported no local skin reactions in either group.</p></sec></sec><sec id="pne270044-sec-0044"><label>3.3.4</label><title>Music‐Based Interventions [<xref rid="pne270044-bib-0039" ref-type="bibr">39</xref>]</title><p>
+<italic toggle="yes">Primary Outcome:</italic> Results of the Costa et al. [<xref rid="pne270044-bib-0039" ref-type="bibr">39</xref>] systematic review were presented narratively. Although the review included both music medicine and music therapy interventions, only music medicine interventions met the inclusion criteria for this overview because music therapy studies did not involve blood sampling procedures. Three RCTs that assessed music medicine interventions during blood sampling reported reduced pain scores in the music groups compared to control. Another RCT reported reduced pain scores with recorded music that mothers listened to during the last trimester of pregnancy compared to control, but no difference in listening to other recorded music. One RCT reported reduced pain scores compared to control only with recorded music and kangaroo care, not with recorded music alone. Two other RCTs reported reduced pain scores in the recorded music group compared to control, but the music groups received co‐interventions including touch or non‐nutritive sucking, facilitated tucking, and holding.</p><p>
+<italic toggle="yes">Secondary Outcomes:</italic> In the Costa et al. [<xref rid="pne270044-bib-0039" ref-type="bibr">39</xref>] systematic review, one RCT reported reduced heart rate increase and increased oxygen saturation in the recorded music group compared to control. Another RCT reported reduced heart rate in the recorded music group compared to control. Other RCTs reported no difference between groups for oxygen saturation (3 RCTs), heart rate (2 RCTs), respiratory rate (2 RCTs), and blood cortisol (1 RCT).</p><p>In this systematic review, two RCTs had behavioral outcomes reported. One showed an improved sleep–wake state in the recorded music group compared to control, with these infants more likely to be sleeping or relaxed. The other reported increased time in a quiet state with recorded music that mothers listened to during the last trimester of pregnancy compared to control, but no difference listening to other recorded music.</p></sec><sec id="pne270044-sec-0045"><label>3.3.5</label><title>Other Non‐Pharmacological Interventions</title><p>The rest of the interventions with evidence are from the Cochrane review of non‐pharmacological interventions [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]. This review combined different pain scores and calculated a standardized mean difference. They defined pain reactivity as pain scores in the first 30 s post‐procedure and immediate pain regulation as pain scores from 30 s–5 min post‐procedure. They also separated outcomes in preterm and term neonates.</p><sec id="pne270044-sec-0046"><label>3.3.5.1</label><title>Non‐Nutritive Sucking [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, the evidence is very uncertain about the effect of non‐nutritive sucking compared to no‐treatment control on pain reactivity (SMD −0.57 [−1.03, −0.11]) and immediate pain regulation (SMD −0.61 [−0.95, −0.27]).</p><p>Similarly, in term neonates, the evidence is very uncertain about the effect of non‐nutritive sucking on pain reactivity (SMD –1.13 [−1.57, −0.68]) and immediate pain regulation (SMD –1.49 [−2.20, −0.78]) compared to no‐treatment control.</p><p>
+<italic toggle="yes">Secondary Outcomes:</italic> Evidence is also very uncertain about the effect of non‐nutritive sucking on adverse events, including vomiting in preterm neonates and desaturation in term neonates. No adverse events in either group were reported by 15 studies.</p></sec><sec id="pne270044-sec-0047"><label>3.3.5.2</label><title>Swaddling [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, the evidence is very uncertain about the effect of swaddling compared to no‐treatment control on pain reactivity (SMD –0.60 [−1.23, 0.04]) and immediate pain regulation (SMD –1.21 [−2.05, −0.38]).</p><p>In term neonates, swaddling may lead to a reduction in pain reactivity (SMD –0.89 [−1.24, −0.55], with low‐certainty evidence) and may improve immediate pain regulation (no raw data reported, low‐certainty).</p><p>
+<italic toggle="yes">Secondary Outcomes:</italic> In preterm and term neonates, no adverse events were reported in either group. Thus, swaddling may result in little to no difference in adverse events, with low‐certainty and very‐low‐certainty evidence respectively.</p></sec><sec id="pne270044-sec-0048"><label>3.3.5.3</label><title>Facilitated Tucking [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, the evidence is very uncertain about the effect of facilitated tucking compared to no‐treatment control on pain reactivity (SMD –1.01 [−1.44, −0.58]) and immediate pain regulation (SMD –0.59 [−0.92, −0.26]).</p><p>
+<italic toggle="yes">Secondary Outcome:</italic> In preterm neonates, the evidence is very uncertain about the effect of facilitated tucking on adverse events compared to a no‐treatment control. Of 10 included studies, one reported one incidence of septicaemia after receiving facilitated tucking and others reported no adverse events.</p></sec><sec id="pne270044-sec-0049"><label>3.3.5.4</label><title>Swallowing Water [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, swallowing water compared to no‐treatment control may result in little to no difference in pain reactivity (SMD 1.10 [−1.56, 3.75], low‐certainty evidence) and immediate pain regulation (no raw data reported, moderate‐certainty).</p></sec><sec id="pne270044-sec-0050"><label>3.3.5.5</label><title>Rocking or Holding [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>
+<italic toggle="yes">Primary Outcome:</italic> In term neonates, the evidence is very uncertain about the effect of rocking or holding on pain reactivity (SMD –0.09 [−0.61, 0.43]) and immediate pain regulation (SMD –0.84 [−1.15, −0.53]) compared to a no‐treatment control.</p><p>
+<italic toggle="yes">Secondary Outcome:</italic> In term neonates, no adverse events were reported in either the rocking/holding or no‐treatment control group (no raw data provided, moderate‐certainty).</p></sec><sec id="pne270044-sec-0051"><label>3.3.5.6</label><title>Touch/Massage‐Related [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>These interventions included tactile stimulation approaches such as massage, therapeutic touch, pressure stimulation, or facilitated tactile contact designed to provide counter‐stimulation to painful input. However, the original systematic review did not report who delivered these interventions.</p><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, the evidence is very uncertain about the effect of touch/massage‐related interventions compared to a no‐treatment control on pain reactivity (SMD –0.92 [−1.60, −0.25]), but these interventions may improve immediate pain regulation (SMD –1.24 [−1.85, −0.63], low‐certainty).</p><p>In term neonates, touch/massage‐related interventions compared to a no‐treatment control may improve immediate pain regulation (SMD –0.81 [−1.22, −0.40], low‐certainty), but the evidence is very uncertain about the effect of touch/massage‐related interventions (SMD –0.92 [−1.57, −0.28]) on immediate pain regulation.</p><p>
+<italic toggle="yes">Secondary Outcome:</italic> In preterm and term neonates, there were no adverse events reported in either touch/massage‐related or no‐treatment control groups (moderate‐certainty and low‐certainty respectively).</p></sec><sec id="pne270044-sec-0052"><label>3.3.5.7</label><title>Sound Reduction [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>These interventions aimed to reduce environmental noise exposure to minimize stress and pain reactivity in hospitalized infants.</p><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, the evidence is very uncertain about the effect of sound reduction compared to a no‐treatment control on pain reactivity (SMD –0.64 [−2.06, 0.78]) and immediate pain regulation (no raw data reported).</p></sec><sec id="pne270044-sec-0053"><label>3.3.5.8</label><title>Sound Addition [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>These interventions involved exposure to soothing auditory stimuli designed to simulate the fetal environment, including recorded maternal speaking voice, recorded intrauterine sounds (e.g., heartbeat), or other recorded soothing environmental sounds.</p><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, the evidence is very uncertain about the effect of sound addition compared to a no‐treatment control on pain reactivity (SMD –0.89 [−1.43, −0.34]), but it may improve immediate pain regulation (SMD –0.92 [2.20, 0.36], low‐certainty).</p><p>In full term neonates, the evidence is very uncertain about the effect of sound addition on pain reactivity compared to a no‐treatment control (insufficient data reported for meta‐analysis). No data were reported assessing immediate pain regulation in full term neonates.</p><p>
+<italic toggle="yes">Secondary Outcomes:</italic> In preterm neonates, the evidence is very uncertain about the effect of sound addition on adverse events compared to a no‐treatment control (no events). No data were reported assessing adverse events in full term neonates.</p></sec><sec id="pne270044-sec-0054"><label>3.3.5.9</label><title>Smell Addition [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>These interventions involved exposure to soothing smells during procedures, including maternal odor, breastmilk odor, lavender, or vanilla. Some breastmilk odor trials overlapped with those included in the separate breastmilk odor section above. We retained these studies in both sections because the original review combined odor‐based interventions, preventing the isolation of breastmilk odor trials from the pooled analysis.</p><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, the evidence is very uncertain about the effect of smell addition compared to a no‐treatment control on pain reactivity (SMD –0.41 [−0.72, −0.10]) and immediate pain regulation (SMD –0.57 [−0.88, −0.27]).</p><p>In term neonates, the evidence is very uncertain about the effect of smell addition on pain reactivity (SMD –0.77 [−1.09, −0.44]) compared to a no‐treatment control. Smell addition likely slightly improves immediate pain regulation (SMD –0.41 [−0.80, −0.01], moderate‐certainty). One study found that familiar smells improved immediate pain regulation in comparison to no treatment, but unfamiliar smells did not.</p><p>
+<italic toggle="yes">Secondary Outcome:</italic> In preterm and term neonates, no adverse events were reported in either smell addition or no‐treatment control groups (moderate‐certainty and low‐certainty respectively).</p></sec><sec id="pne270044-sec-0055"><label>3.3.5.10</label><title>Heat Addition [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>These interventions involved warming the procedural site, such as heel warming before heel lance, using non‐pharmacological warming methods.</p><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, the evidence is very uncertain about the effect of heat addition on pain reactivity (no raw data reported). No data were reported on immediate pain regulation in preterm neonates.</p><p>In term neonates, heat addition may result in little to no difference in pain reactivity compared to a no‐treatment control (SMD –0.12 [−0.42, 0.17], moderate‐certainty). No data were reported on immediate pain regulation in term neonates.</p><p>
+<italic toggle="yes">Secondary Outcome:</italic> In both preterm and term neonates, no adverse events were reported in heat addition or no‐treatment control groups (very‐low certainty).</p></sec><sec id="pne270044-sec-0056"><label>3.3.5.11</label><title>Cold Addition [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>These interventions involved cooling the procedural site using non‐pharmacological methods such as cold packs.</p><p>
+<italic toggle="yes">Primary Outcome:</italic> In term neonates, cold addition may reduce pain reactivity compared to a no‐treatment control (SMD –0.85 [−1.48, −0.23], low‐certainty).</p></sec><sec id="pne270044-sec-0057"><label>3.3.5.12</label><title>Multisensory Bundle [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>These interventions combined multiple analgesic strategies targeting different sensory pathways, including combinations of touch, smell, sound, swaddling, non‐nutritive sucking, or environmental modifications.</p><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, the evidence is very uncertain about the effect of a multisensory bundle on pain reactivity (SMD –2.70 [−4.16, −1.23]) and immediate pain regulation (SMD –1.49 [−2.92, −0.06]) compared to a no‐treatment control. In term neonates, a multisensory bundle likely results in little to no difference in pain reactivity compared to a no‐treatment control (SMD 0.00 [−0.29, 0.30], moderate‐certainty). No data reported immediate pain regulation in term neonates.</p><p>
+<italic toggle="yes">Secondary Outcome:</italic> In both preterm and term neonates, no adverse effects were detected for either a multisensory bundle or no‐treatment control groups (low‐certainty and very‐low‐certainty respectively).</p></sec><sec id="pne270044-sec-0058"><label>3.3.5.13</label><title>Therapeutic Touch [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>This involves holding one's hands over the neonate without direct contact, based on the integrative field of energy medicine. No studies compared therapeutic touch to a no‐treatment control in term neonates.</p><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, evidence was very uncertain about the effect of therapeutic touch on pain reactivity and pain regulation (no raw data reported).</p></sec><sec id="pne270044-sec-0059"><label>3.3.5.14</label><title>Co‐Bedding for Twins [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]</title><p>
+<italic toggle="yes">Primary Outcome:</italic> In preterm neonates, co‐bedding may not reduce pain reactivity compared to a no‐treatment control (no raw data, low‐certainty).</p><p>
+<italic toggle="yes">Secondary Outcome:</italic> In preterm neonates, no adverse events were reported in the co‐bedding or no‐treatment control groups (no raw data, low‐certainty).</p></sec></sec></sec><sec id="pne270044-sec-0060"><label>3.4</label><title>Interventions With no Eligible Studies</title><sec id="pne270044-sec-0061"><label>3.4.1</label><title>Non‐Opioid Analgesics</title><p>The Cochrane systematic review on non‐opioid analgesics did not include any studies that involved blood sampling procedures [<xref rid="pne270044-bib-0036" ref-type="bibr">36</xref>].</p></sec><sec id="pne270044-sec-0062"><label>3.4.2</label><title>Clonidine</title><p>The Cochrane systematic review on clonidine for pain in non‐ventilated neonates found no studies eligible for inclusion [<xref rid="pne270044-bib-0037" ref-type="bibr">37</xref>].</p></sec></sec><sec id="pne270044-sec-0063"><label>3.5</label><title>Network Meta‐Analysis (<styled-content style="fixed-case" toggle="no">NMA</styled-content>) Evidence (Comparative Effectiveness)</title><p>Abiramalatha [<xref rid="pne270044-bib-0040" ref-type="bibr">40</xref>], including 103 RCTs, found high‐certainty evidence that non‐nutritive sucking combined with sucrose was the most effective intervention, followed by breastfeeding, glucose, expressed breastmilk, and sucrose. Combination interventions also showed benefit but with variable certainty.</p><p>Amuji [<xref rid="pne270044-bib-0041" ref-type="bibr">41</xref>], including 37 RCTs, found that parent‐led interventions were effective for venipuncture pain. Breastfeeding (including expressed breastmilk) ranked highest, followed by non‐nutritive sucking, both supported by high‐certainty evidence. However, glucose and swaddling showed only low‐certainty benefit, with substantial overlap with pairwise reviews.</p><p>Ding [<xref rid="pne270044-bib-0042" ref-type="bibr">42</xref>], including 28 RCTs, found that multiple acoustic interventions (e.g., recorded maternal voice, music‐based interventions, white noise) reduced pain during and immediately after procedures. White noise combinations ranked highest during procedures, while music‐based combinations ranked highest post‐procedure. However, the effects were not sustained beyond 1 min, and the certainty of the evidence was not assessed.</p><p>Efendi [<xref rid="pne270044-bib-0043" ref-type="bibr">43</xref>], including 42 RCTs, showed that glucose and sucrose reduced procedural pain across phases, with expressed breastmilk also showing benefit. Glucose ranked highest but was associated with increased adverse events, highlighting a benefit–harm trade‐off.</p><p>Hasanul Huda [<xref rid="pne270044-bib-0044" ref-type="bibr">44</xref>], including 22 RCTs, reported that skin‐to‐skin contact was the only intervention with a statistically significant reduction in pain compared with usual care (moderate certainty). Other interventions, including white noise and massage, ranked highly but were not statistically superior. Overall certainty remained limited.</p><p>Shen [<xref rid="pne270044-bib-0045" ref-type="bibr">45</xref>] and Tao [<xref rid="pne270044-bib-0046" ref-type="bibr">46</xref>] evaluated multisensory interventions using largely overlapping evidence bases. Both identified tactile‐dominant combinations as most effective, with variation by procedure type. Shen 2025 reported tactile–kinesthetic stimulation as most effective overall, while Tao found tactile–taste–kinesthetic and tactile–taste–auditory combinations most effective for different sampling methods. Examples of these combinations included facilitated tucking or touch combined with sucrose/glucose and additional auditory stimulation such as recorded maternal voice, recorded music, or white noise. Despite methodological differences, both analyses consistently supported tactile‐based multisensory interventions as the most effective subgroup. However, neither review formally assessed certainty of evidence.</p></sec></sec><sec sec-type="discussion" id="pne270044-sec-0064"><label>4</label><title>Discussion</title><sec id="pne270044-sec-0065"><label>4.1</label><title>Summary of Main Results</title><p>This overview synthesized 22 systematic reviews, including pairwise meta‐analyses and network meta‐analyses on pain management during blood sampling. High‐certainty evidence supports sucrose, and moderate‐certainty evidence supports skin‐to‐skin contact for neonatal pain management. Breastfeeding, expressed breastmilk, supplemental breast milk, glucose, acupuncture and breast milk odor also appeared beneficial, although certainty of evidence was generally low to moderate and varied across outcomes and intervention combinations. NMAs consistently suggested that tactile parent‐led interventions (e.g., skin‐to‐skin contact and breastfeeding), oral sweet solutions (sucrose/glucose), and selected multisensory combinations were among the most effective approaches for neonatal procedural pain management. However, interpretation of indirect comparative findings should be cautious because of substantial overlap in primary studies, heterogeneity in intervention classification and outcome measurement, methodological limitations in included NMAs, and generally low to moderate certainty of evidence for many interventions.</p><p>A previous overview by Qiao et al., 2022 examined interventions for procedural pain in neonates, with a search period from November 2016 to November 2021. As a result, it did not include the recent updates of several Cochrane reviews, including sucrose for heel‐prick [<xref rid="pne270044-bib-0035" ref-type="bibr">35</xref>], sucrose for venipuncture [<xref rid="pne270044-bib-0026" ref-type="bibr">26</xref>], breastfeeding or breastmilk [<xref rid="pne270044-bib-0033" ref-type="bibr">33</xref>] and non‐pharmacological management [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>]. Despite several methodological differences, Qiao 2022 also suggested that sucrose and skin‐to‐skin reduced pain scores during painful procedures. Unlike our overview, the Qiao et al., 2022 overview [<xref rid="pne270044-bib-0057" ref-type="bibr">57</xref>], did not include opioids [<xref rid="pne270044-bib-0030" ref-type="bibr">30</xref>], paracetamol [<xref rid="pne270044-bib-0031" ref-type="bibr">31</xref>] or topical anesthetics [<xref rid="pne270044-bib-0028" ref-type="bibr">28</xref>].</p></sec><sec id="pne270044-sec-0066"><label>4.2</label><title>Possible Mechanisms</title><p>Evidence from animal studies suggests that sucrose analgesia is primarily mediated by sweet taste induced release of β‐endorphins, which activate opioid pathways and reduce pain [<xref rid="pne270044-bib-0058" ref-type="bibr">58</xref>, <xref rid="pne270044-bib-0059" ref-type="bibr">59</xref>]. Other potential pathways involved include stimulation of dopamine and acetylcholine release.</p><p>The analgesic effect of skin‐to‐skin contact likely results from sensory saturation, stimulation of c‐afferent nerves, oxytocin release [<xref rid="pne270044-bib-0060" ref-type="bibr">60</xref>] and parent–infant co‐regulation. Oxytocin increases parasympathetic nervous system activity and β‐endorphin concentrations, contributing to pain relief [<xref rid="pne270044-bib-0061" ref-type="bibr">61</xref>]. These effects are particularly important in neonates, whose descending inhibitory pain pathways are immature and rely on external sensory input for modulation [<xref rid="pne270044-bib-0062" ref-type="bibr">62</xref>].</p><p>Mechanisms of the analgesic effect of breastfeeding are thought to include skin‐to‐skin contact between mother and baby, transfer of heat, rocking, co‐regulation, slightly sweet taste and the mother's sound and smell [<xref rid="pne270044-bib-0063" ref-type="bibr">63</xref>]. In contrast, the analgesic effects of breastmilk odor are likely mediated through familiar olfactory cues associated with feeding and maternal presence, which may reduce stress and promote infant calming. Additionally, breastmilk contains natural endorphins and high concentrations of tryptophan. Tryptophan is converted to melatonin which may increase concentrations of β‐endorphins. The slight sweetness of breastmilk is thought to contribute little to pain relief, as breastmilk only contains approximately 7% lactose, the least sweet sugar. The analgesic effect of supplemental breastmilk may therefore involve both sensory and biological mechanisms, including the endorphins present in breastmilk. Light reduction may have an analgesic effect through reducing stress in neonates. This may make the brain less sensitive to the effects of painful interventions [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>].</p><p>These mechanisms likely act in complementary ways, particularly for multi‐sensory interventions such as skin‐to‐skin contact, breastfeeding, and breastmilk odur. Neonatal pain is increasingly recognized as a complex biopsychosocial experience, and effective interventions may work through overlapping biological, sensory, emotional, and relational pathways. The biological plausibility and consistency of these mechanisms across studies strengthen confidence in their observed effectiveness, supporting the moderate to high certainty for interventions like sucrose and skin‐to‐skin contact.</p></sec><sec id="pne270044-sec-0067"><label>4.3</label><title>Strengths and Limitations of This Overview</title><sec id="pne270044-sec-0068"><label>4.3.1</label><title>Overall Completeness and Applicability of Evidence</title><p>The evidence included in this overview directly addresses some of the pre‐specified outcomes, including validated pain scores and adverse effects. Strengths include the amount of evidence largely included in up‐to‐date Cochrane reviews, together with the addition of recent NMAs that expand the comparative evidence base across multiple interventions. However, no reviews reported cerebral oxygenation as measured by near‐infrared spectroscopy, parent satisfaction, clinician satisfaction or cost of the intervention. Parent and clinician satisfaction are important for the successful implementation of pain management strategies. Equity is also an important consideration in neonatal pain management, and many of the effective or promising interventions, such as skin‐to‐skin contact, breastfeeding and light reduction are low‐cost and feasible in low‐resource settings.</p><p>Recent NMAs broadened the comparative evidence base by synthesizing multiple intervention classes simultaneously and generally supported findings from pairwise reviews. However, comparative rankings should be interpreted cautiously because of substantial overlap in primary studies, heterogeneity in intervention classification and outcome assessment, inconsistent certainty assessments, and methodological limitations across several NMAs, including inappropriate study‐level application of ROB 2. Given the well‐established evidence that neonates experience pain and that several interventions are effective for reducing procedural pain, the continued use of placebo, water, or no‐treatment control groups in neonatal pain trials warrants careful ethical consideration. Future research may be better directed toward comparative effectiveness studies between active interventions, evaluation of multimodal approaches, and implementation strategies to improve uptake of evidence‐based pain management in clinical practice.</p><p>Several of the included systematic reviews highlighted the limited evidence in very preterm infants. Foster et al. [<xref rid="pne270044-bib-0028" ref-type="bibr">28</xref>] found no evidence in very preterm neonates, whilst Shah et al. [<xref rid="pne270044-bib-0033" ref-type="bibr">33</xref>] reported that most included studies included healthy term neonates or stable late preterm neonates. They highlighted the need for a suitable pain management strategy for very preterm or sick neonates, who experience repeated painful procedures, including blood sampling. Although some of the reviews reported evidence stratified for preterm and term infants where possible [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>, <xref rid="pne270044-bib-0034" ref-type="bibr">34</xref>, <xref rid="pne270044-bib-0035" ref-type="bibr">35</xref>], most did not, meaning conclusions could not be drawn about efficacy across different gestational ages.</p><p>Evidence for breastfeeding, opioids, paracetamol, topical anesthetics, non‐nutritive sucking, swaddling, facilitated tucking, swallowing water, touch/massaged related, sound addition, smell addition, light reduction, cold addition, and multisensory bundle often included painful procedures other than blood sampling, primarily intramuscular injection, but also included more painful interventions, such as lumbar puncture, retinopathy of prematurity screening or endotracheal suctioning. To maintain focus, only blood sampling studies were included in the skin‐to‐skin Cochrane review updates and narratively, aligning with the scope of this overview. Music‐based interventions included in this overview were limited to music medicine approaches during blood sampling procedures, primarily involving recorded music and sound exposure interventions, and therefore may not be generalisable to broader music therapy interventions used in neonatal care.</p><p>There was considerable variability across studies in the choice of outcome measures, pain scoring systems, and timing of assessments. This heterogeneity complicates direct comparisons and meta‐analyses, potentially limiting the precision and generalisability of conclusions drawn from the evidence.</p></sec><sec id="pne270044-sec-0069"><label>4.3.2</label><title>Quality of the Evidence</title><p>The methodological quality of the included pairwise systematic reviews was generally moderate to high. Based on AMSTAR 2 assessments, eight reviews were rated as high quality, three as moderate quality, and one as critically low quality. All reviews included RCTs and/or quasi‐RCTs, clearly defined their research questions and inclusion criteria using PICO components, and used appropriate methods for statistical synthesis where meta‐analysis was conducted. Most reviews also performed study selection in duplicate, adequately described included studies, assessed risk of bias of included studies using appropriate methods, investigated publication bias where applicable, and reported potential conflicts of interest and funding sources of the review authors.</p><p>The most common methodological limitations were failure to report funding sources of included primary studies, lack of duplicate data extraction, absence of a list of excluded studies with justification, inadequate consideration of the impact of risk of bias in primary studies on meta‐analysis results, insufficient incorporation of risk of bias when interpreting findings, and limited explanation of heterogeneity. One review was rated critically low quality because of multiple critical methodological weaknesses, including absence of a pre‐established protocol, inadequate literature searching, lack of duplicate data extraction, limited reporting of excluded studies, and inadequate consideration of risk of bias and heterogeneity in the interpretation of findings.</p><p>Most NMAs conducted comprehensive literature searches, assessed inconsistency and heterogeneity, and used structured approaches such as GRADE for NMA or CINeMA to evaluate certainty of evidence. However, six of the seven NMAs applied ROB 2 at the study level by assigning overall study judgments rather than conducting outcome‐specific assessments as recommended by ROB 2 guidance. In addition, three NMAs did not formally assess certainty of evidence. Common methodological concerns across NMAs included substantial overlap in primary studies, heterogeneity in intervention classification, and generally low to moderate certainty of evidence for many intervention comparisons.</p></sec><sec id="pne270044-sec-0070"><label>4.3.3</label><title>Quality of the Overview</title><p>This overview is comprehensive, including both pharmacological and non‐pharmacological interventions. This allows a wide range of intervention options to be considered for families, depending on the circumstance. We updated the 2017 skin‐to‐skin Cochrane review, as many new studies had been released since its publication. This meant that the conclusions in this review are based on up‐to‐date evidence. We also assessed a wide range of secondary outcomes, including physiological and behavioral outcomes that can indicate pain. This allows us to gain a more complete picture of neonatal pain, as interventions may improve physiological outcomes and not behavioral outcomes, or vice versa [<xref rid="pne270044-bib-0064" ref-type="bibr">64</xref>].</p><p>However, the certainty of evidence was very low for many interventions and outcomes, particularly non‐pharmacological interventions. As mentioned by Pillai‐Riddel et al. [<xref rid="pne270044-bib-0032" ref-type="bibr">32</xref>], blinding is difficult in these studies, with the lack of blinding of personnel and outcome assessors the reason that 69 of the 103 studies at high risk of bias in this review (total 138 studies) were rated high risk. They suggested that tools assessing risk of bias in non‐pharmacological studies should differentiate between study personnel and outcome assessors being blinded to the study hypothesis, which they deemed important, and being blinded to the intervention, which was largely unfeasible.</p><p>There have been many reviews conducted on pain management strategies in neonates, some focussing on specific strategies and others having broader inclusion criteria. Many of these reviews included some studies that overlapped with other systematic reviews and others that did not. Because overlapping reviews had to be excluded to avoid double counting of data, this meant we could not ensure that all relevant studies contributed evidence to this overview. The alternative of extracting all studies from every review and combining them manually was not feasible. Therefore, despite this limitation, our approach made it possible to synthesize the large quantity of information on this important topic.</p><p>The results of this overview included pain measured on many different scales, making results difficult to interpret. This is because many of the reviews included chose not to combine scores from different pain scales into a single outcome. Even when the same pain scale was used, often they were used so differently that review authors decided not to combine the results [<xref rid="pne270044-bib-0029" ref-type="bibr">29</xref>]. Some study authors did not provide sufficient raw data for inclusion in meta‐analysis. This highlights the need for standardized reporting sets for future research, so that findings can be synthesized to provide more robust evidence. Review authors also may have differed in how they assessed GRADE certainty of evidence and the magnitude of effect of interventions.</p></sec></sec><sec id="pne270044-sec-0071"><label>4.4</label><title>Clinical Implications</title><p>This overview highlights a range of evidence‐informed options for procedural pain management in neonates. Given the variable certainty of evidence, clinicians should consider both effectiveness and feasibility when selecting strategies, including contextual factors such as gestational age, type of procedure, family preferences, and resource availability. Neonatal procedural pain management should be considered within a family‐centred and family‐integrated care framework that supports parental involvement in decision‐making, pain assessment, and delivery of parent‐led interventions such as skin‐to‐skin contact, breastfeeding, touch, and voice. Successful implementation requires supportive organizational structures, clinician engagement, and policies that empower and prepare parents to participate in neonatal pain care. These approaches may be particularly suited to low‐resource or bedside care settings.</p></sec></sec><sec sec-type="conclusions" id="pne270044-sec-0072"><label>5</label><title>Conclusion</title><p>This overview supports the use of several effective strategies for neonatal procedural pain management during blood sampling, particularly parent‐led and other non‐pharmacological interventions such as skin‐to‐skin contact and breastfeeding. Given their low risk, accessibility, and broader biopsychosocial benefits, non‐pharmacological parent‐led interventions should be considered first‐line approaches for neonatal procedural pain management where feasible. Future research priorities should shift from repeatedly evaluating intervention efficacy toward implementation, optimization, and equitable access to evidence‐based family‐centered pain management strategies.</p></sec><sec id="pne270044-sec-0073"><title>Funding</title><p>This work was supported by the Health Research Council of New Zealand (19/690) and Aotearoa Foundation (9909494).</p></sec><sec sec-type="COI-statement" id="pne270044-sec-0074"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="pne270044-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix S1:</bold> Protocol for overeview of pain management strategies, registered prospectively on PROSPERO (CRD42023474078).</p><p>
+<bold>Appendix S2:</bold> Search Strategies.</p><p>
+<bold>Appendix S3:</bold> Validated pain scales.</p><p>
+<bold>Appendix S4:</bold> Characteristics of included net‐work meta‐analysis.</p><p>
+<bold>Appendix S5:</bold> Characteristics of additional included studies—skin‐to‐skin.</p><p>
+<bold>Appendix S6:</bold> Effect of skin‐to‐skin compared to control on PIPP scores after Heel Prick.</p></caption><media ns1:href="PNE2-8-e70044-s001.docx" position="float" orientation="portrait" /></supplementary-material></sec></body><back><ack id="pne270044-sec-77"><title>Acknowledgments</title><p>Open access publishing facilitated by The University of Auckland, as part of the Wiley ‐ The University of Auckland agreement via the Council of Australasian University Librarians.</p></ack><sec sec-type="data-availability" id="pne270044-sec-0076"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list content-type="cited-references" id="pne270044-bibl-0001"><title>References</title><ref id="pne270044-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="pne270044-cit-0001">
+<string-name name-style="western">
+<given-names>W. W.</given-names>
+<surname>Hay</surname>, <suffix>Jr.</suffix>
+</string-name>, <string-name name-style="western">
+<given-names>T. N.</given-names>
+<surname>Raju</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. D.</given-names>
+<surname>Higgins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Kalhan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. U.</given-names>
+<surname>Devaskar</surname>
+</string-name>, “<article-title>Knowledge Gaps and Research Needs for Understanding and Treating Neonatal Hypoglycemia: Workshop Report From Eunice Kennedy Shriver National Institute of Child Health and Human Development</article-title>,” <source>Journal of Pediatrics</source>
+<volume>155</volume>, no. <issue>5</issue> (<year>2009</year>): <fpage>612</fpage>–<lpage>617</lpage>.<pub-id pub-id-type="pmid">19840614</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpeds.2009.06.044</pub-id><pub-id pub-id-type="pmcid">PMC3857033</pub-id></mixed-citation></ref><ref id="pne270044-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="pne270044-cit-0002">
+<string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Harding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Alsweiler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. E.</given-names>
+<surname>Edwards</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>McKinlay</surname>
+</string-name>, “<article-title>Neonatal Hypoglycaemia</article-title>,” <source>BMJ Medicine</source>
+<volume>3</volume>, no. <issue>1</issue> (<year>2024</year>): <elocation-id>e000544</elocation-id>.<pub-id pub-id-type="pmid">38618170</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmjmed-2023-000544</pub-id><pub-id pub-id-type="pmcid">PMC11015200</pub-id></mixed-citation></ref><ref id="pne270044-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="pne270044-cit-0003">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Shah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Harding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Brown</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>McKinlay</surname>
+</string-name>, “<article-title>Neonatal Glycaemia and Neurodevelopmental Outcomes: A Systematic Review and Meta‐Analysis</article-title>,” <source>Neonatology</source>
+<volume>115</volume>, no. <issue>2</issue> (<year>2019</year>): <fpage>116</fpage>–<lpage>126</lpage>.<pub-id pub-id-type="pmid">30408811</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1159/000492859</pub-id></mixed-citation></ref><ref id="pne270044-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="pne270044-cit-0004">
+<collab collab-type="authors">Committee on Fetus and Newborn</collab>
+and <string-name name-style="western">
+<given-names>D. H.</given-names>
+<surname>Adamkin</surname>
+</string-name>, “<article-title>Postnatal Glucose Homeostasis in Late‐Preterm and Term Infants</article-title>,” <source>Pediatrics</source>
+<volume>127</volume>, no. <issue>3</issue> (<year>2011</year>): <fpage>575</fpage>–<lpage>579</lpage>.<pub-id pub-id-type="pmid">21357346</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1542/peds.2010-3851</pub-id></mixed-citation></ref><ref id="pne270044-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="pne270044-cit-0005">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Devi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Priyadarshi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chaurasia</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Basu</surname>
+</string-name>, “<article-title>Neonatal Pain Response to Various Heel Prick Devices: A Randomized Controlled Trial</article-title>,” <source>Indian Pediatrics</source>
+<volume>60</volume>, no. <issue>11</issue> (<year>2023</year>): <fpage>893</fpage>–<lpage>898</lpage>.<pub-id pub-id-type="pmid">37551876</pub-id>
+</mixed-citation></ref><ref id="pne270044-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="pne270044-cit-0006">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Barker</surname>
+</string-name> and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Rutter</surname>
+</string-name>, “<article-title>Exposure to Invasive Procedures in Neonatal Intensive Care Unit Admissions</article-title>,” <source>Archives of Disease in Childhood. Fetal and Neonatal Edition</source>
+<volume>72</volume>, no. <issue>1</issue> (<year>1995</year>): <fpage>F47</fpage>–<lpage>F48</lpage>.<pub-id pub-id-type="pmid">7743285</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/fn.72.1.f47</pub-id><pub-id pub-id-type="pmcid">PMC2528401</pub-id></mixed-citation></ref><ref id="pne270044-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="pne270044-cit-0007">
+<string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Grunau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Whitfield</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Petrie‐Thomas</surname>
+</string-name>, et al., “<article-title>Neonatal Pain, Parenting Stress and Interaction, in Relation to Cognitive and Motor Development at 8 and 18months in Preterm Infants</article-title>,” <source>Pain</source>
+<volume>143</volume>, no. <issue>1</issue> (<year>2009</year>): <fpage>138</fpage>–<lpage>146</lpage>.<pub-id pub-id-type="pmid">19307058</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pain.2009.02.014</pub-id><pub-id pub-id-type="pmcid">PMC2836793</pub-id></mixed-citation></ref><ref id="pne270044-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="pne270044-cit-0008">
+<string-name name-style="western">
+<given-names>D. L.</given-names>
+<surname>Harris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Weston</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Harding</surname>
+</string-name>, “<article-title>Incidence of Neonatal Hypoglycemia in Babies Identified as at Risk</article-title>,” <source>Journal of Pediatrics</source>
+<volume>161</volume>, no. <issue>5</issue> (<year>2012</year>): <fpage>787</fpage>–<lpage>791</lpage>.<pub-id pub-id-type="pmid">22727868</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpeds.2012.05.022</pub-id></mixed-citation></ref><ref id="pne270044-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="pne270044-cit-0009">
+<string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Harding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Hegarty</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Crowther</surname>
+</string-name>, et al., “<article-title>Evaluation of Oral Dextrose Gel for Prevention of Neonatal Hypoglycemia (hPOD): A Multicenter, Double‐Blind Randomized Controlled Trial</article-title>,” <source>PLoS Medicine</source>
+<volume>18</volume>, no. <issue>1</issue> (<year>2021</year>): <elocation-id>e1003411</elocation-id>.<pub-id pub-id-type="pmid">33507929</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pmed.1003411</pub-id><pub-id pub-id-type="pmcid">PMC7842885</pub-id></mixed-citation></ref><ref id="pne270044-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="pne270044-cit-0010">
+<string-name name-style="western">
+<given-names>L. S.</given-names>
+<surname>Franck</surname>
+</string-name> and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>O'Brien</surname>
+</string-name>, “<article-title>The Evolution of Family‐Centered Care: From Supporting Parent‐Delivered Interventions to a Model of Family Integrated Care</article-title>,” <source>Birth Defects Research</source>
+<volume>111</volume>, no. <issue>15</issue> (<year>2019</year>): <fpage>1044</fpage>–<lpage>1059</lpage>.<pub-id pub-id-type="pmid">31115181</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/bdr2.1521</pub-id></mixed-citation></ref><ref id="pne270044-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="pne270044-cit-0011">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Balice‐Bourgois</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zumstein‐Shaha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Vanoni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Jaques</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. J.</given-names>
+<surname>Newman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. D.</given-names>
+<surname>Simonetti</surname>
+</string-name>, “<article-title>A Systematic Review of Clinical Practice Guidelines for Acute Procedural Pain on Neonates</article-title>,” <source>Clinical Journal of Pain</source>
+<volume>36</volume>, no. <issue>5</issue> (<year>2020</year>): <fpage>390</fpage>–<lpage>398</lpage>.<pub-id pub-id-type="pmid">31977372</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/AJP.0000000000000808</pub-id></mixed-citation></ref><ref id="pne270044-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="pne270044-cit-0012">
+<string-name name-style="western">
+<given-names>P. S.</given-names>
+<surname>Beacham</surname>
+</string-name>, “<article-title>Behavioral and Physiological Indicators of Procedural and Postoperative Pain in High‐Risk Infants</article-title>,” <source>Journal of Obstetric, Gynecologic, and Neonatal Nursing</source>
+<volume>33</volume>, no. <issue>2</issue> (<year>2004</year>): <fpage>246</fpage>–<lpage>255</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0884217504263267</pub-id><pub-id pub-id-type="pmid">15095804</pub-id></mixed-citation></ref><ref id="pne270044-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="pne270044-cit-0013">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gibbins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Stevens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yamada</surname>
+</string-name>, et al., “<article-title>Validation of the Premature Infant Pain Profile‐Revised (PIPP‐R)</article-title>,” <source>Early Human Development</source>
+<volume>90</volume>, no. <issue>4</issue> (<year>2014</year>): <fpage>189</fpage>–<lpage>193</lpage>.<pub-id pub-id-type="pmid">24491511</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.earlhumdev.2014.01.005</pub-id></mixed-citation></ref><ref id="pne270044-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="pne270044-cit-0014">
+<string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Stevens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gibbins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yamada</surname>
+</string-name>, et al., “<article-title>The Premature Infant Pain Profile‐Revised (PIPP‐R): Initial Validation and Feasibility</article-title>,” <source>Clinical Journal of Pain</source>
+<volume>30</volume>, no. <issue>3</issue> (<year>2014</year>): <fpage>238</fpage>–<lpage>243</lpage>.<pub-id pub-id-type="pmid">24503979</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/AJP.0b013e3182906aed</pub-id></mixed-citation></ref><ref id="pne270044-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="pne270044-cit-0015">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lawrence</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Alcock</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>McGrath</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kay</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. B.</given-names>
+<surname>MacMurray</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Dulberg</surname>
+</string-name>, “<article-title>The Development of a Tool to Assess Neonatal Pain</article-title>,” <source>Neonatal Network: NN</source>
+<volume>12</volume>, no. <issue>6</issue> (<year>1993</year>): <fpage>59</fpage>–<lpage>66</lpage>.<pub-id pub-id-type="pmid">8413140</pub-id></mixed-citation></ref><ref id="pne270044-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="pne270044-cit-0016">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Carbajal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Paupe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Hoenn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lenclen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Olivier‐Martin</surname>
+</string-name>, “<article-title>DAN: Une Échelle Comportementale D'évaluation de la Douleur Aiguë du Nouveau‐né</article-title>,” <source>Archives de Pédiatrie</source>
+<volume>4</volume>, no. <issue>7</issue> (<year>1997</year>): <fpage>623</fpage>–<lpage>628</lpage>.<pub-id pub-id-type="pmid">9295899</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0929-693x(97)83360-x</pub-id></mixed-citation></ref><ref id="pne270044-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="pne270044-cit-0017">
+<string-name name-style="western">
+<given-names>R. V.</given-names>
+<surname>Grunau</surname>
+</string-name> and <string-name name-style="western">
+<given-names>K. D.</given-names>
+<surname>Craig</surname>
+</string-name>, “<article-title>Pain Expression in Neonates: Facial Action and Cry</article-title>,” <source>Pain</source>
+<volume>28</volume>, no. <issue>3</issue> (<year>1987</year>): <fpage>395</fpage>–<lpage>410</lpage>.<pub-id pub-id-type="pmid">3574966</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0304-3959(87)90073-X</pub-id></mixed-citation></ref><ref id="pne270044-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="pne270044-cit-0018">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Hummel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Lawlor‐Klean</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Weiss</surname>
+</string-name>, “<article-title>Validity and Reliability of the N‐PASS Assessment Tool With Acute Pain</article-title>,” <source>Journal of Perinatology</source>
+<volume>30</volume>, no. <issue>7</issue> (<year>2010</year>): <fpage>474</fpage>–<lpage>478</lpage>.<pub-id pub-id-type="pmid">19924132</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/jp.2009.185</pub-id></mixed-citation></ref><ref id="pne270044-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="pne270044-cit-0019">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Field</surname>
+</string-name>, “<article-title>Preterm Newborn Pain Research Review</article-title>,” <source>Infant Behavior &amp; Development</source>
+<volume>49</volume> (<year>2017</year>): <fpage>141</fpage>–<lpage>150</lpage>.<pub-id pub-id-type="pmid">28898671</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.infbeh.2017.09.002</pub-id></mixed-citation></ref><ref id="pne270044-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="pne270044-cit-0020">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Benoit</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Martin‐Misener</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Newman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Latimer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Campbell‐Yeo</surname>
+</string-name>, “<article-title>Neurophysiological Assessment of Acute Pain in Infants: A Scoping Review of Research Methods</article-title>,” <source>Acta Paediatrica</source>
+<volume>106</volume>, no. <issue>7</issue> (<year>2017</year>): <fpage>1053</fpage>–<lpage>1066</lpage>.<pub-id pub-id-type="pmid">28326623</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/apa.13839</pub-id></mixed-citation></ref><ref id="pne270044-bib-0021"><label>21</label><mixed-citation publication-type="book" id="pne270044-cit-0021">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Pollock</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Fernandes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Becker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Pieper</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hartling</surname>
+</string-name>, “<part-title>Chapter V: Overviews of Reviews</part-title>,” in <source>Cochrane Handbook for Systematic Reviews of Interventions Version 65</source>, ed. <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J. P. T.</given-names>
+<surname>Higgins</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chandler</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cumpston</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Li</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Page</surname>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>V. A.</given-names>
+<surname>Welch</surname>
+</string-name>
+</person-group> (<publisher-name>Cochrane Collaboration</publisher-name>, <year>2024</year>).</mixed-citation></ref><ref id="pne270044-bib-0022"><label>22</label><mixed-citation publication-type="book" id="pne270044-cit-0022">
+<collab collab-type="authors">Veritas Health Innovation</collab>
+, <source>Covidence Systematic Review Software</source>, (<publisher-name>Veritas Health Innovation</publisher-name>, <year>2026</year>), <ext-link ns1:href="https://www.covidence.org" ext-link-type="uri">https://www.covidence.org</ext-link>.</mixed-citation></ref><ref id="pne270044-bib-0023"><label>23</label><mixed-citation publication-type="book" id="pne270044-cit-0023">
+<person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Schünemann</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Brożek</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Guyatt</surname>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Oxman</surname>
+</string-name>
+</person-group>, eds., <source>GRADE Handbook for Grading Quality of Evidence and Strength of Recommendations</source>, <edition>ed ed.</edition> (<publisher-name>GRADE Working Group</publisher-name>, <year>2013</year>).</mixed-citation></ref><ref id="pne270044-bib-0024"><label>24</label><mixed-citation publication-type="book" id="pne270044-cit-0024">
+<string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Schünemann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. E.</given-names>
+<surname>Vist</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P. T.</given-names>
+<surname>Higgins</surname>
+</string-name>, et al., “<part-title>Chapter 15: Interpreting Results and Drawing Conclusions</part-title>,” in <source>Cochrane Handbook for Systematic Reviews of Interventions (Version 65)</source>, ed. <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J. P. T.</given-names>
+<surname>Higgins</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cumpston</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Li</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Page</surname>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>V. A.</given-names>
+<surname>Welch</surname>
+</string-name>
+</person-group> (<publisher-name>Cochrane Collaboration</publisher-name>, <year>2023</year>).</mixed-citation></ref><ref id="pne270044-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="pne270044-cit-0025">
+<string-name name-style="western">
+<given-names>B. J.</given-names>
+<surname>Shea</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. C.</given-names>
+<surname>Reeves</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Wells</surname>
+</string-name>, et al., “<article-title>AMSTAR 2: A Critical Appraisal Tool for Systematic Reviews That Include Randomised or Non‐Randomised Studies of Healthcare Interventions, or Both</article-title>,” <source>BMJ</source>
+<volume>358</volume> (<year>2017</year>): <elocation-id>j4008</elocation-id>.<pub-id pub-id-type="pmid">28935701</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.j4008</pub-id><pub-id pub-id-type="pmcid">PMC5833365</pub-id></mixed-citation></ref><ref id="pne270044-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="pne270044-cit-0026">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bueno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Candido</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hu</surname>
+</string-name>, et al., “<article-title>Sucrose Analgesia for Venepuncture in Neonates</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>3</volume>, no. <issue>3</issue> (<year>2026</year>): <fpage>CD015221</fpage>.<pub-id pub-id-type="pmid">41775338</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD015221.pub2</pub-id><pub-id pub-id-type="pmcid">PMC12956425</pub-id></mixed-citation></ref><ref id="pne270044-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="pne270044-cit-0027">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Cabano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Al‐Abdallat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hamamreh</surname>
+</string-name>, et al., “<article-title>Acupuncture for Procedural Pain in Newborn Infants</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>4</volume>, no. <issue>4</issue> (<year>2025</year>): <elocation-id>CD015894</elocation-id>.<pub-id pub-id-type="pmid">40260830</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD015894.pub2</pub-id><pub-id pub-id-type="pmcid">PMC12042178</pub-id></mixed-citation></ref><ref id="pne270044-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="pne270044-cit-0028">
+<string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Foster</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Taylor</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Spence</surname>
+</string-name>, “<article-title>Topical Anaesthesia for Needle‐Related Pain in Newborn Infants</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>2</volume> (<year>2017</year>): <fpage>CD010331</fpage>.<pub-id pub-id-type="pmid">28160271</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD010331.pub2</pub-id><pub-id pub-id-type="pmcid">PMC6464546</pub-id></mixed-citation></ref><ref id="pne270044-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="pne270044-cit-0029">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Johnston</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Campbell‐Yeo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Disher</surname>
+</string-name>, et al., “<article-title>Skin‐To‐Skin Care for Procedural Pain in Neonates</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>2</volume> (<year>2017</year>): <elocation-id>CD008435</elocation-id>.<pub-id pub-id-type="pmid">28205208</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD008435.pub3</pub-id><pub-id pub-id-type="pmcid">PMC6464258</pub-id></mixed-citation></ref><ref id="pne270044-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="pne270044-cit-0030">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kinoshita</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Olsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Borys</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bruschettini</surname>
+</string-name>, “<article-title>Opioids for Procedural Pain in Neonates</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>6</volume> (<year>2023</year>): <elocation-id>CD015056</elocation-id>.<pub-id pub-id-type="pmid">37350685</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD015056.pub3</pub-id><pub-id pub-id-type="pmcid">PMC10292809</pub-id></mixed-citation></ref><ref id="pne270044-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="pne270044-cit-0031">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ohlsson</surname>
+</string-name> and <string-name name-style="western">
+<given-names>P. S.</given-names>
+<surname>Shah</surname>
+</string-name>, “<article-title>Paracetamol (Acetaminophen) for Prevention or Treatment of Pain in Newborns</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>1</volume> (<year>2020</year>): <fpage>CD011219</fpage>.<pub-id pub-id-type="pmid">31985830</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD011219.pub4</pub-id><pub-id pub-id-type="pmcid">PMC6984663</pub-id></mixed-citation></ref><ref id="pne270044-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="pne270044-cit-0032">
+<string-name name-style="western">
+<given-names>R. R.</given-names>
+<surname>Pillai Riddell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Bucsea</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Shiff</surname>
+</string-name>, et al., “<article-title>Non‐Pharmacological Management of Infant and Young Child Procedural Pain</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>6</volume> (<year>2023</year>): <elocation-id>CD006275</elocation-id>.<pub-id pub-id-type="pmid">37314064</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD006275.pub4</pub-id><pub-id pub-id-type="pmcid">PMC10265939</pub-id></mixed-citation></ref><ref id="pne270044-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="pne270044-cit-0033">
+<string-name name-style="western">
+<given-names>P. S.</given-names>
+<surname>Shah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Torgalkar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V. S.</given-names>
+<surname>Shah</surname>
+</string-name>, “<article-title>Breastfeeding or Breast Milk for Procedural Pain in Neonates</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>8</volume> (<year>2023</year>): <elocation-id>CD004950</elocation-id>.<pub-id pub-id-type="pmid">37643989</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD004950.pub4</pub-id><pub-id pub-id-type="pmcid">PMC10464660</pub-id></mixed-citation></ref><ref id="pne270044-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="pne270044-cit-0034">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Stevens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yamada</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ohlsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Haliburton</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shorkey</surname>
+</string-name>, “<article-title>Sucrose for Analgesia in Newborn Infants Undergoing Painful Procedures</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>7</volume> (<year>2016</year>): <elocation-id>CD001069</elocation-id>.<pub-id pub-id-type="pmid">27420164</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD001069.pub5</pub-id><pub-id pub-id-type="pmcid">PMC6457867</pub-id></mixed-citation></ref><ref id="pne270044-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="pne270044-cit-0035">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yamada</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bueno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Santos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Haliburton</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Campbell‐Yeo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Stevens</surname>
+</string-name>, “<article-title>Sucrose Analgesia for Heel‐Lance Procedures in Neonates</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>8</volume> (<year>2023</year>): <elocation-id>CD014806</elocation-id>.<pub-id pub-id-type="pmid">37655530</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD014806</pub-id><pub-id pub-id-type="pmcid">PMC10466459</pub-id></mixed-citation></ref><ref id="pne270044-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="pne270044-cit-0036">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Persad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Pizarro</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bruschettini</surname>
+</string-name>, “<article-title>Non‐Opioid Analgesics for Procedural Pain in Neonates</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>4</volume> (<year>2023</year>): <elocation-id>CD015179</elocation-id>.<pub-id pub-id-type="pmid">37014033</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD015179.pub2</pub-id><pub-id pub-id-type="pmcid">PMC10083513</pub-id></mixed-citation></ref><ref id="pne270044-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="pne270044-cit-0037">
+<string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Romantsik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. G.</given-names>
+<surname>Calevo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Norman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bruschettini</surname>
+</string-name>, “<article-title>Clonidine for Pain in Non‐Ventilated Infants</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>4</volume> (<year>2020</year>): <fpage>CD013104</fpage>.<pub-id pub-id-type="pmid">32270873</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD013104.pub2</pub-id><pub-id pub-id-type="pmcid">PMC7143321</pub-id></mixed-citation></ref><ref id="pne270044-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="pne270044-cit-0038">
+<string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Bertol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Vijendra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. H.</given-names>
+<surname>Aquino Gil de Freitas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. M. S.</given-names>
+<surname>Simao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. L.</given-names>
+<surname>de Faria</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>da Rosa Iop</surname>
+</string-name>, “<article-title>The Analgesic Effects of Human Milk Odor in Preterm Neonates: A Systematic Review and Meta‐Analysis</article-title>,” <source>Journal of Perinatology</source>
+<volume>46</volume>, no. <issue>4</issue> (<year>2026</year>): <fpage>519</fpage>–<lpage>525</lpage>.<pub-id pub-id-type="pmid">40973724</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41372-025-02432-9</pub-id></mixed-citation></ref><ref id="pne270044-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="pne270044-cit-0039">
+<string-name name-style="western">
+<given-names>V. S.</given-names>
+<surname>Costa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. C.</given-names>
+<surname>Bündchen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sousa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. B.</given-names>
+<surname>Pires</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F. A.</given-names>
+<surname>Felipetti</surname>
+</string-name>, “<article-title>Clinical Benefits of Music‐Based Interventions on Preterm Infants' Health: A Systematic Review of Randomised Trials</article-title>,” <source>Acta Paediatrica</source>
+<volume>111</volume>, no. <issue>3</issue> (<year>2022</year>): <fpage>478</fpage>–<lpage>489</lpage>.<pub-id pub-id-type="pmid">34919292</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/apa.16222</pub-id></mixed-citation></ref><ref id="pne270044-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="pne270044-cit-0040">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Abiramalatha</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. V.</given-names>
+<surname>Ramaswamy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. P.</given-names>
+<surname>Anne</surname>
+</string-name>, et al., “<article-title>Comparative Efficacy of Interventions for Analgesia During Heel Prick in Newborn Infants—a Systematic Review and Network Meta‐Analysis</article-title>,” <source>Indian Pediatrics</source>
+<volume>61</volume>, no. <issue>9</issue> (<year>2024</year>): <fpage>851</fpage>–<lpage>875</lpage>.<pub-id pub-id-type="pmid">39193923</pub-id>
+</mixed-citation></ref><ref id="pne270044-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="pne270044-cit-0041">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Amuji</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Balachander</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Abiramalatha</surname>
+</string-name>, et al., “<article-title>Safety and Efficacy of Interventions for Pain Management During Venipuncture in Neonates: A Systematic Review and Network Meta‐Analysis</article-title>,” <source>Journal of Vascular Access</source>
+<volume>27</volume>, no. <issue>4</issue> (<year>2026</year>): <fpage>1686</fpage>–<lpage>1698</lpage>.<pub-id pub-id-type="pmid">41645928</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/11297298251407724</pub-id></mixed-citation></ref><ref id="pne270044-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="pne270044-cit-0042">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Liao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, “<article-title>Effects of Acoustic Stimulation on Painful Procedures in Preterm and Full‐Term Infants: A Systematic Review and Network Meta‐Analysis</article-title>,” <source>International Journal of Nursing Studies</source>
+<volume>165</volume> (<year>2025</year>): <elocation-id>105031</elocation-id>.<pub-id pub-id-type="pmid">40048939</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijnurstu.2025.105031</pub-id></mixed-citation></ref><ref id="pne270044-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="pne270044-cit-0043">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Efendi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. N.</given-names>
+<surname>Kang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Natalia</surname>
+</string-name>, et al., “<article-title>The Comparative Efficacy and Safety of Sweet Solutions to Reduce Preterm Infants' Pain Levels: A Systematic Review and Network Meta‐Analysis</article-title>,” <source>Systematic Reviews</source>
+<volume>15</volume>, no. <issue>1</issue> (<year>2026</year>): <fpage>50</fpage>.<pub-id pub-id-type="pmid">41514374</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13643-025-03043-3</pub-id><pub-id pub-id-type="pmcid">PMC12882208</pub-id></mixed-citation></ref><ref id="pne270044-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="pne270044-cit-0044">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hasanul Huda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Susanto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Rustina</surname>
+</string-name>, et al., “<article-title>Comparative Efficacy of Non‐Pharmacological Interventions Involving Parent on Pain During Invasive Procedure Among Preterm Baby: A Systematic Review and Network Meta‐Analysis</article-title>,” <source>Journal of Neonatal Nursing</source>
+<volume>31</volume>, no. <issue>5</issue> (<year>2025</year>): <elocation-id>101717</elocation-id>.</mixed-citation></ref><ref id="pne270044-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="pne270044-cit-0045">
+<string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Shen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. D.</given-names>
+<surname>Ding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Fu</surname>
+</string-name>, et al., “<article-title>Comparative Effectiveness of Multi‐Sensory Interventions for Reducing Pain Among Premature Infants: A Systematic Review and Network Meta‐Analysis</article-title>,” <source>International Journal of Nursing Studies</source>
+<volume>161</volume> (<year>2025</year>): <elocation-id>104947</elocation-id>.<pub-id pub-id-type="pmid">39500249</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijnurstu.2024.104947</pub-id></mixed-citation></ref><ref id="pne270044-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="pne270044-cit-0046">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Tao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tang</surname>
+</string-name>, et al., “<article-title>Effect of Multisensory Stimuli on Neonatal Pain During Blood Sample Collection: A Network Meta‐Analysis of Randomized Controlled Trials</article-title>,” <source>European Journal of Pediatrics</source>
+<volume>184</volume>, no. <issue>12</issue> (<year>2025</year>): <fpage>735</fpage>.<pub-id pub-id-type="pmid">41196395</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00431-025-06534-6</pub-id><pub-id pub-id-type="pmcid">PMC12592271</pub-id></mixed-citation></ref><ref id="pne270044-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="pne270044-cit-0047">
+<string-name name-style="western">
+<given-names>J. A. C.</given-names>
+<surname>Sterne</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Savovic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Page</surname>
+</string-name>, et al., “<article-title>RoB 2: A Revised Tool for Assessing Risk of Bias in Randomised Trials</article-title>,” <source>BMJ</source>
+<volume>366</volume> (<year>2019</year>): <elocation-id>l4898</elocation-id>.<pub-id pub-id-type="pmid">31462531</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.l4898</pub-id></mixed-citation></ref><ref id="pne270044-bib-0048"><label>48</label><mixed-citation publication-type="book" id="pne270044-cit-0048">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <source>The Effect of Kangaroo Mother Care on Brain Function, Neurobehavior and Repeated Procedural Pain in Premature Infants</source> (<publisher-name>Southwest Medical University</publisher-name>, <year>2020</year>).</mixed-citation></ref><ref id="pne270044-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="pne270044-cit-0049">
+<string-name name-style="western">
+<given-names>X. H.</given-names>
+<surname>Ding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. H.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Guo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Li</surname>
+</string-name>, “<article-title>Effect of Kangaroo Mother Care on Heel Prick Induced Pain in Premature Infants</article-title>,” <source>Chinese General Practice</source>
+<volume>14</volume>, no. <issue>10</issue> (<year>2011</year>): <fpage>1142</fpage>–<lpage>1144</lpage>.</mixed-citation></ref><ref id="pne270044-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="pne270044-cit-0050">
+<string-name name-style="western">
+<given-names>V. V.</given-names>
+<surname>Shukla</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Bansal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nimbalkar</surname>
+</string-name>, et al., “<article-title>Pain Control Interventions in Preterm Neonates: A Randomized Controlled Trial</article-title>,” <source>Indian Pediatrics</source>
+<volume>55</volume>, no. <issue>4</issue> (<year>2018</year>): <fpage>292</fpage>–<lpage>296</lpage>.<pub-id pub-id-type="pmid">29428919</pub-id>
+</mixed-citation></ref><ref id="pne270044-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="pne270044-cit-0051">
+<string-name name-style="western">
+<given-names>D. M.</given-names>
+<surname>Fu</surname>
+</string-name>, “<article-title>Analysis of the Impact of Kangaroo Nursing on Pain Caused by Heel Blood Collection in Premature Infants</article-title>,” <source>Medical Theory and Practice</source>
+<volume>30</volume>, no. <issue>10</issue> (<year>2017</year>): <fpage>1536</fpage>–<lpage>1560</lpage>.</mixed-citation></ref><ref id="pne270044-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="pne270044-cit-0052">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Liao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Fu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hu</surname>
+</string-name>, “<article-title>Effect of Kangaroo Mother Care Method on Pain, Growth and Breastfeeding in Newborns</article-title>,” <source>International Journal of Clinical and Experimental Medicineis</source>
+<volume>13</volume>, no. <issue>6</issue> (<year>2020</year>): <fpage>4403</fpage>–<lpage>4408</lpage>.</mixed-citation></ref><ref id="pne270044-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="pne270044-cit-0053">
+<string-name name-style="western">
+<given-names>Z. S.</given-names>
+<surname>Shi Min</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Han</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Dong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Liu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xue</surname>
+</string-name>, “<article-title>Effect of Kangaroo Humanistic Care in Pain Caused by Heel Blood Collection in Preterm Infants in NICU</article-title>,” <source>Contemporary Nurses (First Edition)</source>
+<volume>11</volume> (<year>2017</year>): <fpage>94</fpage>–<lpage>95</lpage>.</mixed-citation></ref><ref id="pne270044-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="pne270044-cit-0054">
+<string-name name-style="western">
+<given-names>C. X.</given-names>
+<surname>Shi</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Y. Q.</given-names>
+<surname>Zhu</surname>
+</string-name>, “<article-title>Clinical Effect of Kangaroo Care on Relieving Pain of Heel Blood Collection of Premature Infants</article-title>,” <source>Journal of Clinical Medicine in Practice</source>
+<volume>20</volume>, no. <issue>20</issue> (<year>2016</year>): <fpage>212</fpage>–<lpage>213</lpage>.</mixed-citation></ref><ref id="pne270044-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="pne270044-cit-0055">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Carbajal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Veerapen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Couderc</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Jugie</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ville</surname>
+</string-name>, “<article-title>Analgesic Effect of Breast Feeding in Term Neonates: Randomised Controlled Trial</article-title>,” <source>BMJ</source>
+<volume>326</volume>, no. <issue>7379</issue> (<year>2003</year>): <fpage>13</fpage>.<pub-id pub-id-type="pmid">12511452</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.326.7379.13</pub-id><pub-id pub-id-type="pmcid">PMC139493</pub-id></mixed-citation></ref><ref id="pne270044-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="pne270044-cit-0056">
+<string-name name-style="western">
+<given-names>K. D.</given-names>
+<surname>Craig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. F.</given-names>
+<surname>Whitfield</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. V. E.</given-names>
+<surname>Grunau</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Linton</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. D.</given-names>
+<surname>Hadjistavropoulos</surname>
+</string-name>, “<article-title>Pain in the Preterm Neonate: Behavioural and Physiological Indices</article-title>,” <source>Pain</source>
+<volume>52</volume>, no. <issue>3</issue> (<year>1993</year>): <fpage>287</fpage>–<lpage>299</lpage>.<pub-id pub-id-type="pmid">8460047</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0304-3959(93)90162-I</pub-id></mixed-citation></ref><ref id="pne270044-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="pne270044-cit-0057">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Qiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zixuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Hongyao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xufei</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Xianlan</surname>
+</string-name>, “<article-title>Efficacy and Safety of Non‐Pharmacological Interventions for Neonatal Pain: An Overview of Systematic Reviews</article-title>,” <source>BMJ Open</source>
+<volume>12</volume>, no. <issue>9</issue> (<year>2022</year>): <elocation-id>e062296</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmjopen-2022-062296</pub-id><pub-id pub-id-type="pmcid">PMC9528682</pub-id><pub-id pub-id-type="pmid">36171044</pub-id></mixed-citation></ref><ref id="pne270044-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="pne270044-cit-0058">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Harrison</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Beggs</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Stevens</surname>
+</string-name>, “<article-title>Sucrose for Procedural Pain Management in Infants</article-title>,” <source>Pediatrics</source>
+<volume>130</volume>, no. <issue>5</issue> (<year>2012</year>): <fpage>918</fpage>–<lpage>925</lpage>.<pub-id pub-id-type="pmid">23045554</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1542/peds.2011-3848</pub-id></mixed-citation></ref><ref id="pne270044-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="pne270044-cit-0059">
+<string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>Blass</surname>
+</string-name> and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shah</surname>
+</string-name>, “<article-title>Pain‐Reducing Properties of Sucrose in Human Newborns</article-title>,” <source>Chemical Senses</source>
+<volume>20</volume>, no. <issue>1</issue> (<year>1995</year>): <fpage>29</fpage>–<lpage>35</lpage>.<pub-id pub-id-type="pmid">7796057</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/chemse/20.1.29</pub-id></mixed-citation></ref><ref id="pne270044-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="pne270044-cit-0060">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Ludington‐Hoe</surname>
+</string-name>, “<article-title>Skin‐To‐Skin Contact: A Comforting Place With Comfort Food</article-title>,” <source>MCN, American Journal of Maternal‐Child Nursing</source>
+<volume>40</volume>, no. <issue>6</issue> (<year>2015</year>): <fpage>359</fpage>–<lpage>366</lpage>.<pub-id pub-id-type="pmid">26280947</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/NMC.0000000000000178</pub-id></mixed-citation></ref><ref id="pne270044-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="pne270044-cit-0061">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Cong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Cusson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Walsh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Hussain</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Ludington‐Hoe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhang</surname>
+</string-name>, “<article-title>Effects of Skin‐To‐Skin Contact on Autonomic Pain Responses in Preterm Infants</article-title>,” <source>Journal of Pain</source>
+<volume>13</volume>, no. <issue>7</issue> (<year>2012</year>): <fpage>636</fpage>–<lpage>645</lpage>.<pub-id pub-id-type="pmid">22595172</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpain.2012.02.008</pub-id></mixed-citation></ref><ref id="pne270044-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="pne270044-cit-0062">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Fitzgerald</surname>
+</string-name>, “<article-title>The Development of Nociceptive Circuits</article-title>,” <source>Nature Reviews. Neuroscience</source>
+<volume>6</volume>, no. <issue>7</issue> (<year>2005</year>): <fpage>507</fpage>–<lpage>520</lpage>.<pub-id pub-id-type="pmid">15995722</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrn1701</pub-id></mixed-citation></ref><ref id="pne270044-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="pne270044-cit-0063">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Harrison</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Reszel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bueno</surname>
+</string-name>, et al., “<article-title>Breastfeeding for Procedural Pain in Infants Beyond the Neonatal Period</article-title>,” <source>Cochrane Database of Systematic Reviews</source>
+<volume>10</volume> (<year>2016</year>): <elocation-id>CD011248</elocation-id>.<pub-id pub-id-type="pmid">27792244</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD011248.pub2</pub-id><pub-id pub-id-type="pmcid">PMC6461192</pub-id></mixed-citation></ref><ref id="pne270044-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="pne270044-cit-0064">
+<string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>Blass</surname>
+</string-name> and <string-name name-style="western">
+<given-names>L. W.</given-names>
+<surname>Miller</surname>
+</string-name>, “<article-title>Effects of Colostrum in Newborn Humans: Dissociation Between Analgesic and Cardiac Effects</article-title>,” <source>Journal of Developmental and Behavioral Pediatrics</source>
+<volume>22</volume>, no. <issue>6</issue> (<year>2001</year>): <fpage>385</fpage>–<lpage>390</lpage>.<pub-id pub-id-type="pmid">11773803</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/00004703-200112000-00006</pub-id></mixed-citation></ref></ref-list></back></article>

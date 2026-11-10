@@ -1,0 +1,136 @@
+{
+ "distinct_answerable": 25,
+ "distinct_near_miss": 9,
+ "answerable": [
+  [
+   "What were the three main themes identified regarding the role of therapeutic alliance in physiotherapy treatment for children with musculoskeletal pain?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "How many qualitative studies were included that explored children's experiences of physiotherapy for musculoskeletal pain, and how many of these specifically aimed to explore therapeutic alliance?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What specific characteristics of therapeutic alliance were found to be important for fostering resilience in children undergoing physiotherapy for musculoskeletal pain?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What were the perceived impacts, both positive and negative, of therapeutic alliance on children's physiotherapy treatment outcomes for musculoskeletal pain?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What recommendations are made for physiotherapists to enhance therapeutic alliance with children experiencing musculoskeletal pain during rehabilitation?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What was the effect of transversus abdominis plane block compared to caudal block on postoperative pain scores at 1, 6, 12, and 24 hours in children undergoing lower abdominal surgery?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "Did the use of transversus abdominis plane block reduce the additional analgesic requirement after pediatric lower abdominal surgery compared to caudal block?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "What adverse events or complications were reported for transversus abdominis plane block versus caudal block in pediatric abdominal surgeries?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "What recommendation is given regarding the choice between transversus abdominis plane block and caudal block for pain management in children undergoing abdominal surgery?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "What is the recommended intravenous dosing range for hydromorphone in children older than 6 months and weighing more than 6 kg for pain management?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What evidence exists regarding the use of intranasal hydromorphone for acute pain management in pediatric emergency settings, including onset and duration of analgesia?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "How does the risk and incidence of pruritus compare between hydromorphone and morphine in pediatric patients receiving patient-controlled analgesia?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What are the main pharmacokinetic differences between immediate-release and extended-release hydromorphone formulations, and how do these affect their clinical use in pediatric patients?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What findings have been reported regarding the use of hydromorphone as an alternative to fentanyl for prolonged analgosedation in the pediatric intensive care unit, including dosing and clinical outcomes?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What were the main clinical outcomes measured before and after an 8-week multimodal physiotherapy intervention in children and adolescents with chronic pain, and which of these showed statistically and clinically significant improvement?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "How does the Pediatric Pain Screening Tool (PPST) stratify pediatric chronic pain patients into low, medium, and high risk, and what specific score cutoffs are used for each risk category?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What specific components were included in the multimodal physiotherapy intervention program for pediatric chronic pain, and how were these components tailored according to PPST risk stratification?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What percentage of high-risk pediatric chronic pain patients reported feeling 'a great deal better' on the Patient Global Impression of Change (PGIC) after completing the multimodal physiotherapy intervention?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What clinical recommendations are provided for tailoring multimodal physiotherapy interventions for pediatric chronic pain patients at low, moderate, and high risk according to PPST stratification?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "Which integrative non-pharmacological therapies are most frequently utilized in U.S. pediatric pain clinics for multidisciplinary pain management?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ],
+  [
+   "What findings are described about the opioid-sparing effects of hypnosis and acupuncture in pediatric inpatient populations?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ],
+  [
+   "What are the main barriers to implementing integrative non-pharmacological therapies for pediatric pain management as discussed in the document?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ],
+  [
+   "What recommendations are made regarding the timing of incorporating integrative non-pharmacological therapies into multidisciplinary pain management for children with chronic pain?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ]
+ ],
+ "near_miss": [
+  [
+   "What is the average duration of physiotherapy sessions for children with musculoskeletal pain as reported in qualitative studies?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What specific training programs are recommended for physiotherapists to improve therapeutic alliance with pediatric patients experiencing musculoskeletal pain?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What was the average age of pediatric patients included in the randomized controlled trials comparing transversus abdominis plane block and caudal block?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "Were there any differences in the effectiveness of transversus abdominis plane block versus caudal block for specific types of abdominal surgeries, such as appendectomy or orchiopexy, in children?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "What is the exact incidence rate of respiratory depression specifically attributable to hydromorphone in pediatric patients across all clinical settings?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What are the long-term neurodevelopmental outcomes in children exposed to hydromorphone for pain management during infancy?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What was the average duration of chronic pain symptoms prior to enrollment in the multimodal physiotherapy intervention among the pediatric participants?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What were the long-term follow-up outcomes (e.g., at 6 or 12 months) for children and adolescents who completed the risk-stratified multimodal physiotherapy intervention for chronic pain?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What are the long-term relapse rates for pediatric patients with chronic pain after completing intensive interdisciplinary pain treatment programs?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ]
+ ]
+}

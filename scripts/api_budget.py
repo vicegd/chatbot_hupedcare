@@ -17,6 +17,10 @@ PRICES = {  # USD per million tokens (input, cached input, output)
     "anthropic/claude-haiku-5.5": (0.10, 0.10, 0.50),
     "google/gemma-4-31b-it": (0.20, 0.20, 0.40),
     "google/gemma-4-26b-a4b-it": (0.09, 0.09, 0.30),
+    # OpenRouter list prices on 2026-11-10, for the second judge.
+    "mistralai/mistral-large-2512": (0.50, 0.50, 1.50),
+    "mistralai/mistral-large-4-0": (0.70, 0.70, 2.10),
+    "mistralai/mistral-small-2603": (0.15, 0.15, 0.60),
 }
 
 

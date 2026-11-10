@@ -1,0 +1,959 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="jocn70411" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Clin Nurs</journal-id><journal-id journal-id-type="iso-abbrev">J Clin Nurs</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9207302</journal-id><journal-id journal-id-type="publisher-id">JOCN</journal-id><journal-title-group><journal-title>Journal of Clinical Nursing</journal-title></journal-title-group><issn pub-type="ppub">0962-1067</issn><issn pub-type="epub">1365-2702</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13629257</article-id><article-id pub-id-type="pmcid-ver">PMC13629257.1</article-id><article-id pub-id-type="pmcaid">13629257</article-id><article-id pub-id-type="pmcaiid">13629257</article-id><article-id pub-id-type="pmid">42322312</article-id><article-id pub-id-type="doi">10.1111/jocn.70411</article-id><article-id pub-id-type="publisher-id">JOCN70411</article-id><article-id pub-id-type="other">7206254</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Systematic Review</subject></subj-group><subj-group subj-group-type="heading"><subject>Systematic Review</subject></subj-group></article-categories><title-group><article-title>Effectiveness of Social Robots in Relieving Children's and Adolescents' Anxiety, Pain, Fear and Stress in Perioperative Nursing: A Systematic Review and Meta‐Analysis</article-title></title-group><contrib-group><contrib id="jocn70411-cr-0001" contrib-type="author"><name name-style="western"><surname>Kauppinen</surname><given-names initials="M">Miia</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5059-524X</contrib-id><xref rid="jocn70411-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jocn70411-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jocn70411-cr-0002" contrib-type="author"><name name-style="western"><surname>Forsman</surname><given-names initials="A">Aku</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0003-2167-3044</contrib-id><xref rid="jocn70411-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jocn70411-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jocn70411-cr-0003" contrib-type="author"><name name-style="western"><surname>Kerimaa</surname><given-names initials="H">Heli</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9597-4147</contrib-id><xref rid="jocn70411-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jocn70411-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jocn70411-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jocn70411-cr-0004" contrib-type="author"><name name-style="western"><surname>Palomaa</surname><given-names initials="AK">Anna‐Kaija</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-0378-3488</contrib-id><xref rid="jocn70411-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jocn70411-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="jocn70411-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jocn70411-cr-0005" contrib-type="author"><name name-style="western"><surname>Hakala</surname><given-names initials="M">Mervi</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7903-8682</contrib-id><xref rid="jocn70411-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jocn70411-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="jocn70411-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="jocn70411-cr-0006" contrib-type="author"><name name-style="western"><surname>Ueki</surname><given-names initials="S">Shingo</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5750-6251</contrib-id><xref rid="jocn70411-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="jocn70411-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="jocn70411-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Pölkki</surname><given-names initials="T">Tarja</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8301-9537</contrib-id><xref rid="jocn70411-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jocn70411-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jocn70411-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>tarja.polkki@oulu.fi</email></address></contrib></contrib-group><aff id="jocn70411-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Research Unit of Health Sciences and Technology, Faculty of Medicine</named-content>
+<institution>University of Oulu</institution>
+<city>Oulu</city>
+<country country="FI">Finland</country>
+</aff><aff id="jocn70411-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>The Finnish Centre for Evidence‐Based Healthcare: A Joanna Briggs Institute Centre of Excellence</institution>
+<city>Helsinki</city>
+<country country="FI">Finland</country>
+</aff><aff id="jocn70411-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Medical Research Center Oulu, Oulu University Hospital</named-content>
+<institution>University of Oulu</institution>
+<city>Oulu</city>
+<country country="FI">Finland</country>
+</aff><aff id="jocn70411-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>Oulu University Hospital</institution>
+<city>Oulu</city>
+<country country="FI">Finland</country>
+</aff><aff id="jocn70411-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Health Sciences, Faculty of Medical Sciences</named-content>
+<institution>Kyushu University</institution>
+<city>Fukuoka</city>
+<country country="JP">Japan</country>
+</aff><aff id="jocn70411-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<institution>JBI Japan Centre for Evidence‐Based Practice: A Joanna Briggs Institute Centre of Cellence</institution>
+<city>Osaka</city>
+<country country="JP">Japan</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break />
+Tarja Pölkki (<email>tarja.polkki@oulu.fi</email>)<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>20</day><month>6</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>11</month><year>2026</year></pub-date><volume>35</volume><issue seq="160">11</issue><issue-id pub-id-type="pmc-issue-id">522574</issue-id><issue-id pub-id-type="doi">10.1111/jocn.v35.11</issue-id><fpage>4725</fpage><lpage>4742</lpage><history><date date-type="rev-recd"><day>04</day><month>6</month><year>2026</year></date><date date-type="received"><day>16</day><month>1</month><year>2026</year></date><date date-type="accepted"><day>12</day><month>6</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>01</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>02</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-10-02 23:41:28.413"><day>02</day><month>10</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Journal of Clinical Nursing</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="JOCN-35-4725.pdf" /><self-uri content-type="pdf" ns1:href="file:JOCN-35-4725.pdf" /><abstract><title>ABSTRACT</title><sec id="jocn70411-sec-0001"><title>Aim</title><p>To assess how social robots impact anxiety, pain, fear and stress in children and adolescents during perioperative nursing.</p></sec><sec id="jocn70411-sec-0002"><title>Design</title><p>A systematic review and meta‐analysis of randomised controlled trials and quasi‐experimental studies.</p></sec><sec id="jocn70411-sec-0003"><title>Methods</title><p>Following Joanna Briggs Institute guidelines, eligible studies included participants under 21 undergoing surgery or perioperative care, used social robot interventions with comparators, assessed anxiety, pain, fear and stress, and employed randomised or quasi‐experimental designs. Two independent reviewers screened and extracted data.</p></sec><sec id="jocn70411-sec-0004"><title>Data Sources</title><p>A systematic search was conducted in April 2024 and updated twice (December 2024, October 2025) across CINAHL, Web of Science, Scopus, PubMed, Cochrane CENTRAL, Medic, PsycArticles, Institute of Electrical and Electronics Engineers and grey literature sources (Google Scholar, Mednar).</p></sec><sec id="jocn70411-sec-0005"><title>Results</title><p>Seven studies (663 participants) showed heterogeneity in social robotic interventions. A meta‐analysis of two studies (302 participants) found a significant reduction in children's and adolescents' post‐operative anxiety, whereas a narrative synthesis identified three studies reporting reduced perioperative anxiety. However, the interventions had little or no effect on perioperative pain, fear or stress.</p></sec><sec id="jocn70411-sec-0006"><title>Conclusion</title><p>This review suggests that social robotic interventions may reduce perioperative anxiety in children and adolescents, potentially serving as non‐pharmacological distraction tools in paediatric care. Evidence for their effects on pain, fear and stress is limited, highlighting the need for further research to identify effective interventions and clarify their role in perioperative nursing.</p></sec><sec id="jocn70411-sec-0007"><title>Impact</title><p>This review highlights social robotic interventions as promising non‐pharmacological tools for reducing perioperative anxiety in children and adolescents.</p></sec><sec id="jocn70411-sec-0008"><title>Reporting Method</title><p>Preferred Reporting Items for Systematic Reviews and Meta‐Analyses and Synthesis Without Meta‐Analysis reporting guidelines.</p></sec><sec id="jocn70411-sec-0009"><title>Patient or Public Contribution</title><p>No patient or public contribution.</p></sec><sec id="jocn70411-sec-0010"><title>Trial Registration</title><p>This review was registered in PROSPERO, the International Prospective Register of Systematic Reviews (<ext-link ns1:href="https://www.crd.york.ac.uk/PROSPERO/view/CRD42024549796" ext-link-type="uri">https://www.crd.york.ac.uk/PROSPERO/view/CRD42024549796</ext-link>)</p></sec></abstract><abstract abstract-type="highlights" id="jocn70411-abs-5002"><title>What Does This Paper Contribute to the Wider Global Clinical Community?</title><p>
+<list list-type="bullet" id="jocn70411-list-0001"><list-item id="jocn70411-li-0001"><p>Supports clinical decision‐making in perioperative care by providing evidence‐based insights on using social robots as non‐pharmacological interventions to reduce anxiety in children and adolescents.</p></list-item><list-item id="jocn70411-li-0002"><p>Enhances understanding of which social robotic strategies are effective in paediatric perioperative care, informing the design and implementation of interventions globally.</p></list-item><list-item id="jocn70411-li-0003"><p>Identifies gaps in evidence regarding perioperative pain, fear and stress, highlighting the need for further research on social robotic interventions in nursing.</p></list-item></list>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jocn70411-kwd-0001">adolescents</kwd><kwd id="jocn70411-kwd-0002">anxiety</kwd><kwd id="jocn70411-kwd-0003">children</kwd><kwd id="jocn70411-kwd-0004">fear</kwd><kwd id="jocn70411-kwd-0005">meta‐analysis</kwd><kwd id="jocn70411-kwd-0006">pain</kwd><kwd id="jocn70411-kwd-0007">perioperative nursing</kwd><kwd id="jocn70411-kwd-0008">social robots</kwd><kwd id="jocn70411-kwd-0009">stress</kwd><kwd id="jocn70411-kwd-0010">systematic review</kwd></kwd-group><counts><fig-count count="3" /><table-count count="5" /><page-count count="18" /><word-count count="12200" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>November 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.8 mode:remove_FC converted:01.10.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jocn70411-cit-1001">
+<string-name name-style="western">
+<surname>Kauppinen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Forsman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kerimaa</surname>
+</string-name>, et al. <year>2026</year>. “<article-title>Effectiveness of Social Robots in Relieving Children's and Adolescents' Anxiety, Pain, Fear and Stress in Perioperative Nursing: A Systematic Review and Meta‐Analysis</article-title>.” <source>Journal of Clinical Nursing</source>
+<volume>35</volume>, no. <issue>11</issue>: <fpage>4725</fpage>–<lpage>4742</lpage>. <pub-id pub-id-type="doi">10.1111/jocn.70411</pub-id>.<pub-id pub-id-type="pmcid">PMC13629257</pub-id><pub-id pub-id-type="pmid">42322312</pub-id></mixed-citation>
+</p><fn-group id="jocn70411-ntgp-0001"><fn fn-type="generalState" id="jocn70411-note-0001"><p>The statistics were checked prior to submission by an expert statistician, Hannu Vähänikkilä (<email>hannu.vahanikkila@oulu.fi</email>).</p></fn></fn-group></notes></front><body id="jocn70411-body-0001"><sec id="jocn70411-sec-0011"><label>1</label><title>Introduction</title><p>Every year, millions of children undergo different types of surgical procedures (Rabbitts and Groenewald <xref rid="jocn70411-bib-0045" ref-type="bibr">2020</xref>), which are often stressful experiences and can cause them substantial anxiety, pain and fear (Friedrichsdorf and Goubert <xref rid="jocn70411-bib-0022" ref-type="bibr">2020</xref>). This can occur throughout the preoperative and postoperative continuum, known as the perioperative period (Miller et al. <xref rid="jocn70411-bib-0037" ref-type="bibr">2014</xref>). Perioperative anxiety and pain have been associated with negative outcomes in children, including increased analgesic use, maladaptive behaviour and delayed recovery (Otto et al. <xref rid="jocn70411-bib-0042" ref-type="bibr">2025</xref>; Mathias and Pai <xref rid="jocn70411-bib-0034" ref-type="bibr">2022</xref>). Surgery‐related negative responses, such as anxiety, may be caused, for example, by separation from parents, exposure to unfamiliar clinical environments, pain, and the disorienting effects of anaesthesia (Stanzel and Sierau <xref rid="jocn70411-bib-0051" ref-type="bibr">2022</xref>).</p><p>Anxiety is a prevalent issue among children undergoing surgical procedures, affecting up to 75% of paediatric patients (Getahun et al. <xref rid="jocn70411-bib-0023" ref-type="bibr">2020</xref>). It can be characterised by tension, irritability and increased autonomic nervous system activity (Aytekin et al. <xref rid="jocn70411-bib-0005" ref-type="bibr">2016</xref>). Pain is also a common experience in paediatric patients, and its management is still often insufficient (Friedrichsdorf and Goubert <xref rid="jocn70411-bib-0022" ref-type="bibr">2020</xref>), especially during the postoperative stage (Mekonnen et al. <xref rid="jocn70411-bib-0036" ref-type="bibr">2021</xref>). Approximately one‐third of children experience notable pain that persists for up to 1 week following surgery (Fortier and Kain <xref rid="jocn70411-bib-0020" ref-type="bibr">2015</xref>). It is also noteworthy that surgery‐related anxiety and pain in children are often associated, as for example, high levels of perioperative anxiety in children tend to result in greater postoperative pain. Elevated anxiety levels in children enhance the sympathetic nervous system's response to pain stimuli, heightening their perception of pain (Mathias and Pai <xref rid="jocn70411-bib-0034" ref-type="bibr">2022</xref>). Moreover, anxiety and fear of surgery activate the human stress response, which is similar to other stressors such as pain, cold and infection (Zainal Abidin et al. <xref rid="jocn70411-bib-0061" ref-type="bibr">2021</xref>), leading to increased risk of maladaptive behaviour. Thus, a better understanding and ways to improve perioperative management of paediatric patients to promote a calm and positive experience is needed (Ahmed et al. <xref rid="jocn70411-bib-0001" ref-type="bibr">2011</xref>).</p><p>Multimodal strategies, both pharmacological and non‐pharmacological, are recommended to manage the negative effects of surgery in children (Sullivan et al. <xref rid="jocn70411-bib-0052" ref-type="bibr">2024</xref>; Friedrichsdorf and Goubert <xref rid="jocn70411-bib-0022" ref-type="bibr">2020</xref>). Especially age‐appropriate distraction is a simple and effective non‐pharmacological method that directs children's attention away from an unpleasant procedure to other stimuli (Bukola and Paula <xref rid="jocn70411-bib-0012" ref-type="bibr">2017</xref>). Distraction methods may, for example, include music, books, movies or games (Birnie et al. <xref rid="jocn70411-bib-0010" ref-type="bibr">2018</xref>), but recently, social robots have also been gaining more interest for such purposes in paediatric healthcare (Triantafyllidis et al. <xref rid="jocn70411-bib-0055" ref-type="bibr">2023</xref>; Trost et al. <xref rid="jocn70411-bib-0057" ref-type="bibr">2019</xref>). They can leverage affective behaviours such as empathy, playfulness and responsiveness and are thus perceived to ease emotional distress and create a more comfortable and engaging healthcare experience (González‐González et al. <xref rid="jocn70411-bib-0024" ref-type="bibr">2021</xref>). This may be particularly useful when addressing the care needs of children and highlights the potential of social robots in paediatric healthcare (Dawe et al. <xref rid="jocn70411-bib-0016" ref-type="bibr">2019</xref>). This is particularly relevant given that children generally respond well to social robots and often prefer their interactive features over standard care (Logan et al. <xref rid="jocn70411-bib-0032" ref-type="bibr">2019</xref>). Interaction with social robots has been found to improve mood, increase engagement and trust, reduce stress in children, and provide greater relaxation and enhanced communication (González‐González et al. <xref rid="jocn70411-bib-0024" ref-type="bibr">2021</xref>).</p><p>In medical settings, social robots have been found to mitigate children's stress and anxiety (Smakman et al. <xref rid="jocn70411-bib-0050" ref-type="bibr">2021</xref>) and to reduce pain and fear during medical procedures (Farrier et al. <xref rid="jocn70411-bib-0018" ref-type="bibr">2020</xref>). For example, a randomised controlled study by Beran et al. (<xref rid="jocn70411-bib-0009" ref-type="bibr">2013</xref>) found that interaction with a robot during flu vaccinations resulted in significantly less pain and distress in children. Rheel et al. (<xref rid="jocn70411-bib-0047" ref-type="bibr">2022</xref>) also demonstrated robot‐led distraction during needle procedures reducing pain intensity in children. However, the results have been conflicting, as some studies have reported only modest or no evidence that social robots alleviate paediatric pain or anxiety, including the randomised controlled trial by Ali et al. (<xref rid="jocn70411-bib-0003" ref-type="bibr">2021</xref>) and the study by Logan et al. (<xref rid="jocn70411-bib-0032" ref-type="bibr">2019</xref>). For example, Trost et al. (<xref rid="jocn70411-bib-0056" ref-type="bibr">2020</xref>) found some indications of social robots' ability to lower children's pain and fear, but the results were not statistically significant. Notably, recent systematic reviews (Pan et al. <xref rid="jocn70411-bib-0044" ref-type="bibr">2024</xref>; Triantafyllidis et al. <xref rid="jocn70411-bib-0055" ref-type="bibr">2023</xref>) indicate that studies on social robots for children's pain and anxiety are largely limited to brief, invasive procedures, such as vaccination or intravenous cannulation. In addition, the research field is relatively new (Mahdi et al. <xref rid="jocn70411-bib-0033" ref-type="bibr">2022</xref>), and studies focusing on the use of social robots in paediatrics are still limited (Triantafyllidis et al. <xref rid="jocn70411-bib-0055" ref-type="bibr">2023</xref>), emphasising the need for further research.</p><p>This systematic review provides an innovative perspective on the use of social robots in perioperative nursing, highlighting their potential as non‐pharmacological support to reduce anxiety, pain, fear and stress among children and adolescents. To our knowledge, no previous reviews have examined the scope of such interventions in this context. This is important not only for discovering effective robotic interventions but also for informing evidence‐based perioperative care. Ultimately, these advancements could improve patient experiences, optimise resource utilisation and enhance surgical outcomes.</p></sec><sec id="jocn70411-sec-0012"><label>2</label><title>The Review</title><sec id="jocn70411-sec-0013"><label>2.1</label><title>Aims</title><p>This systematic review and meta‐analysis aim to evaluate the effectiveness of interventions using social robots to relieve children's anxiety, pain, fear and stress in perioperative nursing, based on evidence from randomised controlled trials and quasi‐experimental studies. The following research questions were addressed:
+<list list-type="order" id="jocn70411-list-0002"><list-item id="jocn70411-li-0004"><p>What types of social robot interventions have been implemented to reduce children's anxiety, pain, fear and stress in perioperative nursing?</p></list-item><list-item id="jocn70411-li-0005"><p>How effective are these interventions in reducing children's anxiety, pain, fear and stress in perioperative nursing?</p></list-item></list>
+</p></sec></sec><sec sec-type="methods" id="jocn70411-sec-0014"><label>3</label><title>Methods</title><sec id="jocn70411-sec-0015"><label>3.1</label><title>Design</title><p>A systematic review and meta‐analysis were conducted according to the Joanna Briggs Institute (JBI) guidelines (Aromataris and Munn <xref rid="jocn70411-bib-0004" ref-type="bibr">2020</xref>) and registered on PROSPERO, the International Prospective Register of Systematic Reviews (CRD42024549796). However, no separate protocol was published prior to the completion of the review. The methods and results of this review were reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta‐Analyses (PRISMA) guidelines (Page et al. <xref rid="jocn70411-bib-0043" ref-type="bibr">2021</xref>), as well as the Synthesis Without Meta‐analysis (SWiM) guidelines (Campbell et al. <xref rid="jocn70411-bib-0013" ref-type="bibr">2020</xref>).</p></sec><sec id="jocn70411-sec-0016"><label>3.2</label><title>Search Methods</title><p>Searches of eight electronic databases, including CINAHL (EBSCO database), Web of Science, Scopus, PubMed, Cochrane CENTRAL, Medic, PsycArticles and the Institute of Electrical and Electronics Engineers (IEEE) were conducted in April 2024 and updated again in December 2024 and October 2025. The PICOS model (Population, Interventions, Comparators, Outcomes and Study type) was applied in formulating the search strategy and research questions. Prior to the final searches, a scoping search was carried out to identify articles on the topic, the exclusion criteria and the planned keywords. Additional searches were conducted via Google Scholar and the Mednar (Medical Grey Literature Collection) database to identify any relevant research. In addition, the reference lists of all included studies were systematically checked to identify any further relevant studies that may have been missed in the initial search. Searches were limited to English, Finnish and Swedish language publications but no time restrictions were made. The key Medical Subject Headings (MeSH) terms and CINAHL headings were applied in the searches whenever possible. Synonyms were combined using AND/OR operators. The final search terms from each database are presented in Table <xref rid="jocn70411-supitem-0001" ref-type="supplementary-material">S1</xref>. All the steps of the search process were conducted by two reviewers in close consultation with an experienced librarian in health disciplines.</p></sec><sec id="jocn70411-sec-0017"><label>3.3</label><title>Inclusion and Exclusion Criteria</title><p>The search results were screened and selected in accordance with predefined inclusion and exclusion criteria (Table <xref rid="jocn70411-tbl-0001" ref-type="table">1</xref>), with two researchers independently assessing them by title, abstract and full text. Any conflicts were resolved through discussion, with the possibility to consult a third reviewer. Any studies that did not meet the inclusion criteria or provide full text were excluded. The study selection process was managed using Covidence systematic review software, which facilitated screening, data extraction and resolution of discrepancies.</p><table-wrap position="float" id="jocn70411-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Study inclusion criteria according to the PICOS format.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="center" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Context</th><th align="center" valign="bottom" rowspan="1" colspan="1">Inclusion criterion</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Population (P)</td><td align="center" valign="top" rowspan="1" colspan="1">Children or adolescents of ages 0–21 years having some kind of surgical operation or treatment</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Intervention (I)</td><td align="center" valign="top" rowspan="1" colspan="1">Social robot or socially assistive robot or humanoid robot</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Comparators (C)</td><td align="center" valign="top" rowspan="1" colspan="1">Control group (standard care or any other intervention)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Outcomes (O)</td><td align="center" valign="top" rowspan="1" colspan="1">Children's pain, anxiety, fear and stress</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Study design (S)</td><td align="center" valign="top" rowspan="1" colspan="1">Randomised Control Trials (RCT) and Quasi‐experimental studies</td></tr></tbody></table></table-wrap></sec><sec id="jocn70411-sec-0018"><label>3.4</label><title>Search Outcome</title><p>A total of 2360 articles were identified from searches conducted at three separate timepoints. Following the first database search (<italic toggle="yes">n</italic> = 1301) and the additional identified literature (<italic toggle="yes">n</italic> = 603), 1280 records remained after duplicate removal and were screened based on title and abstract. Of these, 14 articles were deemed eligible for full‐text assessment, and seven studies were ultimately included in the full review. The initial screening and full‐text assessment were conducted in April 2024. Seven full‐text articles were excluded because they involved the wrong study design (<italic toggle="yes">n</italic> = 4), setting (<italic toggle="yes">n</italic> = 1) or patient population (<italic toggle="yes">n</italic> = 2).</p><p>The first update of the literature search was conducted in December 2024, yielding 193 new records, 116 after removal of duplicates. No new full‐text articles met the inclusion criteria. The second update was conducted in October 2025, yielding 263 new records, 114 after removal of duplicates. One full‐text article was assessed but was excluded due to an incorrect setting (<italic toggle="yes">n</italic> = 1). Thus, no additional studies were included in the review from either update. The search and selection process are illustrated in the PRISMA flowchart (Figure <xref rid="jocn70411-fig-0001" ref-type="fig">1</xref>), which combines the results of all three searches.</p><fig position="float" fig-type="FIGURE" id="jocn70411-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>PRISMA flow diagram of the literature search and study selection process. [Colour figure can be viewed at <ext-link ns1:href="https://onlinelibrary.wiley.com/" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="JOCN-35-4725-g001.webp" /></fig></sec><sec id="jocn70411-sec-0019"><label>3.5</label><title>Quality Appraisal</title><p>The quality of the included studies was appraised by two independent researchers using the standardised critical appraisal instruments from JBI for RCTs (Barker et al. <xref rid="jocn70411-bib-0007" ref-type="bibr">2023</xref>) and the Quality Evaluation Scale (QES) for quasi‐experimental studies (Barker et al. <xref rid="jocn70411-bib-0006" ref-type="bibr">2024</xref>) (Tables <xref rid="jocn70411-tbl-0002" ref-type="table">2</xref> and <xref rid="jocn70411-tbl-0003" ref-type="table">3</xref>). Discrepancies between two reviewers arising from the appraisal were resolved through discussion with the possibility to consult the research team. Regardless of the methodological quality, all the studies were included in the systematic review as this provides a true reflection of the current literature on a specific topic (Barker et al. <xref rid="jocn70411-bib-0006" ref-type="bibr">2024</xref>).</p><table-wrap position="float" id="jocn70411-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Critical appraisal of the selected studies (randomised controlled trials) according to Joanna Briggs Institute guidelines.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Author</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q1.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q2.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q3.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q4.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q5.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q6.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q7.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q8.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q9.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q10.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q11.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q12.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Q13.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Total of ‘Yes’ answers</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Kasimoglu et al. (<xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">8/13</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kasimoglu et al. (<xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">6/13</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lee‐Krueger et al. (<xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">8/13</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Topçu et al. (<xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">8/13</td></tr></tbody></table><table-wrap-foot id="jocn70411-ntgp-0002"><fn id="jocn70411-note-0003"><p>
+<italic toggle="yes">Note:</italic> Rating scale: yes (Y), no (N), unclear (U), not applicable (NA). Q1. Was true randomisation used for the assignment of participants to treatment groups? Q2. Was allocation to the treatment groups concealed? Q3. Were the treatment groups similar at the baseline? Q4. Were the participants blind to treatment assignment? Q5. Were those delivering the treatment blind to the treatment assignment? Q6. Were the outcomes assessors blind to the treatment assignment? Q7. Were the treatment groups treated identically other than the intervention of interest? Q8. Was follow‐up completed, and if not, were differences between groups in terms of their follow‐up adequately described and analysed? Q9. Were the participants analysed in the groups to which they were randomised? Q10. Were the outcomes measured in the same way for the treatment groups? Q11. Were the outcomes measured in a reliable way? Q12. Was an appropriate statistical analysis used? Q13. Was the trial design appropriate, and any deviations from the standard RCT design (individual randomisation, parallel groups) accounted for in the conduct and analysis of the trial?</p></fn></table-wrap-foot></table-wrap><table-wrap position="float" id="jocn70411-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Critical appraisal of the selected studies using the Quality Evaluation Scale (QES) for quasi‐experimental studies according to Joanna Briggs Institute guidelines.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Author</th><th align="center" valign="bottom" rowspan="1" colspan="1">QQ1.</th><th align="center" valign="bottom" rowspan="1" colspan="1">QQ2.</th><th align="center" valign="bottom" rowspan="1" colspan="1">QQ3.</th><th align="center" valign="bottom" rowspan="1" colspan="1">QQ4.</th><th align="center" valign="bottom" rowspan="1" colspan="1">QQ5.</th><th align="center" valign="bottom" rowspan="1" colspan="1">QQ6.</th><th align="center" valign="bottom" rowspan="1" colspan="1">QQ7.</th><th align="center" valign="bottom" rowspan="1" colspan="1">QQ8.</th><th align="center" valign="bottom" rowspan="1" colspan="1">QQ9.</th><th align="center" valign="bottom" rowspan="1" colspan="1">Total of ‘Yes’ answers</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Beraldo et al. (<xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">7/9</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Franconi et al. (<xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">6/9</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lapedriza et al. (<xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">Y</td><td align="center" valign="top" rowspan="1" colspan="1">U</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">N</td><td align="center" valign="top" rowspan="1" colspan="1">5/9</td></tr></tbody></table><table-wrap-foot id="jocn70411-ntgp-0003"><fn id="jocn70411-note-0004"><p>
+<italic toggle="yes">Note:</italic> Rating scale: yes (Y), no (N), unclear (U), not applicable (NA). QQ1. Is it clear in the study what is the ‘cause’ and what is the ‘effect’? QQ2. Was there a control group? QQ3. Were participants included in any comparisons similar? QQ4. Were the participants included in any comparisons receiving similar treatment/care, other than the exposure or intervention of interest? QQ5. Were there multiple measurements of the outcome, both pre and post the intervention/exposure? QQ6. Were the outcomes of the participants included in any comparisons measured in the same way? QQ7. Were the outcomes measured in a reliable way? QQ8. Was follow‐up complete and if not, were differences between groups in terms of their follow‐up adequately described and analysed? QQ9. Was an appropriate statistical analysis used?</p></fn></table-wrap-foot></table-wrap></sec><sec id="jocn70411-sec-0020"><label>3.6</label><title>Data Abstraction</title><p>The data were extracted using a modified data extraction template (Centre for Reviews and Dissemination <xref rid="jocn70411-bib-0014" ref-type="bibr">2009</xref>), including key variables such as study characteristics, intervention and control descriptions, outcome measures, measurement instruments, time points, statistical methods and main findings. Two reviewers independently extracted data from all eligible studies. The extraction process covered the PICOS framework and included both study design details and outcome data. The characteristics of the studies included (Table <xref rid="jocn70411-tbl-0004" ref-type="table">4</xref>) were charted using predefined variables: first author, year of publication, study context and population (including age, size and eligibility criteria), study design, type and content of intervention, outcome measures (e.g., anxiety, pain, fear, stress), time points and data collection methods. The findings were recorded for both interventions and control groups. Moreover, study aims and descriptions of robots used in the interventions were charted separately (Table <xref rid="jocn70411-tbl-0005" ref-type="table">5</xref>). After independent extraction, the reviewers compared their findings and resolved discrepancies through discussion.</p><table-wrap position="float" id="jocn70411-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Summary of the included studies.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Authors</th><th align="center" valign="bottom" rowspan="1" colspan="1">Study design</th><th align="center" valign="bottom" rowspan="1" colspan="1">Participants</th><th align="center" valign="bottom" rowspan="1" colspan="1">Setting</th><th align="center" valign="bottom" rowspan="1" colspan="1">Outcomes, measures and time points</th><th align="center" valign="bottom" rowspan="1" colspan="1">Intervention(s)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Data (intervention(s) vs. other(s))</th><th align="center" valign="bottom" rowspan="1" colspan="1">Results</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Beraldo et al. (<xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Quasi‐experimental study, two parallel intervention groups without control</p>
+<p>Observational preliminary study</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Children (<italic toggle="yes">N</italic> = 28) between 3‐ and 19‐ years old undergoing painful procedures, such as arthrocentesis, spinal tap, renal biopsy and bronchoscopy. The Pepper robot group (<italic toggle="yes">N</italic> = 14) and the Sanbot Elf robot group (<italic toggle="yes">N</italic> = 14)</td><td align="center" valign="top" rowspan="1" colspan="1">Azienda Ospedaliera of Padua, the Terapia Antalgica e Cure Palliative Pediatriche (Paediatric Pain Therapy and Palliative Care Unit)—Hospice Pediatrico (UOSD), Italy, dates unspecified</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Primary outcome: Children's anxiety (a Likert‐type questionnaire) before, during and after procedure</p>
+<p>Secondary outcome: Children's fear (a Likert‐type questionnaire) before, during and after procedure</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">In the interventions, either Pepper or Sanbot Elf robots executed pre‐programmed distractions by welcoming the participants, asking questions, and playing guessing games and animations if the child so chose. They also moved to music and expressed emotions. The interactions lasted for few minutes until the sedation took effect. The study did not include a control group</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Anxiety during perioperative nursing<xref rid="jocn70411-note-0007" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</p>
+<p>Sanbot Elf‐robot: (<italic toggle="yes">χ</italic>
+<sup>2</sup> = 31.764, <italic toggle="yes">p</italic> = 0.003<xref rid="jocn70411-note-0010" ref-type="table-fn">*</xref>, <italic toggle="yes">W</italic> = 0.814); Pepper robot: (<italic toggle="yes">χ</italic>
+<sup>2</sup> = 22.543, <italic toggle="yes">p</italic> = 0.047<xref rid="jocn70411-note-0010" ref-type="table-fn">*</xref>, <italic toggle="yes">W</italic> = 0.578)</p>
+<p>Fear during perioperative nursing<xref rid="jocn70411-note-0007" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</p>
+<p>Sanbot Elf‐robot: (<italic toggle="yes">χ</italic>
+<sup>2</sup> = 29.559, <italic toggle="yes">p</italic> = 0.005<xref rid="jocn70411-note-0010" ref-type="table-fn">*</xref>, <italic toggle="yes">W</italic> = 0.758); Pepper robot: ns</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Anxiety: Positive (Sanbot Elf had a stronger overall calming effect)</p>
+<p>Pain: NM</p>
+<p>Fear: Positive (but only with Sanbot Elf)</p>
+<p>Stress: NM</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Franconi et al. (<xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Quasi‐experimental study, two parallel groups</p>
+<p>Randomisation: According to the day of the week</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Children (<italic toggle="yes">N</italic> = 60) between 2‐ and 14‐years old undergoing minor surgery. The intervention (<italic toggle="yes">N</italic> = 30) and control group (<italic toggle="yes">N</italic> = 30)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Azienda Ospedaliero</p>
+<p>Universitaria delle Marche Hospital, Italy, April 2023 to May 2023</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Primary outcome: Children's anxiety (CEMS) pre‐ and intraoperatively</td><td align="center" valign="top" rowspan="1" colspan="1">In the intervention group, the robot interacted with the children during premedication and the journey to the surgery wing. It created emotional contact, reassured the participants, and explained the upcoming anaesthesia. During the induction, the robot pretended to blow in a similar mask than the child and played music. In a control group, standard assistance was provided by the personnel</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Anxiety during premedication<xref rid="jocn70411-note-0008" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</p>
+<p>6 (5–9) vs. 12 (10–13), <italic toggle="yes">p</italic> = 0.03<xref rid="jocn70411-note-0010" ref-type="table-fn">*</xref>
+</p>
+<p>Anxiety during anaesthesia</p>
+<p>6 (5–8) vs. 10 (8–11), <italic toggle="yes">p</italic> = 0.03<xref rid="jocn70411-note-0010" ref-type="table-fn">*</xref>
+</p>
+<p>Anxiety across different age groups
+<list list-type="simple" id="jocn70411-list-0003"><list-item id="jocn70411-li-0006"><label>–</label><p>Anxiety during premedication &lt; 5‐year‐olds: 8 (5; 16) vs. 13 (7; 20), <italic toggle="yes">p =</italic> 0.052</p></list-item><list-item id="jocn70411-li-0007"><label>–</label><p>Anxiety during premedication 5–7‐year‐olds: 6 (5; 7) vs. 8 (6; 13), <italic toggle="yes">p</italic> = 0.012<xref rid="jocn70411-note-0010" ref-type="table-fn">*</xref>
+</p></list-item><list-item id="jocn70411-li-0008"><label>–</label><p>Anxiety during premedication &gt; 7‐year‐olds: 5 (5; 7) vs. 9 (7; 23), <italic toggle="yes">p</italic> = 0.001<xref rid="jocn70411-note-0010" ref-type="table-fn">*</xref>
+</p></list-item><list-item id="jocn70411-li-0009"><label>–</label><p>Anxiety during anaesthesia &lt; 5‐year‐olds: 6 (5; 13) vs. 10 (8; 16), <italic toggle="yes">p =</italic> 0.033<xref rid="jocn70411-note-0010" ref-type="table-fn">*</xref>
+</p></list-item><list-item id="jocn70411-li-0010"><label>–</label><p>Anxiety during anaesthesia 5–7‐year‐olds: 5 (5; 10) vs. 7 (5; 9), <italic toggle="yes">p</italic> = 0.143</p></list-item><list-item id="jocn70411-li-0011"><label>–</label><p>Anxiety during anaesthesia &gt; 7‐year‐olds: 5 (5; 6) vs. 9 (5; 25), <italic toggle="yes">p</italic> = 0.008<xref rid="jocn70411-note-0010" ref-type="table-fn">*</xref>
+</p></list-item></list>
+</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Anxiety: Positive</p>
+<p>Pain: NM</p>
+<p>Fear: NM</p>
+<p>Stress: NM</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kasimoglu et al. (<xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>RCT, two parallel groups</p>
+<p>Randomisation: Block design</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Children (<italic toggle="yes">N</italic> = 102) between 4‐ and 10‐years old undergoing dental pulpotomy. The intervention (<italic toggle="yes">N</italic> = 50) and control group (<italic toggle="yes">N</italic> = 52)</td><td align="center" valign="top" rowspan="1" colspan="1">Istanbul University Faculty of Dentistry, Department of Pedodontics, Turkey, dates unspecified</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Primary outcome: Children's anxiety (FIS, pulse) pre‐ and postoperatively</p>
+<p>Secondary outcome: Children's stress (sAA) pre‐ and postoperatively</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">In the intervention group, the robot distracted the participants audibly and visually. The control group was treated without the robot distraction. Both groups received alveolar block anaesthesia</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Results are presented in meta‐analyses<xref rid="jocn70411-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</p>
+<p>sAA levels across age groups<xref rid="jocn70411-note-0009" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+<list list-type="simple" id="jocn70411-list-0004"><list-item id="jocn70411-li-0012"><label>–</label><p>sAA levels preoperatively 4–5‐year‐olds: 233.79 (±69.55) vs. 176.96 (±52.45), <italic toggle="yes">p</italic> = 0.054</p></list-item><list-item id="jocn70411-li-0013"><label>–</label><p>sAA preoperatively 6–10‐year‐olds: 342.27 (±111.79) vs. 310.43 (±144.83), <italic toggle="yes">p</italic> = 0.298</p></list-item><list-item id="jocn70411-li-0014"><label>–</label><p>sAA 1 min postoperative 4–5‐year‐olds: 255.08 (±62.56) vs. 217.9 (±74.13), <italic toggle="yes">p</italic> = 0.275</p></list-item><list-item id="jocn70411-li-0015"><label>–</label><p>sAA 1 min postoperative 6–10‐year‐olds: 360.6 (±121.39) vs. 360.77 (±161.53), <italic toggle="yes">p</italic> = 0.996</p></list-item><list-item id="jocn70411-li-0016"><label>–</label><p>sAA 10 min postoperative 4–5‐year‐olds: 229.01 (±59.91) vs. 209.48 (±69.27), <italic toggle="yes">p</italic> = 0.538</p></list-item><list-item id="jocn70411-li-0017"><label>–</label><p>sAA 10 min postoperative 6–10‐year‐olds: 332.52 (±113.08) vs. 332.71 (±151.92), <italic toggle="yes">p</italic> = 0.995</p></list-item></list>
+</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Anxiety: Positive<xref rid="jocn70411-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</p>
+<p>Pain: NM</p>
+<p>Fear: NM</p>
+<p>Stress: No difference</p>
+<p>Pulse: Positive<xref rid="jocn70411-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kasimoglu et al. (<xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>RCT, two parallel groups</p>
+<p>Randomisation: Not described</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Children (<italic toggle="yes">N</italic> = 200) between 4‐ and 10‐years old undergoing dental restoration or pulpotomy. The intervention (<italic toggle="yes">N</italic> = 100) and control group (<italic toggle="yes">N</italic> = 100)</td><td align="center" valign="top" rowspan="1" colspan="1">Istanbul University Faculty of Dentistry, Department of Pedodontics, Turkey, dates unspecified</td><td align="center" valign="top" rowspan="1" colspan="1">Primary outcome: Children's anxiety (FIS, pulse) pre‐ and postoperatively</td><td align="center" valign="top" rowspan="1" colspan="1">In the intervention group, the robot performed some body movements with facial expressions during the treatment. The control group was treated with the basic guidance, distraction and positive reinforcement by the personnel. In both groups, half of the children received local anaesthesia, the rest didn't</td><td align="center" valign="top" rowspan="1" colspan="1">Results are presented in meta‐analyses<xref rid="jocn70411-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Anxiety: Positive<xref rid="jocn70411-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</p>
+<p>Pain: NM</p>
+<p>Fear: NM</p>
+<p>Stress: NM</p>
+<p>Pulse: Positive<xref rid="jocn70411-note-0006" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lapedriza et al. (<xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Quasi‐experimental study, four parallel groups</p>
+<p>A pilot study</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Children (<italic toggle="yes">N</italic> = 86) between 3‐ and 9‐years old undergoing unspecified surgery. A control group called Intervention A (<italic toggle="yes">N</italic> = 31), and intervention groups called Intervention B (<italic toggle="yes">N</italic> = 13), Intervention C (<italic toggle="yes">N</italic> = 30), and Intervention D (<italic toggle="yes">N</italic> = 12)</td><td align="center" valign="top" rowspan="1" colspan="1">Care Continuity Unit (CCU) of the Sant Joan de Déu Hospital in Barcelona, Spain, December 2020 to May 2023</td><td align="center" valign="top" rowspan="1" colspan="1">Primary outcome: Children's anxiety (STAI, mYPAS) perioperatively</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Intervention A: Control group</p>
+<p>Intervention B: Children waited inside a stationary car</p>
+<p>Intervention C: Children rode the car ‘interventions’ OFF</p>
+<p>Intervention D: Children experience the different sensory interventions during the ride</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Incomplete data and imbalanced sample size</td><td align="center" valign="top" rowspan="1" colspan="1">The quantitative analysis was inconclusive, and thus the results are not presented</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lee‐Krueger et al. (<xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>RCT, two parallel groups</p>
+<p>Randomisation: Sealed envelopes</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Children (<italic toggle="yes">N</italic> = 103) between 4‐ and 12‐years old undergoing elective surgery. The intervention (<italic toggle="yes">N</italic> = 45) and control group (<italic toggle="yes">N</italic> = 58)</td><td align="center" valign="top" rowspan="1" colspan="1">A paediatric tertiary healthcare facility in a western Canadian province, Canada, July 2016 to May 2018</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Secondary outcome: Children's pain (FPS‐R) intraoperatively</p>
+<p>Secondary outcome: Children's fear (CFS) pre‐ and intraoperatively</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">In the intervention group, children received standard preoperative care, including application of Ametop and routine support from healthcare staff, along with a approx. 10‐min session with the MEDi robot. It greeted each child by name and guided deep breathing exercises as a coping strategy for the stressful procedure. The robot also provided interactive encouragement. In the control group, children received only standard care</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Pain during IV insertion<xref rid="jocn70411-note-0009" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+<list list-type="simple" id="jocn70411-list-0005"><list-item id="jocn70411-li-0018"><label>–</label><p>Child: 2.74 (2.96) vs. 2.76 (2.97), <italic toggle="yes">p</italic> = 0.98</p></list-item><list-item id="jocn70411-li-0019"><label>–</label><p>Parent: 2.86 (2.46) vs. 2.70 (2.78), <italic toggle="yes">p</italic> = 0.77</p></list-item><list-item id="jocn70411-li-0020"><label>–</label><p>Research assistant: 2.76 (2.71) vs. 2.67 (2.58), <italic toggle="yes">p</italic> = 0.87</p></list-item><list-item id="jocn70411-li-0021"><label>–</label><p>Anaesthesiologist: 2.55 (2.74) vs. 2.27 (2.69), <italic toggle="yes">p</italic> = 0.62</p></list-item></list>
+</p>
+<p>Pain during propofol bolus
+<list list-type="simple" id="jocn70411-list-0006"><list-item id="jocn70411-li-0022"><label>–</label><p>Researcher: 0.93 (2.02) vs. 1.46 (2.60), <italic toggle="yes">p</italic> = 0.29</p></list-item></list>
+</p>
+<p>Fear (procedural phase) before IV<xref rid="jocn70411-note-0009" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+<list list-type="simple" id="jocn70411-list-0007"><list-item id="jocn70411-li-0023"><label>–</label><p>Child: 1.16 (1.26) vs. 1.13 (1.02), <italic toggle="yes">p</italic> = 0.89</p></list-item><list-item id="jocn70411-li-0024"><label>–</label><p>Parent: 1.41 (1.19) vs. 1.38 (1.05), <italic toggle="yes">p</italic> = 0.88</p></list-item></list>
+</p>
+<p>Fear during IV
+<list list-type="simple" id="jocn70411-list-0008"><list-item id="jocn70411-li-0025"><label>–</label><p>Child: 1.39 (1.34) vs. 1.14 (1.13), <italic toggle="yes">p</italic> = 0.33</p></list-item><list-item id="jocn70411-li-0026"><label>–</label><p>Parent: 1.59 (1.06) vs. 1.31 (1.08), <italic toggle="yes">p</italic> = 0.21</p></list-item><list-item id="jocn70411-li-0027"><label>–</label><p>Research assistant: 1.56 (1.08) vs. 1.19 (0.97), <italic toggle="yes">p</italic> = 0.08</p></list-item><list-item id="jocn70411-li-0028"><label>–</label><p>Anaesthesiologist: 1.2 (1.16) vs. 1.12 (1.22), <italic toggle="yes">p</italic> = 0.73</p></list-item></list>
+</p>
+<p>Fear during propofol bolus
+<list list-type="simple" id="jocn70411-list-0009"><list-item id="jocn70411-li-0029"><label>–</label><p>Researcher: 0.67 (0.99) vs. 0.65 (0.81), <italic toggle="yes">p</italic> = 0.88</p></list-item></list>
+</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Anxiety: NM</p>
+<p>Pain: No difference</p>
+<p>Fear: No difference</p>
+<p>Stress: NM</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Topçu et al. (<xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>RCT, two parallel groups</p>
+<p>Randomisation: Weekly coin‐flip method</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Children (<italic toggle="yes">N</italic> = 84) between 5‐ and 10‐years old undergoing day surgery. The intervention (<italic toggle="yes">N</italic> = 42) and control group (<italic toggle="yes">N</italic> = 42)</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>A University Hospital, Paediatric Surgery Clinic in northwestern</p>
+<p>Turkey, June 2020 to April 2022</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Primary outcome: Children's state anxiety (CSA) postoperatively</td><td align="center" valign="top" rowspan="1" colspan="1">Two hours after surgery, the importance of mobilisation was explained to the children and anxiety levels were measured. In the intervention group, the robot (along with parents and a nurse), accompanied the children's mobilisation efforts by encouraging engagement and diverting attention from postoperative stress. In the control group, only parents and nurses were aiding the children's mobilisation</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Anxiety postoperatively<xref rid="jocn70411-note-0009" ref-type="table-fn">
+<sup>d</sup>
+</xref>
+</p>
+<p>2.74 (±2.60) vs. 4.50 (±2.96), <italic toggle="yes">p</italic> = 0.005<xref rid="jocn70411-note-0010" ref-type="table-fn">*</xref>
+</p>
+</td><td align="center" valign="top" rowspan="1" colspan="1">
+<p>Anxiety: Positive</p>
+<p>Pain: NM</p>
+<p>Fear: NM</p>
+<p>Stress: NM</p>
+</td></tr></tbody></table><table-wrap-foot id="jocn70411-ntgp-0004"><fn id="jocn70411-note-0005"><p>Abbreviations: CEMS, Children's Emotional Manifestation Scale; CFS, Child Fear Scale; CSA, Children's State Anxiety; FIS, Facial Image Scale; FPS‐R, Faces Pain Scale‐Revised; mYPAS, modified Yale Preoperative Anxiety Scale; NM, not measured; pulse, physiological pulse rate (bpm); sAA, salivary alpha amylase; STAI, State‐Trait Anxiety Inventory.</p></fn><fn id="jocn70411-note-0006"><label>
+<sup>a</sup>
+</label><p>Results are presented in meta‐analyses.</p></fn><fn id="jocn70411-note-0007"><label>
+<sup>b</sup>
+</label><p>Means and standard deviations were not reported with only test statistics and <italic toggle="yes">p</italic>‐values available.</p></fn><fn id="jocn70411-note-0008"><label>
+<sup>c</sup>
+</label><p>The adjusted median (95% confidence interval).</p></fn><fn id="jocn70411-note-0009"><label>
+<sup>d</sup>
+</label><p>Mean (standard deviation).</p></fn><fn id="jocn70411-note-0010"><label>*</label><p>Statistically significant at <italic toggle="yes">p</italic> &lt; 0.05.</p></fn></table-wrap-foot></table-wrap><table-wrap position="float" id="jocn70411-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Descriptions of the robots used in the interventions.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Study</th><th align="center" valign="bottom" rowspan="1" colspan="1">Type of robot(s)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Description of robot(s)</th><th align="center" valign="bottom" rowspan="1" colspan="1">Aim</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Beraldo et al. (<xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">Pepper robot &amp; Sanbot Elf robot</td><td align="center" valign="top" rowspan="1" colspan="1">Both robots are hardshelled, humanoid social robots. Pepper (by SoftBank Robotics) is 120 cm tall, whereas Sanbot Elf (by Qihan) measures 90 cm. Both provide distraction by entertaining patients and interacting through voice, gestures, and animated expressions. Sanbot Elf also allows touch interaction. Although Pepper features more complex body movements and vocal tone variation, Sanbot Elf displays a wider range of facial expressions via its screen</td><td align="center" valign="top" rowspan="1" colspan="1">To examine the potential of the humanoid social robots as non‐pharmacological techniques for children</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Franconi et al. (<xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">NAO robot (named as Estrabot)</td><td align="center" valign="top" rowspan="1" colspan="1">A humanoid robot (by Softbank robotics), that speaks in a child's voice and is among the most widely used social robots in human‐robot interaction, due to its affordability and broad functionality. It is hardshelled, 58 cm tall and weighs 5.6 kg, and has features such as text‐to‐speech, speech recognition for 20 languages, object recognition, face recognition, and tracking. The robot can interact with people, dance, move, grab objects and is fully programmable</td><td align="center" valign="top" rowspan="1" colspan="1">To determine whether the use of a humanoid robot could reduce preoperative anxiety levels in children</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kasimoglu et al. (<xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">NAO robot</td><td align="center" valign="top" rowspan="1" colspan="1">A humanoid, 58 cm tall robot, (by Softbank robotics) able to perform targeted motor tasks (only movement and speech specified). Operated wirelessly via keyboard</td><td align="center" valign="top" rowspan="1" colspan="1">To assess the effects of a human‐like robot on the behaviour guidance during children's dental treatment</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kasimoglu et al. (<xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">iRobiQ</td><td align="center" valign="top" rowspan="1" colspan="1">A small, hardshelled, humanoid‐type (by Yujin Robot), remotely controlled robot, capable of movement, and different facial expressions through lights. It has a tablet display on its body that allows song, video and animation playback. The robot has can move its head, arms and wheels</td><td align="center" valign="top" rowspan="1" colspan="1">To use a humanoid robot as a distraction technique for children to reduce their anxiety and improve their behaviour during dental treatment</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lapedriza et al. (<xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">Robotic ride‐on car</td><td align="center" valign="top" rowspan="1" colspan="1">Interactive, hardshelled robotic ride‐on car, customised from a commercial electric toy car by the researchers. Suitable for ages 3–10, remotely controlled. Described as appealing to children and capable of interaction through speech. Plays music, and changes lights. Other features were also designed but were unable to be used in the study</td><td align="center" valign="top" rowspan="1" colspan="1">To evaluate the usability of the robotic, ride‐on car to distract paediatric patients before their surgery and reduce their stress levels</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Lee‐Krueger et al. (<xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">NAO robot (named as MEDi)</td><td align="center" valign="top" rowspan="1" colspan="1">A humanoid robot (by SoftBank Robotics) named MEDi is tablet‐controlled and capable of multimodal interaction through speech and gestures. It uses programmable movement, sound output, and coordinated visual cues to support child engagement</td><td align="center" valign="top" rowspan="1" colspan="1">To examine the impact of a humanoid robot on paediatric surgery patients' pain and fear during intravenous (IV) line placement</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Topçu et al. (<xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>)</td><td align="center" valign="top" rowspan="1" colspan="1">Silverlit Macrobot</td><td align="center" valign="top" rowspan="1" colspan="1">A hardshelled, humanoid‐type robot (by Silverlit Toys), described as appealing, is capable of recording and repeating movements and sounds, responding to hand clapping, following its users, and carrying objects. It can be programmed or operated with a remote control and is suitable for children aged five and older</td><td align="center" valign="top" rowspan="1" colspan="1">To evaluate the effect of an interactive robot on children's postoperative anxiety, mobilisation, and parents' satisfaction related to postoperative care</td></tr></tbody></table></table-wrap><p>In this review, anxiety was identified as the primary outcome, as it was the most commonly reported and central outcome in evaluating the effects of social robots for children and adolescents in perioperative nursing. The secondary outcomes were defined as pain, fear and stress. In addition to the predefined protocol, one other outcome clearly related to the topic (pulse) was found when examining the studies. Where available, the extracted data included quantitative results such as means, standard deviations, <italic toggle="yes">p</italic>‐values and statistical comparisons.</p></sec><sec id="jocn70411-sec-0021"><label>3.7</label><title>Data Synthesis</title><p>The review employed both a meta‐analysis and a synthesis without a meta‐analysis (SWiM) to synthesise data (Page et al. <xref rid="jocn70411-bib-0043" ref-type="bibr">2021</xref>; Campbell et al. <xref rid="jocn70411-bib-0013" ref-type="bibr">2020</xref>) due to the varying availability of sufficiently homogenous and measurable outcome data. Of the seven studies identified, only two RCTs (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>) were eligible for inclusion in the meta‐analysis, as they reported sufficiently comparable outcome measures, enabling statistical pooling. In both studies, children's and adolescents' pre‐ and postoperative anxiety levels were assessed using the Facial Image Scale (FIS) and outcomes related to physiological stress (pulse in bpm). The Facial Image Scale (FIS) is a tool designed for children to assess their emotional state, such as fear or anxiety, particularly in healthcare settings. It consists of five images depicting facial expressions ranging from happy to fearful, from which the child selects the one that best represents how they feel (Buchanan and Niven <xref rid="jocn70411-bib-0011" ref-type="bibr">2002</xref>).</p><p>For the meta‐analysis, data were independently extracted by two reviewers including means, standard deviations (SDs) and sample sizes for both the social robotic intervention and control groups. Mean differences (MDs) with 95% confidence intervals (CIs) were calculated for each outcome using a fixed‐effect model. Heterogeneity was assessed using the <italic toggle="yes">I</italic>
+<sup>2</sup> statistic, with values above 50% considered indicative of substantial heterogeneity. The meta‐analysis was performed using RevMan software version 9.4.0 (Cochrane). Forest plots were generated to visually present the individual and pooled effect estimates, and the results were interpreted in terms of statistical significance and clinical relevance. The Grading of Recommendations Assessment, Development and Evaluation (GRADE) approach was used to assess the certainty of evidence for outcomes included in the meta‐analysis. The results of this assessment are shown in Table <xref rid="jocn70411-supitem-0002" ref-type="supplementary-material">S2</xref> created using GRADEpro software (McMaster University, ON, Canada).</p><p>The results of five studies (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>; Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>; Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>; Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>) were not suitable for statistical pooling due to differences in their outcome measures, time points or study designs. These studies were synthesised narratively following the SWiM guidelines (Campbell et al. <xref rid="jocn70411-bib-0013" ref-type="bibr">2020</xref>), with the findings being presented descriptively, highlighting the main results and clinical implications of each study. The synthesis was conducted independently by two reviewers. Any discrepancies were resolved through discussion and consensus to minimise subjective interpretation bias and ensure reproducibility. The studies were organised into textual summaries and tables according to outcomes (anxiety measured with other measures, pain, fear and stress), intervention type, and study design, to explore outcome characteristics and variability across the included studies. The findings were synthesised by comparing the reported direction of effect and statistical significance across the included studies.</p></sec></sec><sec sec-type="results" id="jocn70411-sec-0022"><label>4</label><title>Results</title><sec id="jocn70411-sec-0023"><label>4.1</label><title>Quality and Risk of Bias Appraisal</title><p>Overall, the quality of the included studies showed a low to moderate risk of bias, with three out of four RCT studies scoring more than 60% (8/13) of the maximum score on the used critical appraisal tool. Only one RCT (Kasimoglu et al. <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>) received less than 50% (6/13). Notably, true randomisation was applied only in two studies (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>; Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>), whereas the other two either used a pseudo‐randomisation method (weekly coin toss) (Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>) or did not provide enough details (Kasimoglu et al. <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>). Due to the nature of the interventions, that is, children receiving robotic interactions before the outcome measurements were recorded, blinding was not feasible in any of the studies. However, in some studies (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>) members of the research team (e.g., research assistant, anaesthesiologists) were blinded to the group allocation to minimise bias during data collection. Only one study (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>) provided enough detail about follow‐up completion. Moreover, in one study (Kasimoglu et al. <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>) the appropriateness of the trial design was deemed unclear, with the study receiving the lowest scores (6/13) in total.</p><p>Similarly to the RCTs, the scores for quasi‐experimental studies differed, ranging from 5 to 7 out of the maximum score of 9. One substantial validity limitation was the lack of a control group in one study (Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>). In addition, only one of the three studies (Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>) provided enough information about the participants, and none of them detailed the follow‐up completion sufficiently. Most notably, one study (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>) could not complete their quantitative analyses due to incomplete data and an imbalanced sample size, thus the study received the lowest scores (5/9) of the quality appraisal.</p></sec><sec id="jocn70411-sec-0024"><label>4.2</label><title>Study Characteristics</title><p>The detailed characteristics of the included studies are shown in Table <xref rid="jocn70411-tbl-0004" ref-type="table">4</xref>. This review included four RCTs (Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>; Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>; Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>) and three quasi‐experimental studies (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>; Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>). The studies were published from 2019 to 2024 and conducted in Italy (Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>), Turkey (Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>; Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>), Spain (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>) and Canada (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>). A total of 663 paediatric participants were included in the reviewed studies, with sample sizes varying considerably (range: 24–200).</p><p>Two of the studies involved dental procedures requiring local anaesthesia (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>), whereas the rest were done in the context of different types of surgeries or painful procedures. Four studies included minor paediatric surgeries (e.g., inguinal hernia, circumcision, tonsillectomy) (Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>; Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>), although Lapedriza et al. (<xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>) did not specify the type of surgeries. Beraldo et al. (<xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>) included various painful procedures, such as biopsies, broncho‐ and gastroscopy, spinal taps and venous access.</p></sec><sec id="jocn70411-sec-0025"><label>4.3</label><title>Characteristics of the Intervention</title><p>Different types of social robotic interventions were identified. Six of the studies used some type of humanoid robot (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>; Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>; Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>; Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>), whereas one study used an interactive robotic ride‐on car (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>). It was the only robot designed and customised by the research team, whereas the others were pre‐existing models. All robots included in the reviewed studies were hardshelled designs; none were reported as having soft‐body construction. Detailed features of the robots are shown in Table <xref rid="jocn70411-tbl-0005" ref-type="table">5</xref>.</p><p>Four studies tested their robotic interventions preoperatively; either while the paediatric patients were waiting for their surgery (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>; Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>) or up until the sedation or anaesthesia was induced (Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>). Two of the studies tested their robotic interventions during the procedures (dental treatment) (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>) and one conducted the intervention postoperatively (Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>).</p><p>The studies had slightly different settings or contexts in which they were testing the robotic interventions. Two of the studies included elements of preoperative care for minor surgeries or procedures (Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>), and two studies tested the interventions during paediatric dental treatments (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>). One study was done in a setting of a preoperative transport for paediatric surgeries (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>), and one tested a robotic intervention in a setting for IV induction for elective surgeries (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>). One study tested the robotic intervention for post‐operative mobilisation after minor surgery (Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>). Most of the studies compared the interventions with standard care (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>; Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>; Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>; Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>). However, one study compared two different robotic interventions to each other, without a control (Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>).</p><p>All the studies provided some form of social robotic distraction for paediatric patients during procedures. Most of them also provided emotional support or encouragement (Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>; Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>; Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>; Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>). The used distraction methods included music or sounds (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>; Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>; Kasimoglu et al. <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>), discussion and play (Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>), dancing (Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>), lights and animation (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>; Kasimoglu et al. <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>) as well as body movements (Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>) with facial expressions (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>). In addition, three studies included more interactive, robotic functions with cognitive‐behavioural strategies to help manage children's and adolescents' perioperative negative emotions. In one study, the robot provided basic educational preparation and encouragement for the children and simulated mask anaesthesia during induction (Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>). In one study, the robot accompanied its users during postoperative mobilisation (Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>), whereas in another one, the robot guided deep breathing exercises and provided interactive encouragement as a coping strategy for children during a stressful procedure (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>).</p></sec><sec id="jocn70411-sec-0026"><label>4.4</label><title>Outcome Measures</title><p>Six out of seven studies measured children's and adolescents' perioperative anxiety using different reliable anxiety scales: the Children's State Anxiety (CSA) (Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>), the Facial Image Scale (FIS) (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>) and the State‐Trait Anxiety Inventory (STAI) (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>) measure children's anxiety and provide patient‐related self‐reported outcomes. The Children's Emotional Manifestation Scale (CEMS) (Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>) and the modified Yale Preoperative Anxiety Scale (mYPAS) (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>) are observational anxiety scales rated by staff or family members. One study used a self‐reported, 5‐point Likert‐type scale questionnaire for anxiety created by the authors (Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>).</p><p>Children's perioperative pain was measured in one study (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>) using a modified version of the Faces Pain Scale‐Revised (FPS‐R). It includes both paediatric patient self‐reported outcomes and observational pain scales rated by their parents, research assistants and anaesthesiologists. Fear was measured in two studies. In Lee‐Krueger et al. (<xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>), the Child Fear Scale (CFS) was used in the same manner as the pain scale. Beraldo et al. (<xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>) measured fear using the same questionnaire as they did for anxiety.</p><p>Additionally, in two of the studies (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>), anxiety or stress was assessed based on changes in physiological indicators by measuring children's pulse rates (bpm). However, neither study explicitly stated what outcome the pulse rate measured, only implying anxiety or stress. In this context, the pulse is considered to be a measure of anxiety, as Kasimoglu et al. (<xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>) report their pulse‐related findings followed by a discussion on anxiety. One study also measured children's salivary alpha‐amylase (sAA) levels to evaluate anxiety or stress, again using the terms interchangeably. Here, the sAA levels are considered a measure of stress because the authors cite several studies stating the same (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>).</p></sec><sec id="jocn70411-sec-0027"><label>4.5</label><title>Effectiveness of the Interventions</title><sec id="jocn70411-sec-0028"><label>4.5.1</label><title>Meta‐Analysis</title><p>Meta‐analyses were conducted based on two studies by Kasimoglu et al. (<xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>) that applied comparable FIS measures and pulse ratings to evaluate the effectiveness of social robotic interventions on children's anxiety pre‐ and postoperatively. In Kasimoglu et al. (<xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>), outcomes were reported for two age groups (4–5 years and 6–10 years), which were treated as independent datasets. Consequently, three datasets were included in each meta‐analysis. Separate meta‐analyses were then conducted for each outcome (anxiety and pulse) at each time point (pre‐ and postoperative), resulting in four meta‐analyses with forest plots. The remaining five studies were excluded from the meta‐analyses due to significant discrepancies in outcome measures and assessment timing, which precluded direct comparison and pooling of effect sizes.</p><p>The meta‐analysis of preoperative anxiety showed a modest but non‐significant difference between groups, with the intervention group experiencing lower anxiety than the control group (<italic toggle="yes">z</italic> test = 1.78, <italic toggle="yes">p</italic> = 0.08; MD = −0.25, 95% CI: −0.53, 0.03) (Figure <xref rid="jocn70411-fig-0002" ref-type="fig">2a</xref>). In contrast, the meta‐analysis of postoperative anxiety showed a significant difference between groups, with lower anxiety in the intervention group than in the control group (<italic toggle="yes">z</italic> test = 3.61, <italic toggle="yes">p</italic> = 0.0003; MD = −0.51, 95% CI: −0.78, −0.23) (Figure <xref rid="jocn70411-fig-0002" ref-type="fig">2b</xref>). Both meta‐analyses demonstrated very little heterogeneity (<italic toggle="yes">I</italic>
+<sup>2</sup> = 0%, Figure <xref rid="jocn70411-fig-0002" ref-type="fig">2</xref>). The forest plots of the effect estimates of the original studies and the overall effect sizes are presented in Figure <xref rid="jocn70411-fig-0002" ref-type="fig">2</xref>.</p><fig position="float" fig-type="FIGURE" id="jocn70411-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>(a) A forest plot of the studies and study subgroups included in the meta‐analysis concerning children's anxiety preoperatively. The figure shows the mean differences between the control and intervention groups across presented interventions and datasets. (b) A forest plot of the studies and study subgroups included in the meta‐analysis concerning children's anxiety postoperatively. In Kasimoglu et al. (<xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>), outcomes were reported for two age groups (4–5 years and 6–10 years). [Colour figure can be viewed at <ext-link ns1:href="https://onlinelibrary.wiley.com/" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic position="anchor" id="jats-graphic-3" orientation="portrait" ns1:href="JOCN-35-4725-g002.webp" /></fig><p>Two additional meta‐analyses were conducted on children's pre‐ and postoperative pulse ratings (Figure <xref rid="jocn70411-fig-0003" ref-type="fig">3</xref>). Similar to the anxiety findings, preoperative pulse results were not significant (<italic toggle="yes">z</italic> test = 1.06, <italic toggle="yes">p</italic> = 0.29; MD = −2.01, 95% CI: −5.73, 1.71) (Figure <xref rid="jocn70411-fig-0003" ref-type="fig">3a</xref>). The postoperative values differed significantly between the groups, with lower pulse rates in the intervention group than in the control group (<italic toggle="yes">z</italic> test = 4.90, <italic toggle="yes">p</italic> &lt; 0.00001; MD = −8.41, 95% CI: −11.77, −5.05) (Figure <xref rid="jocn70411-fig-0003" ref-type="fig">3b</xref>). Heterogeneity was high in the preoperative analysis (<italic toggle="yes">χ</italic>
+<sup>2</sup> = 4.10, <italic toggle="yes">I</italic>
+<sup>2</sup> = 51%, <italic toggle="yes">p</italic> = 0.13), but low in the postoperative analysis (<italic toggle="yes">χ</italic>
+<sup>2</sup> = 2.40, <italic toggle="yes">I</italic>
+<sup>2</sup> = 17%, <italic toggle="yes">p</italic> = 0.30).</p><fig position="float" fig-type="FIGURE" id="jocn70411-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>(a) A forest plot of the studies and study subgroups included in the meta‐analysis concerning children's pulse preoperatively. (b) A forest plot of the studies and study subgroups included in the meta‐analysis concerning children's pulse postoperatively. In Kasimoglu et al. (<xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>), outcomes were reported for two age groups (4–5 years and 6–10 years). [Colour figure can be viewed at <ext-link ns1:href="https://onlinelibrary.wiley.com/" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic position="anchor" id="jats-graphic-5" orientation="portrait" ns1:href="JOCN-35-4725-g003.webp" /></fig><p>The results of the GRADE assessment are presented in Table <xref rid="jocn70411-supitem-0002" ref-type="supplementary-material">S2</xref>. The certainty of evidence for the effects of social robotic interventions on postoperative anxiety and postoperative pulse rate was rated as moderate, whereas the certainty of evidence for their effects on preoperative anxiety was rated as low. Conversely, the certainty of evidence for the effect of social robotic interventions on preoperative pulse rate was rated as very low, reflecting substantial uncertainty due to methodological limitations, imprecision and heterogeneity.</p></sec><sec id="jocn70411-sec-0029"><label>4.5.2</label><title>Synthesis Without Meta‐Analysis</title><p>Four anxiety‐related studies were not included in the meta‐analysis because of the differences in the anxiety measurements or time points in which the measurements were taken (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>; Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>; Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>; Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>). Three of these studies reported statistically significant effects on children's and adolescents' anxiety (Table <xref rid="jocn70411-tbl-0004" ref-type="table">4</xref>). A study comparing two robotic interventions (Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>) found that both robots were associated with statistically significant reductions in children's anxiety across three time points (before, during and after the procedure), with reported <italic toggle="yes">p</italic>‐values of 0.003 for ‘Sanbot Elf’ and 0.047 for ‘Pepper’ (Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>). Another study showed that the robotic intervention significantly reduced children's anxiety compared with the control group, both during preoperative (<italic toggle="yes">p</italic> = 0.03) and intraoperative nursing (<italic toggle="yes">p</italic> = 0.03). The results remained similar when comparing different age groups (Table <xref rid="jocn70411-tbl-0004" ref-type="table">4</xref>) (Franconi et al. <xref rid="jocn70411-bib-0021" ref-type="bibr">2023</xref>). The third included study (Topçu et al. <xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>) also reported a significant reduction in children's and adolescents' anxiety in the robotic intervention group compared with the control group (<italic toggle="yes">p</italic> = 0.005), but only during postoperative nursing.</p><p>The secondary outcomes considered in the current systematic review were pain, fear and stress experienced by children and adolescents. Out of the seven included studies, only one examined the effectiveness of a robotic intervention on pain relief in children and adolescents in perioperative nursing (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>). The study did not find any statistically significant differences between the robotic intervention and standard care in relation to children's and adolescents' pain intraoperatively. This was the case for all the raters, that is the children, their parents, the research assistants and researchers, and the anaesthesiologists (Table <xref rid="jocn70411-tbl-0004" ref-type="table">4</xref>). However, two studies assessed children's fear in relation to robotic interventions intraoperatively, revealing mixed results. Consistent with the pain findings, the first study (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>) reported that a robotic intervention did not alleviate children's fear before or during anaesthesia induction (Table <xref rid="jocn70411-tbl-0004" ref-type="table">4</xref>). On the other hand, the second study (Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>) reported that fear significantly decreased over time, but only for the ‘Sanbot Elf’ robot group (<italic toggle="yes">p</italic> = 0.005), whereas the change was not statistically significant for the ‘Pepper’ group. This suggests that the ‘Sanbot Elf’ robot may have been more effective in alleviating perioperative fear. Moreover, only one study (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>) measured children's perioperative stress, using salivary alpha‐amylase levels in two distinct age groups, and found no detectable differences between the intervention and control groups.</p></sec></sec></sec><sec sec-type="discussion" id="jocn70411-sec-0030"><label>5</label><title>Discussion</title><p>This review examined social robotic interventions aimed at reducing children's anxiety, pain, fear and stress in perioperative nursing. The interventions varied from interactive humanoid robots providing emotional support to task‐oriented robots guiding children through medical procedures. Evidence showed that these robots were particularly effective in reducing postoperative anxiety through engaging interactions. However, findings related to pain, fear and stress were more limited. Overall, social robots appear to be promising tools in paediatric perioperative care, but further research is needed to identify the most effective interventions for various emotional and physiological outcomes.</p><p>Although the available data are still scant, social robots appear to offer valuable distraction techniques, an approach that has increasingly been acknowledged as beneficial in paediatric healthcare settings (Pan et al. <xref rid="jocn70411-bib-0044" ref-type="bibr">2024</xref>; Dawe et al. <xref rid="jocn70411-bib-0016" ref-type="bibr">2019</xref>). The interventions included four RCTs and three quasi‐experimental studies featuring interactive humanoid robots, or in one case, a ride‐on robotic car (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>). Across these studies, the robots interacted with children in various ways. Some interventions provided mere distraction, such as playing, singing or dancing, whereas others featured more immersive engagement with cognitive‐behavioural strategies, such as active engagement, education and teaching of coping strategies during stressful medical procedures. These deeper level interactions appear to be an important differentiator: prior research suggests that passive distraction may be less engaging and less effective than emotionally immersive interventions (Ferraz‐Torres et al. <xref rid="jocn70411-bib-0019" ref-type="bibr">2022</xref>; Trost et al. <xref rid="jocn70411-bib-0056" ref-type="bibr">2020</xref>). However, in this review, both distraction and cognitive‐behavioural strategies showed positive effects in some of the studies, although the findings were not consistent across all.</p><p>Both the meta‐analysis and narrative synthesis indicate that social robotic interventions may reduce perioperative anxiety in children. The meta‐analyses pointed to reduced anxiety and pulse rates, with statistically significant effects observed in postoperative nursing. Preoperative anxiety also showed marginally significant improvements, suggesting a positive role for social robots before procedures. Similarly, the narrative synthesis showed three of the four studies with positive effects. These findings are consistent with recent systematic reviews, which demonstrate that social robots can effectively alleviate children's anxiety in clinical settings (Or et al. <xref rid="jocn70411-bib-0041" ref-type="bibr">2025</xref>; Wu et al. <xref rid="jocn70411-bib-0059" ref-type="bibr">2025</xref>; Pan et al. <xref rid="jocn70411-bib-0044" ref-type="bibr">2024</xref>). Furthermore, original empirical studies provide converging evidence across a range of contexts, including minor medical procedures (Neerincx et al. <xref rid="jocn70411-bib-0040" ref-type="bibr">2025</xref>; Chang et al. <xref rid="jocn70411-bib-0015" ref-type="bibr">2023</xref>; Smakman et al. <xref rid="jocn70411-bib-0050" ref-type="bibr">2021</xref>; Rossi et al. <xref rid="jocn70411-bib-0049" ref-type="bibr">2020</xref>), paediatric cancer care (Alemi et al. <xref rid="jocn70411-bib-0002" ref-type="bibr">2016</xref>) and autism interventions (Xie and Park <xref rid="jocn70411-bib-0060" ref-type="bibr">2024</xref>). Although Logan et al. (<xref rid="jocn70411-bib-0032" ref-type="bibr">2019</xref>) did not note reduced anxiety, they reported increased positive affect and decreased emotional negativity related to robot use.</p><p>The observed anxiety reduction probably stems from several interacting mechanisms: interactive distraction, emotional engagement, predictability and empathy‐like responses provided by the social robots that foster a sense of security. Prior reviews highlight children's reduced anxiety in clinical settings due to emotionally supportive and affectionate robot behaviours (Dawe et al. <xref rid="jocn70411-bib-0016" ref-type="bibr">2019</xref>) and emphasise the importance of predictable and empathetic interactions in fostering emotional safety (Lindsay et al. <xref rid="jocn70411-bib-0031" ref-type="bibr">2024</xref>). However, more mechanistic research is needed to decode precisely how different social robot designs and interaction styles affect psychological outcomes.</p><p>The evidence on secondary outcomes is still inconclusive. Pain was assessed in only one study (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>), which found no differences between the intervention and control groups. Similarly mixed results emerged for fear: Lee‐Krueger et al. (<xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>) reported no significant effect, whereas Beraldo et al. (<xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>) found a meaningful reduction in preoperative fear. Consistent with these findings, a review by Pan et al. (<xref rid="jocn70411-bib-0044" ref-type="bibr">2024</xref>) also did not observe consistent robot‐related improvements regarding pain or fear. Selective findings elsewhere (Smakman et al. <xref rid="jocn70411-bib-0050" ref-type="bibr">2021</xref>; Farrier et al. <xref rid="jocn70411-bib-0018" ref-type="bibr">2020</xref>; Rossi et al. <xref rid="jocn70411-bib-0049" ref-type="bibr">2020</xref>) suggest that under certain conditions, possibly with specific robot‐intervention designs, children may benefit. Yet, given the limited number of studies, these results should be interpreted cautiously. Low baseline levels, suboptimal timing of intervention or confounding factors like topical anaesthesia (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>) may have masked potential effects. Moreover, the children's age could have affected the results, as previous research (Smakman et al. <xref rid="jocn70411-bib-0050" ref-type="bibr">2021</xref>) indicates that mid‐primary school children (ages 6–9) may experience the greatest benefit from social robot use in terms of anxiety and pain reduction. In this review, neither study concentrating on the secondary outcomes examined the effects of robots in relation to the children's ages.</p><p>The last secondary outcome, stress, was explored only in one of the included studies (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>) as a separate outcome with no detectable effects. This is in contrast with previous research, which has shown social robots alleviating children's distress under minor medical procedures (e.g., Pan et al. <xref rid="jocn70411-bib-0044" ref-type="bibr">2024</xref>). However, saliva samples with sAA, as the means of measuring stress in Kasimoglu et al. (<xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>), may not have been sufficient to detect positive effects. Notably, stress was also mentioned in some of the other included studies (Lapedriza et al. <xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>; Kasimoglu et al. <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>), in the context of anxiety, using the terminology somewhat interchangeably. This underscores a need for clearer definitions and standardised measures when examining perioperative emotional states. Future research should distinguish between anxiety, stress and distress more explicitly.</p><p>In evaluating postoperative anxiety, it is key to recognise that Topçu et al. (<xref rid="jocn70411-bib-0054" ref-type="bibr">2023</xref>) examined anxiety toward mobilisation rather than surgery itself. The study was included, as mobilisation is a core component of postoperative care (Tazreean et al. <xref rid="jocn70411-bib-0053" ref-type="bibr">2021</xref>), but the results should be interpreted with caution. Moreover, Lapedriza et al. (<xref rid="jocn70411-bib-0028" ref-type="bibr">2024</xref>) studied preoperative anxiety related to a robotic car intervention but could not provide statistical results due to incomplete data. However, their study was included in this review, as McKenzie et al. (<xref rid="jocn70411-bib-0035" ref-type="bibr">2019</xref>) recommend including studies regardless of whether they report outcome data to avoid bias from selective reporting.</p><p>To our knowledge, this is the first systematic review investigating the effects of social robotic interventions on children's and adolescents' anxiety, pain, fear and stress in perioperative nursing. These findings can be interpreted within existing paediatric care guidelines, which emphasise child‐centred, developmentally appropriate, and non‐pharmacological approaches to reducing perioperative anxiety (World Health Organisation <xref rid="jocn70411-bib-0058" ref-type="bibr">2018</xref>; National Institute for Health and Care Excellence <xref rid="jocn70411-bib-0039" ref-type="bibr">2014</xref>). In this context, social robots may offer a novel, digitally supported means of delivering these principles. At the national and European levels, healthcare policies also encourage the adoption of innovative technologies to improve quality, safety and patient experience (Ministry of Social Affairs and Health <xref rid="jocn70411-bib-0038" ref-type="bibr">2023</xref>; European Commission <xref rid="jocn70411-bib-0017" ref-type="bibr">2021</xref>). Despite these preliminary but promising findings, however, the current body of evidence remains limited in scope and depth. The heterogeneity of methodologies, small sample sizes, variability in interventions and age groups, reliance on self‐reported outcomes, and lack of long‐term follow‐up data all warrant cautious interpretation of the results.</p><sec id="jocn70411-sec-0031"><label>5.1</label><title>Strengths and Limitations</title><p>Reporting of the methodology and results followed the PRISMA 2020 Checklist (Appendix <xref rid="jocn70411-supitem-0003" ref-type="supplementary-material">S1</xref>) and the PRISMA 2020 abstract guidelines (Page et al. <xref rid="jocn70411-bib-0043" ref-type="bibr">2021</xref>). The search strategy was created with the help of an information specialist, and the strategy was tested before conducting the final search. The systematic selection process of original studies was carried out in three phases (titles, abstracts and full texts) after duplicate removal, to ensure impartiality, quality and transparency (Liberati et al. <xref rid="jocn70411-bib-0030" ref-type="bibr">2009</xref>). To further improve the transparency of the review, the Joanna Briggs Institute's (JBI) critical appraisal tools for RCTs (Barker et al. <xref rid="jocn70411-bib-0007" ref-type="bibr">2023</xref>) and quasi‐experimental studies (Barker et al. <xref rid="jocn70411-bib-0006" ref-type="bibr">2024</xref>) were used in this review. The inclusion and critical appraisal of the literature, as well as data extraction and synthesis, were conducted by two reviewers independently, with the possibility to consult a third reviewer. The outcome data were analysed using a meta‐analysis (Higgins et al. <xref rid="jocn70411-bib-0025" ref-type="bibr">2019</xref>), and when not feasible, the SWiM approach was applied to ensure a systematic and transparent synthesis of the findings (Campbell et al. <xref rid="jocn70411-bib-0013" ref-type="bibr">2020</xref>). The meta‐analysis was also reviewed by a statistician.</p><p>This review has certain limitations that should be considered when interpreting its findings. The included studies exhibited considerable heterogeneity in methodology, interventions, outcome variables and timing of measurements (pre‐, intra‐ and post‐operative). Heterogeneity was also evident in the characteristics of both the robots, such as differing models and types, and the paediatric populations, with variation in age and types of surgeries. This variability, together with generally small sample sizes, constrains the generalisability of the findings. In addition, the limited number of studies, despite extensive database and manual searches, resulted in only two studies being suitable for meta‐analysis. This was also reflected in the GRADE assessment, in which the certainty of evidence varied across outcomes and was limited by methodological concerns, imprecision and heterogeneity. Furthermore, as trial registries were not searched, additional relevant studies may have been missed.</p><p>None of the studies were able to blind participants due to the nature of the interventions and the reliance on self‐reported outcomes, which may have influenced participants' reported responses. Only one study (Lee‐Krueger et al. <xref rid="jocn70411-bib-0029" ref-type="bibr">2021</xref>) employed additional blinding procedures for research personnel. The use of self‐reports may increase the risk of bias (Rosenman et al. <xref rid="jocn70411-bib-0048" ref-type="bibr">2011</xref>), although they remain essential for capturing children's subjective experiences, such as pain and anxiety (Bukola and Paula <xref rid="jocn70411-bib-0012" ref-type="bibr">2017</xref>). It is also noteworthy that one included study (Beraldo et al. <xref rid="jocn70411-bib-0008" ref-type="bibr">2019</xref>) did not report numerical means or standard deviations, providing only test statistics and <italic toggle="yes">p</italic>‐values.</p><p>The use of pulse as an outcome measure also presents a limitation worth noting, as its relevance to anxiety is not clearly justified in the original studies (Kasimoglu et al. <xref rid="jocn70411-bib-0026" ref-type="bibr">2023</xref>, <xref rid="jocn70411-bib-0027" ref-type="bibr">2020</xref>), and physiological indicators cannot be reliably attributed to specific emotions. Although changes in pulse may reflect procedural effects, the findings derived from this measure, including those in the meta‐analysis, should be interpreted with caution. In addition, none of the studies assessed the longer‐term effects of social robot interventions beyond the day of surgery, limiting conclusions about sustained outcomes. The observed benefits may also be influenced by factors such as the novelty of interacting with social robots or the increased attention provided by researchers during the intervention, thereby limiting the extent to which these effects can be expected to persist over time.</p></sec><sec id="jocn70411-sec-0032"><label>5.2</label><title>Implications for Practice and Further Research</title><p>As a rapidly growing and evolving field (Mahdi et al. <xref rid="jocn70411-bib-0033" ref-type="bibr">2022</xref>), social robotics has the potential to address several key healthcare challenges in the future, particularly in areas where human resources are limited or where supportive interaction could enhance outcomes, such as in paediatric healthcare. The findings of this review show that social robotic interventions in surgical contexts vary, and the overall effectiveness of the interventions for paediatric patients was mixed. However, the findings suggest that social robotic interventions have the potential to reduce perioperative anxiety in children and adolescents. In this context, social robots may be considered as supportive, non‐pharmacological tools within paediatric perioperative care, particularly during postoperative recovery.</p><p>Given the heterogeneity of the interventions, there is a clear need for greater consistency in how social robots are implemented. Especially, the need for high quality, randomised controlled trials is clear to minimise confounding and allow for better comparisons of interventions. Developing structured approaches for robot use (e.g., considering duration, timing and type of interaction) could help make interventions more comparable and reproducible. For policymakers and healthcare administrators, the findings suggest that supporting pilot programmes within paediatric surgical units may be valuable, alongside careful evaluation of clinical effectiveness, cost‐effectiveness and patient‐reported outcomes. Establishing guidance around data handling, safety and the potential role of robots within care teams could also support safe and practical implementation. A multidisciplinary approach between robotics and healthcare professionals would help ensure that interventions are both clinically relevant and technically feasible. In practice, social robots could be designed to allow personalisation based on patient age, clinical context and individual preferences, with implementation ideally supported by adequate infrastructure, staff training and integration into existing clinical workflows (Ragno et al. <xref rid="jocn70411-bib-0046" ref-type="bibr">2023</xref>).</p><p>Although social robotic interventions show promise in reducing perioperative anxiety, the findings of this review indicate that research on their use in paediatric healthcare, particularly in perioperative nursing, remains limited, pointing to the need for further investigation. Future studies should explore the long‐term effects of social robotic interventions on children, both in general and in surgical contexts, as this remains an underexplored area (Triantafyllidis et al. <xref rid="jocn70411-bib-0055" ref-type="bibr">2023</xref>). In addition, all robots included in this review were hard‐shelled designs, with no studies examining soft‐bodied alternatives. Future research could therefore investigate whether soft‐bodied designs, which may offer greater flexibility and more natural interaction, influence clinical outcomes differently.</p></sec></sec><sec sec-type="conclusions" id="jocn70411-sec-0033"><label>6</label><title>Conclusions</title><p>The current systematic review shows that only a limited number of studies have investigated the effects of social robots on children's and adolescents' anxiety, pain, fear and stress in perioperative nursing. This suggests that the use of social robots in relation to surgery is still relatively rare. Despite limited evidence, several social robotic interventions were identified for these purposes. The results of this review also indicate that social robotic interventions can be an effective non‐pharmacological distraction tool for reducing children's perioperative anxiety. Given that surgery can cause significant anxiety in children (Getahun et al. <xref rid="jocn70411-bib-0023" ref-type="bibr">2020</xref>), these findings highlight the potential of the use of social robots in paediatric surgery contexts. However, this review shows little evidence of the effectiveness of reducing children's perioperative pain or stress using similar interventions. There is a clear need for more rigorous research to determine the effectiveness of social robots used for these purposes, as well as to investigate the possibility of integrating social robots in paediatric surgery settings.</p></sec><sec id="jocn70411-sec-0034"><title>Author Contributions</title><p>Miia Kauppinen, Aku Forsman, Heli Kerimaa and Tarja Pölkki were responsible for the conception of the research topic and design. Miia Kauppinen and Aku Forsman performed the data collection and were responsible for the quality assessment of the included studies. Shingo Ueki performed the meta‐analysis. Miia Kauppinen and Aku Forsman performed the data synthesis and were responsible for drafting the manuscript. Heli Kerimaa, Mervi Hakala, Anna‐Kaija Palomaa, Shingo Ueki and Tarja Pölkki made critical revisions to the paper for important intellectual content. Heli Kerimaa and Tarja Pölkki supervised the study.</p></sec><sec id="jocn70411-sec-0036"><title>Funding</title><p>The authors have nothing to report.</p></sec><sec sec-type="COI-statement" id="jocn70411-sec-0037"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jocn70411-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1:</bold> Search terms used across databases and other sources.</p></caption><media ns1:href="JOCN-35-4725-s003.docx" position="float" orientation="portrait" /></supplementary-material><supplementary-material id="jocn70411-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S2:</bold> Summary of findings.</p></caption><media ns1:href="JOCN-35-4725-s002.docx" position="float" orientation="portrait" /></supplementary-material><supplementary-material id="jocn70411-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Appendix S1:</bold> PRISMA 2020 Checklist.</p></caption><media ns1:href="JOCN-35-4725-s001.docx" position="float" orientation="portrait" /></supplementary-material></sec></body><back><ack id="jocn70411-sec-0035"><title>Acknowledgements</title><p>The authors acknowledge the assistance of the information specialist, Sirpa Grekula from Oulu University Medical Library. This study did not involve access to genetic resources as defined under the Nagoya Protocol, and therefore the protocol is not applicable. Open access publishing facilitated by Oulun yliopisto, as part of the Wiley ‐ FinELib agreement.</p></ack><sec sec-type="data-availability" id="jocn70411-sec-0039"><title>Data Availability Statement</title><p>The data that support the findings of this study are available on request from the corresponding author. The data are not publicly available due to privacy or ethical restrictions.</p></sec><ref-list content-type="cited-references" id="jocn70411-bibl-0001"><title>References</title><ref id="jocn70411-bib-0001"><mixed-citation publication-type="journal" id="jocn70411-cit-0001">
+<string-name name-style="western">
+<surname>Ahmed</surname>, <given-names>M. I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Farrell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Parrish</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M. A. N.</given-names>
+<surname>Karla</surname>
+</string-name>. <year>2011</year>. “<article-title>Preoperative Anxiety in Children Risk Factors and Non‐Pharmacological Management</article-title>.” <source>Middle East Journal of Anaesthesiology</source>
+<volume>21</volume>, no. <issue>2</issue>: <fpage>153</fpage>–<lpage>164</lpage>.<pub-id pub-id-type="pmid">22435267</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0002"><mixed-citation publication-type="journal" id="jocn70411-cit-0002">
+<string-name name-style="western">
+<surname>Alemi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ghanbarzadeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Meghdari</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. J.</given-names>
+<surname>Moghadam</surname>
+</string-name>. <year>2016</year>. “<article-title>Clinical Application of a Humanoid Robot in Pediatric Cancer Interventions</article-title>.” <source>International Journal of Social Robotics</source>
+<volume>8</volume>, no. <issue>5</issue>: <fpage>743</fpage>–<lpage>759</lpage>. <pub-id pub-id-type="doi">10.1007/s12369-015-0294-y</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0003"><mixed-citation publication-type="journal" id="jocn70411-cit-0003">
+<string-name name-style="western">
+<surname>Ali</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Manaloor</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ma</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>A Randomized Trial of Robot‐Based Distraction to Reduce Children's Distress and Pain During Intravenous Insertion in the Emergency Department</article-title>.” <source>Canadian Journal of Emergency Medicine</source>
+<volume>23</volume>: <fpage>85</fpage>–<lpage>93</lpage>. <pub-id pub-id-type="doi">10.1007/s43678-020-00023-5</pub-id>.<pub-id pub-id-type="pmid">33683608</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0004"><mixed-citation publication-type="book" id="jocn70411-cit-0004">
+<person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Aromataris</surname>, <given-names>E.</given-names>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Munn</surname>
+</string-name>
+</person-group>, eds. <year>2020</year>. <source>JBI Manual for Evidence Synthesis</source>. <publisher-name>JBI</publisher-name>. <pub-id pub-id-type="doi">10.46658/JBIMES-20-01</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0005"><mixed-citation publication-type="journal" id="jocn70411-cit-0005">
+<string-name name-style="western">
+<surname>Aytekin</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Ö.</given-names>
+<surname>Doru</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kucukoglu</surname>
+</string-name>. <year>2016</year>. “<article-title>The Effects of Distraction on Preoperative Anxiety Level in Children</article-title>.” <source>Journal of Perianesthesia Nursing</source>
+<volume>31</volume>, no. <issue>1</issue>: <fpage>56</fpage>–<lpage>62</lpage>. <pub-id pub-id-type="doi">10.1016/j.jopan.2014.11.016</pub-id>.<pub-id pub-id-type="pmid">26847781</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0006"><mixed-citation publication-type="journal" id="jocn70411-cit-0006">
+<string-name name-style="western">
+<surname>Barker</surname>, <given-names>T. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Habibi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Aromataris</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>The Revised JBI Critical Appraisal Tool for the Assessment of Risk of Bias for Quasi‐Experimental Studies</article-title>.” <source>JBI Evidence Synthesis</source>
+<volume>22</volume>, no. <issue>3</issue>: <fpage>378</fpage>–<lpage>388</lpage>. <pub-id pub-id-type="doi">10.11124/JBIES-23-00268</pub-id>.<pub-id pub-id-type="pmid">38287725</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0007"><mixed-citation publication-type="journal" id="jocn70411-cit-0007">
+<string-name name-style="western">
+<surname>Barker</surname>, <given-names>T. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Stone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Sears</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>The Revised JBI Critical Appraisal Tool for the Assessment of Risk of Bias for Randomized Controlled Trials</article-title>.” <source>JBI Evidence Synthesis</source>
+<volume>21</volume>, no. <issue>3</issue>: <fpage>494</fpage>–<lpage>506</lpage>. <pub-id pub-id-type="doi">10.11124/JBIES-22-00430</pub-id>.<pub-id pub-id-type="pmid">36727247</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0008"><mixed-citation publication-type="book" id="jocn70411-cit-0008">
+<string-name name-style="western">
+<surname>Beraldo</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Menegatti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>De Tommasi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Mancin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Benini</surname>
+</string-name>. <year>2019</year>. “<part-title>A Preliminary Investigation of Using Humanoid Social Robots as Non‐Pharmacological Techniques With Children</part-title>.” In <source>2019 IEEE International Conference on Advanced Robotics and Its Social Impacts (ARSO)</source>, <fpage>393</fpage>–<lpage>400</lpage>. <publisher-name>IEEE</publisher-name>. <pub-id pub-id-type="doi">10.1109/ARSO46408.2019.8948760</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0009"><mixed-citation publication-type="journal" id="jocn70411-cit-0009">
+<string-name name-style="western">
+<surname>Beran</surname>, <given-names>T. N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ramirez‐Serrano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. G.</given-names>
+<surname>Vanderkooi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kuhn</surname>
+</string-name>. <year>2013</year>. “<article-title>Reducing Children's Pain and Distress Towards Flu Vaccinations: A Novel and Effective Application of Humanoid Robotics</article-title>.” <source>Vaccine</source>
+<volume>31</volume>, no. <issue>25</issue>: <fpage>2772</fpage>–<lpage>2777</lpage>. <pub-id pub-id-type="doi">10.1016/j.vaccine.2013.03.056</pub-id>.<pub-id pub-id-type="pmid">23623861</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0010"><mixed-citation publication-type="journal" id="jocn70411-cit-0010">
+<string-name name-style="western">
+<surname>Birnie</surname>, <given-names>K. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Noel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. T.</given-names>
+<surname>Chambers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. S.</given-names>
+<surname>Uman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Parker</surname>
+</string-name>. <year>2018</year>. “<article-title>Psychological Interventions for Needle‐Related Procedural Pain and Distress in Children and Adolescents</article-title>.” <source>Cochrane Database of Systematic Reviews</source>
+<volume>10</volume>: <elocation-id>CD005179</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/14651858.CD005179.pub4</pub-id><pub-id pub-id-type="pmcid">PMC6517234</pub-id><pub-id pub-id-type="pmid">30284240</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0011"><mixed-citation publication-type="journal" id="jocn70411-cit-0011">
+<string-name name-style="western">
+<surname>Buchanan</surname>, <given-names>H.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Niven</surname>
+</string-name>. <year>2002</year>. “<article-title>Validation of a Facial Image Scale to Assess Child Dental Anxiety</article-title>.” <source>International Journal of Paediatric Dentistry</source>
+<volume>12</volume>, no. <issue>1</issue>: <fpage>47</fpage>–<lpage>52</lpage>.<pub-id pub-id-type="pmid">11853248</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0012"><mixed-citation publication-type="journal" id="jocn70411-cit-0012">
+<string-name name-style="western">
+<surname>Bukola</surname>, <given-names>I. M.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Paula</surname>
+</string-name>. <year>2017</year>. “<article-title>The Effectiveness of Distraction as Procedural Pain Management Technique in Pediatric Oncology Patients: A Meta‐Analysis and Systematic Review</article-title>.” <source>Journal of Pain and Symptom Management</source>
+<volume>54</volume>, no. <issue>4</issue>: <fpage>589</fpage>–<lpage>600</lpage>. <pub-id pub-id-type="doi">10.1016/j.jpainsymman.2017.07.006</pub-id>.<pub-id pub-id-type="pmid">28712986</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0013"><mixed-citation publication-type="journal" id="jocn70411-cit-0013">
+<string-name name-style="western">
+<surname>Campbell</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>McKenzie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sowden</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Synthesis Without Meta‐Analysis (SWiM) in Systematic Reviews: Reporting Guideline</article-title>.” <source>BMJ</source>
+<volume>368</volume>: <elocation-id>l6890</elocation-id>. <pub-id pub-id-type="doi">10.1136/bmj.l6890</pub-id>.<pub-id pub-id-type="pmcid">PMC7190266</pub-id><pub-id pub-id-type="pmid">31948937</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0014"><mixed-citation publication-type="book" id="jocn70411-cit-0014">
+<collab collab-type="authors">Centre for Reviews and Dissemination</collab>
+, ed. <year>2009</year>. <source>CRD'S Guidance for Undertaking Reviews in Healthcare</source>. <edition designator="3">3rd ed</edition>. <publisher-name>York Publ. Services</publisher-name>.</mixed-citation></ref><ref id="jocn70411-bib-0015"><mixed-citation publication-type="journal" id="jocn70411-cit-0015">
+<string-name name-style="western">
+<surname>Chang</surname>, <given-names>C. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G. J.</given-names>
+<surname>Hwang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. L.</given-names>
+<surname>Chou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. Y.</given-names>
+<surname>Xu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Jen</surname>
+</string-name>. <year>2023</year>. “<article-title>Effects of Robot‐Assisted Digital Storytelling on Hospitalized Children's Communication During the COVID‐19 Pandemic</article-title>.” <source>Educational Technology Research and Development</source>
+<volume>71</volume>, no. <issue>3</issue>: <fpage>793</fpage>–<lpage>805</lpage>. <pub-id pub-id-type="doi">10.1007/s11423-023-10209-0</pub-id>.<pub-id pub-id-type="pmcid">PMC9949694</pub-id><pub-id pub-id-type="pmid">36855519</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0016"><mixed-citation publication-type="journal" id="jocn70411-cit-0016">
+<string-name name-style="western">
+<surname>Dawe</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Sutherland</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Barco</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Broadbent</surname>
+</string-name>. <year>2019</year>. “<article-title>Can Social Robots Help Children in Healthcare Contexts? A Scoping Review</article-title>.” <source>BMJ Paediatrics Open</source>
+<volume>3</volume>, no. <issue>1</issue>: <elocation-id>e000371</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmjpo-2018-000371</pub-id><pub-id pub-id-type="pmcid">PMC6361370</pub-id><pub-id pub-id-type="pmid">30815587</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0017"><mixed-citation publication-type="miscellaneous" id="jocn70411-cit-0017">
+<collab collab-type="authors">European Commission</collab>
+. <year>2021</year>. <article-title>“eHealth</article-title>.” <ext-link ns1:href="https://ec.europa.eu/health/ehealth/home_fi" ext-link-type="uri">https://ec.europa.eu/health/ehealth/home_fi</ext-link>.</mixed-citation></ref><ref id="jocn70411-bib-0018"><mixed-citation publication-type="journal" id="jocn70411-cit-0018">
+<string-name name-style="western">
+<surname>Farrier</surname>, <given-names>C. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Pearson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. N.</given-names>
+<surname>Beran</surname>
+</string-name>. <year>2020</year>. “<article-title>Children's Fear and Pain During Medical Procedures: A Quality Improvement Study With a Humanoid Robot</article-title>.” <source>Canadian Journal of Nursing Research</source>
+<volume>52</volume>, no. <issue>4</issue>: <fpage>328</fpage>–<lpage>334</lpage>. <pub-id pub-id-type="doi">10.1177/0844562119862742</pub-id>.<pub-id pub-id-type="pmid">31318580</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0019"><mixed-citation publication-type="journal" id="jocn70411-cit-0019">
+<string-name name-style="western">
+<surname>Ferraz‐Torres</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>San Martín‐Rodríguez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>García‐Vivar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Soto‐Ruiz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Escalada‐Hernández</surname>
+</string-name>. <year>2022</year>. “<article-title>Passive or Interactive Virtual Reality? The Effectiveness for Pain and Anxiety Reduction in Pediatric Patients</article-title>.” <source>Virtual Reality</source>
+<volume>26</volume>, no. <issue>4</issue>: <fpage>1307</fpage>–<lpage>1316</lpage>. <pub-id pub-id-type="doi">10.1007/s10055-022-00633-7</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0020"><mixed-citation publication-type="journal" id="jocn70411-cit-0020">
+<string-name name-style="western">
+<surname>Fortier</surname>, <given-names>M. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>Z. N.</given-names>
+<surname>Kain</surname>
+</string-name>. <year>2015</year>. “<article-title>Treating Perioperative Anxiety and Pain in Children: A Tailored and Innovative Approach</article-title>.” <source>Pediatric Anesthesia</source>
+<volume>25</volume>, no. <issue>1</issue>: <fpage>27</fpage>–<lpage>35</lpage>. <pub-id pub-id-type="doi">10.1111/pan.12546</pub-id>.<pub-id pub-id-type="pmcid">PMC4261033</pub-id><pub-id pub-id-type="pmid">25266082</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0021"><mixed-citation publication-type="journal" id="jocn70411-cit-0021">
+<string-name name-style="western">
+<surname>Franconi</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Faragalli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Palego</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Preoperative Anxiety Management in Children. Benefits of Humanoid Robots: An Experimental Study</article-title>.” <source>Frontiers in Surgery</source>
+<volume>10</volume>: <elocation-id>1322085</elocation-id>. <pub-id pub-id-type="doi">10.3389/fsurg.2023.1322085</pub-id>.<pub-id pub-id-type="pmcid">PMC10739395</pub-id><pub-id pub-id-type="pmid">38145215</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0022"><mixed-citation publication-type="journal" id="jocn70411-cit-0022">
+<string-name name-style="western">
+<surname>Friedrichsdorf</surname>, <given-names>S. J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Goubert</surname>
+</string-name>. <year>2020</year>. “<article-title>Pediatric Pain Treatment and Prevention for Hospitalized Children</article-title>.” <source>Pain Reports</source>
+<volume>5</volume>, no. <issue>1</issue>: <elocation-id>e804</elocation-id>. <pub-id pub-id-type="doi">10.1097/PR9.0000000000000804</pub-id>.<pub-id pub-id-type="pmcid">PMC7004501</pub-id><pub-id pub-id-type="pmid">32072099</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0023"><mixed-citation publication-type="journal" id="jocn70411-cit-0023">
+<string-name name-style="western">
+<surname>Getahun</surname>, <given-names>A. B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N. S.</given-names>
+<surname>Endalew</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Mersha</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Admass</surname>
+</string-name>. <year>2020</year>. “<article-title>Magnitude and Factors Associated With Preoperative Anxiety Among Pediatric Patients: Cross‐Sectional Study</article-title>.” <source>Pediatric Health, Medicine and Therapeutics</source>
+<volume>11</volume>: <fpage>485</fpage>–<lpage>494</lpage>. <pub-id pub-id-type="doi">10.2147/PHMT.S288077</pub-id>.<pub-id pub-id-type="pmcid">PMC7751437</pub-id><pub-id pub-id-type="pmid">33364873</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0024"><mixed-citation publication-type="journal" id="jocn70411-cit-0024">
+<string-name name-style="western">
+<surname>González‐González</surname>, <given-names>C. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Violant‐Holz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Gil‐Iranzo</surname>
+</string-name>. <year>2021</year>. “<article-title>Social Robots in Hospitals: A Systematic Review</article-title>.” <source>Applied Sciences</source>
+<volume>11</volume>, no. <issue>13</issue>: <elocation-id>5976</elocation-id>. <pub-id pub-id-type="doi">10.3390/app11135976</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0025"><mixed-citation publication-type="miscellaneous" id="jocn70411-cit-0025">
+<person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Higgins</surname>, <given-names>J. P. T.</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Thomas</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chandler</surname>
+</string-name>
+</person-group>, et al., eds. <year>2019</year>. <article-title>“Cochrane Handbook for Systematic Reviews of Interventions Version 6.0 (Updated July 2019)</article-title>.” <ext-link ns1:href="http://www.training.cochrane.org/handbook" ext-link-type="uri">http://www.training.cochrane.org/handbook</ext-link>.</mixed-citation></ref><ref id="jocn70411-bib-0027"><mixed-citation publication-type="journal" id="jocn70411-cit-0027">
+<string-name name-style="western">
+<surname>Kasimoglu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kocaaydin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Karsli</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Robotic Approach to the Reduction of Dental Anxiety in Children</article-title>.” <source>Acta Odontologica Scandinavica</source>
+<volume>78</volume>, no. <issue>6</issue>: <fpage>474</fpage>–<lpage>480</lpage>. <pub-id pub-id-type="doi">10.1080/00016357.2020.1800084</pub-id>.<pub-id pub-id-type="pmid">32730719</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0026"><mixed-citation publication-type="journal" id="jocn70411-cit-0026">
+<string-name name-style="western">
+<surname>Kasimoglu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kocaaydın</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Ş.</given-names>
+<surname>Batu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Ince</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. B.</given-names>
+<surname>Tuna‐Ince</surname>
+</string-name>. <year>2023</year>. “<article-title>The Impact of a Humanoid Robot on Children's Dental Anxiety, Behavior and Salivary Amylase Levels: A Randomized Clinical Trial</article-title>.” <source>Journal of Pediatric Research</source>
+<volume>10</volume>, no. <issue>2</issue>: <fpage>132</fpage>–<lpage>141</lpage>. <pub-id pub-id-type="doi">10.4274/jpr.galenos.2023.01979</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0028"><mixed-citation publication-type="book" id="jocn70411-cit-0028">
+<string-name name-style="western">
+<surname>Lapedriza</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Albo Canals</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Elhaouij</surname>
+</string-name>, et al. <year>2024</year>. “<part-title>Deploying a Robotic Ride‐on Car in the Hospital to Reduce the Stress of Pediatric Patients Before Surgery</part-title>.” In <source>Companion of the 2024 ACM/IEEE International Conference on Human‐Robot Interaction</source>, <fpage>650</fpage>–<lpage>654</lpage>. <publisher-name>Association for Computing Machine (ACM)</publisher-name>. <pub-id pub-id-type="doi">10.1145/3610978.3641081</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0029"><mixed-citation publication-type="journal" id="jocn70411-cit-0029">
+<string-name name-style="western">
+<surname>Lee‐Krueger</surname>, <given-names>R. C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Pearson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Spencer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Noel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Bell‐Graham</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T. N.</given-names>
+<surname>Beran</surname>
+</string-name>. <year>2021</year>. “<article-title>Children's Pain During IV Induction: A Randomized‐Controlled Trial With the MEDi Robot</article-title>.” <source>Journal of Pediatric Psychology</source>
+<volume>46</volume>, no. <issue>8</issue>: <fpage>991</fpage>–<lpage>1000</lpage>. <pub-id pub-id-type="doi">10.1093/jpepsy/jsab028</pub-id>.<pub-id pub-id-type="pmid">33764470</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0030"><mixed-citation publication-type="journal" id="jocn70411-cit-0030">
+<string-name name-style="western">
+<surname>Liberati</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. G.</given-names>
+<surname>Altman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tetzlaff</surname>
+</string-name>, et al. <year>2009</year>. “<article-title>The PRISMA Statement for Reporting Systematic Reviews and Meta‐Analyses of Studies That Evaluate Healthcare Interventions: Explanation and Elaboration</article-title>.” <source>BMJ</source>
+<volume>339</volume>: <elocation-id>b2700</elocation-id>. <pub-id pub-id-type="doi">10.1136/bmj.b2700</pub-id>.<pub-id pub-id-type="pmcid">PMC2714672</pub-id><pub-id pub-id-type="pmid">19622552</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0031"><mixed-citation publication-type="book" id="jocn70411-cit-0031">
+<string-name name-style="western">
+<surname>Lindsay</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Ramírez‐Duque</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. P. A.</given-names>
+<surname>Petrick</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Foster</surname>
+</string-name>. <year>2024</year>. “<part-title>A Socially Assistive Robot Using Automated Planning in a Paediatric Clinical Setting</part-title>.” In <source>Proceedings of the 2024 International Symposium on Technological Advances in Human Robot Interaction (TAHRI)</source>, <fpage>47</fpage>–<lpage>55</lpage>. <publisher-name>Association for Computing Machine (ACM)</publisher-name>. <pub-id pub-id-type="doi">10.1145/3648536.3648542</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0032"><mixed-citation publication-type="journal" id="jocn70411-cit-0032">
+<string-name name-style="western">
+<surname>Logan</surname>, <given-names>D. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Breazeal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Goodwin</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Social Robots for Hospitalized Children</article-title>.” <source>Pediatrics</source>
+<volume>144</volume>, no. <issue>1</issue>: <elocation-id>e20181511</elocation-id>. <pub-id pub-id-type="doi">10.1542/peds.2018-1511</pub-id>.<pub-id pub-id-type="pmid">31243158</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0033"><mixed-citation publication-type="journal" id="jocn70411-cit-0033">
+<string-name name-style="western">
+<surname>Mahdi</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Akgun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Saleh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Dautenhahn</surname>
+</string-name>. <year>2022</year>. “<article-title>A Survey on the Design and Evolution of Social Robots—Past, Present and Future</article-title>.” <source>Robotics and Autonomous Systems</source>
+<volume>156</volume>: <elocation-id>104193</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.robot.2022.104193</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0034"><mixed-citation publication-type="journal" id="jocn70411-cit-0034">
+<string-name name-style="western">
+<surname>Mathias</surname>, <given-names>E. G.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Pai</surname>
+</string-name>. <year>2022</year>. “<article-title>Anxiety and Pain in Children Undergoing Surgery: A Scoping Review</article-title>.” <source>Journal of Perianesthesia Nursing</source>
+<volume>37</volume>, no. <issue>4</issue>: <fpage>545</fpage>–<lpage>550</lpage>. <pub-id pub-id-type="doi">10.1016/j.jopan.2021.10.002</pub-id>.<pub-id pub-id-type="pmid">35279386</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0035"><mixed-citation publication-type="book" id="jocn70411-cit-0035">
+<string-name name-style="western">
+<surname>McKenzie</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. E.</given-names>
+<surname>Brennan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Ryan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. J.</given-names>
+<surname>Thomson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. V.</given-names>
+<surname>Johnston</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Thomas</surname>
+</string-name>. <year>2019</year>. “<part-title>Defining the Criteria for Including Studies and How They Will Be Grouped for the Synthesis</part-title>.” In <source>Cochrane Handbook for Systematic Reviews of Interventions</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J. P. T.</given-names>
+<surname>Higgins</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Thomas</surname>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chandler</surname>
+</string-name>
+</person-group>, et al., <edition designator="2">2nd ed.</edition>
+<publisher-name>John Wiley &amp; Sons</publisher-name>.</mixed-citation></ref><ref id="jocn70411-bib-0036"><mixed-citation publication-type="journal" id="jocn70411-cit-0036">
+<string-name name-style="western">
+<surname>Mekonnen</surname>, <given-names>Z. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D. Y.</given-names>
+<surname>Melesse</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. G.</given-names>
+<surname>Kassahun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. D.</given-names>
+<surname>Flatie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>Workie</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. B.</given-names>
+<surname>Chekol</surname>
+</string-name>. <year>2021</year>. “<article-title>Prevalence and Contributing Factors Associated With Postoperative Pain in Pediatric Patients: A Cross‐Sectional Follow‐Up Study</article-title>.” <source>Perioperative Care and Operating Room Management</source>
+<volume>23</volume>: <elocation-id>100159</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.pcorm.2021.100159</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0037"><mixed-citation publication-type="book" id="jocn70411-cit-0037">
+<string-name name-style="western">
+<surname>Miller</surname>, <given-names>R. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. I.</given-names>
+<surname>Eriksson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Fleisher</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Wiener‐Kronish</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W. L.</given-names>
+<surname>Young</surname>
+</string-name>. <year>2014</year>. <source>Miller's Anesthesia</source>. <edition designator="8">8th ed</edition>. <publisher-name>Elsevier Health Sciences</publisher-name>.</mixed-citation></ref><ref id="jocn70411-bib-0038"><mixed-citation publication-type="miscellaneous" id="jocn70411-cit-0038">
+<collab collab-type="authors">Ministry of Social Affairs and Health</collab>
+. <year>2023</year>. <article-title>“Strategy for Digitalisation and Information Management in Healthcare and Social Welfare 2023–2030</article-title>.” <ext-link ns1:href="https://julkaisut.valtioneuvosto.fi/items/b7205a7a-d2fc-4439-9c68-87b9f72586f2" ext-link-type="uri">https://julkaisut.valtioneuvosto.fi/items/b7205a7a‐d2fc‐4439‐9c68‐87b9f72586f2</ext-link>.</mixed-citation></ref><ref id="jocn70411-bib-0039"><mixed-citation publication-type="miscellaneous" id="jocn70411-cit-0039">
+<collab collab-type="authors">National Institute for Health and Care Excellence (NICE)</collab>
+. <year>2014</year>. <article-title>“Sedation in Under 19s: Using Sedation for Diagnostic and Therapeutic Procedures (CG112)</article-title>.” <ext-link ns1:href="https://www.nice.org.uk/guidance/cg112" ext-link-type="uri">https://www.nice.org.uk/guidance/cg112</ext-link>.<pub-id pub-id-type="pmid">39808025</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0040"><mixed-citation publication-type="journal" id="jocn70411-cit-0040">
+<string-name name-style="western">
+<surname>Neerincx</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Plat</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. M.</given-names>
+<surname>De Graaf</surname>
+</string-name>. <year>2025</year>. “<article-title>Socially Assistive Robots in Child Healthcare: Evaluating Internal and External Emotion Regulation Interventions</article-title>.” <source>Frontiers in Robotics and AI</source>
+<volume>12</volume>: <elocation-id>1628795</elocation-id>. <pub-id pub-id-type="doi">10.3389/frobt.2025.1628795</pub-id>.<pub-id pub-id-type="pmcid">PMC12635533</pub-id><pub-id pub-id-type="pmid">41280717</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0041"><mixed-citation publication-type="journal" id="jocn70411-cit-0041">
+<string-name name-style="western">
+<surname>Or</surname>, <given-names>X. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y. X.</given-names>
+<surname>Ng</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y. S.</given-names>
+<surname>Goh</surname>
+</string-name>. <year>2025</year>. “<article-title>Effectiveness of Social Robots in Improving Psychological Well‐Being of Hospitalised Children: A Systematic Review and Meta‐Analysis</article-title>.” <source>Journal of Pediatric Nursing</source>
+<volume>82</volume>: <fpage>11</fpage>–<lpage>20</lpage>. <pub-id pub-id-type="doi">10.1016/j.pedn.2025.01.032</pub-id>.<pub-id pub-id-type="pmid">39965262</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0042"><mixed-citation publication-type="journal" id="jocn70411-cit-0042">
+<string-name name-style="western">
+<surname>Otto</surname>, <given-names>C. O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H. Y.</given-names>
+<surname>Tawuye</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. A.</given-names>
+<surname>Aytolign</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. A.</given-names>
+<surname>Ferede</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Tegegne</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B. M.</given-names>
+<surname>Admassie</surname>
+</string-name>. <year>2025</year>. “<article-title>Preoperative Anxiety in Children: Prevention and Management. A Comprehensive Review and Analysis</article-title>.” <source>International Journal of Surgery Open</source>
+<volume>63</volume>, no. <issue>2</issue>: <fpage>127</fpage>–<lpage>135</lpage>. <pub-id pub-id-type="doi">10.1097/IO9.0000000000000262</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0043"><mixed-citation publication-type="journal" id="jocn70411-cit-0043">
+<string-name name-style="western">
+<surname>Page</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>McKenzie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Bossuyt</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>The PRISMA 2020 Statement: An Updated Guideline for Reporting Systematic Reviews</article-title>.” <source>BMJ</source>
+<volume>372</volume>: <elocation-id>n71</elocation-id>. <pub-id pub-id-type="doi">10.1136/bmj.n71</pub-id>.<pub-id pub-id-type="pmcid">PMC8005924</pub-id><pub-id pub-id-type="pmid">33782057</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0044"><mixed-citation publication-type="journal" id="jocn70411-cit-0044">
+<string-name name-style="western">
+<surname>Pan</surname>, <given-names>X. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>Bi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. N.</given-names>
+<surname>Nong</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>The Efficacy of Socially Assistive Robots in Improving Children's Pain and Negative Affectivity During Needle‐Based Invasive Treatment: A Systematic Review and Meta‐Analysis</article-title>.” <source>BMC Pediatrics</source>
+<volume>24</volume>, no. <issue>1</issue>: <fpage>643</fpage>. <pub-id pub-id-type="doi">10.1186/s12887-024-05116-z</pub-id>.<pub-id pub-id-type="pmcid">PMC11465713</pub-id><pub-id pub-id-type="pmid">39390439</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0045"><mixed-citation publication-type="journal" id="jocn70411-cit-0045">
+<string-name name-style="western">
+<surname>Rabbitts</surname>, <given-names>J. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Groenewald</surname>
+</string-name>. <year>2020</year>. “<article-title>Epidemiology of Pediatric Surgery in the United States</article-title>.” <source>Pediatric Anesthesia</source>
+<volume>30</volume>, no. <issue>10</issue>: <fpage>1083</fpage>–<lpage>1090</lpage>. <pub-id pub-id-type="doi">10.1111/pan.13993</pub-id>.<pub-id pub-id-type="pmcid">PMC7891905</pub-id><pub-id pub-id-type="pmid">32777147</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0046"><mixed-citation publication-type="journal" id="jocn70411-cit-0046">
+<string-name name-style="western">
+<surname>Ragno</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Borboni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Vannetti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Amici</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Cusano</surname>
+</string-name>. <year>2023</year>. “<article-title>Application of Social Robots in Healthcare: Review on Characteristics, Requirements, Technical Solutions</article-title>.” <source>Sensors</source>
+<volume>23</volume>, no. <issue>15</issue>: <elocation-id>6820</elocation-id>. <pub-id pub-id-type="doi">10.3390/s23156820</pub-id>.<pub-id pub-id-type="pmcid">PMC10422563</pub-id><pub-id pub-id-type="pmid">37571603</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0047"><mixed-citation publication-type="journal" id="jocn70411-cit-0047">
+<string-name name-style="western">
+<surname>Rheel</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Vervoort</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Malfliet</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>The Effect of Robot‐Led Distraction During Needle Procedures on Pain‐Related Memory Bias in Children With Chronic Diseases: A Pilot and Feasibility Study</article-title>.” <source>Children</source>
+<volume>9</volume>, no. <issue>11</issue>: <elocation-id>1762</elocation-id>. <pub-id pub-id-type="doi">10.3390/children9111762</pub-id>.<pub-id pub-id-type="pmcid">PMC9688830</pub-id><pub-id pub-id-type="pmid">36421211</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0048"><mixed-citation publication-type="journal" id="jocn70411-cit-0048">
+<string-name name-style="western">
+<surname>Rosenman</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Tennekoon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. G.</given-names>
+<surname>Hill</surname>
+</string-name>. <year>2011</year>. “<article-title>Measuring Bias in Self‐Reported Data</article-title>.” <source>International Journal of Behavioural and Healthcare Research</source>
+<volume>2</volume>, no. <issue>4</issue>: <fpage>320</fpage>–<lpage>332</lpage>. <pub-id pub-id-type="doi">10.1504/IJBHR.2011.043414</pub-id>.<pub-id pub-id-type="pmcid">PMC4224297</pub-id><pub-id pub-id-type="pmid">25383095</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0049"><mixed-citation publication-type="journal" id="jocn70411-cit-0049">
+<string-name name-style="western">
+<surname>Rossi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Larafa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ruocco</surname>
+</string-name>. <year>2020</year>. “<article-title>Emotional and Behavioural Distraction by a Social Robot for Children Anxiety Reduction During Vaccination</article-title>.” <source>International Journal of Social Robotics</source>
+<volume>12</volume>, no. <issue>3</issue>: <fpage>765</fpage>–<lpage>777</lpage>. <pub-id pub-id-type="doi">10.1007/s12369-019-00616-w</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0050"><mixed-citation publication-type="journal" id="jocn70411-cit-0050">
+<string-name name-style="western">
+<surname>Smakman</surname>, <given-names>M. H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Smit</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Buser</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Mitigating Children's Pain and Anxiety During Blood Draw Using Social Robots</article-title>.” <source>Electronics</source>
+<volume>10</volume>, no. <issue>10</issue>: <elocation-id>1211</elocation-id>. <pub-id pub-id-type="doi">10.3390/electronics10101211</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0051"><mixed-citation publication-type="journal" id="jocn70411-cit-0051">
+<string-name name-style="western">
+<surname>Stanzel</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sierau</surname>
+</string-name>. <year>2022</year>. “<article-title>Pediatric Medical Traumatic Stress (PMTS) Following Surgery in Childhood and Adolescence: A Systematic Review</article-title>.” <source>Journal of Child &amp; Adolescent Trauma</source>
+<volume>15</volume>, no. <issue>3</issue>: <fpage>795</fpage>–<lpage>809</lpage>. <pub-id pub-id-type="doi">10.1007/s40653-021-00391-9</pub-id>.<pub-id pub-id-type="pmcid">PMC9360277</pub-id><pub-id pub-id-type="pmid">35958723</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0052"><mixed-citation publication-type="journal" id="jocn70411-cit-0052">
+<string-name name-style="western">
+<surname>Sullivan</surname>, <given-names>G. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. W.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. L.</given-names>
+<surname>Schäfer</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Association of Multimodal Pain Control With Patient‐Reported Outcomes in Children Undergoing Surgery</article-title>.” <source>Journal of Pediatric Surgery</source>
+<volume>58</volume>, no. <issue>6</issue>: <fpage>1206</fpage>–<lpage>1212</lpage>. <pub-id pub-id-type="doi">10.1016/j.jpedsurg.2023.02.028</pub-id>.<pub-id pub-id-type="pmcid">PMC10198874</pub-id><pub-id pub-id-type="pmid">36948934</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0053"><mixed-citation publication-type="journal" id="jocn70411-cit-0053">
+<string-name name-style="western">
+<surname>Tazreean</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Nelson</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Twomey</surname>
+</string-name>. <year>2021</year>. “<article-title>Early Mobilization in Enhanced Recovery After Surgery Pathways: Current Evidence and Recent Advancements</article-title>.” <source>Journal of Comparative Effectiveness Research</source>
+<volume>11</volume>, no. <issue>2</issue>: <fpage>121</fpage>–<lpage>129</lpage>. <pub-id pub-id-type="doi">10.2217/cer-2021-0258</pub-id>.<pub-id pub-id-type="pmid">35045757</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0054"><mixed-citation publication-type="journal" id="jocn70411-cit-0054">
+<string-name name-style="western">
+<surname>Topçu</surname>, <given-names>S. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Semerci</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Kostak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Ö.</given-names>
+<surname>Güray</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sert</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yavuz</surname>
+</string-name>. <year>2023</year>. “<article-title>The Effect of an Interactive Robot on Children's Post‐Operative Anxiety, Mobilization, and Parents' Satisfaction; Randomized Controlled Study</article-title>.” <source>Journal of Pediatric Nursing</source>
+<volume>68</volume>: <fpage>e50</fpage>–<lpage>e57</lpage>. <pub-id pub-id-type="doi">10.1016/j.pedn.2022.11.009</pub-id>.<pub-id pub-id-type="pmid">36437131</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0055"><mixed-citation publication-type="journal" id="jocn70411-cit-0055">
+<string-name name-style="western">
+<surname>Triantafyllidis</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Alexiadis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Votis</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Tzovaras</surname>
+</string-name>. <year>2023</year>. “<article-title>Social Robot Interventions for Child Healthcare: A Systematic Review of the Literature</article-title>.” <source>Computer Methods and Programs in Biomedicine Update</source>
+<volume>3</volume>: <elocation-id>100108</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.cmpbup.2023.100108</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0056"><mixed-citation publication-type="journal" id="jocn70411-cit-0056">
+<string-name name-style="western">
+<surname>Trost</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Chrysilla</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. I.</given-names>
+<surname>Gold</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Matarić</surname>
+</string-name>. <year>2020</year>. “<article-title>Socially‐Assistive Robots Using Empathy to Reduce Pain and Distress During Peripheral IV Placement in Children</article-title>.” <source>Pain Research &amp; Management</source>
+<volume>2020</volume>, no. <issue>1</issue>: <elocation-id>7935215</elocation-id>. <pub-id pub-id-type="doi">10.1155/2020/7935215</pub-id>.<pub-id pub-id-type="pmcid">PMC7171682</pub-id><pub-id pub-id-type="pmid">32351642</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0057"><mixed-citation publication-type="journal" id="jocn70411-cit-0057">
+<string-name name-style="western">
+<surname>Trost</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Ford</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Kysh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. I.</given-names>
+<surname>Gold</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mataric</surname>
+</string-name>. <year>2019</year>. “<article-title>Socially Assistive Robots for Helping Pediatric Distress and Pain: A Review of Current Evidence and Recommendations for Future Research and Practice</article-title>.” <source>Clinical Journal of Pain</source>
+<volume>35</volume>, no. <issue>5</issue>: <fpage>451</fpage>–<lpage>458</lpage>. <pub-id pub-id-type="doi">10.1097/AJP.0000000000000688</pub-id>.<pub-id pub-id-type="pmcid">PMC6527453</pub-id><pub-id pub-id-type="pmid">30951515</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0058"><mixed-citation publication-type="miscellaneous" id="jocn70411-cit-0058">
+<collab collab-type="authors">World Health Organization (WHO)</collab>
+. <year>2018</year>. <article-title>“Standards for Improving the Quality of Care for Children and Young Adolescents in Health Facilities</article-title>.” <ext-link ns1:href="https://www.who.int/publications/i/item/9789241565554" ext-link-type="uri">https://www.who.int/publications/i/item/9789241565554</ext-link>.</mixed-citation></ref><ref id="jocn70411-bib-0059"><mixed-citation publication-type="journal" id="jocn70411-cit-0059">
+<string-name name-style="western">
+<surname>Wu</surname>, <given-names>R. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X. H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. C.</given-names>
+<surname>Li</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>The Effect of Social Robot Interventions on Anxiety in Children in Clinical Settings: A Systematic Review and Meta‐Analysis</article-title>.” <source>Journal of Affective Disorders</source>
+<volume>382</volume>: <fpage>304</fpage>–<lpage>315</lpage>. <pub-id pub-id-type="doi">10.1016/j.jad.2025.04.102</pub-id>.<pub-id pub-id-type="pmid">40274113</pub-id></mixed-citation></ref><ref id="jocn70411-bib-0060"><mixed-citation publication-type="book" id="jocn70411-cit-0060">
+<string-name name-style="western">
+<surname>Xie</surname>, <given-names>B.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Park</surname>
+</string-name>. <year>2024</year>. “<part-title>An Empathetic Social Robot With Modular Anxiety Interventions for Autistic Adolescents</part-title>.” In <source>2024 33rd IEEE International Conference on Robot and Human Interactive Communication (ROMAN)</source>, <fpage>1148</fpage>–<lpage>1155</lpage>. <publisher-name>IEEE</publisher-name>. <pub-id pub-id-type="doi">10.1109/RO-MAN60168.2024.10731248</pub-id>.</mixed-citation></ref><ref id="jocn70411-bib-0061"><mixed-citation publication-type="journal" id="jocn70411-cit-0061">
+<string-name name-style="western">
+<surname>Zainal Abidin</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Omar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. Z.</given-names>
+<surname>Mazlan</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Postoperative Maladaptive Behavior, Preoperative Anxiety and Emergence Delirium in Children Undergone General Anesthesia: A Narrative Review</article-title>.” <source>Global Pediatric Health</source>
+<volume>8</volume>: <elocation-id>2333794X211007975</elocation-id>. <pub-id pub-id-type="doi">10.1177/2333794X211007975</pub-id>.<pub-id pub-id-type="pmcid">PMC8040608</pub-id><pub-id pub-id-type="pmid">33889680</pub-id></mixed-citation></ref></ref-list></back></article>

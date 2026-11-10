@@ -1,0 +1,1252 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="pne212126" xml:lang="en" article-type="review-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Paediatr Neonatal Pain</journal-id><journal-id journal-id-type="iso-abbrev">Paediatr Neonatal Pain</journal-id><journal-id journal-id-type="pmc-domain-id">4166</journal-id><journal-id journal-id-type="pmc-domain">pneopain</journal-id><journal-id journal-id-type="nlm-id">101777799</journal-id><journal-id journal-id-type="publisher-id">PNE2</journal-id><journal-title-group><journal-title>Paediatric &amp; Neonatal Pain</journal-title></journal-title-group><issn pub-type="epub">2637-3807</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11645968</article-id><article-id pub-id-type="pmcid-ver">PMC11645968.1</article-id><article-id pub-id-type="pmcaid">11645968</article-id><article-id pub-id-type="pmcaiid">11645968</article-id><article-id pub-id-type="pmid">39677030</article-id><article-id pub-id-type="doi">10.1002/pne2.12126</article-id><article-id pub-id-type="publisher-id">PNE212126</article-id><article-id pub-id-type="other">PNE-2023-12-0016</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Review Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Review Article</subject></subj-group></article-categories><title-group><article-title>The efficacy of wound catheter infusion with local anesthetics for the treatment of postoperative pain in children: A systematic review</article-title><alt-title alt-title-type="left-running-head">Swenker et al.</alt-title></title-group><contrib-group><contrib id="pne212126-cr-0001" contrib-type="author"><name name-style="western"><surname>Swenker</surname><given-names initials="DJ">Dominique J.</given-names></name><xref rid="pne212126-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pne212126-cr-0002" contrib-type="author"><name name-style="western"><surname>Dirckx</surname><given-names initials="M">Maaike</given-names></name><xref rid="pne212126-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="pne212126-cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>Staals</surname><given-names initials="LM">Lonneke M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7867-971X</contrib-id><xref rid="pne212126-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>l.staals@erasmusmc.nl</email></address></contrib></contrib-group><aff id="pne212126-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Anesthesiology, Erasmus MC</named-content>
+<institution>University Medical Center Rotterdam</institution>
+<city>Rotterdam</city>
+<country country="NL">The Netherlands</country>
+</aff><aff id="pne212126-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Anesthesiology, Erasmus MC Sophia Children's Hospital</named-content>
+<institution>University Medical Center Rotterdam</institution>
+<city>Rotterdam</city>
+<country country="NL">The Netherlands</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break />
+Lonneke M. Staals, Department of Anesthesiology, Erasmus MC Sophia Children's Hospital, PO Box 2600, 3000 CB Rotterdam, The Netherlands.<break />
+Email: <email>l.staals@erasmusmc.nl</email>
+<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>05</day><month>6</month><year>2024</year></pub-date><pub-date pub-type="collection"><month>12</month><year>2024</year></pub-date><volume>6</volume><issue seq="50">4</issue><issue-id pub-id-type="pmc-issue-id">477076</issue-id><issue-id pub-id-type="doi">10.1002/pne2.v6.4</issue-id><fpage>99</fpage><lpage>110</lpage><history><date date-type="received"><day>01</day><month>12</month><year>2023</year></date><date date-type="accepted"><day>21</day><month>5</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>06</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>15</day><month>12</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-23 14:23:19.380"><day>23</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">Paediatric and Neonatal Pain</italic> published by John Wiley &amp; Sons Ltd.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="PNE2-6-99.pdf" /><self-uri content-type="pdf" ns1:href="file:PNE2-6-99.pdf" /><abstract><title>Abstract</title><p>Wound catheter infusion (WCI) with local anesthetics (LA) is a regional anesthesia technique, which has shown to produce effective postoperative analgesia in adults, without any adverse effects on wound healing. To investigate the efficacy and safety of WCI with LA for the treatment of postoperative pain in children, we conducted a systematic review of literature published until 2020. The literature search included articles concerning subcutaneous WCI with LA, in the surgical wound, as treatment of postoperative pain, in children &lt;18 years of age. Exclusion criteria were studies describing peripheral nerve blocks, intercostal, abdominal or thoracic wall blocks and single local anesthetic infiltration of the surgical wound. The articles were appraised for quality and only randomized controlled trials with a Jadad score ≥3 were included for evaluation of results concerning postoperative pain scores and opioid use. All relevant original studies, including observational studies and case reports, were assessed for adverse events and measurements of LA plasma concentrations during WCI. A total of 1907 articles were found, leading to 92 relevant abstracts selected for further review. After exclusion of articles of which full texts could not be retrieved or because of exclusion criteria, 28 articles remained. Thirteen articles described randomized controlled trials, of which 10 were assessed as good or excellent in quality. Due to the small number and heterogeneity of the studies, the data could not be pooled. Instead, results were described per type of procedure: abdominal surgery, extremity surgery, thoracic surgery and iliac crest bone harvesting. Reduced pain scores and opioid needs were demonstrated after abdominal and extremity surgery. In five studies, plasma levels of LA were measured, which all remained below toxic thresholds. In all relevant studies, no serious adverse events concerning the use of WCI were reported.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="pne212126-kwd-0001">analgesia</kwd><kwd id="pne212126-kwd-0002">child</kwd><kwd id="pne212126-kwd-0003">local anesthetic</kwd><kwd id="pne212126-kwd-0004">opioid analgesics</kwd><kwd id="pne212126-kwd-0005">pain management</kwd><kwd id="pne212126-kwd-0006">wounds</kwd></kwd-group><counts><fig-count count="1" /><table-count count="3" /><page-count count="12" /><word-count count="8800" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.1 mode:remove_FC converted:14.12.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="PNE212126-cit-2001">
+<string-name name-style="western">
+<surname>Swenker</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dirckx</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Staals</surname>
+<given-names>LM</given-names>
+</string-name>. <article-title>The efficacy of wound catheter infusion with local anesthetics for the treatment of postoperative pain in children: A systematic review</article-title>. <source>Paediatr Neonatal Pain</source>. <year>2024</year>;<volume>6</volume>:<fpage>99</fpage>‐<lpage>110</lpage>. doi:<pub-id pub-id-type="doi">10.1002/pne2.12126</pub-id>
+<pub-id pub-id-type="pmcid">PMC11645968</pub-id><pub-id pub-id-type="pmid">39677030</pub-id></mixed-citation>
+</p></notes></front><body id="pne212126-body-0001"><sec id="pne212126-sec-0001"><label>1</label><title>INTRODUCTION</title><p>Subcutaneous wound catheter infusion (WCI) with local anesthetics (LA) is a regional anesthesia (RA) technique, which has shown to produce effective postoperative analgesia in adults. At rest, analgesia was comparable to epidural analgesia.<xref rid="pne212126-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> The catheter is placed in the subcutaneous tissue along the length of the surgical wound, prior to closure of the skin, and used to infiltrate the wound with LA, either continuously or with intermittent boluses.<xref rid="pne212126-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> WCI was associated with reduced pain scores, decreased opioid requirements, reduced length of stay and was not associated with any adverse effects regarding wound healing.<xref rid="pne212126-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="pne212126-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>
+</p><p>In children, the use of WCI is relatively new. Neuraxial and regional blocks are performed widely in pediatric anesthesia. Although these techniques are considered safe, still, in neuraxial blocks complications such as dural puncture and transient neurological deficits may occur.<xref rid="pne212126-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="pne212126-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="pne212126-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> WCI could be an effective alternative for treatment of postoperative pain.</p><p>If the use of WCI with LA could lead to a reduction in intravenous (IV) opioids, side effects of opioids could be reduced, such as respiratory depression, but also nausea, vomiting and urinary retention.<xref rid="pne212126-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><p>We conducted a systematic review to evaluate the analgesic effect and safety of WCI in children. The main goal was to assess the efficacy of the WCI technique with LA for the treatment of postoperative pain in children, as measured by postoperative pain scores and effect on opioid consumption, and if so, for which kind of procedures WCI would be beneficial.</p></sec><sec sec-type="methods" id="pne212126-sec-0002"><label>2</label><title>METHODS</title><p>The study was registered in Prospero (CRD42021248594) and the manuscript adheres to the applicable PRISMA guidelines.</p><sec id="pne212126-sec-0003"><label>2.1</label><title>Literature search</title><p>In 2015, a literature search was performed, according to the following search criteria: “children”, “wound catheter”, “continuous infusion” of “LA” and “postoperative pain” (full search terms—MeSH—list in Appendix A1). The search was conducted in Embase, Medline (Ovid‐SP), Cochrane Central, Web of Science and Pubmed Recent. The search then yielded only 14 relevant articles, with varying quality and describing heterogeneous patient groups. Therefore, in 2020 an update of the search was requested, using the same search criteria and search engines. In 2020, the search was not performed in PubMed Recent, as these articles are nowadays also included in Medline (Ovid‐SP). Articles were presented to the authors by the Biomedical Information Specialist of the medical library, using Endnote Library, after elimination of duplicates.</p></sec><sec id="pne212126-sec-0004"><label>2.2</label><title>Screening of titles and abstracts</title><p>Abstracts of articles found in 2015 and of the updated search in 2020 were screened independently by LS and DS, to see if the articles met the search criteria: children (0–18 years old), receiving WCI with LA, as continuous or intermittent administration in the surgical wound (subcutaneously), for the treatment of postoperative pain. Articles concerning “adult patients”, “nonhumans”, describing “peripheral nerve blocks”, “intercostal”, “abdominal wall” or “thoracic wall blocks”, infusion in “peritoneum” or “fascial plane”, “single infiltration” of the wound with LA, non‐original studies like reviews and expert opinions and articles written in another language than English were excluded. No distinction was made what WCI was compared to, all compared techniques were noted. Any discrepancies in the final selection were discussed by two authors (DS and LS). If the suitability of the article was still in doubt, it was included. The full texts of the publications thus selected were obtained. If the full text could not be retrieved, or if by reading the full text it became clear the article did not meet the inclusion criteria, the article was excluded. The references of all thus selected articles were checked to see if any other relevant papers had been missed.</p></sec><sec id="pne212126-sec-0005"><label>2.3</label><title>Main and additional outcomes</title><p>Primary outcome was efficacy of WCI with LA for the treatment of postoperative pain: effect on pain scores and need for analgesics postoperatively. To assess the primary outcome, only randomized controlled trials (RCTs) of good or excellent quality were included for further analysis. The RCTs were assessed for validity and quality independently by the three authors (DS, LS and MD), using the Jadad score.<xref rid="pne212126-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> Any discrepancies were resolved after mutual evaluation and discussion. Of RCTs with a Jadad score of three and higher (good or excellent), the primary outcome was noted. Also the following information was gathered; total number of patients, patient age, type of surgery, type and dose of LA used, what comparison was used, which pain assessment tool was used, if this tool was validated for the age group investigated, and if any other outcomes were presented.</p><p>Secondary outcome of this investigation was safety of WCI with LA in children. All relevant studies were evaluated for adverse events concerning the use of WCI with LA, such as accidental overdose of or allergic reaction to LA, symptoms of LA systemic toxicity (LAST), improper wound healing, occurrence of infection, bleeding, inadvertent early catheter displacement, and any other malfunction of the catheter system. In addition, it was noted if pharmacokinetic data were collected.</p></sec><sec id="pne212126-sec-0006"><label>2.4</label><title>Analysis of the data</title><p>RCTs with a Jadad score of three and higher were analyzed per type of surgery, and if possible by age group (neonates, infants, children, adolescents). Data was planned to be pooled describing postoperative treatment for one type of surgery, using WCI with one type of local anesthetic, compared to control patients. As we expected a low number of eligible studies, no quantitative synthesis or statistical test would be performed. For the results on adverse events, we pooled the data describing adverse events in all eligible studies, and compared the patients receiving WCI with LA with all control patients.</p></sec></sec><sec sec-type="results" id="pne212126-sec-0007"><label>3</label><title>RESULTS</title><sec id="pne212126-sec-0008"><label>3.1</label><title>Inclusion of articles</title><p>The first literature search was conducted on February 5, 2015. It was repeated on the July 31st 2020. Figure <xref rid="pne212126-fig-0001" ref-type="fig">1</xref> shows the PRISMA flow diagram of the identification of articles and screening process. In total, the search yielded 1907 titles after elimination of duplicates (683 new titles in 2020). After screening title and abstract, 92 articles were selected for further review. Of 23 articles no full text was available (e.g., either registration of a study which is still being enrolled or abstract presentation at congress), and 42 articles were excluded. The remaining articles were checked for cross‐references and one relevant article was found and included.<xref rid="pne212126-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="pne212126-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Search strategy, presented in a flow diagram according to the PRISMA guidelines. RCT, randomized controlled trial.</p></caption><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="PNE2-6-99-g001.jpg" /></fig><p>The final 28 articles consisted of 13 RCTs,<xref rid="pne212126-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212126-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="pne212126-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="pne212126-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="pne212126-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="pne212126-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="pne212126-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="pne212126-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="pne212126-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="pne212126-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="pne212126-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> 10 observational studies,<xref rid="pne212126-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>, <xref rid="pne212126-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="pne212126-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="pne212126-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="pne212126-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>, <xref rid="pne212126-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="pne212126-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref>, <xref rid="pne212126-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref>, <xref rid="pne212126-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="pne212126-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> four case‐series<xref rid="pne212126-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="pne212126-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="pne212126-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="pne212126-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> and one case‐report.<xref rid="pne212126-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> These articles were assessed for information regarding the safety of WCI with LA in children.</p><p>Table <xref rid="pne212126-tbl-0001" ref-type="table">1</xref> shows the RCTs Jadad scores. Three RCTs with a Jadad score &lt;3 (poor quality) were excluded.<xref rid="pne212126-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="pne212126-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="pne212126-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> The 10 RCTs with good or excellent quality (Jadad score ≥3) remained for analysis of the primary outcome.<xref rid="pne212126-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212126-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="pne212126-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="pne212126-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="pne212126-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="pne212126-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="pne212126-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="pne212126-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p><table-wrap position="float" id="pne212126-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Jadad scores of included RCTs.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" colspan="9" valign="bottom" rowspan="1">Study reference</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Item no.</th><th align="left" valign="bottom" rowspan="1" colspan="1">1</th><th align="left" valign="bottom" rowspan="1" colspan="1">2</th><th align="left" valign="bottom" rowspan="1" colspan="1">3</th><th align="left" valign="bottom" rowspan="1" colspan="1">4</th><th align="left" valign="bottom" rowspan="1" colspan="1">5</th><th align="left" valign="bottom" rowspan="1" colspan="1">6</th><th align="left" valign="bottom" rowspan="1" colspan="1">7</th><th align="left" valign="bottom" rowspan="1" colspan="1">Total</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Anell‐Olofsson et al.<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bulut et al.<xref rid="pne212126-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hayes et al.<xref rid="pne212126-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hermansson et al.<xref rid="pne212126-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hidas et al.<xref rid="pne212126-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kumar Raja et al.<xref rid="pne212126-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Machoki et al.<xref rid="pne212126-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mattila et al.<xref rid="pne212126-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Meara et al.<xref rid="pne212126-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">4</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Muthusamy et al.<xref rid="pne212126-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Niiyama et al.<xref rid="pne212126-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">2</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Samartzis et al.<xref rid="pne212126-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">5</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Tirotta et al.<xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">1</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">0</td><td align="left" valign="top" rowspan="1" colspan="1">3</td></tr></tbody></table><table-wrap-foot id="pne212126-ntgp-0001"><fn id="pne212126-note-0001"><p>
+<italic toggle="yes">Note</italic>: Score interpretation: 0–2 poor, 3–4 good, 5 excellent. How items were scored using the Jadad score<xref rid="pne212126-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>: Either give a score of 1 point for each “yes” or 0 points for each “no”. There are no in‐between marks.</p><p>(1). Was the study described as randomized (this includes the use of words such as randomly, random and randomization)?</p><p>(2). Was the study described as double blind?</p><p>(3). Was there a description of withdrawals and dropouts?</p><p>(4–7). Give 1 additional point if: For question 1, the method to generate the sequence of randomization was described and it was appropriate (table of random numbers, computer generated, etc.) And/or: If for question 2 the method of double blinding was described and it was appropriate (identical placebo, active placebo, dummy, etc.) Deduct one point if: For question 1, the method to generate the sequence of randomization was described and it was inappropriate (patients were allocated alternately, or according to date of birth, hospital number, etc.) And/or: For question 2, the study was described as double blind but the method of blinding was inappropriate (e.g., comparison of tablet vs. injection with no double dummy).</p></fn></table-wrap-foot></table-wrap></sec><sec id="pne212126-sec-0009"><label>3.2</label><title>Efficacy of WCI</title><p>The selected studies described heterogeneous patient groups, types of surgery and types and concentrations of LA. The results are described per type of surgery in the following text. Table <xref rid="pne212126-tbl-0002" ref-type="table">2</xref> presents the included studies in detail: patient characteristics, LA administered (including dosing regimens), comparator, outcomes, and adverse events.</p><table-wrap position="float" id="pne212126-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Results of RCTs on WCI in children, with a Jadad score ≥3 (good or excellent quality).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Article</th><th align="left" valign="bottom" rowspan="1" colspan="1">Patients</th><th align="left" valign="bottom" rowspan="1" colspan="1">Surgery</th><th align="left" valign="bottom" rowspan="1" colspan="1">Local anesthetic</th><th align="left" valign="bottom" rowspan="1" colspan="1">Control group</th><th align="left" valign="bottom" rowspan="1" colspan="1">Outcome measurement tool</th><th align="left" valign="bottom" rowspan="1" colspan="1">Conclusion</th><th align="left" valign="bottom" rowspan="1" colspan="1">Adverse events</th></tr></thead><tbody valign="top"><tr><td align="left" colspan="8" valign="top" rowspan="1">
+<italic toggle="yes">Thoracic surgery</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Anell‐Olofsson et al.<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> 2015</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>9 WCI, 9 control.</p>
+<p>Gestational age 26 + 0–33 + 2</p>
+<p>Weight 642‐1650 g</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Closing patent ductus arteriosus via posterolateral thoracotomy</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Levobupivacaine 0.0625%</p>
+<p>Bolus 0.2 mg/kg</p>
+<p>Continuous levobupivacaine 2.0 mg/kg/24 h. Switch to saline 8 h postoperatively.</p>
+<p>The infusion was switched every 8 h between saline and levobupivacaine. Duration 24 h.</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Bolus with saline. First WCI with saline for 8 h, then switch to levobupivacaine 2.0 mg/kg/h.</p>
+<p>The infusion was switched every 8 h between saline and levobupivacaine.</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Echelle doulour inconfort nouveau (minimum 0 points, maximum 15 points)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Median pain scores study group 0, control group 1, no significant difference.</p>
+<p>More IV fentanyl as rescue analgesia in control group (<italic toggle="yes">n</italic> = 7 vs. <italic toggle="yes">n</italic> = 12).</p>
+<p>More reduction of morphine infusion in study group (<italic toggle="yes">n</italic> = 6 vs. <italic toggle="yes">n</italic> = 1).</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">N</italic> = 1 wound infection</p>
+<p>
+<italic toggle="yes">N</italic> = 8 fluid leakage</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mattila et al.<xref rid="pne212126-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> 2016</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>26 WCI, 23 control.</p>
+<p>Age 1.3–9.7 years</p>
+<p>Mean weight 18.6 kg</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Atrial septal defect closure</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Ropivacaine 0.2%</p>
+<p>Continuous 0.3–0.4 mg/kg/h</p>
+<p>Duration 47–54 h</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">WCI with saline</td><td align="left" valign="top" rowspan="1" colspan="1">Objective Pain Scale</td><td align="left" valign="top" rowspan="1" colspan="1">Pain scores and morphine consumption similar</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> = 1 catheter dislodgement</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Tirotta et al.<xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> 2009</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>35 WCI, 37 control</p>
+<p>Age 3–200 months</p>
+<p>Weight 5.1–93 kg</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Cardiac surgery via median sternotomy</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Bupivacaine 0.25% or levobupivacaine 0.25%</p>
+<p>Continuous 0.16–0.40 mg/kg/h</p>
+<p>Duration 64‐135 h</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">WCI with saline</td><td align="left" valign="top" rowspan="1" colspan="1">FLACC, NRS, Wong‐Baker FACES Pain rating Scale</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>No difference in pain scores.</p>
+<p>Less total IV morphine over 1st 24 h in treatment group (0.05 mg/kg vs 0.2 mg/kg).</p>
+<p>No significant difference day 2 and 3</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> = 1 catheter luxation</td></tr><tr><td align="left" colspan="8" valign="top" rowspan="1">
+<italic toggle="yes">Iliac crest bone harvesting</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Kumar Raja et al.<xref rid="pne212126-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> 2014</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>20 WCI, 20 single subcutaneous infiltration LA, 20 femoral nerve block</p>
+<p>Mean age 9,7 years</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Unilateral secondary alveolar bone grafting with bone from anterior iliac crest</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Bupivacaine 0.5%</p>
+<p>Bolus 1–1.5 mg/kg</p>
+<p>Repeated on request as rescue</p>
+<p>Duration 48 h</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">20x infiltration of 2 mL bupivacaine 0.5% + WC with bolus” of saline on request as rescue20x preoperative single‐shot femoral nerve block + WC with bolus” of saline on request as rescue</td><td align="left" valign="top" rowspan="1" colspan="1">Wong‐Baker FACES rating scale</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Lower pain scores (4.0 ± 0.67 vs. 6.4 ± 0.52 (subcutaneous infiltration) vs. 4.9 ± 0.57 (femoral nerve block)).</p>
+<p>Short time to ambulation (3.4 ± 1.35 h vs. 7.0 ± 2.08 h (subcutaneous infiltration) vs. 4.9 ± 0.32 h (femoral nerve block))</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Meara et al.<xref rid="pne212126-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> 2011</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>32 WCI, 33 control</p>
+<p>Age 5–15 years</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Iliac crest bone grafting for alveolar cleft repair</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Bupivacaine 0.25% + epinephrine 1: 200.000</p>
+<p>Bolus 1.25 mg/kg</p>
+<p>Continuous 0.75–1 mg/kg/h</p>
+<p>Duration 24 h</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">WCI with saline</td><td align="left" valign="top" rowspan="1" colspan="1">Wong‐Baker Faces Pain Rating Scale</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Maximum difference in pain score at 6 h postoperatively (1.16 ± 0.75 vs. 0.68 ± 0.61), higher pain scores in study group at 18 and 24 h</p>
+<p>Similar IV morphine use (0.207 ± 0.023 mg/kg vs. 0.224 ± 0.034 mg/kg)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> = 1 allergic reaction to dressing</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Samartzis et al.<xref rid="pne212126-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> 2016</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>7 WCI, 5 control</p>
+<p>Mean age 15.6 years</p>
+<p>Mean weight 50.5 kg</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Posterior spinal fusion with autogenous posterior iliac crest bone grafting</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Levobupivacaine</p>
+<p>Bolus 0.5% 5 mL</p>
+<p>Continuous 0.25% 3 mL/h</p>
+<p>Duration 48 h</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>WCI</p>
+<p>Bolus 5 mL levobupivacaine 0.5%</p>
+<p>Continuous infusion of saline</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">VAS, McGill Pain Questionnaire</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Lower pain score in study group (day 1 2.6 ± 2.8 vs. 4.0 ± 3.7, day 2 2.3 ± 2.3 vs. 3.4 ± 2.2)</p>
+<p>Similar doses of IV morphine (25.7 ± 20.5 mg vs. 20.8 ± 13.0 mg)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">N</italic> = 2 pump obstruction</p>
+<p>
+<italic toggle="yes">N</italic> = 1 wound dehiscence</p>
+</td></tr><tr><td align="left" colspan="8" valign="top" rowspan="1">
+<italic toggle="yes">Extremity surgery</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Bulut et al.<xref rid="pne212126-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> 2011</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>20 WCI, 19 control</p>
+<p>Mean age 6,7 years</p>
+<p>Mean weight 22,8 kg</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Orthopedic and trauma extremity surgery</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Bupivacaine 0.5%</p>
+<p>Bolus 1 mg/kg every 6 h</p>
+<p>Duration 48 h</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">WCI with saline</td><td align="left" valign="top" rowspan="1" colspan="1">FLACC, Faces Pain Scale</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Reduction of pain scores in study group 4‐48 h postoperatively</p>
+<p>Use of meperidine intramuscularly as rescue medication in 25.0% of study group vs. 73.6% of control group</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> = 1 spontaneous detachment of WC</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Muthusamy et al.<xref rid="pne212126-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> 2010</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>21 WCI, 16 control</p>
+<p>Age 4.0–16.2 years</p>
+<p>Patients with cerebral palsy</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Orthopedic extremity surgery: hardware removal postvarus derotational osteotomy, hardware removal postdistal femoral epiphysiodesis, tendo‐achilles lengthening, Strayer”s intramuscular gastrocnemius lengthening</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Bupivacaine</p>
+<p>Bolus 0.2 mg/kg</p>
+<p>Continuous 0.2 mg/kg/h</p>
+<p>Duration 48 h</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">No intervention</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Parent Total Quality Pain Management,</p>
+<p>Noncommunicating Childrenss Pain Checklist‐Postoperative Version</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Lower pain score in study group on day 0–2 (day 0 3.79 SD 2.89 vs. 6.70 SD 3.21, day 1 2.78 SD 1.99 vs. 5.17 SD 2.31, day 2 1.79 SD 1.44 vs. 3.43 SD 2.06)</p>
+<p>Rescue medication mostly oral codeine, in total over 4 days less in study group but not statistically significant (0.68 mg/kg SD 0.66 vs. 1.22 mg/kg SD 1.10)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> = 1 kinked catheter causing disruption to the amount of LA infiltrated</td></tr><tr><td align="left" colspan="8" valign="top" rowspan="1">
+<italic toggle="yes">Abdominal surgery</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hermanssonet al.<xref rid="pne212126-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> 2013</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>17 WCI, 15 control</p>
+<p>Age 0.5–12.6 years</p>
+<p>Weight 4.7–28.0 kg</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Abdominal (enterostomy closure, open gastrostomy, ureteral reimplantation)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Bupivacaine</p>
+<p>Continuous 0.2–0.4 mg/kg/h</p>
+<p>Duration 72 h</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">WCI with saline</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>FLACC, FPS‐R, VAS</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Significantly less opioid consumption in study group (1.71 IV morphine doses vs. 3.81 doses)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">N</italic> = 1 WC was cut accidentally</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Machoki et al.<xref rid="pne212126-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> 2015</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>30 WCI, 17 epidural, 13 control</p>
+<p>Mean age 6.8 years</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Open appendectomy (12 study, 13 control)</p>
+<p>Laparotomy (18 study, 17 epidural)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Bupivacaine 0.2%</p>
+<p>Continuous 0.2–0.4 mg/kg/h</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Laparotomy patients: epidural</p>
+<p>Appendectomy patients: no intervention</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">FLACC</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>Appendectomy lower pain scores (2.5 SD 0.8 vs. 3.5 SD 0.7) and lower IV morphine requirement (96 SD 50 μg/kg vs. 490 SD 9.4 μg/kg)</p>
+<p>Laparotomy lower pain scores (2.4 SD 1.2 vs. 3.0 SD 1.2) and lower morphine requirement (230 SD 100 μg/kg, 406 SD 200 μg/kg)</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">N</italic> = 4 WCI leak</p>
+<p>
+<italic toggle="yes">N</italic> = 1 wound infection in control group</p>
+</td></tr></tbody></table><table-wrap-foot id="pne212126-ntgp-0002"><fn id="pne212126-note-0002"><p>Abbreviations: FLACC, faces legs activity cry consolability behavioral pain scale; FPS‐R, faces pain scale revised; IV, intravenous; LA, local anesthetic, NRS, numerical rating scale; RCT, randomized‐controlled trial; SD, standard deviation; WC, wound catheter; WCI, wound catheter infusion; VAS, visual analogue scale.</p></fn></table-wrap-foot></table-wrap><sec id="pne212126-sec-0010"><label>3.2.1</label><title>Thoracic surgery</title><p>Three RCTs investigated WCI as treatment of postoperative pain after thoracic surgery.<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212126-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>, <xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p><p>Anell‐Olofsson et al. included 18 preterm infants undergoing ductus ligation via posterolateral thoracotomy.<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> Mean gestational age (in weeks) at the day of operation was 28 + 3 in the treatment group and 29 + 2 in controls; mean weight at day of operation was 887 g and 840 g, respectively. Infants weighing less than 500 g were excluded, due to limitation of total blood sampling volume. All children received WCI. The study group received a bolus injection of levobupivacaine, followed by a continuous infusion for 8 h. The control group received a bolus and continuous infusion with saline. After the first 8 h and every following 8‐h interval, the two groups switched from levobupivacaine to saline and vice versa. Both groups also received morphine 10 μg/kg/h IV postoperatively and if required, additionally 1 μg/kg fentanyl (IV) as rescue analgesia. The Echelle Douleur Inconfort Nouveau pain score was used, which is validated in this age group.<xref rid="pne212126-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> Median pain scores were nil in both groups (Table <xref rid="pne212126-tbl-0002" ref-type="table">2</xref>). The control group, which started with saline infusion, needed more rescue analgesia than the study group, especially in the period 8–16 h postoperatively. The main goal of this study was to test which WCI regimen would provide better analgesia and if plasma concentrations of LA stayed below toxic thresholds.</p><p>Mattila et al. investigated 49 patients aged 1–9 years, undergoing atrial septal defect closure via median sternotomy.<xref rid="pne212126-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Mean age was 4.8 years in the study group and 5.2 years in controls. All children received WCI for 72 h: the study group received ropivacaine, bolus and continuously, the controls received saline. As rescue analgesia, IV morphine was used. The Objective Pain Scale (OPS) was used to measure pain scores, of which we could not find a study assessing its validation.<xref rid="pne212126-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> Primary outcome was the difference in morphine consumption, in which no difference was noticed. Pain scores are presented only in a figure showing the Kaplan–Meier curve for the time point when the OPS was ≥6 for the first time. More than 70% of patients eventually reached a pain score above 6. There were no clinically or statistically significant differences between the groups.</p><p>Tirotta et al. studied 72 children &gt;3 months and &gt;5 kg undergoing cardiac surgery via median sternotomy.<xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> Both bupivacaine 0.25% and levobupivacaine 0.25% were used for WCI in the treatment group (Table <xref rid="pne212126-tbl-0002" ref-type="table">2</xref>). The control group received WCI with saline. Depending on the patients’ age, different pain scores were used (Faces Legs Activity Cry and Consolability (FLACC), Wong‐Baker FACES Pain Rating Scale, Numeric Rating Scale [NRS]). The FLACC and NRS are validated.<xref rid="pne212126-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="pne212126-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Of the Wong‐Baker FACES Pain Rating Scale, validation is reported to be weak.<xref rid="pne212126-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref> All children received IV morphine as rescue analgesia; for children &gt;5 years a patient‐controlled analgesia (PCA) system delivering IV morphine was used. The treatment group required clinically and statistically significantly less morphine than the control group. One fifth of patients’ in the treatment group required no morphine at all during the 3 day study period. Pain scores were not different between the groups. One woundcatheter was accidentally removed, this patient's data were withheld from the study.</p></sec><sec id="pne212126-sec-0011"><label>3.2.2</label><title>Iliac crest bone harvesting</title><p>Iliac crest bone can be harvested and used as autologous donor bone for several indications, such as cleft alveolar repair or spinal fusion in scoliosis surgery. Harvesting is associated with significant pain at the donor site. Three RCTs investigated WCI at the iliac crest donor site.<xref rid="pne212126-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="pne212126-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="pne212126-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>
+</p><p>Meara et al. investigated 65 patients 5–15 years of age undergoing iliac crest bone harvesting for cleft alveolar repair.<xref rid="pne212126-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> They used continuous WCI with bupivacaine 0.25% with epinephrine 1:200.000 in the study group. The control group received WCI with saline. The Wong‐Baker Faces Pain Rating Scale was used. The study participants received a PCA with IV morphine as rescue analgesia. There was a small, not clinically or statistically significant difference in total morphine consumption between the groups.</p><p>Kumar Raja et al. describe 60 ASA I (American Society of Anesthesiologists Physical Status) patients, with mean age 9.7 years, undergoing iliac crest bone harvesting for cleft alveolar repair.<xref rid="pne212126-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> Patients were divided in three groups, all patients received a wound catheter. Group B received a bolus of bupivacaine via the wound catheter which could be repeated on request postoperatively. This was compared to group A receiving a single shot femoral nerve block and saline boluses WCI on request; and group C receiving one bolus dose of bupivacaine WCI and saline boluses on request. No other rescue medication was used. Pain was scored using the Wong‐Baker Faces Pain Rating Scale. Pain scores were lower in group A and B, compared to group C. Time to ambulation was longer in group A and C, compared to group B. In this study, there are concerns regarding the blinding of the patients and outcome assessors, because patients in group A had a motor nerve blockade of the leg.</p><p>In Samartzis et al study, 12 patients weighing &gt;35 kg and aged 10–18 years were observed undergoing posterior iliac crest bone harvesting for posterior spinal fusion.<xref rid="pne212126-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> WCI with levobupivacaine was used in bolus and continuously (Table <xref rid="pne212126-tbl-0002" ref-type="table">2</xref>). The control group received WCI with a similar bolus of levobupivacaine, followed by a continuous infusion of saline. The Visual Analogue Scale (VAS) and McGill Pain Questionnaires were used to assess pain. The VAS is weakly validated in children, the McGill Pain Questionnaire is only validated in adults.<xref rid="pne212126-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="pne212126-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> Pain scores were examined at the donor site and the contralateral iliac crest bone site. It was not described why pain on the contralateral site was tested. As rescue analgesia, PCA morphine IV was provided. VAS pain scores were lower in the study group than in the control group, no clinically or statistically significant difference was shown. There was no difference in use of rescue morphine. Wound dehiscence occurred in one patient in the control group, two patients’ data were withheld from the study due to obstruction of the wound catheter.</p></sec><sec id="pne212126-sec-0012"><label>3.2.3</label><title>Extremity surgery</title><p>Two RCTs investigated WCI after extremity surgery.<xref rid="pne212126-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="pne212126-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p><p>In Bulut et al., 39 patients undergoing various elective orthopedic or traumatologic extremity procedures were studied.<xref rid="pne212126-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Patients aged between 1 and 12 years and ASA I–II were included. WCI with bupivacaine was used, in boluses, which were repeated every 6 h (Table <xref rid="pne212126-tbl-0002" ref-type="table">2</xref>). The control group received WCI with boluses of saline every 6 h. Meperidine (0.75 mg/kg intramuscularly) was used as rescue medication. The FLACC and Faces Pain Scale were used.<xref rid="pne212126-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Pain scores were clinically and statistically significantly lower in the study group. The pain scores were only shown in a figure, numerical outcomes were not provided. In the study group, 5 patients received meperidine, compared to 14 patients in the control group.</p><p>Muthusamy et al. studied 37 children with cerebral palsy, aged 3 to 18 years, undergoing various orthopedic surgical procedures on the lower extremity. The surgeries performed were comparable between the two groups.<xref rid="pne212126-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> The study group received WCI with a bolus and continuous infusion of bupivacaine. The patients in the control group did not receive a wound catheter, therefore this study was not blinded. Both groups received oral analgesics, preferably paracetamol and codeine, as rescue medication. The parents removed the catheter after 48 h. Parents reported a VAS score representing the daily level of pain severity. Furthermore, they filled in the Parent Total Quality Pain Management and Noncommunicating Children's Pain Checklist‐Postoperative Version; which are both validated and the latter is designed for evaluating pain in children with intellectual disabilities.<xref rid="pne212126-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> Clinically significantly lower pain scores were seen in the study group, with a statistically significant difference on day 0 and day 1. Parents reported they were satisfied (23.3%) to very satisfied (73.3%) with the postoperative pain treatment. One patient developed a kink in the wound catheter, causing disruption to the amount of LA infiltrated in the wound.</p></sec><sec id="pne212126-sec-0013"><label>3.2.4</label><title>Abdominal surgery</title><p>Two RCTs were identified regarding WCI after abdominal surgery.<xref rid="pne212126-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="pne212126-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</p><p>Hermansson et al. studied 32 children (6 months–13 years) undergoing elective abdominal surgery, including open gastrostomy, enterostomy closure or urethral reimplantation.<xref rid="pne212126-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Intraoperatively, fentanyl was administered. WCI with bupivacaine was used in the treatment group, the control group received WCI with saline. As rescue analgesia, IV morphine was used. Primary outcome was total dose of morphine, which showed to be clinically and statistically significantly lower on the first postoperative day in the bupivacaine group. However, on day 2 and 3 postoperatively, no difference was seen. Pain scores were not reported.</p><p>Machoki et al. evaluated 60 patients, aged between 3 months and 12 years old.<xref rid="pne212126-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> Of these, 25 underwent open appendectomy and received either WCI with bupivacaine or only systemic pain medication. The other 35 underwent a laparotomy and were randomized into receiving analgesia via WCI with bupivacaine or via an epidural catheter. The patients were not blinded for the treatment. The FLACC pain score was used for all patients, although this score is only validated for patients in a young age range.<xref rid="pne212126-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> In all groups, IV morphine was used as rescue analgesia. Overall, a difference favoring the use of WCI is suggested, with lower pain scores and opioid consumption in the study groups. However, the pain scores did not show a statistical difference. Morphine requirement was 10‐fold higher in patients undergoing appendectomy without WCI versus those with WCI, which was a statistically significant difference.</p></sec></sec><sec id="pne212126-sec-0014"><label>3.3</label><title>Adverse events</title><p>To analyze adverse events, we included all 28 relevant original studies regarding WCI in children. These also included observational studies, retrospective studies, case‐series and case‐reports on infants, children and adolescents undergoing thoracic surgery, iliac crest bone harvesting, extremity surgery, abdominal surgery, major urology surgery and costal cartilage harvesting. Included were 712 study patients undergoing 714 operations, with WCI with LA as treatment of postoperative pain; 762 patients were included as controls. Of these control patients, 200 received WCI with saline or another infusion regimen. The other 562 patients received different types of analgesia (epidural, intercostal, systemic opioids, or only rescue medication).</p><p>In all WCI patients receiving LA, no clinical symptoms associated with LAST were reported. Two patients in the group receiving LA developed a wound infection<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212126-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> and one developed an infected seroma at the site of the wound.<xref rid="pne212126-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> In one patient, neuropathic pain occurred at the wound site.<xref rid="pne212126-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref> It was described as a mild intensity burning with dysesthesia and tingling and did not require pharmacological treatment. Wound dehiscence occurred once (control group, saline via WCI).<xref rid="pne212126-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> An unexpected loosening of one of the skin sutures was described once.<xref rid="pne212126-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> One patient had an allergic reaction to the adhesive bandage applied over the woundcatheter.<xref rid="pne212126-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> There were 19 patients (treatment or control group) who experienced any catheter‐related adverse events like obstruction or leakage.</p></sec><sec id="pne212126-sec-0015"><label>3.4</label><title>Pharmacokinetic testing</title><p>Of all 28 studies, five studies measured plasma concentrations of LA (Table <xref rid="pne212126-tbl-0003" ref-type="table">3</xref>).<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212126-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="pne212126-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="pne212126-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> In the study by Anell‐Olofsson et al., plasma concentrations of levobupivacaine remained below the threshold for systemic toxicity of 2 μg/mL.<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212126-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> In one sample, a concentration of 1.6 μg/mL was measured, advancing the threshold. Krylborn et al. observed 20 children with a mean age of 4 days old undergoing major thoracic or abdominal surgery and measured plasma levels of levobupivacaine (both total and unbound levobupivacaine), throughout 72 h of continuous infusion.<xref rid="pne212126-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> The authors state that the plasma toxicity threshold for levobupivacaine is unknown, therefore the plasma concentrations were compared to the toxic threshold of bupivacaine; these thresholds were not exceeded. In the study by Tirotta et al., plasma concentrations of levobupivacaine were measured.<xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The authors state that all plasma concentrations stayed below the toxic threshold, however they mention a threshold of 4 μg/mL.</p><table-wrap position="float" id="pne212126-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Plasma concentrations of local anesthetics during wound catheter infusion.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Study reference</th><th align="left" valign="bottom" rowspan="1" colspan="1">Local anesthetic used</th><th align="left" valign="bottom" rowspan="1" colspan="1">Maximum plasma concentration</th><th align="left" valign="bottom" rowspan="1" colspan="1">Symptoms of local anesthetic systemic toxicity</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Anell‐Olofsson et al.<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Levobupivacaine</td><td align="left" valign="top" rowspan="1" colspan="1">1.682 μg/mL<xref rid="pne212126-note-0005" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Hayes et al.<xref rid="pne212126-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Bupivacaine</td><td align="left" valign="top" rowspan="1" colspan="1">0.7 ± 0.6 μg/mL<xref rid="pne212126-note-0006" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Krylborn et al.<xref rid="pne212126-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Levobupivacaine</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>3.15 μg/mL<xref rid="pne212126-note-0005" ref-type="table-fn">
+<sup>a</sup>
+</xref>
+</p>
+<p>0.21 μg/mL<xref rid="pne212126-note-0007" ref-type="table-fn">
+<sup>c</sup>
+</xref>
+</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Niiyama et al.<xref rid="pne212126-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Ropivacaine</td><td align="left" valign="top" rowspan="1" colspan="1">0.9 ± 0.5 μg/mL<xref rid="pne212126-note-0006" ref-type="table-fn">
+<sup>b</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Tirotta et al.<xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Levobupivacaine</td><td align="left" valign="top" rowspan="1" colspan="1">± 2.5 μg/mL<xref rid="pne212126-note-0006" ref-type="table-fn">
+<sup>
+b
+</sup>
+</xref>, <xref rid="pne212126-note-0008" ref-type="table-fn">
+<sup>
+d
+</sup>
+</xref>
+</td><td align="left" valign="top" rowspan="1" colspan="1">No</td></tr></tbody></table><table-wrap-foot id="pne212126-ntgp-0003"><fn id="pne212126-note-0003"><p>
+<italic toggle="yes">Note</italic>: For more details regarding admission regimens of local anesthetics, see Table <xref rid="pne212126-tbl-0002" ref-type="table">2</xref>. Some studies report the absolute number of the highest plasma concentration measured,<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212126-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> others report a mean ± standard deviation of the highest plasma concentrations measured.<xref rid="pne212126-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="pne212126-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>
+</p></fn><fn id="pne212126-note-0004"><p>
+<italic toggle="yes">Note</italic>: Plasma toxicity thresholds. Bupivacaine: 4 μg/mL (total),<xref rid="pne212126-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> 0.12 μg/mL (unbound<xref rid="pne212126-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>). Levobupivacaine: 2 μg/mL (total),<xref rid="pne212126-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref> unbound concentration unknown. Ropivacaine 2.3 μg/mL (total),<xref rid="pne212126-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> 0.16 μg/mL (unbound).<xref rid="pne212126-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+</p></fn><fn id="pne212126-note-0005"><label>
+<sup>a</sup>
+</label><p>Total plasma concentration.</p></fn><fn id="pne212126-note-0006"><label>
+<sup>b</sup>
+</label><p>Article does not mention if plasma concentration is of total, bound or unbound fraction.</p></fn><fn id="pne212126-note-0007"><label>
+<sup>c</sup>
+</label><p>Unbound plasma concentration.</p></fn><fn id="pne212126-note-0008"><label>
+<sup>d</sup>
+</label><p>This is an estimation from the highest point in a graph, as this was the only way the measurements of plasma concentrations were presented in the article.</p></fn></table-wrap-foot></table-wrap><p>Hayes et al. investigated 54 children and adolescents (mean age 12 years) undergoing iliac crest bone harvesting, using WCI with bupivacaine.<xref rid="pne212126-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref> Plasma levels remained below the toxic threshold of 4 μg/mL.<xref rid="pne212126-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> One child accidentally received a bolus of 50 mL of bupivacaine 0.25% due to a pump programming error. No clinical symptoms of toxicity were noticed. The specific plasma concentration of this individual is not provided.</p><p>Niiyama et al. investigated 48 children with a mean age of 11.4 years, receiving ropivacaine for costal cartilage harvesting.<xref rid="pne212126-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> None of the blood samples surpassed the toxic threshold of 2.3 μg/mL.<xref rid="pne212126-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="pne212126-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+</p></sec></sec><sec sec-type="discussion" id="pne212126-sec-0016"><label>4</label><title>DISCUSSION</title><p>This systematic review was conducted to assess the efficacy and safety of WCI with LA for the treatment of postoperative pain in children. Ten RCTs of good or excellent quality were found. Only studies on postoperative WCI with LA after extremity and abdominal surgery demonstrated effective postoperative analgesia and/or an opioid sparing effect, therefore this technique may be considered as treatment of postoperative pain in these indications.<xref rid="pne212126-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="pne212126-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="pne212126-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="pne212126-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>
+</p><p>In 28 studies, no serious adverse events, such as LAST, regarding the use of WCI with LA occurred, and five investigations on plasma concentrations of LA did not show toxic concentrations. Some adverse effects, such as infection, were mentioned, however the incidence was low. Therefore, the use of WCI with LA may be regarded as a safe technique in children.</p><p>The major limitation of this review is that 10 RCTs of good or excellent quality were found, investigating children in different age groups, undergoing different types of operations. Different types of postoperative pain treatment were used as comparison, and different methods of rescue analgesia. Due to this heterogeneity, results could not be pooled, and therefore it is difficult to compare the efficacy between techniques.</p><p>Even in the RCTs of good or excellent quality, there were occasionally concerns regarding the methodology, such as blinding to the treatment. Furthermore, when investigating pain in pediatric patients, it is important to use age‐appropriate pain assessment instruments. Only four out of 10 RCTs in this review used pain scales, validated for the specific age group investigated.<xref rid="pne212126-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212126-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> One study investigated children with cerebral palsy.<xref rid="pne212126-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Although validated questionnaires were used, it is still more difficult to assess pain in patients with impairment.</p><p>Although this may be a general concern in pediatric pain research, this finding emphasizes the need for more high quality investigations on the efficacy of WCI (or any RA technique) in pediatric anesthesia, also comparing this technique with current standard of care, such as neuraxial analgesia or peripheral nerve blocks.</p><p>Reducing the need for opioids, may be beneficial due to its effect on respiratory function, especially in young infants, and on side effects like vomiting, urinary retention and sedation levels.<xref rid="pne212126-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="pne212126-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> Not in all studies an opioid sparing effect of WCI could be demonstrated. However, some studies included a standard continuous infusion of opioids for study and control patients. This could have interfered with the results. Preferably, opioids should be administered on request, if possible, to more adequately measure the effect of RA.</p><p>Systematic reviews in adults find that WCI is non‐inferior to epidural analgesia.<xref rid="pne212126-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="pne212126-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref> Although performed under general anesthesia or sedation, neuraxial analgesia is considered safe, even in young children.<xref rid="pne212126-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="pne212126-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="pne212126-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> Still, in neuraxial blocks complications such as dural puncture, transient neurological deficits or epidural abcess may occur.<xref rid="pne212126-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="pne212126-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref> WCI could provide effective treatment of pain without those risks associated with neuraxial techniques. Also, epidural catheter placement is not always successful: in a retrospective study in 90 children (mean age 3.7 years) receiving epidural analgesia after abdominal surgery, in 35% epidural analgesia was considered not succesfull, and catheters had to be removed because of technical failure or inadequate analgesia.<xref rid="pne212126-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> As the woundcatheter is placed under direct vision, this may be an advantage. Another possible advantage of WCI is that patients could be discharged home with WCI using elastomeric bulb devices.<xref rid="pne212126-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> If WCI is used in an outpatient setting for selected types of procedures, it could contribute to a more efficient allocation of scarce health care means.</p><p>In this review, out of 912 patients receiving either LA or saline via WCI, two developed a wound infection and one an infected seroma, not leading to any long‐lasting effects.<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212126-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="pne212126-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> In vitro, LAs inhibit the growth of a spectrum of bacterial pathogens common in surgical site infections, thereby possibly having a protective effect on the occurrence of wound infections.<xref rid="pne212126-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>Adverse events indicating LAST during WCI were not found. Most studies have been performed with bupivacaine as LA. However, levobupivacaine and ropivacaine are associated with a lower risk for LAST compared to bupivacaine, and should therefore preferably be used in children.<xref rid="pne212126-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref> A concern could be that young children are not able to complain about mild LAST symptoms, such as tinnitus or altered taste sensation. Therefore, regarding young children, we can only state that more serious LAST effects were not noticed (convulsions, arrhythmia).</p><p>Amide LA (such as (levo)bupivacaine and ropivacaine) bind to serum AGP (α1‐acid glycoprotein).<xref rid="pne212126-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref> AGP concentrations are very low at birth and progressively increase during the first year of life. This is why neonates and young infants have a much higher free fraction of LA than adults.<xref rid="pne212126-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref> Also, CYP1A2 activity, which metabolizes ropivacaine and, partly, levobupivacaine, is immature before the age of 4–7 years.<xref rid="pne212126-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref> Young children are therefore more prone to develop LAST. Although WCI administers LA continuously in richly vascular tissues, plasma concentrations of LA during continuous WCI were only investigated in five studies in pediatric patients, of which only two investigated infants.<xref rid="pne212126-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="pne212126-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="pne212126-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="pne212126-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="pne212126-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>
+</p><p>In conclusion, in the few studies we found, the use of WCI with LA for postoperative analgesia in children showed to be an effective treatment of postoperative pain after abdominal and extremity surgery. No serious adverse events, such as of LAST, were reported from preterm children to adolescents.</p></sec><sec id="pne212126-sec-0017"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Dominique J. Swenker</bold>: This author was involved in the design of the study, retrieving the reports of the updated search in 2020, analysis and interpretation of the data, drafting the manuscript and revising it critically for important intellectual content. She approved the final version to be published and agreed to be accountable for all aspects of the work. <bold>Maaike Dirckx</bold>: This author was involved in the design of the study, analysis and interpretation of the data, drafting the manuscript and revising it critically for important intellectual content. She approved the final version to be published and agreed to be accountable for all aspects of the work. <bold>Lonneke M. Staals</bold>: This author was involved in the design of the study, retrieving the reports of the search in 2015, analysis and interpretation of the data, drafting the manuscript and revising it critically for important intellectual content. She approved the final version to be published and agreed to be accountable for all aspects of the work.</p></sec><sec id="pne212126-sec-0019"><title>FUNDING INFORMATION</title><p>This work was funded by departmental funding.</p></sec><sec sec-type="COI-statement" id="pne212126-sec-0020"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors have no conflicts of interest.</p></sec></body><back><ack id="pne212126-sec-0018"><title>ACKNOWLEDGMENTS</title><p>The authors wish to thank ir. G. de Jonge from the Erasmus MC Medical Library (Erasmus MC, University Medical Center Rotterdam, Rotterdam, the Netherlands) for developing and updating the search strategies.</p></ack><ref-list content-type="cited-references" id="pne212126-bibl-0001"><title>REFERENCES</title><ref id="pne212126-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="pne212126-cit-0001">
+<string-name name-style="western">
+<surname>Ventham</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hughes</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O”Neill</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johns</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brady</surname>
+<given-names>RR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wigmore</surname>
+<given-names>SJ</given-names>
+</string-name>. <article-title>Systematic review and meta‐analysis of continuous local anaesthetic wound infiltration versus epidural analgesia for postoperative pain following abdominal surgery</article-title>. <source>Br J Surg</source>. <year>2013</year>;<volume>100</volume>(<issue>10</issue>):<fpage>1280</fpage>‐<lpage>1289</lpage>.<pub-id pub-id-type="pmid">24244968</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/bjs.9204</pub-id></mixed-citation></ref><ref id="pne212126-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="pne212126-cit-0002">
+<string-name name-style="western">
+<surname>Ventham</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O”Neill</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johns</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brady</surname>
+<given-names>RR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fearon</surname>
+<given-names>KC</given-names>
+</string-name>. <article-title>Evaluation of novel local anesthetic wound infiltration techniques for postoperative pain following colorectal resection surgery: a meta‐analysis</article-title>. <source>Dis Colon Rectum</source>. <year>2014</year>;<volume>57</volume>(<issue>2</issue>):<fpage>237</fpage>‐<lpage>250</lpage>.<pub-id pub-id-type="pmid">24401887</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/DCR.0000000000000006</pub-id></mixed-citation></ref><ref id="pne212126-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="pne212126-cit-0003">
+<string-name name-style="western">
+<surname>Walker</surname>
+<given-names>BJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Long</surname>
+<given-names>JB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sathyamoorthy</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Complications in pediatric regional anesthesia: an analysis of more than 100,000 blocks from the pediatric regional anesthesia network</article-title>. <source>Anesthesiology</source>. <year>2018</year>;<volume>129</volume>(<issue>4</issue>):<fpage>721</fpage>‐<lpage>732</lpage>.<pub-id pub-id-type="pmid">30074928</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/ALN.0000000000002372</pub-id></mixed-citation></ref><ref id="pne212126-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="pne212126-cit-0004">
+<string-name name-style="western">
+<surname>Polaner</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taenzer</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walker</surname>
+<given-names>BJ</given-names>
+</string-name>, et al. <article-title>Pediatric regional anesthesia network (PRAN): a multi‐institutional study of the use and incidence of complications of pediatric regional anesthesia</article-title>. <source>Anesth Analg</source>. <year>2012</year>;<volume>115</volume>(<issue>6</issue>):<fpage>1353</fpage>‐<lpage>1364</lpage>.<pub-id pub-id-type="pmid">22696610</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1213/ANE.0b013e31825d9f4b</pub-id></mixed-citation></ref><ref id="pne212126-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="pne212126-cit-0005">
+<string-name name-style="western">
+<surname>Ecoffey</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lacroix</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giaufre</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Orliaguet</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Courreges</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Association des anesthesistes reanimateurs pediatriques d”expression f. epidemiology and morbidity of regional anesthesia in children: a follow‐up one‐year prospective survey of the french‐language society of paediatric anaesthesiologists (adarpef)</article-title>. <source>Paediatr Anaesth</source>. <year>2010</year>;<volume>20</volume>(<issue>12</issue>):<fpage>1061</fpage>‐<lpage>1069</lpage>.<pub-id pub-id-type="pmid">21199114</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9592.2010.03448.x</pub-id></mixed-citation></ref><ref id="pne212126-bib-0006"><label>6</label><mixed-citation publication-type="book" id="pne212126-cit-0006">
+<collab collab-type="authors">Oxford Textbook of Pediatric Pain</collab>
+. <source>Second Edition</source>. <publisher-name>Oxford University Press</publisher-name>; <year>2021</year>.</mixed-citation></ref><ref id="pne212126-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="pne212126-cit-0007">
+<string-name name-style="western">
+<surname>Jadad</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carroll</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jenkinson</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reynolds</surname>
+<given-names>DJM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gavaghan</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McQuay</surname>
+<given-names>HJ</given-names>
+</string-name>. <article-title>Assessing the quality of reports of randomized clinical trials: is blinding necessary?</article-title>
+<source>Control Clin Trials</source>. <year>1996</year>;<volume>17</volume>:<fpage>1</fpage>‐<lpage>12</lpage>.<pub-id pub-id-type="pmid">8721797</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0197-2456(95)00134-4</pub-id></mixed-citation></ref><ref id="pne212126-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="pne212126-cit-0008">
+<string-name name-style="western">
+<surname>Bulut</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yilmazlar</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yavascaoglu</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sarisozen</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>The effect of local anaesthetic on post‐operative pain with wound instillation via a catheter for paediatric orthopaedic extremity surgery</article-title>. <source>J Child Orthop</source>. <year>2011</year>;<volume>5</volume>(<issue>3</issue>):<fpage>179</fpage>‐<lpage>185</lpage>.<pub-id pub-id-type="pmid">22654979</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11832-011-0337-3</pub-id><pub-id pub-id-type="pmcid">PMC3100459</pub-id></mixed-citation></ref><ref id="pne212126-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="pne212126-cit-0009">
+<string-name name-style="western">
+<surname>Anell‐Olofsson</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lonnqvist</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bitkover</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Plasma concentrations of levobupivacaine associated with two different intermittent wound infusion regimens following surgical ductus ligation in preterm infants</article-title>. <source>Paediatr Anaesth</source>. <year>2015</year>;<volume>25</volume>(<issue>7</issue>):<fpage>711</fpage>‐<lpage>718</lpage>.<pub-id pub-id-type="pmid">25752903</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/pan.12634</pub-id></mixed-citation></ref><ref id="pne212126-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="pne212126-cit-0010">
+<string-name name-style="western">
+<surname>Hayes</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forrest</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walsh</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petroz</surname>
+<given-names>GC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adeli</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bissonnette</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Continuous bupivacaine infusion post‐iliac crest bone graft harvesting in pediatric cleft surgery: role and comparison with ketorolac</article-title>. <source>Cleft Palate Craniofac J</source>. <year>2011</year>;<volume>48</volume>(<issue>5</issue>):<fpage>532</fpage>‐<lpage>537</lpage>.<pub-id pub-id-type="pmid">21091369</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1597/10-148</pub-id></mixed-citation></ref><ref id="pne212126-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="pne212126-cit-0011">
+<string-name name-style="western">
+<surname>Hermansson</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>George</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wester</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christofferson</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Local delivery of bupivacaine in the wound reduces opioid requirements after intraabdominal surgery in children</article-title>. <source>Pediatr Surg Int</source>. <year>2013</year>;<volume>29</volume>(<issue>5</issue>):<fpage>451</fpage>‐<lpage>454</lpage>.<pub-id pub-id-type="pmid">23483343</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00383-013-3296-6</pub-id></mixed-citation></ref><ref id="pne212126-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="pne212126-cit-0012">
+<string-name name-style="western">
+<surname>Hidas</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kelly</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watts</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kain</surname>
+<given-names>ZN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khoury</surname>
+<given-names>AE</given-names>
+</string-name>. <article-title>Application of continuous incisional infusion of local anesthetic after major pediatric urological surgery: prospective randomized controlled trial</article-title>. <source>J Pediatr Surg</source>. <year>2015</year>;<volume>50</volume>(<issue>3</issue>):<fpage>481</fpage>‐<lpage>484</lpage>.<pub-id pub-id-type="pmid">25746712</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpedsurg.2014.07.015</pub-id></mixed-citation></ref><ref id="pne212126-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="pne212126-cit-0013">
+<string-name name-style="western">
+<surname>Kumar Raja</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anantanarayanan</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christabel</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manikandhan</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elavazhagan</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naveen</surname>
+<given-names>KJ</given-names>
+</string-name>. <article-title>Donor site analgesia after anterior iliac bone grafting in paediatric population: a prospective, triple‐blind, randomized clinical trial</article-title>. <source>Int J Oral Maxillofac Surg</source>. <year>2014</year>;<volume>43</volume>(<issue>4</issue>):<fpage>422</fpage>‐<lpage>427</lpage>.<pub-id pub-id-type="pmid">24377485</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijom.2013.11.010</pub-id></mixed-citation></ref><ref id="pne212126-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="pne212126-cit-0014">
+<string-name name-style="western">
+<surname>Machoki</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Millar</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Albetyn</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cox</surname>
+<given-names>SG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Numanoglu</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Local anesthetic wound infusion versus standard analgesia in paediatric post‐operative pain control</article-title>. <source>Pediatr Surg Int</source>. <year>2015</year>;<volume>31</volume>(<issue>11</issue>):<fpage>1087</fpage>‐<lpage>1097</lpage>.<pub-id pub-id-type="pmid">26407616</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00383-015-3796-7</pub-id></mixed-citation></ref><ref id="pne212126-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="pne212126-cit-0015">
+<string-name name-style="western">
+<surname>Mattila</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patila</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rautiainen</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>The effect of continuous wound infusion of ropivacaine on postoperative pain after median sternotomy and mediastinal drain in children</article-title>. <source>Paediatr Anaesth</source>. <year>2016</year>;<volume>26</volume>(<issue>7</issue>):<fpage>727</fpage>‐<lpage>733</lpage>.<pub-id pub-id-type="pmid">27184591</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/pan.12919</pub-id></mixed-citation></ref><ref id="pne212126-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="pne212126-cit-0016">
+<string-name name-style="western">
+<surname>Meara</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Livingston</surname>
+<given-names>NR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sittitavornwong</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Continuous infusion of bupivacaine for pain control after anterior iliac crest bone grafting for alveolar cleft repair in children</article-title>. <source>Cleft Palate Craniofac J</source>. <year>2011</year>;<volume>48</volume>(<issue>6</issue>):<fpage>690</fpage>‐<lpage>694</lpage>.<pub-id pub-id-type="pmid">21219223</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1597/09-267.1</pub-id></mixed-citation></ref><ref id="pne212126-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="pne212126-cit-0017">
+<string-name name-style="western">
+<surname>Muthusamy</surname>
+<given-names>KRS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Friesen</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zuk</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Effectiveness of an anesthetic continuous‐infusion device in children with cerebral palsy undergoing Orthopaedic surgery</article-title>. <source>J Pediatr Orthop</source>. <year>2010</year>;<volume>30</volume>:<fpage>840</fpage>‐<lpage>845</lpage>.<pub-id pub-id-type="pmid">21102210</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/BPO.0b013e3181f59f53</pub-id></mixed-citation></ref><ref id="pne212126-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="pne212126-cit-0018">
+<string-name name-style="western">
+<surname>Niiyama</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yotsuyanagi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamakage</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Continuous wound infiltration with 0.2% ropivacaine versus a single intercostal nerve block with 0.75% ropivacaine for postoperative pain management after reconstructive surgery for microtia</article-title>. <source>J Plast Reconstr Aesthet Surg</source>. <year>2016</year>;<volume>69</volume>(<issue>10</issue>):<fpage>1445</fpage>‐<lpage>1449</lpage>.<pub-id pub-id-type="pmid">27350268</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bjps.2016.05.009</pub-id></mixed-citation></ref><ref id="pne212126-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="pne212126-cit-0019">
+<string-name name-style="western">
+<surname>Samartzis</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bow</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheung</surname>
+<given-names>JP</given-names>
+</string-name>, et al. <article-title>Efficacy of postoperative Pain management using continuous local anesthetic infusion at the iliac crest bone graft site in patients with adolescent idiopathic scoliosis: a parallel, double‐blinded, randomized controlled pilot trial</article-title>. <source>Global Spine J</source>. <year>2016</year>;<volume>6</volume>(<issue>3</issue>):<fpage>220</fpage>‐<lpage>228</lpage>.<pub-id pub-id-type="pmid">27099812</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0035-1558656</pub-id><pub-id pub-id-type="pmcid">PMC4836927</pub-id></mixed-citation></ref><ref id="pne212126-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="pne212126-cit-0020">
+<string-name name-style="western">
+<surname>Tirotta</surname>
+<given-names>CF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munro</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salvaggio</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Continuous incisional infusion of local anesthetic in pediatric patients following open heart surgery</article-title>. <source>Paediatr Anaesth</source>. <year>2009</year>;<volume>19</volume>(<issue>6</issue>):<fpage>571</fpage>‐<lpage>576</lpage>.<pub-id pub-id-type="pmid">19645974</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9592.2009.03009.x</pub-id></mixed-citation></ref><ref id="pne212126-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="pne212126-cit-0021">
+<string-name name-style="western">
+<surname>Bykowski</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sivak</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garland</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cladis</surname>
+<given-names>FP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldstein</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Losee</surname>
+<given-names>JE</given-names>
+</string-name>. <article-title>A multimodal preemptive analgesic protocol for alveolar bone graft surgery: decreased Pain, hospital stay, and health care costs</article-title>. <source>Cleft Palate Craniofac J</source>. <year>2019</year>;<volume>56</volume>(<issue>4</issue>):<fpage>479</fpage>‐<lpage>486</lpage>.<pub-id pub-id-type="pmid">30071750</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1055665618791943</pub-id></mixed-citation></ref><ref id="pne212126-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="pne212126-cit-0022">
+<string-name name-style="western">
+<surname>Chalmers</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bielsky</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wild</surname>
+<given-names>TT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Siparsky</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilcox</surname>
+<given-names>DT</given-names>
+</string-name>. <article-title>Continuous local anesthetic infusion for children with spina bifida undergoing major reconstruction of the lower urinary tract</article-title>. <source>J Pediatr Urol</source>. <year>2015</year>;<volume>11</volume>(<issue>2</issue>):<fpage>72</fpage>‐<lpage>75</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpurol.2014.10.011</pub-id><pub-id pub-id-type="pmid">25819374</pub-id></mixed-citation></ref><ref id="pne212126-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="pne212126-cit-0023">
+<string-name name-style="western">
+<surname>Grimes</surname>
+<given-names>DR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frezzini</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grimes</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rowson</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ormiston</surname>
+<given-names>IW</given-names>
+</string-name>. <article-title>Optimizing donor site analgesia after bone harvest from iliac crest</article-title>. <source>Int J Oral Maxillofac Surg</source>. <year>2020</year>;<volume>49</volume>(<issue>4</issue>):<fpage>442</fpage>‐<lpage>445</lpage>.<pub-id pub-id-type="pmid">31561844</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijom.2019.08.018</pub-id></mixed-citation></ref><ref id="pne212126-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="pne212126-cit-0024">
+<string-name name-style="western">
+<surname>Hidas</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watts</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Application of continuous incisional infusion of local anesthetic after major pediatric urological surgery</article-title>. <source>J Pediatr Urol</source>. <year>2013</year>;<volume>9</volume>(<issue>6 Pt A</issue>):<fpage>927</fpage>‐<lpage>931</lpage>.<pub-id pub-id-type="pmid">23523422</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpurol.2013.01.007</pub-id></mixed-citation></ref><ref id="pne212126-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="pne212126-cit-0025">
+<string-name name-style="western">
+<surname>Kabagambe</surname>
+<given-names>SKGL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>YJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keller</surname>
+<given-names>BA</given-names>
+</string-name>, et al. <article-title>Subcutaneous local anesthetic infusion could eliminate use of epidural analgesia after the Nuss procedure</article-title>. <source>Pain Management</source>. <year>2017</year>;<volume>8</volume>(<issue>1</issue>):<fpage>9</fpage>‐<lpage>13</lpage>.<pub-id pub-id-type="pmid">29210330</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2217/pmt-2017-0042</pub-id></mixed-citation></ref><ref id="pne212126-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="pne212126-cit-0026">
+<string-name name-style="western">
+<surname>Krylborn</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anell‐Olofsson</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bitkover</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Plasma levels of levobupivacaine during continuous infusion via a wound catheter after major surgery in newborn infants: an observational study</article-title>. <source>Eur J Anaesthesiol</source>. <year>2015</year>;<volume>32</volume>(<issue>12</issue>):<fpage>851</fpage>‐<lpage>856</lpage>.<pub-id pub-id-type="pmid">26241764</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/EJA.0000000000000317</pub-id></mixed-citation></ref><ref id="pne212126-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="pne212126-cit-0027">
+<string-name name-style="western">
+<surname>Pontarelli</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matthews</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goodhue</surname>
+<given-names>CJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stein</surname>
+<given-names>JE</given-names>
+</string-name>. <article-title>On‐Q (R) pain pump versus epidural for postoperative analgesia in children</article-title>. <source>Pediatr Surg Int</source>. <year>2013</year>;<volume>29</volume>(<issue>12</issue>):<fpage>1267</fpage>‐<lpage>1271</lpage>.<pub-id pub-id-type="pmid">23860616</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00383-013-3342-4</pub-id></mixed-citation></ref><ref id="pne212126-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="pne212126-cit-0028">
+<string-name name-style="western">
+<surname>Ross</surname>
+<given-names>PA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>BM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tolo</surname>
+<given-names>VT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khemani</surname>
+<given-names>RG</given-names>
+</string-name>. <article-title>Continuous infusion of bupivacaine reduces postoperative morphine use in adolescent idiopathic scoliosis after posterior spine fusion</article-title>. <source>Spine (Phila Pa 1976)</source>. <year>2011</year>;<volume>36</volume>(<issue>18</issue>):<fpage>1478</fpage>‐<lpage>1483</lpage>.<pub-id pub-id-type="pmid">20881514</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/BRS.0b013e3181f352d1</pub-id></mixed-citation></ref><ref id="pne212126-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="pne212126-cit-0029">
+<string-name name-style="western">
+<surname>Sbitany</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koltz</surname>
+<given-names>PF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waldman</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Girotto</surname>
+<given-names>JA</given-names>
+</string-name>. <article-title>Continuous bupivacaine infusion in iliac bone graft donor sites to minimize pain and hospitalization</article-title>. <source>Cleft Palate Craniofac J</source>. <year>2010</year>;<volume>47</volume>(<issue>3</issue>):<fpage>293</fpage>‐<lpage>296</lpage>.<pub-id pub-id-type="pmid">20426678</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1597/09-049.1</pub-id></mixed-citation></ref><ref id="pne212126-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="pne212126-cit-0030">
+<string-name name-style="western">
+<surname>Wade Shrader</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nabar</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>JS</given-names>
+</string-name>, et al. <article-title>Adjunctive Pain control methods lower narcotic use and Pain scores for patients with adolescent idiopathic scoliosis undergoing posterior spinal fusion</article-title>. <source>Spine Deform</source>. <year>2015</year>;<volume>3</volume>(<issue>1</issue>):<fpage>82</fpage>‐<lpage>87</lpage>.<pub-id pub-id-type="pmid">27927456</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jspd.2014.06.002</pub-id></mixed-citation></ref><ref id="pne212126-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="pne212126-cit-0031">
+<string-name name-style="western">
+<surname>Apard</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Letouze</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barbary</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Becuwe</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lammens</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Continuous in situ diffusion of ropivacaine for ambulatory congenital hand disorders surgery in young children</article-title>. <source>Chir Main</source>. <year>2013</year>;<volume>32</volume>(<issue>4</issue>):<fpage>258</fpage>‐<lpage>261</lpage>.<pub-id pub-id-type="pmid">23953277</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.main.2013.07.003</pub-id></mixed-citation></ref><ref id="pne212126-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="pne212126-cit-0032">
+<string-name name-style="western">
+<surname>Ouaki</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dadure</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bringuier</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Continuous infusion of ropivacaine: an optimal postoperative analgesia regimen for iliac crest bone graft in children</article-title>. <source>Paediatr Anaesth</source>. <year>2009</year>;<volume>19</volume>(<issue>9</issue>):<fpage>887</fpage>‐<lpage>891</lpage>.<pub-id pub-id-type="pmid">19691695</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9592.2009.03095.x</pub-id></mixed-citation></ref><ref id="pne212126-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="pne212126-cit-0033">
+<string-name name-style="western">
+<surname>Rampersad</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rowell</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>BM</given-names>
+</string-name>. <article-title>Comparison of the on‐Q Painbuster post‐Op Pain relief system to a thoracic epidural for control of postoperative thoracotomy pain in a child</article-title>. <source>Paediatr Anaesth</source>. <year>2009</year>;<volume>19</volume>(<issue>10</issue>):<fpage>1025</fpage>‐<lpage>1026</lpage>.<pub-id pub-id-type="pmid">19754490</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9592.2009.03118.x</pub-id></mixed-citation></ref><ref id="pne212126-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="pne212126-cit-0034">
+<string-name name-style="western">
+<surname>Wild</surname>
+<given-names>TT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chalmers</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bielsky</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilcox</surname>
+<given-names>DT</given-names>
+</string-name>. <article-title>How do I do it: continuous local anesthetic infusion for children with spinal dysraphism undergoing major reconstruction of the lower urinary tract</article-title>. <source>J Pediatr Urol</source>. <year>2014</year>;<volume>10</volume>(<issue>2</issue>):<fpage>394</fpage>‐<lpage>395</lpage>.<pub-id pub-id-type="pmid">24613391</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpurol.2013.12.005</pub-id></mixed-citation></ref><ref id="pne212126-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="pne212126-cit-0035">
+<string-name name-style="western">
+<surname>Lan‐Pak‐Kee</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Egan</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tarrell</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Konig</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Continuous local anaesthetic wound catheter infiltration after clamshell thoracotomy</article-title>. <source>Anaesth Rep</source>. <year>2019</year>;<volume>7</volume>(<issue>1</issue>):<fpage>29</fpage>‐<lpage>31</lpage>.<pub-id pub-id-type="pmid">32051942</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/anr3.12010</pub-id><pub-id pub-id-type="pmcid">PMC6931293</pub-id></mixed-citation></ref><ref id="pne212126-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="pne212126-cit-0036">
+<string-name name-style="western">
+<surname>Debillon</surname>
+<given-names>TZV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ravault</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Magny</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dehan</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Development and initial validation of the EDIN scale, a new tool for assessing prolonged pain in preterm infants</article-title>. <source>Arch Dis Child Fetal Neonatal Ed</source>. <year>2001</year>;<volume>85</volume>:<fpage>F36</fpage>‐<lpage>F41</lpage>.<pub-id pub-id-type="pmid">11420320</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/fn.85.1.F36</pub-id><pub-id pub-id-type="pmcid">PMC1721270</pub-id></mixed-citation></ref><ref id="pne212126-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="pne212126-cit-0037">
+<string-name name-style="western">
+<surname>Maunuksela EL</surname>
+<given-names>OK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Korpela</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Measurement of pain in children with self‐reporting and behavioral assessment</article-title>. <source>Clin Pharmacol Ther</source>. <year>1987</year>;<volume>42</volume>(<issue>2</issue>):<fpage>137</fpage>‐<lpage>141</lpage>.<pub-id pub-id-type="pmid">3608347</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/clpt.1987.123</pub-id></mixed-citation></ref><ref id="pne212126-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="pne212126-cit-0038">
+<string-name name-style="western">
+<surname>Birnie</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hundert</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lalloo</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stinson</surname>
+<given-names>JN</given-names>
+</string-name>. <article-title>Recommendations for selection of self‐report pain intensity measures in children and adolescents: a systematic review and quality assessment of measurement properties</article-title>. <source>Pain</source>. <year>2019</year>;<volume>160</volume>(<issue>1</issue>):<fpage>5</fpage>‐<lpage>18</lpage>.<pub-id pub-id-type="pmid">30180088</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/j.pain.0000000000001377</pub-id></mixed-citation></ref><ref id="pne212126-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="pne212126-cit-0039">
+<string-name name-style="western">
+<surname>Manworren</surname>
+<given-names>RCBHL</given-names>
+</string-name>. <article-title>Clinical validation of FLACC: preverbal patient Pain scale</article-title>. <source>Pediatr Nurs</source>. <year>2003</year>;<volume>29</volume>(<issue>2</issue>):<fpage>140</fpage>‐<lpage>146</lpage>.<pub-id pub-id-type="pmid">12723828</pub-id>
+</mixed-citation></ref><ref id="pne212126-bib-0040"><label>40</label><mixed-citation publication-type="book" id="pne212126-cit-0040">
+<string-name name-style="western">
+<surname>Kj</surname>
+<given-names>MR</given-names>
+</string-name>. <source>McGill Pain Questionnaire Encyclopedia of Pain</source>. <edition designator="2">2nd ed.</edition>
+<publisher-name>Springer</publisher-name>; <year>2013</year>:<fpage>1792</fpage>‐<lpage>1794</lpage>.</mixed-citation></ref><ref id="pne212126-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="pne212126-cit-0041">
+<string-name name-style="western">
+<surname>Foster</surname>
+<given-names>RLVJ</given-names>
+</string-name>. <article-title>Measuring the quality of Children”s postoperative Pain management: initial validation of the child/parent Total quality Pain management (TQPM™) instruments</article-title>. <source>J Pain Symptom Manag</source>. <year>2002</year>;<volume>23</volume>(<issue>3</issue>):<fpage>201</fpage>‐<lpage>210</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0885-3924(01)00411-0</pub-id><pub-id pub-id-type="pmid">11888718</pub-id></mixed-citation></ref><ref id="pne212126-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="pne212126-cit-0042">
+<string-name name-style="western">
+<surname>Knudsen</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beckman Suurkula</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blomberg</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sjovall</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edvardsson</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Central nervous and cardiovascular effects of i.v. infusions of ropivacaine, bupivacaine and placebo in volunteers</article-title>. <source>Br J Anaesth</source>. <year>1997</year>;<volume>78</volume>(<issue>5</issue>):<fpage>507</fpage>‐<lpage>514</lpage>.<pub-id pub-id-type="pmid">9175963</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bja/78.5.507</pub-id></mixed-citation></ref><ref id="pne212126-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="pne212126-cit-0043">
+<string-name name-style="western">
+<surname>Gunter</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Benefit and risks of local anesthetics in infants and children</article-title>. <source>Pediatr Drugs</source>. <year>2002</year>;<volume>4</volume>(<issue>10</issue>):<fpage>649</fpage>‐<lpage>672</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2165/00128072-200204100-00003</pub-id><pub-id pub-id-type="pmid">12269841</pub-id></mixed-citation></ref><ref id="pne212126-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="pne212126-cit-0044">
+<string-name name-style="western">
+<surname>Gill</surname>
+<given-names>AMCA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nunn</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choonara</surname>
+<given-names>IA</given-names>
+</string-name>. <article-title>Opiate‐induced respiratory depression in pediatric patients</article-title>. <source>Ann Pharmacother</source>. <year>1996</year>;<volume>30</volume>:<fpage>125</fpage>‐<lpage>129</lpage>.<pub-id pub-id-type="pmid">8835042</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/106002809603000202</pub-id></mixed-citation></ref><ref id="pne212126-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="pne212126-cit-0045">
+<string-name name-style="western">
+<surname>Duedahl</surname>
+<given-names>TH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>EH</given-names>
+</string-name>. <article-title>A qualitative systematic review of morphine treatment in children with postoperative pain</article-title>. <source>Paediatr Anaesth</source>. <year>2007</year>;<volume>17</volume>(<issue>8</issue>):<fpage>756</fpage>‐<lpage>774</lpage>.<pub-id pub-id-type="pmid">17596221</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9592.2007.02213.x</pub-id></mixed-citation></ref><ref id="pne212126-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="pne212126-cit-0046">
+<string-name name-style="western">
+<surname>Mungroop</surname>
+<given-names>TH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bond</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lirk</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Preperitoneal or subcutaneous wound catheters as alternative for epidural analgesia in abdominal surgery: a systematic review and meta‐analysis</article-title>. <source>Ann Surg</source>. <year>2019</year>;<volume>269</volume>(<issue>2</issue>):<fpage>252</fpage>‐<lpage>260</lpage>.<pub-id pub-id-type="pmid">29781846</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/SLA.0000000000002817</pub-id></mixed-citation></ref><ref id="pne212126-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="pne212126-cit-0047">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>YC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greco</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Epidural abscess following epidural analgesia in pediatric patients</article-title>. <source>Paediatr Anaesth</source>. <year>2005</year>;<volume>15</volume>(<issue>9</issue>):<fpage>767</fpage>‐<lpage>770</lpage>.<pub-id pub-id-type="pmid">16101708</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9592.2005.01572.x</pub-id></mixed-citation></ref><ref id="pne212126-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="pne212126-cit-0048">
+<string-name name-style="western">
+<surname>Bravenboer‐Monster</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keyzer‐Dekker</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Dijk</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Staals</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leeuw</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wijnen</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Efficacy of epidural analgesia after laparotomy in children</article-title>. <source>Eur J Pediatr Surg</source>. <year>2019</year>;<volume>29</volume>(<issue>2</issue>):<fpage>209</fpage>‐<lpage>214</lpage>.<pub-id pub-id-type="pmid">29458228</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1055/s-0038-1632372</pub-id></mixed-citation></ref><ref id="pne212126-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="pne212126-cit-0049">
+<string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saint John</surname>
+<given-names>BE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dine</surname>
+<given-names>AP</given-names>
+</string-name>. <article-title>Local anesthetics as antimicrobial agents: a review</article-title>. <source>Surg Infect</source>. <year>2008</year>;<volume>9</volume>(<issue>2</issue>):<fpage>205</fpage>‐<lpage>213</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/sur.2007.036</pub-id><pub-id pub-id-type="pmid">18426354</pub-id></mixed-citation></ref><ref id="pne212126-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="pne212126-cit-0050">
+<string-name name-style="western">
+<surname>Lonnqvist</surname>
+<given-names>PA</given-names>
+</string-name>. <article-title>Toxicity of local anesthetic drugs: a pediatric perspective</article-title>. <source>Paediatr Anaesth</source>. <year>2012</year>;<volume>22</volume>(<issue>1</issue>):<fpage>39</fpage>‐<lpage>43</lpage>.<pub-id pub-id-type="pmid">21672079</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9592.2011.03631.x</pub-id></mixed-citation></ref><ref id="pne212126-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="pne212126-cit-0051">
+<string-name name-style="western">
+<surname>Mazoit</surname>
+<given-names>JX</given-names>
+</string-name>. <article-title>Local anesthetics and their adjuncts</article-title>. <source>Paediatr Anaesth</source>. <year>2012</year>;<volume>22</volume>(<issue>1</issue>):<fpage>31</fpage>‐<lpage>38</lpage>.<pub-id pub-id-type="pmid">21923815</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9592.2011.03692.x</pub-id></mixed-citation></ref></ref-list><app-group><app id="pne212126-app-0001" content-type="APPENDIX"><label>APPENDIX 1</label><sec id="pne212126-sec-0021"><title>SEARCH STRATEGY</title><p>Date search: 5th of February 2015.</p><p>Date update of search: 31st of July 2020.</p><p>Sources: Embase, Medline (Ovid‐SP), Cochrane Central, Web of Science, PubMed recent.</p><p>Embase, children: 809, updated search 1133.</p><p>(“postoperative pain”/de OR “Postoperative analgesia”/de OR ((Postoper* OR operat* OR surgic* OR surger*) NEAR/6 (pain* OR analges*)):ab,ti) AND (“Local Anesthesia”/de OR “Local anesthetic agent”/exp OR (((local* OR infiltr*) NEAR/3 (anesth* OR anaesth*)) OR bupivacain* OR levobupivacain* OR lidocain* OR ropivacain*):ab,ti) AND (“Continuous infusion”/de OR ((Catheter/de OR (catheter*):ab,ti) AND (“surgical wound”/de OR ((operat* OR surg*) NEAR/3 wound*):ab,ti)) OR (infus* OR infiltrat* OR (wound* NEAR/3 cathet*) OR SPWC):ab,ti) AND (child/exp OR newborn/exp OR adolescent/exp OR adolescence/exp OR pediatrics/exp OR childhood/exp OR “child health”/de OR “child health care”/exp OR “childhood disease”/exp OR “child death”/de OR “pediatric ward”/de OR “pediatric hospital”/de OR “pediatric surgery”/exp OR (adolescen* OR infan* OR newborn* OR (new NEXT/1 born*) OR baby OR babies OR neonat* OR child OR children OR childhood OR kid OR kids OR toddler* OR teen* OR boy* OR girl* OR minors OR underag* OR (under NEXT/1 (age* OR aging)) OR juvenil* OR youth* OR puber* OR pubescen* OR prepubescen* OR prepubert* OR pediatric* OR pediatric*):ab,ti) NOT ([animals]/lim NOT [humans]/lim).</p><p>Medline (Ovid‐SP): 684, updated search 899.</p><p>(“Pain, Postoperative”/ OR ((Postoper* OR operat* OR surgic* OR surger*) ADJ6 (pain* OR analges*)).ab, ti.) AND (“Anesthesia, Local”/ OR exp “Anesthetics, Local”/ OR (((local* OR infiltr*) ADJ3 (anesth* OR anaesth*)) OR bupivacaine* OR levobupivacain* OR lidocain* OR ropivacain*).ab, ti.) AND (“Catheters”/ OR (infus* OR infiltrat* OR (wound* ADJ3 cathet*) OR SPWC).ab, ti.) AND (exp “child”/ OR exp “infant”/ OR exp “adolescent”/ OR exp “pediatrics”/ OR exp “child care”/ OR exp “hospitals, pediatric”/ OR (adolescen* OR infan* OR newborn* OR (new ADJ born*) OR baby OR babies OR neonat* OR child OR children OR childhood OR kid OR kids OR toddler* OR teen* OR boy* OR girl* OR minors OR underag* OR (under ADJ (age* OR aging)) OR juvenil* OR youth* OR puber* OR pubescen* OR prepubescen* OR prepubert* OR pediatric* OR pediatric*).ab, ti.) NOT (animals NOT humans).sh.</p><p>Cochrane Central (trials): 175, updated search 419.</p><p>((Postoper* OR operat* OR surgic* OR surger*) NEAR/6 (pain* OR analges*)):ab, ti AND (((local* OR infiltr*) NEAR/3 (anesth* OR anaesth*)) OR bupivacain* OR levobupivacain* OR lidocain* OR ropivacain*):ab, ti AND ((catheter* AND ((operat* OR surg*) NEAR/3 wound*)) OR infus* OR infiltrat* OR (wound* NEAR/3 cathet*) OR SPWC):ab, ti AND ((adolescen* OR infan* OR newborn* OR (new NEXT/1 born*) OR baby OR babies OR neonat* OR child OR children OR childhood OR kid OR kids OR toddler* OR teen* OR boy* OR girl* OR minors OR underag* OR (under NEXT/1 (age* OR aging)) OR juvenil* OR youth* OR puber* OR pubescen* OR prepubescen* OR prepubert* OR pediatric* OR pediatric*):ab, ti).</p><p>Web of Science: 545, updated search 744.</p><p>TS = (((Postoper* OR operat* OR surgic* OR surger*) NEAR/6 (pain* OR analges*)) AND (((local* OR infiltr*) NEAR/3 (anesth* OR anaesth*)) OR bupivacain* OR levobupivacain* OR lidocain* OR ropivacain*) AND ((catheter* AND ((operat* OR surg*) NEAR/3 wound*)) OR infus* OR infiltrat* OR (wound* NEAR/3 cathet*) OR SPWC) AND ((adolescen* OR infan* OR newborn* OR (new NEXT/1 born*) OR baby OR babies OR neonat* OR child OR children OR childhood OR kid OR kids OR toddler* OR teen* OR boy* OR girl* OR minors OR underag* OR (under NEXT/1 (age* OR aging)) OR juvenil* OR youth* OR puber* OR pubescen* OR prepubescen* OR prepubert* OR pediatric* OR pediatric*)) NOT ((animal* OR pig*) NOT (human* OR patient*))).</p><p>PubMed recent (as supplied by publisher): 3.</p><p>The updated search was not conducted in PubMed recent, because in 2020 these references will also be found using Medline (Ovid‐SP).</p><p>((Postoper*[tiab] OR operat*[tiab] OR surgic*[tiab] OR surger*[tiab]) AND (pain*[tiab] OR analges*[tiab])) AND (((local*[tiab] OR infiltr*[tiab]) NEAR/3 (anesth*[tiab] OR anaesth*[tiab])) OR bupivacain*[tiab] OR levobupivacain*[tiab] OR lidocain*[tiab] OR ropivacain*[tiab]) AND ((catheter*[tiab] AND ((operat*[tiab] OR surg*[tiab]) NEAR/3 wound*[tiab])) OR infus*[tiab] OR infiltrat*[tiab] OR (wound*[tiab] NEAR/3 cathet*[tiab]) OR SPWC[tiab]) AND ((adolescen*[tiab] OR infan*[tiab] OR newborn*[tiab] OR (new born*[tiab]) OR baby[tiab] OR babies[tiab] OR neonat*[tiab] OR child[tiab] OR children[tiab] OR childhood[tiab] OR kid[tiab] OR kids[tiab] OR toddler*[tiab] OR teen*[tiab] OR boy*[tiab] OR girl*[tiab] OR minors[tiab] OR underag*[tiab] OR under age*[tiab] OR under aging[tiab] OR juvenil*[tiab] OR youth*[tiab] OR puber*[tiab] OR pubescen*[tiab] OR prepubescen*[tiab] OR prepubert*[tiab] OR pediatric*[tiab] OR pediatric*[tiab])) AND publisher[sb].</p></sec></app></app-group></back></article>

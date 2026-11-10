@@ -1,0 +1,2420 @@
+{
+ "distinct_answerable": 540,
+ "distinct_near_miss": 207,
+ "answerable": [
+  [
+   "What multimodal analgesic strategies have been found to be most commonly used for postoperative pain management in children undergoing laparoscopic appendectomy?",
+   "postoperative_pain_management_in_children_undergoing_laparos_pmc10048283.txt"
+  ],
+  [
+   "How does the addition of dexmedetomidine to intraperitoneal bupivacaine affect postoperative pain scores in children after laparoscopic appendectomy?",
+   "postoperative_pain_management_in_children_undergoing_laparos_pmc10048283.txt"
+  ],
+  [
+   "Which regional anesthesia techniques, such as ultrasound-guided quadratus lumborum block or transversus abdominis plane block, have shown greater efficacy in reducing postoperative pain in pediatric laparoscopic appendectomy?",
+   "postoperative_pain_management_in_children_undergoing_laparos_pmc10048283.txt"
+  ],
+  [
+   "What are the reported limitations in the current evidence base for postoperative pain management in children after laparoscopic appendectomy?",
+   "postoperative_pain_management_in_children_undergoing_laparos_pmc10048283.txt"
+  ],
+  [
+   "What specific analgesics and dosages are commonly used intraoperatively and postoperatively for children undergoing laparoscopic appendectomy, as reported in recent studies?",
+   "postoperative_pain_management_in_children_undergoing_laparos_pmc10048283.txt"
+  ],
+  [
+   "What percentage of healthcare professionals surveyed reported not receiving sufficient training in the management of pediatric chronic pain during their academic studies?",
+   "healthcare_professionals_knowledge_about_pediatric_chronic_p_pmc10136554.txt"
+  ],
+  [
+   "What are the main reasons healthcare professionals give for not using pediatric chronic pain management protocols in clinical practice?",
+   "healthcare_professionals_knowledge_about_pediatric_chronic_p_pmc10136554.txt"
+  ],
+  [
+   "How do healthcare professionals typically explain the etiology of pediatric chronic pain, and what proportion attribute it primarily to psychological rather than medical causes?",
+   "healthcare_professionals_knowledge_about_pediatric_chronic_p_pmc10136554.txt"
+  ],
+  [
+   "What consensus method was used to determine the core outcomes for Japanese neonatal pain guidelines, and why was it chosen over other methods?",
+   "consensus_core_outcome_rating_for_the_japanese_neonatal_pain_pmc10282745.txt"
+  ],
+  [
+   "How many outcomes were ultimately identified as 'critical outcomes' for decision-making in the development of Japanese neonatal pain guidelines?",
+   "consensus_core_outcome_rating_for_the_japanese_neonatal_pain_pmc10282745.txt"
+  ],
+  [
+   "Which stakeholder groups participated in the consensus process for rating the importance of outcomes in neonatal pain management in Japan?",
+   "consensus_core_outcome_rating_for_the_japanese_neonatal_pain_pmc10282745.txt"
+  ],
+  [
+   "What were some of the key differences in outcome priorities between parents and healthcare professionals when evaluating neonatal pain outcomes?",
+   "consensus_core_outcome_rating_for_the_japanese_neonatal_pain_pmc10282745.txt"
+  ],
+  [
+   "What is the significance of including parents as evaluators in the assessment of neonatal pain outcomes for guideline development in Japan?",
+   "consensus_core_outcome_rating_for_the_japanese_neonatal_pain_pmc10282745.txt"
+  ],
+  [
+   "What are the recommended pain assessment tools for preverbal and non-verbal children in the emergency setting, and for which age groups have they been validated?",
+   "pain_management_in_children_admitted_to_the_emergency_room_a_pmc10459115.txt"
+  ],
+  [
+   "Which four modalities are mandated as a bundle to eliminate or decrease pain during elective needle procedures in children?",
+   "pain_management_in_children_admitted_to_the_emergency_room_a_pmc10459115.txt"
+  ],
+  [
+   "What are the most common adverse effects reported with intranasal fentanyl administration in children for acute pain?",
+   "pain_management_in_children_admitted_to_the_emergency_room_a_pmc10459115.txt"
+  ],
+  [
+   "What was the main finding regarding emotional functioning in adolescents with co-occurring chronic pain and primary psychological disorders compared to those with chronic pain alone?",
+   "co_occurring_chronic_pain_and_primary_psychological_disorder_pmc10514777.txt"
+  ],
+  [
+   "How many eligible studies were identified that specifically compared functioning in adolescents with both chronic pain and a diagnosed primary psychological disorder versus chronic pain alone?",
+   "co_occurring_chronic_pain_and_primary_psychological_disorder_pmc10514777.txt"
+  ],
+  [
+   "What recommendation is made for future research methods to improve the assessment of primary psychological disorders in adolescents with chronic pain?",
+   "co_occurring_chronic_pain_and_primary_psychological_disorder_pmc10514777.txt"
+  ],
+  [
+   "Which types of primary psychological disorders were most commonly identified as co-occurring with chronic pain in adolescents in the reviewed studies?",
+   "co_occurring_chronic_pain_and_primary_psychological_disorder_pmc10514777.txt"
+  ],
+  [
+   "What was the finding regarding social functioning, such as school attendance or sick leave, in adolescents with both chronic pain and primary psychological disorders compared to those with only chronic pain?",
+   "co_occurring_chronic_pain_and_primary_psychological_disorder_pmc10514777.txt"
+  ],
+  [
+   "What are the main challenges in diagnosing restrictive eating disorders in adolescents who also have chronic functional abdominal pain (CFAP)?",
+   "advancing_the_assessment_and_treatment_of_comorbid_pediatric_pmc10527586.txt"
+  ],
+  [
+   "What specific behavioral signs can help differentiate between adolescents with CFAP alone and those with comorbid restrictive eating disorders?",
+   "advancing_the_assessment_and_treatment_of_comorbid_pediatric_pmc10527586.txt"
+  ],
+  [
+   "What recommendations are given regarding dietary changes for adolescents with both CFAP and restrictive eating disorders?",
+   "advancing_the_assessment_and_treatment_of_comorbid_pediatric_pmc10527586.txt"
+  ],
+  [
+   "What are the proposed benefits of an interdisciplinary care approach for adolescents with comorbid CFAP and restrictive eating disorders?",
+   "advancing_the_assessment_and_treatment_of_comorbid_pediatric_pmc10527586.txt"
+  ],
+  [
+   "What methods were used to select and review the literature on restrictive eating disorders and CFAP in adolescents, including the databases and search terms?",
+   "advancing_the_assessment_and_treatment_of_comorbid_pediatric_pmc10527586.txt"
+  ],
+  [
+   "What was the effect of transversus abdominis plane block compared to caudal block on postoperative pain scores at 1, 6, 12, and 24 hours in children undergoing lower abdominal surgery?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "Did the use of transversus abdominis plane block reduce the additional analgesic requirement after pediatric lower abdominal surgery compared to caudal block, and what was the reported odds ratio?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "What adverse events or complications were reported for transversus abdominis plane block versus caudal block in pediatric abdominal surgeries, and were there any significant differences between the two techniques?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "What methods were used to assess risk of bias and study quality in randomized controlled trials comparing transversus abdominis plane block and caudal block for pediatric abdominal surgery?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "What recommendation is given regarding the choice between transversus abdominis plane block and caudal block for pain management in children undergoing abdominal surgery, based on clinician familiarity and patient features?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "What specific pain assessment tools are recommended for evaluating pain intensity and location in children with multiple sclerosis?",
+   "interim_guidelines_for_the_assessment_and_treatment_of_pain_pmc10536169.txt"
+  ],
+  [
+   "Which types of pain are most commonly reported in children with multiple sclerosis, according to expert consensus?",
+   "interim_guidelines_for_the_assessment_and_treatment_of_pain_pmc10536169.txt"
+  ],
+  [
+   "What is the recommended approach to assessing the impact of pain on activities of daily living in pediatric multiple sclerosis patients?",
+   "interim_guidelines_for_the_assessment_and_treatment_of_pain_pmc10536169.txt"
+  ],
+  [
+   "What pharmaceutical agents are suggested as first-line and second-line treatments for pain in children with multiple sclerosis?",
+   "interim_guidelines_for_the_assessment_and_treatment_of_pain_pmc10536169.txt"
+  ],
+  [
+   "How frequently should pain be assessed in children diagnosed with multiple sclerosis during clinical care?",
+   "interim_guidelines_for_the_assessment_and_treatment_of_pain_pmc10536169.txt"
+  ],
+  [
+   "What are the main differences in pain beliefs between children and young people with inflammatory versus noninflammatory chronic musculoskeletal conditions?",
+   "beliefs_about_pain_in_pediatric_inflammatory_and_noninflamma_pmc10588974.txt"
+  ],
+  [
+   "Which theoretical frameworks have been most commonly used to assess pain beliefs in pediatric chronic musculoskeletal conditions, and how frequently were they applied?",
+   "beliefs_about_pain_in_pediatric_inflammatory_and_noninflamma_pmc10588974.txt"
+  ],
+  [
+   "What methods and data collection tools have been predominantly used to assess pain beliefs in pediatric chronic musculoskeletal conditions?",
+   "beliefs_about_pain_in_pediatric_inflammatory_and_noninflamma_pmc10588974.txt"
+  ],
+  [
+   "What belief about pain legitimacy is commonly shared by children and young people across both inflammatory and noninflammatory musculoskeletal conditions?",
+   "beliefs_about_pain_in_pediatric_inflammatory_and_noninflamma_pmc10588974.txt"
+  ],
+  [
+   "What recommendations are made regarding the assessment of pain beliefs in children and young people with chronic musculoskeletal conditions to improve health outcomes?",
+   "beliefs_about_pain_in_pediatric_inflammatory_and_noninflamma_pmc10588974.txt"
+  ],
+  [
+   "What are the identified risk factors for developing delirium in pediatric intensive care patients, particularly those under 2 years of age?",
+   "challenges_in_management_of_refractory_pain_and_sedation_in_pmc10791862.txt"
+  ],
+  [
+   "What are the limitations of the N-PASS scale when used for sedation assessment in non-mechanically ventilated NICU patients or older infants?",
+   "challenges_in_management_of_refractory_pain_and_sedation_in_pmc10791862.txt"
+  ],
+  [
+   "What non-pharmacological and pharmacological interventions are recommended for the prevention and management of delirium in infants, and what is the role of antipsychotics such as quetiapine and risperidone in this context?",
+   "challenges_in_management_of_refractory_pain_and_sedation_in_pmc10791862.txt"
+  ],
+  [
+   "What is the reported range of attrition rates for face-to-face pediatric outpatient chronic pain interventions, and what factors contribute to this variability?",
+   "attrition_from_face_to_face_pediatric_outpatient_chronic_pai_pmc10814025.txt"
+  ],
+  [
+   "Which youth characteristics have been found to be associated with higher attrition rates in pediatric chronic pain interventions?",
+   "attrition_from_face_to_face_pediatric_outpatient_chronic_pai_pmc10814025.txt"
+  ],
+  [
+   "What are some of the caregiver and family factors that may influence attrition from pediatric chronic pain outpatient services?",
+   "attrition_from_face_to_face_pediatric_outpatient_chronic_pai_pmc10814025.txt"
+  ],
+  [
+   "What health service factors have been identified as contributing to attrition in pediatric chronic pain outpatient interventions?",
+   "attrition_from_face_to_face_pediatric_outpatient_chronic_pai_pmc10814025.txt"
+  ],
+  [
+   "What recommendations are made for improving the reporting and understanding of attrition in pediatric chronic pain intervention studies?",
+   "attrition_from_face_to_face_pediatric_outpatient_chronic_pai_pmc10814025.txt"
+  ],
+  [
+   "What dental procedure was found to be the strongest predictor of intra-operative pain in children undergoing routine dental treatment, and what was the mean difference in VAS pain score compared to the least painful procedure?",
+   "predictors_of_intra_operative_and_post_operative_pain_associ_pmc10814801.txt"
+  ],
+  [
+   "How does high dental anxiety in children affect their reported intra-operative pain scores during routine dental procedures, and what is the mean difference in VAS pain score between high and low anxiety groups?",
+   "predictors_of_intra_operative_and_post_operative_pain_associ_pmc10814801.txt"
+  ],
+  [
+   "What were the main exclusion criteria for studies investigating predictors of pain in routine paediatric dental procedures?",
+   "predictors_of_intra_operative_and_post_operative_pain_associ_pmc10814801.txt"
+  ],
+  [
+   "What recommendation is made for dental practitioners regarding the assessment and management of dental anxiety in children to reduce intra-operative pain and the potential need for general anaesthesia?",
+   "predictors_of_intra_operative_and_post_operative_pain_associ_pmc10814801.txt"
+  ],
+  [
+   "What evidence is reported regarding the efficacy of fennel seed oil or tea in reducing episodes of infantile colic and crying time in infants?",
+   "nutraceuticals_and_pain_disorders_of_the_gut_brain_interacti_pmc10856962.txt"
+  ],
+  [
+   "What adverse effects have been reported in pediatric studies evaluating the use of STW-5 (Iberogast) for functional gastrointestinal disorders?",
+   "nutraceuticals_and_pain_disorders_of_the_gut_brain_interacti_pmc10856962.txt"
+  ],
+  [
+   "What findings are described regarding the use of peppermint oil capsules for pain reduction in children with functional abdominal pain or irritable bowel syndrome?",
+   "nutraceuticals_and_pain_disorders_of_the_gut_brain_interacti_pmc10856962.txt"
+  ],
+  [
+   "What is the reported effect of vitamin D supplementation on symptom scores in adolescents with irritable bowel syndrome and vitamin D deficiency?",
+   "nutraceuticals_and_pain_disorders_of_the_gut_brain_interacti_pmc10856962.txt"
+  ],
+  [
+   "How did music interventions impact blood oxygen saturation (SaO2) in preterm infants during and after painful procedures?",
+   "the_effect_of_music_on_pain_management_in_preterm_infants_du_pmc10880729.txt"
+  ],
+  [
+   "What types of music were used as interventions for pain management in preterm infants undergoing painful procedures?",
+   "the_effect_of_music_on_pain_management_in_preterm_infants_du_pmc10880729.txt"
+  ],
+  [
+   "What was the effect of music interventions on peak heart rate in preterm infants during and after painful procedures?",
+   "the_effect_of_music_on_pain_management_in_preterm_infants_du_pmc10880729.txt"
+  ],
+  [
+   "What recommendation is made regarding future research on music interventions for procedural pain in preterm infants?",
+   "the_effect_of_music_on_pain_management_in_preterm_infants_du_pmc10880729.txt"
+  ],
+  [
+   "What barriers and facilitators have been identified in the implementation of parent-led pain management in neonatal intensive care units (NICUs)?",
+   "parent_led_neonatal_pain_management_a_narrative_review_and_u_pmc11058235.txt"
+  ],
+  [
+   "What recommendations exist for educating parents about neonatal pain management, including preferred formats and timing for delivering this information?",
+   "parent_led_neonatal_pain_management_a_narrative_review_and_u_pmc11058235.txt"
+  ],
+  [
+   "What was the primary outcome measure used to assess the effect of telephone counseling and internet-based support after pediatric tonsil surgery?",
+   "the_effect_of_telephone_counseling_and_internet_based_suppor_pmc11080426.txt"
+  ],
+  [
+   "How many randomized controlled trials were identified that examined the effect of telephone counseling or internet-based support on pain and recovery after tonsil surgery in children?",
+   "the_effect_of_telephone_counseling_and_internet_based_suppor_pmc11080426.txt"
+  ],
+  [
+   "What perioperative benefits were observed with nurse telephone follow-up or internet-based support for children after tonsil surgery?",
+   "the_effect_of_telephone_counseling_and_internet_based_suppor_pmc11080426.txt"
+  ],
+  [
+   "What were the main limitations identified in the current research on telephone counseling and internet-based support for pediatric tonsil surgery recovery?",
+   "the_effect_of_telephone_counseling_and_internet_based_suppor_pmc11080426.txt"
+  ],
+  [
+   "What recommendation is given regarding the need for further research on telephone counseling and internet-based support for children recovering from tonsil surgery?",
+   "the_effect_of_telephone_counseling_and_internet_based_suppor_pmc11080426.txt"
+  ],
+  [
+   "What was the overall effect size found for physiotherapy interventions on improving back care behavior in children and adolescents with respect to non-specific low back pain prevention?",
+   "assessment_of_the_effects_of_physiotherapy_on_back_care_and_pmc11121698.txt"
+  ],
+  [
+   "Which combination of interventions was found to be most effective for improving both knowledge and behavior regarding back care in children and adolescents: postural hygiene alone, or postural hygiene combined with exercise?",
+   "assessment_of_the_effects_of_physiotherapy_on_back_care_and_pmc11121698.txt"
+  ],
+  [
+   "What recommendation is given regarding the optimal duration and intensity of physiotherapy interventions for back care and prevention of non-specific low back pain in children and adolescents?",
+   "assessment_of_the_effects_of_physiotherapy_on_back_care_and_pmc11121698.txt"
+  ],
+  [
+   "What was the certainty of evidence, as assessed by the GRADE system, for the effects of physiotherapy on knowledge and behavior related to back care in children and adolescents?",
+   "assessment_of_the_effects_of_physiotherapy_on_back_care_and_pmc11121698.txt"
+  ],
+  [
+   "What was the effect size and confidence interval for behavioural interventions in reducing intra-operative pain during routine dental procedures in children?",
+   "interventions_to_reduce_intra_operative_and_post_operative_p_pmc11202832.txt"
+  ],
+  [
+   "Which interventions received a strong recommendation (IB) for reducing intra-operative and post-operative pain in paediatric dental care, and what was the level of certainty of evidence supporting them?",
+   "interventions_to_reduce_intra_operative_and_post_operative_p_pmc11202832.txt"
+  ],
+  [
+   "What was the odds ratio for overall postoperative pain in children maintained on sevoflurane compared to those maintained on propofol during paediatric surgery?",
+   "comparison_of_postoperative_pain_in_children_after_maintenan_pmc11213989.txt"
+  ],
+  [
+   "What was the finding regarding the requirement for postoperative rescue analgesia in children who received sevoflurane versus propofol for maintenance anaesthesia?",
+   "comparison_of_postoperative_pain_in_children_after_maintenan_pmc11213989.txt"
+  ],
+  [
+   "What recommendation is made regarding future research on the impact of propofol versus sevoflurane on postoperative pain in children?",
+   "comparison_of_postoperative_pain_in_children_after_maintenan_pmc11213989.txt"
+  ],
+  [
+   "Which two assessment tools were identified as the highest rated for evaluating the impact of chronic pain on emotional functioning in children and young people with cerebral palsy, specifically for pain coping and multidimensional assessment?",
+   "examining_tools_for_assessing_the_impact_of_chronic_pain_on_pmc11286630.txt"
+  ],
+  [
+   "What six categories were used to code stakeholder suggestions for modifying pain assessment tools for children and young people with cerebral palsy?",
+   "examining_tools_for_assessing_the_impact_of_chronic_pain_on_pmc11286630.txt"
+  ],
+  [
+   "What specific recommendation was made regarding the use of proxy report versions for the Fear of Pain Questionnaire for Children-Short Form (FOPQ-C-SF) in children with cerebral palsy?",
+   "examining_tools_for_assessing_the_impact_of_chronic_pain_on_pmc11286630.txt"
+  ],
+  [
+   "What were some of the suggested modifications to improve the accessibility and comprehensibility of pain assessment tools for children with cerebral palsy who have complex communication needs or cognitive impairment?",
+   "examining_tools_for_assessing_the_impact_of_chronic_pain_on_pmc11286630.txt"
+  ],
+  [
+   "What was the sample size and composition of participants in the online survey and qualitative study phases investigating pain assessment tools for children and young people with cerebral palsy?",
+   "examining_tools_for_assessing_the_impact_of_chronic_pain_on_pmc11286630.txt"
+  ],
+  [
+   "What specific medical procedures in children and adolescents have been studied for the use of immersive virtual reality as a distraction technique for pain and anxiety management?",
+   "immersive_virtual_reality_for_pain_and_anxiety_management_as_pmc11352374.txt"
+  ],
+  [
+   "What was the observed effect of virtual reality on procedural time during needle-related procedures in children and adolescents, and was this effect statistically significant?",
+   "effectiveness_of_virtual_reality_for_managing_pain_fear_and_pmc11417701.txt"
+  ],
+  [
+   "How did the satisfaction levels of healthcare providers compare between groups using virtual reality and those receiving standard care during pediatric needle-related procedures?",
+   "effectiveness_of_virtual_reality_for_managing_pain_fear_and_pmc11417701.txt"
+  ],
+  [
+   "What are the recommended pain assessment tools for evaluating vaso-occlusive episodes in pediatric patients with sickle cell disease, and how do they differ by age group?",
+   "inpatient_management_of_pain_episodes_in_children_with_sickl_pmc11430294.txt"
+  ],
+  [
+   "Which non-pharmacologic therapies are specifically mentioned as supportive care for pain management in hospitalized children with sickle cell disease?",
+   "inpatient_management_of_pain_episodes_in_children_with_sickl_pmc11430294.txt"
+  ],
+  [
+   "What are the four FDA-approved disease-modifying drugs for sickle cell disease, and what are their reported effects on vaso-occlusive episodes?",
+   "inpatient_management_of_pain_episodes_in_children_with_sickl_pmc11430294.txt"
+  ],
+  [
+   "What are the key recommendations for individualized pain plans for children with sickle cell disease across home, emergency department, and inpatient settings?",
+   "inpatient_management_of_pain_episodes_in_children_with_sickl_pmc11430294.txt"
+  ],
+  [
+   "What were the three main themes identified regarding the role of therapeutic alliance in physiotherapy treatment for children with musculoskeletal pain?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "Which stakeholders' perspectives were represented in the qualitative studies exploring therapeutic alliance during paediatric musculoskeletal physiotherapy, and how many participants from each group were included?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What specific characteristics of therapeutic alliance were found to be important for fostering resilience in children undergoing physiotherapy for musculoskeletal pain?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What limitations were identified in the current evidence base regarding therapeutic alliance in physiotherapy for children with musculoskeletal pain?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What is the recommended oral dosage and dosing interval for ibuprofen in children for postoperative pain management after adeno-tonsillectomy?",
+   "updating_clinical_practice_improving_perioperative_pain_mana_pmc11505956.txt"
+  ],
+  [
+   "What evidence is there regarding the risk of postoperative bleeding associated with NSAID use, specifically ibuprofen, in pediatric adeno-tonsillectomy patients?",
+   "updating_clinical_practice_improving_perioperative_pain_mana_pmc11505956.txt"
+  ],
+  [
+   "What multimodal analgesia protocol was implemented for children aged 3–9 years undergoing adenoidectomy/tonsillectomy, and what were its main components?",
+   "updating_clinical_practice_improving_perioperative_pain_mana_pmc11505956.txt"
+  ],
+  [
+   "What percentage of pediatric patients required opioid rescue analgesia in the immediate postoperative period after implementation of the multimodal protocol for adeno-tonsillectomy?",
+   "updating_clinical_practice_improving_perioperative_pain_mana_pmc11505956.txt"
+  ],
+  [
+   "What evidence is there regarding the efficacy of wound catheter infusion with local anesthetics for reducing postoperative pain and opioid use in children after abdominal and extremity surgery?",
+   "the_efficacy_of_wound_catheter_infusion_with_local_anestheti_pmc11645968.txt"
+  ],
+  [
+   "What types of adverse events were reported in pediatric patients receiving wound catheter infusion with local anesthetics for postoperative pain management, and how common were they?",
+   "the_efficacy_of_wound_catheter_infusion_with_local_anestheti_pmc11645968.txt"
+  ],
+  [
+   "What were the findings regarding plasma concentrations of local anesthetics in children receiving wound catheter infusion, and did any studies report levels exceeding toxic thresholds?",
+   "the_efficacy_of_wound_catheter_infusion_with_local_anestheti_pmc11645968.txt"
+  ],
+  [
+   "Which types of surgeries in children have been studied for the use of wound catheter infusion with local anesthetics for postoperative pain control?",
+   "the_efficacy_of_wound_catheter_infusion_with_local_anestheti_pmc11645968.txt"
+  ],
+  [
+   "What was the total number of pediatric participants included across all clinical studies evaluating acupuncture for chronic pain in children and adolescents?",
+   "acupuncture_for_pediatric_chronic_pain_a_systematic_review_pmc11662737.txt"
+  ],
+  [
+   "What specific adverse effects, if any, were reported in clinical studies of acupuncture for pediatric chronic pain management?",
+   "acupuncture_for_pediatric_chronic_pain_a_systematic_review_pmc11662737.txt"
+  ],
+  [
+   "Which complementary techniques, besides acupuncture, were used in some pediatric chronic pain studies, and how were they applied?",
+   "acupuncture_for_pediatric_chronic_pain_a_systematic_review_pmc11662737.txt"
+  ],
+  [
+   "What were the main limitations identified in the clinical evidence supporting acupuncture for pediatric chronic pain, as reported in recent systematic analysis?",
+   "acupuncture_for_pediatric_chronic_pain_a_systematic_review_pmc11662737.txt"
+  ],
+  [
+   "What was the average adherence rate reported for non-pharmacological interventions in pediatric chronic pain management, and which factors contributed to high adherence?",
+   "effectiveness_of_non_pharmacological_interventions_in_the_ma_pmc11674135.txt"
+  ],
+  [
+   "Which non-pharmacological interventions for pediatric chronic pain were found to significantly reduce pain intensity, and what were the reported effect sizes or percentage reductions?",
+   "effectiveness_of_non_pharmacological_interventions_in_the_ma_pmc11674135.txt"
+  ],
+  [
+   "What percentage of infants in a Brazilian NICU had their pain documented during hospitalization, and was a validated pain scale used for assessment?",
+   "pain_management_in_hospitalized_infants_recommendations_for_pmc11726822.txt"
+  ],
+  [
+   "Which non-pharmacological interventions for neonatal pain relief were most commonly documented in a Brazilian NICU, and which professionals were involved in their documentation or prescription?",
+   "pain_management_in_hospitalized_infants_recommendations_for_pmc11726822.txt"
+  ],
+  [
+   "What was the association between prenatal care and the use of breastfeeding encouragement as a non-pharmacological intervention for pain management in hospitalized infants?",
+   "pain_management_in_hospitalized_infants_recommendations_for_pmc11726822.txt"
+  ],
+  [
+   "How frequently were infants in a Brazilian NICU reassessed for pain after an intervention, according to documented records?",
+   "pain_management_in_hospitalized_infants_recommendations_for_pmc11726822.txt"
+  ],
+  [
+   "What types of painful procedures were most commonly performed on infants in a Brazilian NICU, and what was the maximum number of arterial punctures documented per infant during hospitalization?",
+   "pain_management_in_hospitalized_infants_recommendations_for_pmc11726822.txt"
+  ],
+  [
+   "What specific preoperative analgesics have been found to lower postoperative pain scores in children undergoing dental extractions under general anaesthesia?",
+   "pharmacological_postoperative_pain_management_for_paediatric_pmc11753856.txt"
+  ],
+  [
+   "Which validated pain assessment tools are recommended for use in children of different age ranges following dental extractions under general anaesthesia?",
+   "pharmacological_postoperative_pain_management_for_paediatric_pmc11753856.txt"
+  ],
+  [
+   "What is the reported efficacy of intraoperative infiltration of lignocaine for postoperative pain relief in paediatric dental extractions under general anaesthesia?",
+   "pharmacological_postoperative_pain_management_for_paediatric_pmc11753856.txt"
+  ],
+  [
+   "What is the main limitation preventing the development of a clinical guideline for pharmacological postoperative pain management in paediatric dental extractions under general anaesthesia?",
+   "pharmacological_postoperative_pain_management_for_paediatric_pmc11753856.txt"
+  ],
+  [
+   "What is the recommended starting dose and infusion rate of morphine for neonates with hypoxic-ischemic encephalopathy undergoing therapeutic hypothermia, based on pharmacokinetic studies?",
+   "sedation_and_pain_management_in_neonates_undergoing_therapeu_pmc11854431.txt"
+  ],
+  [
+   "Which non-pharmacologic interventions have been shown to reduce procedural pain in neonates undergoing therapeutic hypothermia for hypoxic-ischemic encephalopathy?",
+   "sedation_and_pain_management_in_neonates_undergoing_therapeu_pmc11854431.txt"
+  ],
+  [
+   "What effect does the use of dexmedetomidine have on heart rate and perfusion in neonates with hypoxic-ischemic encephalopathy undergoing therapeutic hypothermia, compared to fentanyl?",
+   "sedation_and_pain_management_in_neonates_undergoing_therapeu_pmc11854431.txt"
+  ],
+  [
+   "What are the findings regarding the safety and impact on opioid use of intravenous clonidine for sedation in neonates during therapeutic hypothermia?",
+   "sedation_and_pain_management_in_neonates_undergoing_therapeu_pmc11854431.txt"
+  ],
+  [
+   "How does the provision of enteral nutrition during therapeutic hypothermia affect the incidence of necrotizing enterocolitis and feeding outcomes in term and near-term neonates with hypoxic-ischemic encephalopathy?",
+   "sedation_and_pain_management_in_neonates_undergoing_therapeu_pmc11854431.txt"
+  ],
+  [
+   "What inclusion criteria were used for selecting randomized controlled trials evaluating auditory interventions for pain management in premature infants undergoing blood sampling?",
+   "effect_of_auditory_interventions_on_pain_in_premature_infant_pmc11918858.txt"
+  ],
+  [
+   "What was the overall risk of bias and publication bias among the randomized controlled trials included in the evaluation of auditory interventions for pain in premature infants?",
+   "effect_of_auditory_interventions_on_pain_in_premature_infant_pmc11918858.txt"
+  ],
+  [
+   "What recommendation is made regarding the use of auditory interventions alone versus in combination with other pain management methods for premature infants undergoing painful procedures?",
+   "effect_of_auditory_interventions_on_pain_in_premature_infant_pmc11918858.txt"
+  ],
+  [
+   "What neurosurgical procedure was most commonly used for chronic and end-of-life pain in pediatric patients, and what percentage of studies reported its use?",
+   "neurosurgical_management_for_chronic_and_end_of_life_pain_in_pmc11983359.txt"
+  ],
+  [
+   "For pediatric neuropathic pain syndromes, which neurosurgical modality demonstrated the best efficacy according to reported outcomes?",
+   "neurosurgical_management_for_chronic_and_end_of_life_pain_in_pmc11983359.txt"
+  ],
+  [
+   "What were the most frequently reported complications associated with intrathecal pump use in children with chronic pain?",
+   "neurosurgical_management_for_chronic_and_end_of_life_pain_in_pmc11983359.txt"
+  ],
+  [
+   "What recommendation is made regarding the inclusion of neurosurgical treatments in guidelines for escalating chronic and end-of-life pain management in pediatric patients?",
+   "neurosurgical_management_for_chronic_and_end_of_life_pain_in_pmc11983359.txt"
+  ],
+  [
+   "What percentage of studies on extended reality (XR) for pediatric pain management assessed the feasibility of virtual reality interventions, and what were the main findings regarding feasibility?",
+   "extended_reality_xr_in_pediatric_acute_and_chronic_pain_syst_pmc12012403.txt"
+  ],
+  [
+   "How many studies on XR for pediatric pain management focused on chronic pain, and what types of chronic pain were represented in these studies?",
+   "extended_reality_xr_in_pediatric_acute_and_chronic_pain_syst_pmc12012403.txt"
+  ],
+  [
+   "What was the most common reason for excluding studies from a systematic review of XR interventions for pediatric pain?",
+   "extended_reality_xr_in_pediatric_acute_and_chronic_pain_syst_pmc12012403.txt"
+  ],
+  [
+   "What were the main sources of risk of bias identified in randomized controlled trials of XR interventions for pediatric pain, and how many studies were rated as low, moderate, or high risk of bias?",
+   "extended_reality_xr_in_pediatric_acute_and_chronic_pain_syst_pmc12012403.txt"
+  ],
+  [
+   "Which outcome domain in XR research for pediatric pain had the highest number of distinct measures used, and how many distinct measures were identified for that domain?",
+   "extended_reality_xr_in_pediatric_acute_and_chronic_pain_syst_pmc12012403.txt"
+  ],
+  [
+   "What consensus recommendations were made regarding the frequency and method of pain assessment in preterm infants with necrotizing enterocolitis (NEC)?",
+   "pain_management_in_preterm_infants_with_necrotizing_enteroco_pmc12078406.txt"
+  ],
+  [
+   "Which pharmacological agents were recommended for pre-emptive analgesic therapy in infants with NEC stage II or higher, and what considerations were discussed regarding their use?",
+   "pain_management_in_preterm_infants_with_necrotizing_enteroco_pmc12078406.txt"
+  ],
+  [
+   "What non-pharmacological pain management strategies were recommended for infants with NEC, and what limitations or considerations were noted for their use?",
+   "pain_management_in_preterm_infants_with_necrotizing_enteroco_pmc12078406.txt"
+  ],
+  [
+   "What challenges were identified in selecting an appropriate pain assessment scale for infants with NEC, and which scales were discussed as options?",
+   "pain_management_in_preterm_infants_with_necrotizing_enteroco_pmc12078406.txt"
+  ],
+  [
+   "What stepwise approach was recommended if initial analgesic therapy is inadequate for pain management in infants with NEC, including the role of sedatives?",
+   "pain_management_in_preterm_infants_with_necrotizing_enteroco_pmc12078406.txt"
+  ],
+  [
+   "What were the top three most effective non-pharmacological interventions for neonatal pain management during heel stick procedures, according to SUCRA rankings?",
+   "a_bayesian_network_meta_analysis_of_non_pharmacological_inte_pmc12137100.txt"
+  ],
+  [
+   "What was the mean difference in Neonatal Infant Pain Scale (NIPS) scores between breast milk and control groups for neonatal pain relief?",
+   "a_bayesian_network_meta_analysis_of_non_pharmacological_inte_pmc12137100.txt"
+  ],
+  [
+   "Which non-pharmacological intervention for neonatal pain management was found to be ineffective compared to control in both pairwise and network meta-analyses?",
+   "a_bayesian_network_meta_analysis_of_non_pharmacological_inte_pmc12137100.txt"
+  ],
+  [
+   "What statistical methods were used to assess heterogeneity and consistency in the network meta-analysis of non-pharmacological interventions for neonatal pain?",
+   "a_bayesian_network_meta_analysis_of_non_pharmacological_inte_pmc12137100.txt"
+  ],
+  [
+   "What recommendation is made regarding the interpretation of the effectiveness rankings of non-pharmacological interventions for neonatal pain management, given the observed heterogeneity?",
+   "a_bayesian_network_meta_analysis_of_non_pharmacological_inte_pmc12137100.txt"
+  ],
+  [
+   "What was the effect size and statistical significance of virtual reality interventions on preoperative anxiety in pediatric surgical patients?",
+   "effects_of_virtual_reality_on_pain_anxiety_and_delirium_in_p_pmc12152094.txt"
+  ],
+  [
+   "Which perioperative phases showed a statistically significant reduction in anxiety due to virtual reality interventions among children undergoing surgery?",
+   "effects_of_virtual_reality_on_pain_anxiety_and_delirium_in_p_pmc12152094.txt"
+  ],
+  [
+   "What practical recommendations are given for implementing virtual reality interventions to reduce anxiety in pediatric surgical settings?",
+   "effects_of_virtual_reality_on_pain_anxiety_and_delirium_in_p_pmc12152094.txt"
+  ],
+  [
+   "What were the main clinical outcomes measured before and after an 8-week multimodal physiotherapy intervention in children and adolescents with chronic pain, and which of these showed statistically and clinically significant improvement?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "How does the Pediatric Pain Screening Tool (PPST) stratify pediatric patients with chronic pain into low, medium, and high risk, and what are the score thresholds for each category?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What specific recommendations are provided for tailoring multimodal physiotherapy interventions according to low, moderate, and high risk levels as determined by the PPST in pediatric chronic pain management?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What was the reported effect size (Cohen's d) for the reduction in pain intensity at rest following the multimodal physiotherapy intervention in the high-risk group of children with chronic pain?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What strategies were included in the multimodal physiotherapy intervention program for children with chronic pain, and how were these adapted across the three phases of treatment?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What specific association was found between alexithymia symptoms and pain characteristics such as pain bother, interference, and intensity in children and adolescents with chronic pain?",
+   "the_association_between_alexithymia_interoception_and_pain_i_pmc12551025.txt"
+  ],
+  [
+   "Which validated self-report questionnaires were most commonly used to assess alexithymia in pediatric chronic pain populations, and what are their key features?",
+   "the_association_between_alexithymia_interoception_and_pain_i_pmc12551025.txt"
+  ],
+  [
+   "How many studies were identified that assessed interoception in children with chronic pain, and what was the main finding regarding interoceptive sensibility in these populations?",
+   "the_association_between_alexithymia_interoception_and_pain_i_pmc12551025.txt"
+  ],
+  [
+   "What were the main limitations in the quality of evidence and reporting among studies examining alexithymia and interoception in pediatric chronic pain populations?",
+   "the_association_between_alexithymia_interoception_and_pain_i_pmc12551025.txt"
+  ],
+  [
+   "What recommendations are made regarding future research directions for understanding the role of interoception and alexithymia in pediatric chronic pain?",
+   "the_association_between_alexithymia_interoception_and_pain_i_pmc12551025.txt"
+  ],
+  [
+   "What proportion of studies on pain in children with cerebral palsy included in recent evidence syntheses were systematic reviews, and how many were randomized controlled trials?",
+   "evidence_based_classification_assessment_and_management_of_p_pmc12563384.txt"
+  ],
+  [
+   "Which five pain assessment tools have been directly validated for use in children with cerebral palsy?",
+   "evidence_based_classification_assessment_and_management_of_p_pmc12563384.txt"
+  ],
+  [
+   "What are the most frequently reported types of pain in children with cerebral palsy, and how are they classified according to ICD-11?",
+   "evidence_based_classification_assessment_and_management_of_p_pmc12563384.txt"
+  ],
+  [
+   "What recommendations are made regarding the integration of family perspectives and interdisciplinary approaches in the management of pain in children with cerebral palsy?",
+   "evidence_based_classification_assessment_and_management_of_p_pmc12563384.txt"
+  ],
+  [
+   "What evidence exists for the effectiveness of pharmacological interventions such as intrathecal baclofen and botulinum toxin in managing pain associated with hypertonia in children with cerebral palsy?",
+   "evidence_based_classification_assessment_and_management_of_p_pmc12563384.txt"
+  ],
+  [
+   "What is the reported range of chronic pain prevalence among children and young people who have survived cancer?",
+   "understanding_pain_and_quality_of_life_in_paediatric_cancer_pmc12564031.txt"
+  ],
+  [
+   "How does the prevalence of pain in female paediatric cancer survivors compare to that in male survivors?",
+   "understanding_pain_and_quality_of_life_in_paediatric_cancer_pmc12564031.txt"
+  ],
+  [
+   "What recommendation is made regarding the timing and tools for routine pain assessment in paediatric cancer survivors?",
+   "understanding_pain_and_quality_of_life_in_paediatric_cancer_pmc12564031.txt"
+  ],
+  [
+   "Which delivery formats for pain neuroscience education in pediatric chronic pain were found to be feasible and engaging, and what additional strategies were suggested to enhance effectiveness?",
+   "pain_neuroscience_education_in_children_and_adolescents_with_pmc12564171.txt"
+  ],
+  [
+   "What were the main effects of pain neuroscience education on pain-related knowledge, pain intensity, and emotional variables such as anxiety and catastrophizing in children and adolescents with chronic pain?",
+   "pain_neuroscience_education_in_children_and_adolescents_with_pmc12564171.txt"
+  ],
+  [
+   "How did the inclusion of parents or caregivers in pain neuroscience education interventions impact clinical outcomes for pediatric chronic pain?",
+   "pain_neuroscience_education_in_children_and_adolescents_with_pmc12564171.txt"
+  ],
+  [
+   "What are the reported endocrinal changes in cortisol and oxytocin levels in neonates experiencing pain, and how does pain management affect these hormones?",
+   "neonatal_pain_management_is_there_an_endocrinal_response_pmc12606614.txt"
+  ],
+  [
+   "What was the pooled standardized mean difference (SMD) for pain reduction in children aged 0–12 years receiving music intervention during vaccination compared to routine care, and what was the level of heterogeneity?",
+   "music_intervention_alleviates_pain_and_distress_in_children_pmc12695783.txt"
+  ],
+  [
+   "Which validated scales were used to measure pain and distress in children during vaccination when assessing the effects of music intervention?",
+   "music_intervention_alleviates_pain_and_distress_in_children_pmc12695783.txt"
+  ],
+  [
+   "What sensitivity analysis was performed to assess the robustness of the findings regarding music intervention's effect on vaccination pain, and what was the impact of excluding studies with data extracted from figures?",
+   "music_intervention_alleviates_pain_and_distress_in_children_pmc12695783.txt"
+  ],
+  [
+   "What recommendations are made for integrating music intervention into pediatric vaccination protocols in clinical practice settings?",
+   "music_intervention_alleviates_pain_and_distress_in_children_pmc12695783.txt"
+  ],
+  [
+   "What were the main sources of risk of bias identified in randomized controlled trials evaluating music intervention for pediatric vaccination pain and distress?",
+   "music_intervention_alleviates_pain_and_distress_in_children_pmc12695783.txt"
+  ],
+  [
+   "What was the mean difference in crying duration between sucrose or glucose and breast milk or expressed breast milk for pain control during heel lancing and venipuncture in preterm infants?",
+   "sucrose_or_glucose_compared_to_breast_milk_for_pain_control_pmc12716988.txt"
+  ],
+  [
+   "What was the certainty of evidence according to GRADE for the outcome of crying duration when comparing sucrose or glucose to breast milk or expressed breast milk in preterm infants?",
+   "sucrose_or_glucose_compared_to_breast_milk_for_pain_control_pmc12716988.txt"
+  ],
+  [
+   "Were there any significant differences in heart rate changes between sucrose or glucose and breast milk or expressed breast milk during painful procedures in preterm infants?",
+   "sucrose_or_glucose_compared_to_breast_milk_for_pain_control_pmc12716988.txt"
+  ],
+  [
+   "What were the reported adverse events associated with sucrose or glucose compared to breast milk or expressed breast milk in preterm infants during heel lancing and venipuncture?",
+   "sucrose_or_glucose_compared_to_breast_milk_for_pain_control_pmc12716988.txt"
+  ],
+  [
+   "What percentage of survey items in the Breakthrough Pain Assessment Questionnaire-Self Report (BTPAQ-SR) reached expert consensus for both importance and frequency in the international e-Delphi study on breakthrough pain in children and young people?",
+   "establishing_consensus_on_the_breakthrough_pain_assessment_q_pmc12732157.txt"
+  ],
+  [
+   "Which specific items in the BTPAQ-SR failed to reach the consensus threshold for both importance and frequency among healthcare professionals assessing breakthrough pain in paediatric populations?",
+   "establishing_consensus_on_the_breakthrough_pain_assessment_q_pmc12732157.txt"
+  ],
+  [
+   "What were the main concerns raised by experts regarding the diagnostic algorithm for breakthrough pain included in the BTPAQ-SR for children and young people with life-limiting and life-threatening conditions?",
+   "establishing_consensus_on_the_breakthrough_pain_assessment_q_pmc12732157.txt"
+  ],
+  [
+   "What are the next planned steps for the development and validation of the BTPAQ-SR following the consensus findings from the e-Delphi process in paediatric breakthrough pain assessment?",
+   "establishing_consensus_on_the_breakthrough_pain_assessment_q_pmc12732157.txt"
+  ],
+  [
+   "What was the standardized mean difference (SMD) and confidence interval for the effect of skin-to-skin contact compared to standard care in reducing procedural pain in newborns?",
+   "impact_of_skin_to_skin_contact_on_acute_procedural_pain_in_n_pmc12744622.txt"
+  ],
+  [
+   "How did skin-to-skin contact compare to breastfeeding in terms of efficacy for procedural pain relief in neonates, and what was the reported effect size?",
+   "impact_of_skin_to_skin_contact_on_acute_procedural_pain_in_n_pmc12744622.txt"
+  ],
+  [
+   "What were the main sources of heterogeneity identified in studies comparing skin-to-skin contact to standard care for neonatal procedural pain?",
+   "impact_of_skin_to_skin_contact_on_acute_procedural_pain_in_n_pmc12744622.txt"
+  ],
+  [
+   "Which validated neonatal pain assessment scales were used to measure outcomes in trials evaluating skin-to-skin contact for procedural pain?",
+   "impact_of_skin_to_skin_contact_on_acute_procedural_pain_in_n_pmc12744622.txt"
+  ],
+  [
+   "What practical recommendations are given for implementing skin-to-skin contact as a pain management strategy in neonatal intensive care units and delivery rooms?",
+   "impact_of_skin_to_skin_contact_on_acute_procedural_pain_in_n_pmc12744622.txt"
+  ],
+  [
+   "What specific role do nursing professionals have in the implementation and administration of non-pharmacological pain relief methods for children?",
+   "effectiveness_of_non_pharmacological_methods_in_reducing_pai_pmc12808490.txt"
+  ],
+  [
+   "What were the findings regarding the effectiveness of lavender inhalation in reducing pain for pediatric burn patients during dressing changes?",
+   "effectiveness_of_non_pharmacological_methods_in_reducing_pai_pmc12808490.txt"
+  ],
+  [
+   "How did chewing gum affect pain levels in children undergoing intravenous cannulation, according to nurse and self-reported pain scores?",
+   "effectiveness_of_non_pharmacological_methods_in_reducing_pai_pmc12808490.txt"
+  ],
+  [
+   "What were the most effective psychosensory interventions for reducing both self-reported and observer-reported pain and fear in children undergoing invasive medical procedures in pediatric emergency departments?",
+   "efficacy_of_psychosensory_interventions_for_the_management_o_pmc12819612.txt"
+  ],
+  [
+   "Which psychosensory intervention category was found to be most effective in reducing post-procedural heart rate and blood pressure in children in pediatric emergency settings?",
+   "efficacy_of_psychosensory_interventions_for_the_management_o_pmc12819612.txt"
+  ],
+  [
+   "What is the recommended threshold score on the CRIES scale that indicates the need for pharmacological analgesia in newborns?",
+   "procedural_pain_and_situational_anxiety_in_pediatric_patient_pmc12821699.txt"
+  ],
+  [
+   "How does the Modified Yale Preoperative Anxiety Scale (m-YPAS) assess preoperative anxiety in children, and what score is considered indicative of anxiety?",
+   "procedural_pain_and_situational_anxiety_in_pediatric_patient_pmc12821699.txt"
+  ],
+  [
+   "What specific comorbidities in children require caution when using paracetamol for fever and pain management, and what risks are associated with these conditions?",
+   "efficacy_and_safety_of_paracetamol_and_nsaids_for_fever_and_pmc12839990.txt"
+  ],
+  [
+   "Which chronic pediatric conditions are considered contraindications or high-risk situations for NSAID use due to gastrointestinal, renal, or coagulation complications?",
+   "efficacy_and_safety_of_paracetamol_and_nsaids_for_fever_and_pmc12839990.txt"
+  ],
+  [
+   "What is the recommendation regarding the combined or alternating use of paracetamol and NSAIDs for fever and pain management in children, and in which situations is combination therapy considered appropriate?",
+   "efficacy_and_safety_of_paracetamol_and_nsaids_for_fever_and_pmc12839990.txt"
+  ],
+  [
+   "What evidence is reported about the comparative efficacy and onset of action between paracetamol and ibuprofen for treating fever and pain in children?",
+   "efficacy_and_safety_of_paracetamol_and_nsaids_for_fever_and_pmc12839990.txt"
+  ],
+  [
+   "What are the main infection-related concerns associated with NSAID use in children with acute bacterial or viral infections, and how does this influence the choice of antipyretic?",
+   "efficacy_and_safety_of_paracetamol_and_nsaids_for_fever_and_pmc12839990.txt"
+  ],
+  [
+   "What are the main differences in the pharmacokinetics and anatomical considerations for neuraxial blocks between pediatric and adult patients, and how do these affect the choice of technique?",
+   "acute_postoperative_pain_control_in_pediatric_patients_a_sco_pmc12887120.txt"
+  ],
+  [
+   "Which specific probiotic strains were found to be most effective for improving symptoms in children with functional abdominal pain disorders, and which strain was found to be consistently ineffective?",
+   "comparative_efficacy_of_probiotic_prebiotic_and_synbiotic_in_pmc13008698.txt"
+  ],
+  [
+   "What was the effect of prebiotic and synbiotic interventions compared to placebo on global improvement, pain resolution, pain severity, and pain frequency in pediatric functional abdominal pain disorders?",
+   "comparative_efficacy_of_probiotic_prebiotic_and_synbiotic_in_pmc13008698.txt"
+  ],
+  [
+   "Did the efficacy of probiotic interventions for pediatric functional abdominal pain disorders vary significantly according to dose, treatment duration, strain composition (single vs. multi-strain), country, or mean participant age?",
+   "comparative_efficacy_of_probiotic_prebiotic_and_synbiotic_in_pmc13008698.txt"
+  ],
+  [
+   "What were the primary clinical outcomes used to assess the efficacy of probiotic, prebiotic, and synbiotic interventions in children with functional abdominal pain disorders?",
+   "comparative_efficacy_of_probiotic_prebiotic_and_synbiotic_in_pmc13008698.txt"
+  ],
+  [
+   "What is the recommended minimal effective dose of dexamethasone for postoperative pain management in children to minimize complications?",
+   "postoperative_pain_management_in_children_pmc13046522.txt"
+  ],
+  [
+   "What is the reported prevalence of chronic postsurgical pain (CPSP) in pediatric patients, and after which types of surgery is it most common?",
+   "postoperative_pain_management_in_children_pmc13046522.txt"
+  ],
+  [
+   "What is the maximum recommended duration for perineural catheter use in pediatric regional anesthesia to minimize infection risk?",
+   "postoperative_pain_management_in_children_pmc13046522.txt"
+  ],
+  [
+   "What were the most common limitations in study quality identified when assessing randomized controlled trials of virtual reality interventions for pediatric pain using the CONSORT 2025 checklist?",
+   "the_analgesic_effect_of_extended_reality_xr_on_acute_and_pos_pmc13054109.txt"
+  ],
+  [
+   "What was the standardized mean difference (SMD) and confidence interval for pain intensity when comparing exercise-based interventions to no intervention or usual care in children and adolescents with nonspecific chronic low back pain?",
+   "efficacy_of_exercise_based_interventions_for_pain_intensity_pmc13062903.txt"
+  ],
+  [
+   "What was the overall certainty of evidence for the effect of exercise-based interventions on pain intensity in pediatric nonspecific chronic low back pain, as assessed by the GRADE approach?",
+   "efficacy_of_exercise_based_interventions_for_pain_intensity_pmc13062903.txt"
+  ],
+  [
+   "What types of adjunctive therapies were combined with exercise therapy in the studies evaluating combined interventions for nonspecific chronic low back pain in children and adolescents?",
+   "efficacy_of_exercise_based_interventions_for_pain_intensity_pmc13062903.txt"
+  ],
+  [
+   "What were the main limitations identified in the evidence base for exercise-based interventions in children and adolescents with nonspecific chronic low back pain?",
+   "efficacy_of_exercise_based_interventions_for_pain_intensity_pmc13062903.txt"
+  ],
+  [
+   "What are the reported intraclass correlation coefficients (ICC) for the FLACC and NCCPC-PV pain assessment tools when used in non-verbal children with neurocognitive impairment?",
+   "pain_assessment_in_non_verbal_children_with_neurocognitive_i_pmc13076330.txt"
+  ],
+  [
+   "Which pain assessment tool is recommended for children with severe cognitive impairment due to its high sensitivity, and what is the cutoff score indicating clinically significant pain?",
+   "pain_assessment_in_non_verbal_children_with_neurocognitive_i_pmc13076330.txt"
+  ],
+  [
+   "What are the main limitations of the NCCPC-PV tool that affect its feasibility for routine clinical use in non-verbal children with neurocognitive impairment?",
+   "pain_assessment_in_non_verbal_children_with_neurocognitive_i_pmc13076330.txt"
+  ],
+  [
+   "What is the recommendation regarding the use of self-report pain assessment tools in children with borderline, mild, or moderate cognitive impairment?",
+   "pain_assessment_in_non_verbal_children_with_neurocognitive_i_pmc13076330.txt"
+  ],
+  [
+   "What are the main non-pharmacological interventions discussed as adjuncts to pain management in pediatric oncology, and what evidence exists for their effectiveness?",
+   "chronic_cancer_related_pain_in_children_a_narrative_review_o_pmc13204936.txt"
+  ],
+  [
+   "What difficulties are identified in the assessment of chronic pain in children with cancer, particularly regarding age and communication barriers?",
+   "chronic_cancer_related_pain_in_children_a_narrative_review_o_pmc13204936.txt"
+  ],
+  [
+   "What recommendations are made regarding the integration of pediatric palliative care and multidisciplinary teams in the management of chronic cancer-related pain in children?",
+   "chronic_cancer_related_pain_in_children_a_narrative_review_o_pmc13204936.txt"
+  ],
+  [
+   "Which validated pain assessment scales are most frequently used by nursing staff to evaluate neonatal pain during clinical procedures involving sucrose or breast milk?",
+   "effectiveness_of_sucrose_versus_breast_milk_as_non_pharmacol_pmc13205099.txt"
+  ],
+  [
+   "How does combining sucrose or breast milk with other non-pharmacological interventions, such as kangaroo care or non-nutritive sucking, affect analgesic outcomes in neonates?",
+   "effectiveness_of_sucrose_versus_breast_milk_as_non_pharmacol_pmc13205099.txt"
+  ],
+  [
+   "What are the main methodological limitations identified in recent randomized controlled trials comparing sucrose and breast milk for neonatal pain management?",
+   "effectiveness_of_sucrose_versus_breast_milk_as_non_pharmacol_pmc13205099.txt"
+  ],
+  [
+   "What is the reported incidence rate of chronic postsurgical pain (CPSP) after pediatric spine fusion surgery, and what pain score threshold and time frame define CPSP in this context?",
+   "an_update_on_pain_management_in_pediatric_spine_surgery_pmc13222912.txt"
+  ],
+  [
+   "What is the recommended approach regarding preoperative opioid use in pediatric patients scheduled for spinal fusion, and what are the associated risks if opioids are used preoperatively?",
+   "an_update_on_pain_management_in_pediatric_spine_surgery_pmc13222912.txt"
+  ],
+  [
+   "How does preoperative psychological readiness, including factors like anxiety and pain catastrophizing, impact postoperative pain outcomes in children undergoing spine surgery, and what interventions are recommended to address these factors?",
+   "an_update_on_pain_management_in_pediatric_spine_surgery_pmc13222912.txt"
+  ],
+  [
+   "What are the findings regarding the use of intravenous ketorolac and oral gabapentin in the postoperative period for pediatric spine surgery in terms of pain control and opioid consumption?",
+   "an_update_on_pain_management_in_pediatric_spine_surgery_pmc13222912.txt"
+  ],
+  [
+   "What are some autism-informed adaptations recommended for group-based psychological interventions in Intensive Interdisciplinary Pediatric Pain Treatment (IIPT) programs for autistic youth with chronic pain?",
+   "group_based_psychological_interventions_for_autistic_youth_w_pmc13226407.txt"
+  ],
+  [
+   "What clinical characteristics are commonly observed among autistic adolescents enrolled in Intensive Interdisciplinary Pediatric Pain Treatment (IIPT) programs?",
+   "group_based_psychological_interventions_for_autistic_youth_w_pmc13226407.txt"
+  ],
+  [
+   "What are the potential risks or challenges associated with group-based pain interventions for autistic youth, and how can these be mitigated?",
+   "group_based_psychological_interventions_for_autistic_youth_w_pmc13226407.txt"
+  ],
+  [
+   "How do group-based mechanisms used in autism interventions, such as visual supports and predictable routines, align with established pediatric chronic pain treatment targets?",
+   "group_based_psychological_interventions_for_autistic_youth_w_pmc13226407.txt"
+  ],
+  [
+   "What staffing and training recommendations are provided for clinicians facilitating group-based pain psychology services for autistic youth in IIPTs?",
+   "group_based_psychological_interventions_for_autistic_youth_w_pmc13226407.txt"
+  ],
+  [
+   "What was the overall finding regarding the difference in analgesic efficacy between expressed breast milk and sweet solutions for neonatal procedural pain at 1 minute post-procedure?",
+   "efficacy_of_expressed_breast_milk_versus_sweet_solutions_for_pmc13406287.txt"
+  ],
+  [
+   "Which neonatal pain assessment scales were most commonly used to measure procedural pain in studies comparing expressed breast milk and sweet solutions?",
+   "efficacy_of_expressed_breast_milk_versus_sweet_solutions_for_pmc13406287.txt"
+  ],
+  [
+   "How did the certainty of evidence, as assessed by the GRADE approach, differ between pain outcomes measured during the procedure, at 1 minute, and at 2 minutes post-procedure when comparing expressed breast milk and sweet solutions?",
+   "efficacy_of_expressed_breast_milk_versus_sweet_solutions_for_pmc13406287.txt"
+  ],
+  [
+   "What is the recommended intravenous dosing range for hydromorphone in children older than 6 months and weighing more than 6 kg?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What evidence exists regarding the use of intranasal hydromorphone for acute pain management in pediatric emergency settings, including onset and duration of analgesia?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "How does the risk of pruritus compare between hydromorphone and morphine in pediatric patients receiving patient-controlled analgesia?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What are the main pharmacokinetic differences between immediate-release and extended-release hydromorphone formulations, and how do these affect their clinical use in pediatric patients?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What findings have been reported regarding the use of hydromorphone as an alternative to fentanyl for prolonged analgosedation in the pediatric intensive care unit?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What are the two most widely used and highly recognized multidimensional pain assessment tools for evaluating acute procedural pain in neonatal intensive care units, and what are their reported psychometric properties?",
+   "neonatal_pain_assessment_and_non_pharmacological_analgesia_a_pmc13422498.txt"
+  ],
+  [
+   "Which non-pharmacological interventions are most strongly supported by evidence for reducing procedural pain in neonates, and how does combining interventions affect analgesic outcomes?",
+   "neonatal_pain_assessment_and_non_pharmacological_analgesia_a_pmc13422498.txt"
+  ],
+  [
+   "What are the main limitations currently preventing artificial intelligence-based facial expression analysis from being used as a routine bedside tool for neonatal pain assessment?",
+   "neonatal_pain_assessment_and_non_pharmacological_analgesia_a_pmc13422498.txt"
+  ],
+  [
+   "What recommendations are made for future research priorities in neonatal pain management, particularly regarding repeated and prolonged pain and the use of digital assessment systems?",
+   "neonatal_pain_assessment_and_non_pharmacological_analgesia_a_pmc13422498.txt"
+  ],
+  [
+   "What was the standardized mean difference (SMD) for self-reported pain reduction when using virtual reality as a distraction during needle-related procedures in pediatric oncology patients?",
+   "virtual_reality_for_reducing_pain_anxiety_and_distress_in_ch_pmc13495783.txt"
+  ],
+  [
+   "Which outcome measures showed significant reductions across child, parent, and nurse reports when virtual reality was used during needle-related procedures in children and adolescents with cancer?",
+   "virtual_reality_for_reducing_pain_anxiety_and_distress_in_ch_pmc13495783.txt"
+  ],
+  [
+   "What adverse effects, if any, were reported in pediatric oncology patients using virtual reality for needle-related procedures, and how frequent were they?",
+   "virtual_reality_for_reducing_pain_anxiety_and_distress_in_ch_pmc13495783.txt"
+  ],
+  [
+   "What was the effect of virtual reality on procedure duration for needle-related procedures in children and adolescents with cancer, and was this effect statistically significant?",
+   "virtual_reality_for_reducing_pain_anxiety_and_distress_in_ch_pmc13495783.txt"
+  ],
+  [
+   "Which parent-led and non-pharmacological interventions are supported by moderate- or high-certainty evidence for reducing procedural pain during neonatal blood sampling?",
+   "pain_management_during_neonatal_blood_sampling_an_overview_o_pmc13551344.txt"
+  ],
+  [
+   "What adverse effects, if any, were reported for sucrose administration during neonatal blood sampling, and how frequently did they occur?",
+   "pain_management_during_neonatal_blood_sampling_an_overview_o_pmc13551344.txt"
+  ],
+  [
+   "What methodological tool was used to assess the quality of systematic reviews included in the synthesis of pain management strategies for neonatal blood sampling?",
+   "pain_management_during_neonatal_blood_sampling_an_overview_o_pmc13551344.txt"
+  ],
+  [
+   "What is the recommendation regarding the use of non-pharmacological parent-led interventions such as skin-to-skin contact and breastfeeding for neonatal procedural pain management during blood sampling?",
+   "pain_management_during_neonatal_blood_sampling_an_overview_o_pmc13551344.txt"
+  ],
+  [
+   "What was the most extensively utilized tool for assessing nurses' knowledge and attitudes toward pediatric pain assessment and management in studies published between 2015 and 2025?",
+   "nurses_knowledge_and_attitudes_toward_pediatric_pain_assessm_pmc13558134.txt"
+  ],
+  [
+   "How many full-text studies met the inclusion criteria for a scoping review of nurses' knowledge and attitudes toward pediatric pain assessment and management from 2015 to 2025?",
+   "nurses_knowledge_and_attitudes_toward_pediatric_pain_assessm_pmc13558134.txt"
+  ],
+  [
+   "What were the main areas where nurses demonstrated the greatest knowledge gaps and inadequate attitudes regarding pediatric pain assessment and management?",
+   "nurses_knowledge_and_attitudes_toward_pediatric_pain_assessm_pmc13558134.txt"
+  ],
+  [
+   "What recommendations are made for nursing education to improve nurses' knowledge and attitudes toward pediatric pain assessment and management?",
+   "nurses_knowledge_and_attitudes_toward_pediatric_pain_assessm_pmc13558134.txt"
+  ],
+  [
+   "Which countries were represented in cross-sectional studies on nurses' knowledge and attitudes toward pediatric pain assessment and management published between 2015 and 2025?",
+   "nurses_knowledge_and_attitudes_toward_pediatric_pain_assessm_pmc13558134.txt"
+  ],
+  [
+   "What was the effect of Lactobacillus reuteri DSM 17938 on pain severity at the end of follow-up in children with functional abdominal pain disorders, and what was the standardized mean difference and confidence interval?",
+   "efficacy_and_safety_of_lactobacillus_reuteri_dsm_17938_in_pe_pmc13567511.txt"
+  ],
+  [
+   "What was the certainty of evidence, according to GRADE, for the primary outcomes of pain severity and pain frequency when assessing Lactobacillus reuteri DSM 17938 in children with functional abdominal pain disorders?",
+   "efficacy_and_safety_of_lactobacillus_reuteri_dsm_17938_in_pe_pmc13567511.txt"
+  ],
+  [
+   "Were any adverse events reported in children receiving Lactobacillus reuteri DSM 17938 for functional abdominal pain disorders, and how was the safety data characterized?",
+   "efficacy_and_safety_of_lactobacillus_reuteri_dsm_17938_in_pe_pmc13567511.txt"
+  ],
+  [
+   "Did any of the randomized controlled trials evaluating Lactobacillus reuteri DSM 17938 for pediatric functional abdominal pain disorders assess quality of life as an outcome?",
+   "efficacy_and_safety_of_lactobacillus_reuteri_dsm_17938_in_pe_pmc13567511.txt"
+  ],
+  [
+   "What prognostic factors have been identified as increasing the risk of chronic functional abdominal pain in children?",
+   "identifying_prognostic_factors_implicated_in_chronic_functio_pmc13568790.txt"
+  ],
+  [
+   "What was the range of follow-up durations in prospective cohort studies assessing chronic functional abdominal pain in children?",
+   "identifying_prognostic_factors_implicated_in_chronic_functio_pmc13568790.txt"
+  ],
+  [
+   "How does later age of onset of abdominal pain in children relate to the persistence of chronic pain or development of additional functional gastrointestinal disorders?",
+   "identifying_prognostic_factors_implicated_in_chronic_functio_pmc13568790.txt"
+  ],
+  [
+   "What limitations were noted regarding the use of ROME criteria in studies investigating prognostic factors for pediatric functional abdominal pain?",
+   "identifying_prognostic_factors_implicated_in_chronic_functio_pmc13568790.txt"
+  ],
+  [
+   "What are the main pharmacokinetic differences in drug absorption and metabolism between neonates and older children that impact analgesic dosing in pediatric pain management?",
+   "pharmacologic_management_of_pain_in_children_balancing_evide_pmc13605591.txt"
+  ],
+  [
+   "Which analgesic agents are recommended as first-line pharmacological treatments for acute nociceptive pain in children, and what is the evidence regarding their comparative efficacy?",
+   "pharmacologic_management_of_pain_in_children_balancing_evide_pmc13605591.txt"
+  ],
+  [
+   "How should pharmacological treatment goals differ between acute nociceptive pain and chronic nociplastic pain in children, particularly regarding the expectation of pain elimination versus functional recovery?",
+   "pharmacologic_management_of_pain_in_children_balancing_evide_pmc13605591.txt"
+  ],
+  [
+   "What are the most recurrent favorable clinical contexts for the use of immersive virtual reality in pediatric procedural pain and anxiety management?",
+   "immersive_virtual_reality_for_pediatric_procedural_pain_and_pmc13610395.txt"
+  ],
+  [
+   "Which specific developmental and patient-level factors have been identified as plausible moderators of response to immersive virtual reality during pediatric procedures?",
+   "immersive_virtual_reality_for_pediatric_procedural_pain_and_pmc13610395.txt"
+  ],
+  [
+   "What are the main safety and infection-control requirements recommended for implementing immersive virtual reality interventions in pediatric clinical settings?",
+   "immersive_virtual_reality_for_pediatric_procedural_pain_and_pmc13610395.txt"
+  ],
+  [
+   "How does the proposed conceptual framework suggest integrating nursing assessment and workflow into the clinical use of immersive virtual reality for pediatric procedures?",
+   "immersive_virtual_reality_for_pediatric_procedural_pain_and_pmc13610395.txt"
+  ],
+  [
+   "What evidence exists regarding the feasibility and preliminary effectiveness of biofeedback-based virtual reality interventions for pediatric procedural pain and anxiety?",
+   "immersive_virtual_reality_for_pediatric_procedural_pain_and_pmc13610395.txt"
+  ],
+  [
+   "How does the effectiveness of cold-vibration devices like Buzzy or Buzzle Bee compare to technology-based distraction methods such as virtual reality in reducing procedural pain and fear in school-aged children?",
+   "assessing_pain_in_children_a_narrative_review_of_distraction_pmc13615402.txt"
+  ],
+  [
+   "What are the main limitations identified in the current evidence base for non-pharmacological, distraction-based interventions for pediatric procedural pain?",
+   "assessing_pain_in_children_a_narrative_review_of_distraction_pmc13615402.txt"
+  ],
+  [
+   "What recommendations are made for selecting developmentally appropriate outcome measures when assessing pain and fear in children undergoing immunizations?",
+   "assessing_pain_in_children_a_narrative_review_of_distraction_pmc13615402.txt"
+  ],
+  [
+   "What were the most commonly used opioids for pain management in children with cancer, and which routes of administration were most prevalent?",
+   "opioid_use_and_family_members_experiences_of_opioids_in_paed_pmc13625944.txt"
+  ],
+  [
+   "What concerns did parents of children with cancer express regarding the use of opioids for pain management?",
+   "opioid_use_and_family_members_experiences_of_opioids_in_paed_pmc13625944.txt"
+  ],
+  [
+   "What adverse effects of opioid use were most frequently reported in paediatric cancer patients receiving opioids for pain management?",
+   "opioid_use_and_family_members_experiences_of_opioids_in_paed_pmc13625944.txt"
+  ],
+  [
+   "How many research articles were included in the integrative review of opioid use and family experiences in paediatric cancer pain management, and over what publication years did they span?",
+   "opioid_use_and_family_members_experiences_of_opioids_in_paed_pmc13625944.txt"
+  ],
+  [
+   "What recommendations are made regarding the need for further research on the experiences of siblings of children with cancer who receive opioids for pain management?",
+   "opioid_use_and_family_members_experiences_of_opioids_in_paed_pmc13625944.txt"
+  ],
+  [
+   "What was the effect of social robot interventions on postoperative anxiety in children and adolescents undergoing perioperative care, as shown by meta-analysis?",
+   "effectiveness_of_social_robots_in_relieving_children_s_and_a_pmc13629257.txt"
+  ],
+  [
+   "Which outcome measures were most commonly used to assess anxiety in children and adolescents during perioperative nursing with social robot interventions?",
+   "effectiveness_of_social_robots_in_relieving_children_s_and_a_pmc13629257.txt"
+  ],
+  [
+   "What types of social robots were used in interventions aimed at reducing perioperative anxiety, pain, fear, and stress in paediatric patients?",
+   "effectiveness_of_social_robots_in_relieving_children_s_and_a_pmc13629257.txt"
+  ],
+  [
+   "What evidence was found regarding the effectiveness of social robot interventions on perioperative pain in children and adolescents?",
+   "effectiveness_of_social_robots_in_relieving_children_s_and_a_pmc13629257.txt"
+  ],
+  [
+   "What recommendations are made for future research on the use of social robots to reduce anxiety, pain, fear, and stress in paediatric perioperative care?",
+   "effectiveness_of_social_robots_in_relieving_children_s_and_a_pmc13629257.txt"
+  ],
+  [
+   "What is the certainty of evidence that female adolescents aged 12–18 years rate procedural or postoperative pain higher than males in dental and medical settings?",
+   "factors_affecting_the_experience_of_procedural_and_postopera_pmc13632072.txt"
+  ],
+  [
+   "Which exposure factors were investigated for their influence on procedural and postoperative pain experiences in children and adolescents aged 3–18 years?",
+   "factors_affecting_the_experience_of_procedural_and_postopera_pmc13632072.txt"
+  ],
+  [
+   "What recommendation is made regarding the reporting of ethical approval and informed consent procedures in clinical research involving children?",
+   "factors_affecting_the_experience_of_procedural_and_postopera_pmc13632072.txt"
+  ],
+  [
+   "What did randomized controlled trials find regarding the comparative pain reduction efficacy of intranasal fentanyl versus intranasal ketamine, intravenous opioids, and other intranasal agents for acute pain in children in emergency departments at timepoints up to 60 minutes?",
+   "use_of_intranasal_analgesia_for_acute_pain_in_pediatric_emer_pmc13678576.txt"
+  ],
+  [
+   "What was the reported difference in the incidence of adverse events between intranasal ketamine and standard-dose intranasal fentanyl for pediatric acute pain management in emergency settings?",
+   "use_of_intranasal_analgesia_for_acute_pain_in_pediatric_emer_pmc13678576.txt"
+  ],
+  [
+   "How did parents and healthcare providers rate the acceptability of intranasal analgesic agents compared to intramuscular morphine and inhaled nitrous oxide for children with acute pain in emergency departments?",
+   "use_of_intranasal_analgesia_for_acute_pain_in_pediatric_emer_pmc13678576.txt"
+  ],
+  [
+   "What were the findings regarding the need for rescue analgesia when comparing intranasal fentanyl, intranasal ketamine, and intravenous morphine in pediatric emergency pain management?",
+   "use_of_intranasal_analgesia_for_acute_pain_in_pediatric_emer_pmc13678576.txt"
+  ],
+  [
+   "What non-pharmacological treatment modalities were most commonly studied for managing chronic musculoskeletal pain in children with pediatric rheumatic diseases, and what were their reported effects?",
+   "non_pharmacological_options_for_managing_chronic_musculoskel_pmc6208689.txt"
+  ],
+  [
+   "What was the overall quality of evidence for non-pharmacological interventions for chronic musculoskeletal pain in pediatric rheumatic disease, as assessed by the GRADE approach?",
+   "non_pharmacological_options_for_managing_chronic_musculoskel_pmc6208689.txt"
+  ],
+  [
+   "What recommendations are made regarding the differentiation between acute and chronic pain when evaluating non-pharmacological therapies for pediatric rheumatic disease?",
+   "non_pharmacological_options_for_managing_chronic_musculoskel_pmc6208689.txt"
+  ],
+  [
+   "What were the findings regarding side effects associated with psychological and exercise-based non-pharmacological interventions for chronic musculoskeletal pain in pediatric rheumatic disease?",
+   "non_pharmacological_options_for_managing_chronic_musculoskel_pmc6208689.txt"
+  ],
+  [
+   "How did swaddling alone affect pain scores, crying time, and oxygen saturation in term infants undergoing heel prick procedures?",
+   "a_review_of_non_pharmacological_treatments_for_pain_manageme_pmc6210323.txt"
+  ],
+  [
+   "What were the findings regarding the effectiveness of oral sucrose compared to non-nutritive sucking and expressed breast milk for pain relief in newborn infants?",
+   "a_review_of_non_pharmacological_treatments_for_pain_manageme_pmc6210323.txt"
+  ],
+  [
+   "What safety concerns or adverse events were reported with non-invasive electrical stimulation at acupuncture points (NESAP) in newborn infants?",
+   "a_review_of_non_pharmacological_treatments_for_pain_manageme_pmc6210323.txt"
+  ],
+  [
+   "What are the three basic psychological needs identified by Self-Determination Theory as relevant to adolescents with chronic pain, and how does their satisfaction or frustration impact adaptive functioning?",
+   "topical_review_basic_psychological_needs_in_adolescents_with_pmc6339741.txt"
+  ],
+  [
+   "What role does parental autonomy support play in the well-being and functional outcomes of adolescents with chronic pain, according to research findings?",
+   "topical_review_basic_psychological_needs_in_adolescents_with_pmc6339741.txt"
+  ],
+  [
+   "How does chronic pain in adolescents affect their feelings of competence and school performance, and what moderating effect can parental or teacher support have?",
+   "topical_review_basic_psychological_needs_in_adolescents_with_pmc6339741.txt"
+  ],
+  [
+   "What clinical recommendation is made regarding the integration of need-supportive parenting programs for families with children experiencing chronic pain?",
+   "topical_review_basic_psychological_needs_in_adolescents_with_pmc6339741.txt"
+  ],
+  [
+   "What evidence is reported regarding the opioid-sparing effects of hypnosis in pediatric patients undergoing the Nuss procedure for pectus excavatum repair?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ],
+  [
+   "Which integrative non-pharmacological therapies are most frequently utilized in U.S. pediatric pain clinics for multidisciplinary pain management, as described in the literature?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ],
+  [
+   "What are the main barriers to implementing integrative non-pharmacological therapies in pediatric multidisciplinary pain management, as identified in clinical practice?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ],
+  [
+   "What findings are reported about the effectiveness of acupuncture in reducing opioid withdrawal symptoms in pediatric patients with neonatal abstinence syndrome?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ],
+  [
+   "What recommendations are made regarding the timing of incorporating integrative non-pharmacological therapies into multidisciplinary chronic pain management for pediatric patients?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ],
+  [
+   "What are the two most commonly used animal models to study the effects of early life pain on later pain sensitivity, and what clinical procedures do they mimic?",
+   "early_neonatal_pain_a_review_of_clinical_and_experimental_im_pmc7020755.txt"
+  ],
+  [
+   "What recommendation is made regarding the use of analgesia or sedation during endotracheal intubation in neonates?",
+   "early_neonatal_pain_a_review_of_clinical_and_experimental_im_pmc7020755.txt"
+  ],
+  [
+   "What neurobiological mechanism involving microglia is suggested to link early life pain to altered pain processing and potentially chronic pain in adulthood?",
+   "early_neonatal_pain_a_review_of_clinical_and_experimental_im_pmc7020755.txt"
+  ],
+  [
+   "What are the three main intervention goals identified for virtual reality apps used to manage pain and anxiety in pediatric medical procedures?",
+   "design_strategies_for_virtual_reality_interventions_for_mana_pmc7055787.txt"
+  ],
+  [
+   "Which types of virtual reality headsets and platforms were most commonly used in studies of VR interventions for pediatric pain and anxiety between 2013 and 2018?",
+   "design_strategies_for_virtual_reality_interventions_for_mana_pmc7055787.txt"
+  ],
+  [
+   "What design considerations are recommended for creating effective virtual reality experiences to reduce pain and anxiety in children undergoing medical procedures?",
+   "design_strategies_for_virtual_reality_interventions_for_mana_pmc7055787.txt"
+  ],
+  [
+   "What opioid-sparing effects have been observed when intravenous paracetamol is used after major non-cardiac surgery in neonates?",
+   "a_critical_review_on_the_relevance_of_paracetamol_for_proced_pmc7093493.txt"
+  ],
+  [
+   "What are the current concerns regarding the long-term safety of paracetamol exposure in neonates, specifically related to neurodevelopment, atopy, and fertility?",
+   "a_critical_review_on_the_relevance_of_paracetamol_for_proced_pmc7093493.txt"
+  ],
+  [
+   "What types of new technologies have been used as non-pharmacological interventions to manage pain, anxiety, and depression in children and adolescents with cancer, and which specific devices were included in recent clinical studies?",
+   "new_technologies_to_improve_pain_anxiety_and_depression_in_c_pmc7277488.txt"
+  ],
+  [
+   "What recommendations are made for future research and nursing practice regarding the use of emerging technologies such as mobile applications, robotics, and virtual reality in pediatric oncology care?",
+   "new_technologies_to_improve_pain_anxiety_and_depression_in_c_pmc7277488.txt"
+  ],
+  [
+   "What are the main types of culturally based non-pharmacological interventions for procedural pain management in neonates that have been studied in different countries?",
+   "culturally_based_practice_in_neonatal_procedural_pain_manage_pmc7494950.txt"
+  ],
+  [
+   "Which acupuncture point was used in the invasive acupuncture study for neonatal heel prick pain, and what was the outcome?",
+   "culturally_based_practice_in_neonatal_procedural_pain_manage_pmc7494950.txt"
+  ],
+  [
+   "How does Yakson touch therapy compare to gentle human touch (GHT) in terms of calming effects and sleep duration in neonates?",
+   "culturally_based_practice_in_neonatal_procedural_pain_manage_pmc7494950.txt"
+  ],
+  [
+   "What evidence exists regarding the analgesic effects of breastmilk aroma compared to vanilla aroma during venipuncture in neonates?",
+   "culturally_based_practice_in_neonatal_procedural_pain_manage_pmc7494950.txt"
+  ],
+  [
+   "What are the limitations identified in studies of foot massage and reflexology for procedural pain relief in neonates?",
+   "culturally_based_practice_in_neonatal_procedural_pain_manage_pmc7494950.txt"
+  ],
+  [
+   "What specific first-line and second-line analgesic interventions are recommended for neonates undergoing routine procedures in non-tertiary hospitals in Kenya, and what is the recommended timing for their administration?",
+   "development_of_locally_relevant_clinical_guidelines_for_proc_pmc7507957.txt"
+  ],
+  [
+   "What was the standardised mean difference (SMD) and confidence interval for the effect of breastfeeding versus placebo or no intervention on the Premature Infant Pain Profile (PIPP) score in neonates?",
+   "development_of_locally_relevant_clinical_guidelines_for_proc_pmc7507957.txt"
+  ],
+  [
+   "What contextual factors influenced the recommendation of expressed breastmilk over oral sugar solutions as the first-line analgesic for neonates unable to breastfeed in Kenyan hospitals?",
+   "development_of_locally_relevant_clinical_guidelines_for_proc_pmc7507957.txt"
+  ],
+  [
+   "What specific elements of parent–child reminiscing are recommended to be incorporated into preparatory interventions for children's painful procedures?",
+   "parent_child_reminiscing_about_past_pain_as_a_preparatory_te_pmc7552681.txt"
+  ],
+  [
+   "What evidence is there that negatively biased pain memories in children predict higher levels of future pain and distress during subsequent medical procedures?",
+   "parent_child_reminiscing_about_past_pain_as_a_preparatory_te_pmc7552681.txt"
+  ],
+  [
+   "What are the main risks identified with using parent–child reminiscing about past pain as a preparatory technique for pediatric procedural pain?",
+   "parent_child_reminiscing_about_past_pain_as_a_preparatory_te_pmc7552681.txt"
+  ],
+  [
+   "What findings are reported regarding the differences in parent–child reminiscing styles when discussing past painful events versus sad events?",
+   "parent_child_reminiscing_about_past_pain_as_a_preparatory_te_pmc7552681.txt"
+  ],
+  [
+   "What methods have been used in memory reframing interventions to alter children's memories for needle pain, and what outcomes have been observed?",
+   "parent_child_reminiscing_about_past_pain_as_a_preparatory_te_pmc7552681.txt"
+  ],
+  [
+   "What specific outcome improvements were observed in adolescents with chronic pain who participated in the iPeer2Peer mentorship program, and were there any changes in pain scores or self-efficacy?",
+   "peer_support_in_the_treatment_of_chronic_pain_in_adolescents_pmc7552767.txt"
+  ],
+  [
+   "What are some of the limitations and potential risks associated with online peer support groups for adolescents with chronic pain, as identified in the literature?",
+   "peer_support_in_the_treatment_of_chronic_pain_in_adolescents_pmc7552767.txt"
+  ],
+  [
+   "Which online platforms and smartphone applications have been developed or tested to provide peer support for adolescents with chronic pain, and what feedback did users provide about these tools?",
+   "peer_support_in_the_treatment_of_chronic_pain_in_adolescents_pmc7552767.txt"
+  ],
+  [
+   "What was the result of the randomized controlled trial evaluating the 'Challenge your arthritis' web-based peer support program for adolescents and young adults with juvenile idiopathic arthritis in terms of self-efficacy and secondary outcomes?",
+   "peer_support_in_the_treatment_of_chronic_pain_in_adolescents_pmc7552767.txt"
+  ],
+  [
+   "What recommendations are made regarding the structure and sustainability of online peer support programs for adolescents with chronic pain, particularly in relation to mentor recruitment and program management?",
+   "peer_support_in_the_treatment_of_chronic_pain_in_adolescents_pmc7552767.txt"
+  ],
+  [
+   "What evidence exists for the use of duloxetine in treating juvenile fibromyalgia, and what were the primary and secondary outcomes in the pediatric trial?",
+   "beyond_amitriptyline_a_pediatric_and_adolescent_oriented_nar_pmc7761583.txt"
+  ],
+  [
+   "What are the main side effects and drug interactions associated with tricyclic antidepressants, particularly amitriptyline, when used in pediatric patients with chronic pain?",
+   "beyond_amitriptyline_a_pediatric_and_adolescent_oriented_nar_pmc7761583.txt"
+  ],
+  [
+   "What is the recommended starting dose and titration strategy for oxcarbazepine in the treatment of neuropathic pain, and how does its efficacy differ based on pain phenotype?",
+   "beyond_amitriptyline_a_pediatric_and_adolescent_oriented_nar_pmc7761583.txt"
+  ],
+  [
+   "What findings are reported regarding the efficacy of gabapentin and pregabalin for pediatric neuropathic pain and juvenile fibromyalgia, including any randomized controlled trials?",
+   "beyond_amitriptyline_a_pediatric_and_adolescent_oriented_nar_pmc7761583.txt"
+  ],
+  [
+   "What are the main psychiatric and analgesic indications for alpha-2 agonists such as clonidine and guanfacine in children, and what are their notable side effects?",
+   "beyond_amitriptyline_a_pediatric_and_adolescent_oriented_nar_pmc7761583.txt"
+  ],
+  [
+   "Which types of interventions for pediatric chronic pain had the largest proportion of systematic reviews, and which had the fewest?",
+   "mapping_the_evidence_and_gaps_of_interventions_for_pediatric_pmc7951164.txt"
+  ],
+  [
+   "What were the most commonly reported outcome domains in systematic reviews of pediatric chronic pain interventions, and which outcomes were least commonly reported?",
+   "mapping_the_evidence_and_gaps_of_interventions_for_pediatric_pmc7951164.txt"
+  ],
+  [
+   "What eligibility criteria were used to include systematic reviews or clinical practice guidelines in the evidence and gap map for pediatric chronic pain interventions?",
+   "mapping_the_evidence_and_gaps_of_interventions_for_pediatric_pmc7951164.txt"
+  ],
+  [
+   "Which parent-delivered interventions for neonatal pain relief are currently recommended in national or international clinical guidelines, and which interventions are most strongly supported by evidence?",
+   "state_of_the_art_in_parent_delivered_pain_relieving_interven_pmc8112545.txt"
+  ],
+  [
+   "What gaps exist in current research and clinical guidelines regarding parent-delivered pain management for infants, particularly in relation to combined interventions and low-resource settings?",
+   "state_of_the_art_in_parent_delivered_pain_relieving_interven_pmc8112545.txt"
+  ],
+  [
+   "What were the main predictors identified for effective pre-hospital pain management in children by emergency medical services?",
+   "the_predictors_barriers_and_facilitators_to_effective_manage_pmc8422593.txt"
+  ],
+  [
+   "Which barriers and facilitators to acute pain management in children were found to be related to internal and external influences on emergency medical service clinicians?",
+   "the_predictors_barriers_and_facilitators_to_effective_manage_pmc8422593.txt"
+  ],
+  [
+   "What was the overall confidence in the cumulative evidence regarding predictors, barriers, and facilitators to effective pain management in children in the pre-hospital setting?",
+   "the_predictors_barriers_and_facilitators_to_effective_manage_pmc8422593.txt"
+  ],
+  [
+   "What methods were used to synthesize quantitative and qualitative data on pre-hospital pain management in children in emergency medical services?",
+   "the_predictors_barriers_and_facilitators_to_effective_manage_pmc8422593.txt"
+  ],
+  [
+   "What was the overall effect size of distraction interventions on needle-related pain in children, and was this effect statistically significant?",
+   "effect_of_distraction_intervention_for_needle_related_pain_a_pmc8430753.txt"
+  ],
+  [
+   "Which types of distraction interventions were found to be most effective for managing needle-related pain and distress in children?",
+   "effect_of_distraction_intervention_for_needle_related_pain_a_pmc8430753.txt"
+  ],
+  [
+   "How did distraction interventions impact observer anxiety in parents and nurses during children's needle-related procedures?",
+   "effect_of_distraction_intervention_for_needle_related_pain_a_pmc8430753.txt"
+  ],
+  [
+   "What methodological characteristics were associated with higher effectiveness of distraction interventions for needle-related pain in children?",
+   "effect_of_distraction_intervention_for_needle_related_pain_a_pmc8430753.txt"
+  ],
+  [
+   "What recommendations are made for future research and clinical practice regarding the use of distraction interventions for needle-related pain and distress in pediatric patients?",
+   "effect_of_distraction_intervention_for_needle_related_pain_a_pmc8430753.txt"
+  ],
+  [
+   "What percentage of studies on coping responses in pediatric chronic pain used a theoretical framework to explain the coping responses assessed?",
+   "the_measurement_and_conceptualization_of_coping_responses_in_pmc8519346.txt"
+  ],
+  [
+   "Which five questionnaires were most frequently used to assess coping responses in youth with chronic pain, and what proportion of studies using questionnaires with known psychometric properties did they represent?",
+   "the_measurement_and_conceptualization_of_coping_responses_in_pmc8519346.txt"
+  ],
+  [
+   "What recommendations are made for improving the measurement and conceptualization of coping responses in pediatric chronic pain populations?",
+   "the_measurement_and_conceptualization_of_coping_responses_in_pmc8519346.txt"
+  ],
+  [
+   "How often did studies on coping in pediatric chronic pain populations report on proactive coping responses, and what methods were used to assess them?",
+   "the_measurement_and_conceptualization_of_coping_responses_in_pmc8519346.txt"
+  ],
+  [
+   "What were the most common discrepancies found in the measurement consistency of the Pain Coping Questionnaire (PCQ) when used in studies of pediatric chronic pain?",
+   "the_measurement_and_conceptualization_of_coping_responses_in_pmc8519346.txt"
+  ],
+  [
+   "Which pain assessment tools are recommended for clinical use in paediatric palliative care for self-report and observational assessment?",
+   "pain_assessment_tools_in_paediatric_palliative_care_a_system_pmc8796159.txt"
+  ],
+  [
+   "What are the main psychometric strengths of the Faces Pain Scale-Revised (FPS-R) when used in children with life-limiting conditions?",
+   "pain_assessment_tools_in_paediatric_palliative_care_a_system_pmc8796159.txt"
+  ],
+  [
+   "How many pain assessment tools were evaluated for psychometric properties in paediatric palliative care populations, and how many articles met the eligibility criteria for review?",
+   "pain_assessment_tools_in_paediatric_palliative_care_a_system_pmc8796159.txt"
+  ],
+  [
+   "What are the main advantages of using electronic pain diaries over traditional paper pain diaries for tracking acute and chronic pain in children and adolescents?",
+   "emerging_tools_to_capture_self_reported_acute_and_chronic_pa_pmc8884018.txt"
+  ],
+  [
+   "Which specific digital health tools have been validated for self-reported pain assessment in pediatric populations, and what age ranges have they been tested in?",
+   "emerging_tools_to_capture_self_reported_acute_and_chronic_pa_pmc8884018.txt"
+  ],
+  [
+   "What are the key limitations identified in studies comparing electronic and smart device-based pain assessment tools to traditional paper-based measures in children and adolescents?",
+   "emerging_tools_to_capture_self_reported_acute_and_chronic_pa_pmc8884018.txt"
+  ],
+  [
+   "What recommendations are made regarding data privacy and security when implementing mHealth applications for pediatric pain management?",
+   "emerging_tools_to_capture_self_reported_acute_and_chronic_pa_pmc8884018.txt"
+  ],
+  [
+   "What are the financial and accessibility considerations discussed regarding the use of smart technologies for pain monitoring in children and adolescents?",
+   "emerging_tools_to_capture_self_reported_acute_and_chronic_pa_pmc8884018.txt"
+  ],
+  [
+   "What is the reported average prevalence of temporomandibular disorder (TMD) in pediatric populations, and how does it vary by age and gender?",
+   "pediatric_chronic_orofacial_pain_a_narrative_review_of_biops_pmc8915750.txt"
+  ],
+  [
+   "Which psychological interventions are recommended for managing chronic pediatric orofacial pain, and what evidence supports their effectiveness?",
+   "pediatric_chronic_orofacial_pain_a_narrative_review_of_biops_pmc8915750.txt"
+  ],
+  [
+   "What are the most common comorbid conditions associated with pediatric temporomandibular disorder (TMD)?",
+   "pediatric_chronic_orofacial_pain_a_narrative_review_of_biops_pmc8915750.txt"
+  ],
+  [
+   "How does parental pain catastrophizing affect the functioning and pain experience of children with chronic orofacial pain?",
+   "pediatric_chronic_orofacial_pain_a_narrative_review_of_biops_pmc8915750.txt"
+  ],
+  [
+   "What pharmacological treatments are commonly used for pediatric chronic headaches, and what does the evidence say about their efficacy compared to non-pharmacological interventions?",
+   "pediatric_chronic_orofacial_pain_a_narrative_review_of_biops_pmc8915750.txt"
+  ],
+  [
+   "What are the most commonly reported complications associated with celiac plexus blockade for pediatric cancer pain management?",
+   "interventional_pain_management_for_the_pediatric_cancer_pati_pmc8947062.txt"
+  ],
+  [
+   "What evidence exists regarding the effectiveness of peripheral nerve blocks for postoperative pain control in pediatric patients undergoing orthopedic tumor surgery?",
+   "interventional_pain_management_for_the_pediatric_cancer_pati_pmc8947062.txt"
+  ],
+  [
+   "How has radiofrequency ablation been used to manage pain in pediatric patients with osteoid osteoma, and what outcomes have been reported?",
+   "interventional_pain_management_for_the_pediatric_cancer_pati_pmc8947062.txt"
+  ],
+  [
+   "What are the reported benefits and risks of using intrathecal pain pumps for pediatric cancer pain, based on case studies?",
+   "interventional_pain_management_for_the_pediatric_cancer_pati_pmc8947062.txt"
+  ],
+  [
+   "In pediatric cancer patients with vertebral compression fractures, what pain outcomes have been observed following balloon kyphoplasty?",
+   "interventional_pain_management_for_the_pediatric_cancer_pati_pmc8947062.txt"
+  ],
+  [
+   "What is the recommended approach for assessing sleep health in children and adolescents with chronic pain, and which specific validated self-report measures are suggested for use in this population?",
+   "sleep_health_assessment_and_treatment_in_children_and_adoles_pmc8954024.txt"
+  ],
+  [
+   "What evidence exists regarding the bidirectional relationship between sleep disturbances and chronic pain in youth, and which direction of influence is more strongly supported by research findings?",
+   "sleep_health_assessment_and_treatment_in_children_and_adoles_pmc8954024.txt"
+  ],
+  [
+   "What are the main components of cognitive-behavioral therapy for insomnia (CBT-I) and how has its efficacy been demonstrated in adults with chronic pain and comorbid insomnia?",
+   "sleep_health_assessment_and_treatment_in_children_and_adoles_pmc8954024.txt"
+  ],
+  [
+   "What recommendations are provided for routine clinical practice regarding the screening and management of sleep health in youth presenting with chronic pain?",
+   "sleep_health_assessment_and_treatment_in_children_and_adoles_pmc8954024.txt"
+  ],
+  [
+   "What are the identified gaps and future research directions for interventions targeting sleep health in adolescents with chronic pain, particularly regarding the sequencing of sleep and pain treatments?",
+   "sleep_health_assessment_and_treatment_in_children_and_adoles_pmc8954024.txt"
+  ],
+  [
+   "What specific protocol for pamidronate administration is recommended for infants with moderate to severe osteogenesis imperfecta in the neonatal period, including dosing and infusion schedule?",
+   "comprehensive_pain_management_strategy_for_infants_with_mode_pmc8975205.txt"
+  ],
+  [
+   "What pain assessment and management strategies are recommended for infants with moderate to severe osteogenesis imperfecta during the first week of life, particularly regarding opioid use?",
+   "comprehensive_pain_management_strategy_for_infants_with_mode_pmc8975205.txt"
+  ],
+  [
+   "What methods are suggested to minimize fracture risk during handling and daily care of neonates with moderate to severe osteogenesis imperfecta in the NICU?",
+   "comprehensive_pain_management_strategy_for_infants_with_mode_pmc8975205.txt"
+  ],
+  [
+   "What nutritional targets and fluid volumes are recommended for infants with moderate to severe osteogenesis imperfecta to support bone healing while avoiding complications such as excessive adiposity and respiratory compromise?",
+   "comprehensive_pain_management_strategy_for_infants_with_mode_pmc8975205.txt"
+  ],
+  [
+   "What is the recommended approach to fracture management in neonates with moderate to severe osteogenesis imperfecta, including the use of immobilization and the role of radiographs and surgical intervention?",
+   "comprehensive_pain_management_strategy_for_infants_with_mode_pmc8975205.txt"
+  ],
+  [
+   "What was the total number of pediatric patients who received methadone for pain management in pediatric palliative care across the studies reviewed?",
+   "old_drug_new_pain_roles_and_challenges_of_methadone_therapy_pmc9196103.txt"
+  ],
+  [
+   "What were the most commonly reported adverse events associated with methadone use in pediatric palliative care, and were any cases of cardiac arrhythmias documented?",
+   "old_drug_new_pain_roles_and_challenges_of_methadone_therapy_pmc9196103.txt"
+  ],
+  [
+   "What initial dosing range for methadone is suggested for opioid-naive children in pediatric palliative care based on the reviewed evidence?",
+   "old_drug_new_pain_roles_and_challenges_of_methadone_therapy_pmc9196103.txt"
+  ],
+  [
+   "What methods were used to assess pain efficacy in children receiving methadone for palliative care, and how many studies used standardized pain scales?",
+   "old_drug_new_pain_roles_and_challenges_of_methadone_therapy_pmc9196103.txt"
+  ],
+  [
+   "What recommendations are given regarding ECG monitoring for children receiving methadone in pediatric palliative care?",
+   "old_drug_new_pain_roles_and_challenges_of_methadone_therapy_pmc9196103.txt"
+  ],
+  [
+   "What recommendation is given regarding the use of self-report pain scales in children with mild cognitive impairment?",
+   "detection_and_assessment_of_postoperative_pain_in_children_w_pmc9311729.txt"
+  ],
+  [
+   "What statistically significant reduction in pain scores was observed in pediatric patients with sickle cell disease who received acupuncture during acute pain episodes, and what pain scales were used to measure this?",
+   "acupuncture_for_pain_management_in_pediatric_patients_with_s_pmc9324601.txt"
+  ],
+  [
+   "What adverse events, if any, were reported in pediatric patients with sickle cell disease receiving acupuncture for pain management in both inpatient and outpatient settings?",
+   "acupuncture_for_pain_management_in_pediatric_patients_with_s_pmc9324601.txt"
+  ],
+  [
+   "What were the main barriers identified to implementing acupuncture therapy for pain management in pediatric patients with sickle cell disease in clinical and hospital settings?",
+   "acupuncture_for_pain_management_in_pediatric_patients_with_s_pmc9324601.txt"
+  ],
+  [
+   "What was the acceptability rate of acupuncture as an adjunct pain treatment among pediatric patients with sickle cell disease and their parents, as measured by the Treatment Evaluation Inventory-Short Form (TEI-SF)?",
+   "acupuncture_for_pain_management_in_pediatric_patients_with_s_pmc9324601.txt"
+  ],
+  [
+   "Which methodological limitations most commonly affected studies evaluating virtual reality for pediatric pain and fear during needle procedures?",
+   "effect_of_virtual_reality_on_pediatric_pain_and_fear_during_pmc9399850.txt"
+  ],
+  [
+   "How did kangaroo care compare to oral sucrose or glucose in reducing neonatal pain during invasive procedures, as measured by the PIPP score?",
+   "kangaroo_care_for_relieving_neonatal_pain_caused_by_invasive_pmc9525192.txt"
+  ],
+  [
+   "What was the measured effect size of virtual reality interventions on pain in pediatric oncology patients, and which pain assessment scales were used?",
+   "virtual_reality_for_pain_and_anxiety_of_pediatric_oncology_p_pmc9640949.txt"
+  ],
+  [
+   "How did virtual reality interventions impact anxiety levels in children with cancer, and what was the standardized mean difference reported?",
+   "virtual_reality_for_pain_and_anxiety_of_pediatric_oncology_p_pmc9640949.txt"
+  ],
+  [
+   "What were the three main commonalities identified in the literature as components of flourishing among adolescents living with chronic pain?",
+   "flourishing_among_adolescents_living_with_chronic_pain_and_t_pmc9798043.txt"
+  ],
+  [
+   "How many studies were found to meet the inclusion criteria when reviewing the literature on flourishing in adolescents with chronic pain and their parents?",
+   "flourishing_among_adolescents_living_with_chronic_pain_and_t_pmc9798043.txt"
+  ],
+  [
+   "What association was found between benefit finding and mental health symptoms such as anxiety and depression in adolescents with chronic pain?",
+   "flourishing_among_adolescents_living_with_chronic_pain_and_t_pmc9798043.txt"
+  ],
+  [
+   "What methodological approaches were used in the studies that investigated flourishing in adolescents with chronic pain?",
+   "flourishing_among_adolescents_living_with_chronic_pain_and_t_pmc9798043.txt"
+  ],
+  [
+   "What gaps in participant diversity were identified in the existing research on flourishing among adolescents with chronic pain?",
+   "flourishing_among_adolescents_living_with_chronic_pain_and_t_pmc9798043.txt"
+  ],
+  [
+   "What was the effect of immersive virtual reality compared to standard care on pain reduction during vascular access procedures in pediatric cancer patients?",
+   "immersive_and_non_immersive_virtual_reality_for_pain_and_anx_pmc9913167.txt"
+  ],
+  [
+   "Which types of virtual reality (immersive vs. non-immersive) were found to have a statistically significant beneficial effect on pain or anxiety in pediatric oncology patients?",
+   "immersive_and_non_immersive_virtual_reality_for_pain_and_anx_pmc9913167.txt"
+  ],
+  [
+   "Which neonatal pain assessment tool was found to score the best overall on the selected criteria for measuring neonatal pain in the NICU, and what was a key limitation noted for its use in clinical practice?",
+   "neonatal_pain_assessment_do_we_have_the_right_tools_pmc9932268.txt"
+  ],
+  [
+   "What are the eight categories identified as important indicators for adequately assessing neonatal pain in the NICU setting?",
+   "neonatal_pain_assessment_do_we_have_the_right_tools_pmc9932268.txt"
+  ],
+  [
+   "What was the main finding regarding the use of physiological versus behavioral parameters in currently used neonatal pain assessment scales?",
+   "neonatal_pain_assessment_do_we_have_the_right_tools_pmc9932268.txt"
+  ],
+  [
+   "Which neonatal pain assessment scales were reported to be able to distinguish between pain and stress in neonates?",
+   "neonatal_pain_assessment_do_we_have_the_right_tools_pmc9932268.txt"
+  ],
+  [
+   "What recommendation is made regarding provider education to improve the clinical utility of neonatal pain assessment tools, especially for premature infants?",
+   "neonatal_pain_assessment_do_we_have_the_right_tools_pmc9932268.txt"
+  ],
+  [
+   "What was the pooled effect size for non-pharmacological interventions on heart rate, PIPP scale, and O2 saturation in neonates undergoing heel prick procedures?",
+   "effect_of_non_pharmacological_methods_in_the_reduction_of_ne_pmc9959594.txt"
+  ],
+  [
+   "What pain assessment scales were most commonly used to measure neonatal pain in studies of non-pharmacological interventions, and what are their scoring criteria for severe pain?",
+   "effect_of_non_pharmacological_methods_in_the_reduction_of_ne_pmc9959594.txt"
+  ],
+  [
+   "What are the main recommendations for the management of chronic pain in children regarding the use of physical, psychological, and pharmacological interventions?",
+   "who_guidelines_management_chronic_pain_children_2020.pdf"
+  ],
+  [
+   "What are the essential practices of opioid stewardship recommended for children with chronic pain who are prescribed opioids?",
+   "who_guidelines_management_chronic_pain_children_2020.pdf"
+  ],
+  [
+   "What research gaps have been identified regarding the effectiveness and safety of pharmacological interventions for chronic pain in children?",
+   "who_guidelines_management_chronic_pain_children_2020.pdf"
+  ]
+ ],
+ "near_miss": [
+  [
+   "What is the average length of hospital stay for children undergoing laparoscopic appendectomy when managed with multimodal analgesia?",
+   "postoperative_pain_management_in_children_undergoing_laparos_pmc10048283.txt"
+  ],
+  [
+   "Are there any reported long-term neurodevelopmental outcomes associated with different postoperative pain management strategies in children after laparoscopic appendectomy?",
+   "postoperative_pain_management_in_children_undergoing_laparos_pmc10048283.txt"
+  ],
+  [
+   "What is the average time delay between the onset of pediatric chronic pain symptoms and diagnosis by healthcare professionals?",
+   "healthcare_professionals_knowledge_about_pediatric_chronic_p_pmc10136554.txt"
+  ],
+  [
+   "How does the prevalence of pediatric chronic pain differ between urban and rural healthcare settings according to recent studies?",
+   "healthcare_professionals_knowledge_about_pediatric_chronic_p_pmc10136554.txt"
+  ],
+  [
+   "What specific pain assessment tools or scales were recommended for use in Japanese NICUs for evaluating neonatal pain?",
+   "consensus_core_outcome_rating_for_the_japanese_neonatal_pain_pmc10282745.txt"
+  ],
+  [
+   "What were the demographic characteristics (such as age, gender, or years of experience) of the parent participants involved in the consensus panel for neonatal pain outcomes?",
+   "consensus_core_outcome_rating_for_the_japanese_neonatal_pain_pmc10282745.txt"
+  ],
+  [
+   "What is the comparative cost-effectiveness of ibuprofen versus paracetamol for pediatric pain management in the emergency room?",
+   "pain_management_in_children_admitted_to_the_emergency_room_a_pmc10459115.txt"
+  ],
+  [
+   "What are the long-term neurodevelopmental outcomes in children who receive ketamine for acute pain in the emergency department?",
+   "pain_management_in_children_admitted_to_the_emergency_room_a_pmc10459115.txt"
+  ],
+  [
+   "What is the prevalence rate of co-occurring chronic pain and primary psychological disorders in the general adolescent population?",
+   "co_occurring_chronic_pain_and_primary_psychological_disorder_pmc10514777.txt"
+  ],
+  [
+   "What specific interventions or treatment protocols were found to be most effective for adolescents with both chronic pain and primary psychological disorders?",
+   "co_occurring_chronic_pain_and_primary_psychological_disorder_pmc10514777.txt"
+  ],
+  [
+   "What is the prevalence of comorbid CFAP and restrictive eating disorders in the general adolescent population?",
+   "advancing_the_assessment_and_treatment_of_comorbid_pediatric_pmc10527586.txt"
+  ],
+  [
+   "What are the long-term outcomes for adolescents treated with an interdisciplinary approach for both CFAP and restrictive eating disorders compared to those treated with standard care?",
+   "advancing_the_assessment_and_treatment_of_comorbid_pediatric_pmc10527586.txt"
+  ],
+  [
+   "What was the average age of pediatric patients who received transversus abdominis plane block or caudal block for lower abdominal surgery?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "How did the effectiveness of transversus abdominis plane block and caudal block differ specifically in children undergoing laparoscopic versus open abdominal procedures?",
+   "a_systematic_review_and_meta_analysis_comparing_the_effectiv_pmc10533035.txt"
+  ],
+  [
+   "What is the average duration of pain episodes experienced by children with multiple sclerosis?",
+   "interim_guidelines_for_the_assessment_and_treatment_of_pain_pmc10536169.txt"
+  ],
+  [
+   "What are the long-term outcomes of implementing the proposed pain assessment guidelines in pediatric multiple sclerosis patients?",
+   "interim_guidelines_for_the_assessment_and_treatment_of_pain_pmc10536169.txt"
+  ],
+  [
+   "What is the exact prevalence of opioid-induced hyperalgesia among infants in the NICU population?",
+   "challenges_in_management_of_refractory_pain_and_sedation_in_pmc10791862.txt"
+  ],
+  [
+   "What are the long-term neurodevelopmental outcomes for infants treated with gabapentin or ketamine for refractory pain in the NICU?",
+   "challenges_in_management_of_refractory_pain_and_sedation_in_pmc10791862.txt"
+  ],
+  [
+   "What is the average attrition rate across all face-to-face pediatric outpatient chronic pain interventions published in the last decade?",
+   "attrition_from_face_to_face_pediatric_outpatient_chronic_pai_pmc10814025.txt"
+  ],
+  [
+   "Which specific intervention format (e.g., group CBT vs. individual mindfulness) has the lowest attrition rate in pediatric chronic pain outpatient programs?",
+   "attrition_from_face_to_face_pediatric_outpatient_chronic_pai_pmc10814025.txt"
+  ],
+  [
+   "What is the recommended dosage of ginger for treating functional abdominal pain in children?",
+   "nutraceuticals_and_pain_disorders_of_the_gut_brain_interacti_pmc10856962.txt"
+  ],
+  [
+   "How does the efficacy of licorice root compare to fennel in the management of infantile colic in pediatric patients?",
+   "nutraceuticals_and_pain_disorders_of_the_gut_brain_interacti_pmc10856962.txt"
+  ],
+  [
+   "What specific musical pieces or composers were found to be most effective for pain relief in preterm infants during painful procedures?",
+   "the_effect_of_music_on_pain_management_in_preterm_infants_du_pmc10880729.txt"
+  ],
+  [
+   "What was the average duration of music intervention that produced the greatest reduction in pain scores for preterm infants?",
+   "the_effect_of_music_on_pain_management_in_preterm_infants_du_pmc10880729.txt"
+  ],
+  [
+   "What is the exact percentage reduction in pain scores when combining breastfeeding and skin-to-skin contact during neonatal procedures?",
+   "parent_led_neonatal_pain_management_a_narrative_review_and_u_pmc11058235.txt"
+  ],
+  [
+   "What was the average duration of telephone counseling sessions provided to parents after their child's tonsil surgery?",
+   "the_effect_of_telephone_counseling_and_internet_based_suppor_pmc11080426.txt"
+  ],
+  [
+   "What specific internet platforms or software were used to deliver online support to families after pediatric tonsil surgery?",
+   "the_effect_of_telephone_counseling_and_internet_based_suppor_pmc11080426.txt"
+  ],
+  [
+   "What specific types of exercises were included in the physiotherapy interventions for back care in children and adolescents?",
+   "assessment_of_the_effects_of_physiotherapy_on_back_care_and_pmc11121698.txt"
+  ],
+  [
+   "What was the long-term follow-up effect (beyond the immediate posttest) of physiotherapy interventions on back care knowledge and behavior in children and adolescents?",
+   "assessment_of_the_effects_of_physiotherapy_on_back_care_and_pmc11121698.txt"
+  ],
+  [
+   "What specific behavioural intervention (e.g., hypnosis, distraction, TSD) was found to be the most effective in reducing intra-operative pain in children during dental procedures?",
+   "interventions_to_reduce_intra_operative_and_post_operative_p_pmc11202832.txt"
+  ],
+  [
+   "What was the average age of children included across all studies assessing interventions for pain reduction in paediatric dental procedures?",
+   "interventions_to_reduce_intra_operative_and_post_operative_p_pmc11202832.txt"
+  ],
+  [
+   "What specific doses of propofol and sevoflurane were used for maintenance anaesthesia in each of the randomised controlled trials included in the analysis?",
+   "comparison_of_postoperative_pain_in_children_after_maintenan_pmc11213989.txt"
+  ],
+  [
+   "What is the average time required for children with cerebral palsy to complete the modified Brief Pain Inventory (mBPI) after suggested modifications?",
+   "examining_tools_for_assessing_the_impact_of_chronic_pain_on_pmc11286630.txt"
+  ],
+  [
+   "What were the psychometric properties (such as reliability and validity coefficients) of the FOPQ-C-SF and mBPI when used in children with cerebral palsy?",
+   "examining_tools_for_assessing_the_impact_of_chronic_pain_on_pmc11286630.txt"
+  ],
+  [
+   "What is the average cost of implementing immersive virtual reality equipment for pain and anxiety management in pediatric healthcare settings?",
+   "immersive_virtual_reality_for_pain_and_anxiety_management_as_pmc11352374.txt"
+  ],
+  [
+   "How long does the analgesic effect of immersive virtual reality last after the completion of a medical procedure in children and adolescents?",
+   "immersive_virtual_reality_for_pain_and_anxiety_management_as_pmc11352374.txt"
+  ],
+  [
+   "What specific types or brands of virtual reality devices were found to be most effective for reducing pain and anxiety in children during needle-related procedures?",
+   "effectiveness_of_virtual_reality_for_managing_pain_fear_and_pmc11417701.txt"
+  ],
+  [
+   "What were the long-term psychological outcomes for children and adolescents who used virtual reality during needle-related procedures compared to those who did not?",
+   "effectiveness_of_virtual_reality_for_managing_pain_fear_and_pmc11417701.txt"
+  ],
+  [
+   "What is the average length of hospital stay for pediatric patients admitted with vaso-occlusive episodes in sickle cell disease?",
+   "inpatient_management_of_pain_episodes_in_children_with_sickl_pmc11430294.txt"
+  ],
+  [
+   "What are the long-term neurocognitive outcomes in children with sickle cell disease who experience frequent vaso-occlusive pain episodes?",
+   "inpatient_management_of_pain_episodes_in_children_with_sickl_pmc11430294.txt"
+  ],
+  [
+   "What is the average duration of physiotherapy sessions for children with musculoskeletal pain as reported in qualitative studies on therapeutic alliance?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What specific training programs are recommended for physiotherapists to improve therapeutic alliance with paediatric patients experiencing musculoskeletal pain?",
+   "understanding_the_importance_of_therapeutic_alliance_during_pmc11461466.txt"
+  ],
+  [
+   "What is the long-term incidence of chronic pain following adeno-tonsillectomy in children managed with the described multimodal analgesia protocol?",
+   "updating_clinical_practice_improving_perioperative_pain_mana_pmc11505956.txt"
+  ],
+  [
+   "What are the comparative rates of postoperative nausea and vomiting between children receiving opioid-based versus non-opioid multimodal analgesia after adeno-tonsillectomy?",
+   "updating_clinical_practice_improving_perioperative_pain_mana_pmc11505956.txt"
+  ],
+  [
+   "What is the optimal dosing regimen for local anesthetics in wound catheter infusion for pediatric postoperative pain management?",
+   "the_efficacy_of_wound_catheter_infusion_with_local_anestheti_pmc11645968.txt"
+  ],
+  [
+   "How does the cost-effectiveness of wound catheter infusion with local anesthetics compare to other regional anesthesia techniques in children?",
+   "the_efficacy_of_wound_catheter_infusion_with_local_anestheti_pmc11645968.txt"
+  ],
+  [
+   "What was the average duration of each acupuncture session across all pediatric chronic pain studies included?",
+   "acupuncture_for_pediatric_chronic_pain_a_systematic_review_pmc11662737.txt"
+  ],
+  [
+   "What specific acupuncture points were most frequently used in the treatment of pediatric chronic pain in the analyzed clinical studies?",
+   "acupuncture_for_pediatric_chronic_pain_a_systematic_review_pmc11662737.txt"
+  ],
+  [
+   "What was the average duration of non-pharmacological intervention sessions for pediatric chronic pain across the studies reviewed?",
+   "effectiveness_of_non_pharmacological_interventions_in_the_ma_pmc11674135.txt"
+  ],
+  [
+   "What was the average pain score recorded for infants undergoing painful procedures in the NICU, and how did it vary by type of procedure?",
+   "pain_management_in_hospitalized_infants_recommendations_for_pmc11726822.txt"
+  ],
+  [
+   "What are the long-term outcomes or adverse effects associated with the use of topical bupivacaine for postoperative pain management in paediatric dental extractions under general anaesthesia?",
+   "pharmacological_postoperative_pain_management_for_paediatric_pmc11753856.txt"
+  ],
+  [
+   "What is the optimal pain assessment tool for evaluating discomfort in neonates with hypoxic-ischemic encephalopathy undergoing therapeutic hypothermia?",
+   "sedation_and_pain_management_in_neonates_undergoing_therapeu_pmc11854431.txt"
+  ],
+  [
+   "What are the long-term neurodevelopmental outcomes at school age for neonates with hypoxic-ischemic encephalopathy who received dexmedetomidine during therapeutic hypothermia?",
+   "sedation_and_pain_management_in_neonates_undergoing_therapeu_pmc11854431.txt"
+  ],
+  [
+   "What specific types of music or auditory stimuli were most effective in reducing pain scores among premature infants during blood sampling?",
+   "effect_of_auditory_interventions_on_pain_in_premature_infant_pmc11918858.txt"
+  ],
+  [
+   "What were the long-term developmental outcomes for premature infants who received auditory interventions during painful procedures?",
+   "effect_of_auditory_interventions_on_pain_in_premature_infant_pmc11918858.txt"
+  ],
+  [
+   "What is the average duration of pain relief achieved by neurosurgical interventions for chronic pain in pediatric patients?",
+   "neurosurgical_management_for_chronic_and_end_of_life_pain_in_pmc11983359.txt"
+  ],
+  [
+   "What specific criteria were used to select pediatric patients for neurosurgical pain procedures in the studies reviewed?",
+   "neurosurgical_management_for_chronic_and_end_of_life_pain_in_pmc11983359.txt"
+  ],
+  [
+   "What was the average duration of virtual reality sessions used in studies of XR for pediatric pain management?",
+   "extended_reality_xr_in_pediatric_acute_and_chronic_pain_syst_pmc12012403.txt"
+  ],
+  [
+   "Which specific virtual reality hardware and software platforms were most commonly used in pediatric pain management studies involving XR?",
+   "extended_reality_xr_in_pediatric_acute_and_chronic_pain_syst_pmc12012403.txt"
+  ],
+  [
+   "What is the exact incidence rate of NEC in preterm infants in different countries or regions?",
+   "pain_management_in_preterm_infants_with_necrotizing_enteroco_pmc12078406.txt"
+  ],
+  [
+   "What are the long-term neurodevelopmental outcomes in infants with NEC who received different types of analgesic regimens?",
+   "pain_management_in_preterm_infants_with_necrotizing_enteroco_pmc12078406.txt"
+  ],
+  [
+   "What was the average gestational age of neonates included in the randomized controlled trials comparing non-pharmacological interventions for pain management?",
+   "a_bayesian_network_meta_analysis_of_non_pharmacological_inte_pmc12137100.txt"
+  ],
+  [
+   "What specific types or brands of virtual reality hardware were most effective in reducing anxiety or pain in pediatric surgical patients?",
+   "effects_of_virtual_reality_on_pain_anxiety_and_delirium_in_p_pmc12152094.txt"
+  ],
+  [
+   "What was the average duration of virtual reality exposure required to achieve significant reductions in anxiety or pain among children undergoing surgery?",
+   "effects_of_virtual_reality_on_pain_anxiety_and_delirium_in_p_pmc12152094.txt"
+  ],
+  [
+   "What was the average duration of chronic pain symptoms prior to enrollment in the multimodal physiotherapy intervention for the pediatric participants?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What were the long-term follow-up outcomes (e.g., at 6 or 12 months) for children and adolescents who completed the risk-stratified multimodal physiotherapy program for chronic pain?",
+   "multimodal_physiotherapist_intervention_program_for_physical_pmc12156140.txt"
+  ],
+  [
+   "What is the prevalence of alexithymia among children with chronic pain in different racial or ethnic groups?",
+   "the_association_between_alexithymia_interoception_and_pain_i_pmc12551025.txt"
+  ],
+  [
+   "What were the specific effect sizes or confidence intervals for the difference in alexithymia scores between children with and without chronic pain?",
+   "the_association_between_alexithymia_interoception_and_pain_i_pmc12551025.txt"
+  ],
+  [
+   "What is the prevalence of pain specifically in children with ataxic cerebral palsy compared to other subtypes?",
+   "evidence_based_classification_assessment_and_management_of_p_pmc12563384.txt"
+  ],
+  [
+   "What are the long-term outcomes of psychological interventions for pain management in children with cerebral palsy over a period of five years?",
+   "evidence_based_classification_assessment_and_management_of_p_pmc12563384.txt"
+  ],
+  [
+   "What specific interventions have been shown to reduce chronic pain in paediatric cancer survivors during the early post-treatment phase?",
+   "understanding_pain_and_quality_of_life_in_paediatric_cancer_pmc12564031.txt"
+  ],
+  [
+   "What is the average duration of pain episodes experienced by paediatric cancer survivors in the first year after completing treatment?",
+   "understanding_pain_and_quality_of_life_in_paediatric_cancer_pmc12564031.txt"
+  ],
+  [
+   "What is the average cost per participant of implementing pain neuroscience education programs for children and adolescents with chronic pain?",
+   "pain_neuroscience_education_in_children_and_adolescents_with_pmc12564171.txt"
+  ],
+  [
+   "Which specific neuroimaging findings have been associated with the effects of pain neuroscience education in pediatric chronic pain patients?",
+   "pain_neuroscience_education_in_children_and_adolescents_with_pmc12564171.txt"
+  ],
+  [
+   "What is the long-term neurodevelopmental outcome in neonates who receive only non-pharmacological pain management compared to those who receive pharmacological interventions?",
+   "neonatal_pain_management_is_there_an_endocrinal_response_pmc12606614.txt"
+  ],
+  [
+   "What is the prevalence of neonatal pain management protocol implementation in neonatal intensive care units worldwide?",
+   "neonatal_pain_management_is_there_an_endocrinal_response_pmc12606614.txt"
+  ],
+  [
+   "What specific genres or playlists of music were found to be most effective in reducing pain and distress during childhood vaccination?",
+   "music_intervention_alleviates_pain_and_distress_in_children_pmc12695783.txt"
+  ],
+  [
+   "What was the average duration of pain reduction benefit observed after the music intervention during vaccination in children?",
+   "music_intervention_alleviates_pain_and_distress_in_children_pmc12695783.txt"
+  ],
+  [
+   "How does the effectiveness of repeated doses of sucrose or glucose compare to repeated doses of breast milk or expressed breast milk for multiple painful procedures in preterm infants?",
+   "sucrose_or_glucose_compared_to_breast_milk_for_pain_control_pmc12716988.txt"
+  ],
+  [
+   "What is the average time required for a child or young person to complete the BTPAQ-SR in a clinical setting?",
+   "establishing_consensus_on_the_breakthrough_pain_assessment_q_pmc12732157.txt"
+  ],
+  [
+   "What were the psychometric properties (such as internal consistency or test–retest reliability) of the BTPAQ-SR when administered to children and young people with breakthrough pain?",
+   "establishing_consensus_on_the_breakthrough_pain_assessment_q_pmc12732157.txt"
+  ],
+  [
+   "What was the average duration of skin-to-skin contact administered across all included studies for procedural pain relief in neonates?",
+   "impact_of_skin_to_skin_contact_on_acute_procedural_pain_in_n_pmc12744622.txt"
+  ],
+  [
+   "Were there any reported adverse events or safety concerns associated with the use of skin-to-skin contact for procedural pain management in newborns?",
+   "impact_of_skin_to_skin_contact_on_acute_procedural_pain_in_n_pmc12744622.txt"
+  ],
+  [
+   "What is the average duration of pain relief provided by non-pharmacological interventions in pediatric patients?",
+   "effectiveness_of_non_pharmacological_methods_in_reducing_pai_pmc12808490.txt"
+  ],
+  [
+   "What was the average duration of psychosensory interventions used during invasive medical procedures in pediatric emergency departments?",
+   "efficacy_of_psychosensory_interventions_for_the_management_o_pmc12819612.txt"
+  ],
+  [
+   "How did the effectiveness of psychosensory interventions differ between children with previous negative hospital experiences and those without such experiences in pediatric emergency settings?",
+   "efficacy_of_psychosensory_interventions_for_the_management_o_pmc12819612.txt"
+  ],
+  [
+   "What is the exact incidence rate of NSAID-induced acute kidney injury in children with nephrotic syndrome relapses?",
+   "efficacy_and_safety_of_paracetamol_and_nsaids_for_fever_and_pmc12839990.txt"
+  ],
+  [
+   "What are the recommended monitoring protocols or laboratory tests for children with chronic liver disease receiving paracetamol for fever or pain?",
+   "efficacy_and_safety_of_paracetamol_and_nsaids_for_fever_and_pmc12839990.txt"
+  ],
+  [
+   "What are the long-term neurodevelopmental outcomes associated with different postoperative pain management strategies in children?",
+   "acute_postoperative_pain_control_in_pediatric_patients_a_sco_pmc12887120.txt"
+  ],
+  [
+   "What was the average duration of symptom relief after discontinuation of probiotic therapy in children with functional abdominal pain disorders?",
+   "comparative_efficacy_of_probiotic_prebiotic_and_synbiotic_in_pmc13008698.txt"
+  ],
+  [
+   "What is the comparative efficacy of virtual reality versus interactive robot devices for reducing postoperative pain in children?",
+   "postoperative_pain_management_in_children_pmc13046522.txt"
+  ],
+  [
+   "What is the incidence rate of opioid-induced respiratory depression in pediatric patients receiving morphine via patient-controlled analgesia after surgery?",
+   "postoperative_pain_management_in_children_pmc13046522.txt"
+  ],
+  [
+   "What was the average duration of virtual reality sessions administered to children for acute or postoperative pain management?",
+   "the_analgesic_effect_of_extended_reality_xr_on_acute_and_pos_pmc13054109.txt"
+  ],
+  [
+   "What was the average duration (in weeks) of the exercise interventions used for children and adolescents with nonspecific chronic low back pain?",
+   "efficacy_of_exercise_based_interventions_for_pain_intensity_pmc13062903.txt"
+  ],
+  [
+   "What specific exercise modalities (e.g., Pilates, yoga, aerobic exercise) were most effective in reducing pain intensity in pediatric nonspecific chronic low back pain?",
+   "efficacy_of_exercise_based_interventions_for_pain_intensity_pmc13062903.txt"
+  ],
+  [
+   "What is the average time required for clinicians to complete the FLACC and NCCPC-PV pain assessment tools in a typical clinical setting?",
+   "pain_assessment_in_non_verbal_children_with_neurocognitive_i_pmc13076330.txt"
+  ],
+  [
+   "Are there any specific pharmacological pain management protocols recommended for non-verbal children with neurocognitive impairment based on the findings of pain assessment tools?",
+   "pain_assessment_in_non_verbal_children_with_neurocognitive_i_pmc13076330.txt"
+  ],
+  [
+   "What is the average duration of chronic pain experienced by pediatric cancer survivors after completion of treatment?",
+   "chronic_cancer_related_pain_in_children_a_narrative_review_o_pmc13204936.txt"
+  ],
+  [
+   "Which specific validated pain assessment tools are recommended for use in children with cancer experiencing chronic pain?",
+   "chronic_cancer_related_pain_in_children_a_narrative_review_o_pmc13204936.txt"
+  ],
+  [
+   "What is the exact long-term neurodevelopmental outcome for preterm infants who receive repeated doses of sucrose for pain management in the NICU?",
+   "effectiveness_of_sucrose_versus_breast_milk_as_non_pharmacol_pmc13205099.txt"
+  ],
+  [
+   "What is the comparative cost-effectiveness of sucrose versus breast milk as analgesic interventions for neonatal pain in different healthcare settings?",
+   "effectiveness_of_sucrose_versus_breast_milk_as_non_pharmacol_pmc13205099.txt"
+  ],
+  [
+   "What is the optimal dosing regimen for intrathecal morphine in pediatric spine surgery to maximize pain control while minimizing the risk of respiratory depression?",
+   "an_update_on_pain_management_in_pediatric_spine_surgery_pmc13222912.txt"
+  ],
+  [
+   "What is the exact prevalence of co-occurring intellectual disability among autistic youth with chronic pain enrolled in IIPT programs?",
+   "group_based_psychological_interventions_for_autistic_youth_w_pmc13226407.txt"
+  ],
+  [
+   "What are the long-term outcomes (over several years) for autistic youth with chronic pain who receive group-based interventions in IIPTs compared to those who receive individual therapy?",
+   "group_based_psychological_interventions_for_autistic_youth_w_pmc13226407.txt"
+  ],
+  [
+   "What is the exact incidence rate of respiratory depression in pediatric patients treated with hydromorphone for postoperative pain?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What are the long-term neurodevelopmental outcomes in children exposed to hydromorphone during infancy?",
+   "hydromorphone_in_pediatric_pain_management_pharmacology_clin_pmc13411590.txt"
+  ],
+  [
+   "What is the exact prevalence of inadequate pain management among preterm neonates in neonatal intensive care units worldwide?",
+   "neonatal_pain_assessment_and_non_pharmacological_analgesia_a_pmc13422498.txt"
+  ],
+  [
+   "What specific brands or models of virtual reality headsets were most effective for reducing pain and anxiety in pediatric oncology patients during needle-related procedures?",
+   "virtual_reality_for_reducing_pain_anxiety_and_distress_in_ch_pmc13495783.txt"
+  ],
+  [
+   "What was the average cost per patient of implementing virtual reality interventions for needle-related procedures in pediatric oncology settings?",
+   "virtual_reality_for_reducing_pain_anxiety_and_distress_in_ch_pmc13495783.txt"
+  ],
+  [
+   "What is the cost-effectiveness of sucrose compared to skin-to-skin contact for managing pain during neonatal blood sampling?",
+   "pain_management_during_neonatal_blood_sampling_an_overview_o_pmc13551344.txt"
+  ],
+  [
+   "How do pain management strategies for neonatal blood sampling differ in efficacy between male and female neonates?",
+   "pain_management_during_neonatal_blood_sampling_an_overview_o_pmc13551344.txt"
+  ],
+  [
+   "What is the average number of years of pediatric nursing experience among participants in studies on nurses' knowledge and attitudes toward pediatric pain assessment and management?",
+   "nurses_knowledge_and_attitudes_toward_pediatric_pain_assessm_pmc13558134.txt"
+  ],
+  [
+   "What specific pharmacological protocols for pediatric pain management were most commonly implemented by nurses in the studies published between 2015 and 2025?",
+   "nurses_knowledge_and_attitudes_toward_pediatric_pain_assessm_pmc13558134.txt"
+  ],
+  [
+   "What was the average age of participants enrolled in the randomized controlled trials of Lactobacillus reuteri DSM 17938 for pediatric functional abdominal pain disorders?",
+   "efficacy_and_safety_of_lactobacillus_reuteri_dsm_17938_in_pe_pmc13567511.txt"
+  ],
+  [
+   "What was the ethnic or racial distribution of children included in the trials assessing Lactobacillus reuteri DSM 17938 for functional abdominal pain disorders?",
+   "efficacy_and_safety_of_lactobacillus_reuteri_dsm_17938_in_pe_pmc13567511.txt"
+  ],
+  [
+   "What is the exact prevalence of functional abdominal pain–not otherwise specified (FAP-NOS) in children according to ROME IV criteria in North America?",
+   "identifying_prognostic_factors_implicated_in_chronic_functio_pmc13568790.txt"
+  ],
+  [
+   "What specific genetic markers have been linked to increased risk of chronic functional abdominal pain in pediatric populations?",
+   "identifying_prognostic_factors_implicated_in_chronic_functio_pmc13568790.txt"
+  ],
+  [
+   "What is the exact prevalence of opioid-induced hyperalgesia in children receiving long-term opioid therapy for chronic pain?",
+   "pharmacologic_management_of_pain_in_children_balancing_evide_pmc13605591.txt"
+  ],
+  [
+   "What are the recommended protocols for tapering off gabapentinoids in pediatric patients with neuropathic pain?",
+   "pharmacologic_management_of_pain_in_children_balancing_evide_pmc13605591.txt"
+  ],
+  [
+   "What is the exact pooled effect size of immersive virtual reality on pain reduction in pediatric venipuncture compared to active distraction methods?",
+   "immersive_virtual_reality_for_pediatric_procedural_pain_and_pmc13610395.txt"
+  ],
+  [
+   "Which specific artificial intelligence algorithms have been validated for real-time adaptation of virtual reality interventions in pediatric procedural care?",
+   "immersive_virtual_reality_for_pediatric_procedural_pain_and_pmc13610395.txt"
+  ],
+  [
+   "What is the average reduction in pain scores (in numerical terms) when using AI-based interactive games compared to standard care during pediatric immunizations?",
+   "assessing_pain_in_children_a_narrative_review_of_distraction_pmc13615402.txt"
+  ],
+  [
+   "How do distraction-based interventions for procedural pain management in children aged 6–12 years differ in effectiveness between male and female patients?",
+   "assessing_pain_in_children_a_narrative_review_of_distraction_pmc13615402.txt"
+  ],
+  [
+   "What is the exact prevalence rate of opioid-induced respiratory depression in children with cancer receiving opioid pain management?",
+   "opioid_use_and_family_members_experiences_of_opioids_in_paed_pmc13625944.txt"
+  ],
+  [
+   "How do the experiences of siblings of paediatric cancer patients differ from those of parents regarding opioid use for pain management?",
+   "opioid_use_and_family_members_experiences_of_opioids_in_paed_pmc13625944.txt"
+  ],
+  [
+   "What was the average duration of social robot interventions used to reduce perioperative anxiety in children and adolescents?",
+   "effectiveness_of_social_robots_in_relieving_children_s_and_a_pmc13629257.txt"
+  ],
+  [
+   "What specific genetic variants were found to be associated with increased procedural or postoperative pain in children and adolescents?",
+   "factors_affecting_the_experience_of_procedural_and_postopera_pmc13632072.txt"
+  ],
+  [
+   "What is the cost-effectiveness of implementing intranasal-first analgesia protocols compared to intravenous analgesia in pediatric emergency departments?",
+   "use_of_intranasal_analgesia_for_acute_pain_in_pediatric_emer_pmc13678576.txt"
+  ],
+  [
+   "What are the long-term neurocognitive outcomes in children who receive intranasal ketamine versus intranasal fentanyl for acute pain in emergency settings?",
+   "use_of_intranasal_analgesia_for_acute_pain_in_pediatric_emer_pmc13678576.txt"
+  ],
+  [
+   "What specific types of mindfulness or chiropractic interventions have been evaluated in controlled trials for chronic musculoskeletal pain in pediatric rheumatic disease?",
+   "non_pharmacological_options_for_managing_chronic_musculoskel_pmc6208689.txt"
+  ],
+  [
+   "What are the long-term (greater than 6 months) outcomes of non-pharmacological interventions for chronic musculoskeletal pain in children with pediatric rheumatic diseases?",
+   "non_pharmacological_options_for_managing_chronic_musculoskel_pmc6208689.txt"
+  ],
+  [
+   "What are the long-term outcomes into adulthood for adolescents with chronic pain who receive need-supportive interventions compared to those who do not?",
+   "topical_review_basic_psychological_needs_in_adolescents_with_pmc6339741.txt"
+  ],
+  [
+   "What is the average cost-effectiveness of multidisciplinary pain management programs for pediatric chronic pain compared to standard care?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ],
+  [
+   "What are the long-term relapse rates for pediatric patients with chronic pain who have completed intensive interdisciplinary pain treatment programs?",
+   "multidisciplinary_pain_management_for_pediatric_patients_wit_pmc6406753.txt"
+  ],
+  [
+   "What is the exact percentage of neonates in the NICU who receive adequate pharmacological analgesia during painful procedures?",
+   "early_neonatal_pain_a_review_of_clinical_and_experimental_im_pmc7020755.txt"
+  ],
+  [
+   "What are the long-term effects of early life pain exposure on the prevalence of specific chronic pain diagnoses, such as fibromyalgia, in adulthood?",
+   "early_neonatal_pain_a_review_of_clinical_and_experimental_im_pmc7020755.txt"
+  ],
+  [
+   "What is the average duration of virtual reality sessions used for pain and anxiety management in pediatric patients during medical procedures?",
+   "design_strategies_for_virtual_reality_interventions_for_mana_pmc7055787.txt"
+  ],
+  [
+   "What is the exact mechanism by which paracetamol modulates cytokine production in the developing neonatal brain?",
+   "a_critical_review_on_the_relevance_of_paracetamol_for_proced_pmc7093493.txt"
+  ],
+  [
+   "What is the incidence rate of hepatotoxicity specifically attributable to paracetamol use in preterm neonates in the NICU setting?",
+   "a_critical_review_on_the_relevance_of_paracetamol_for_proced_pmc7093493.txt"
+  ],
+  [
+   "What is the average cost per patient of implementing robotics-based interventions for pain management in pediatric oncology settings?",
+   "new_technologies_to_improve_pain_anxiety_and_depression_in_c_pmc7277488.txt"
+  ],
+  [
+   "Which specific types of cancer in children and adolescents respond best to technological interventions for reducing anxiety and depression?",
+   "new_technologies_to_improve_pain_anxiety_and_depression_in_c_pmc7277488.txt"
+  ],
+  [
+   "What is the recommended frequency and duration of Yakson touch therapy sessions for optimal pain relief in neonates?",
+   "culturally_based_practice_in_neonatal_procedural_pain_manage_pmc7494950.txt"
+  ],
+  [
+   "What is the cost-effectiveness of using oral sugar solutions compared to expressed breastmilk for neonatal procedural pain management in Kenyan hospitals?",
+   "development_of_locally_relevant_clinical_guidelines_for_proc_pmc7507957.txt"
+  ],
+  [
+   "What are the long-term neurodevelopmental outcomes for neonates who receive breastfeeding versus oral sugar solutions as analgesia during routine procedures in low-resource settings?",
+   "development_of_locally_relevant_clinical_guidelines_for_proc_pmc7507957.txt"
+  ],
+  [
+   "What is the average duration of parent–child reminiscing sessions that are most effective in reducing children's anticipatory distress before medical procedures?",
+   "parent_child_reminiscing_about_past_pain_as_a_preparatory_te_pmc7552681.txt"
+  ],
+  [
+   "What are the long-term effects (over several years) of parent–child reminiscing interventions on children's healthcare avoidance or vaccine hesitancy rates?",
+   "parent_child_reminiscing_about_past_pain_as_a_preparatory_te_pmc7552681.txt"
+  ],
+  [
+   "What is the average duration of participation in online peer support groups for adolescents with chronic pain before they discontinue use?",
+   "peer_support_in_the_treatment_of_chronic_pain_in_adolescents_pmc7552767.txt"
+  ],
+  [
+   "What are the demographic characteristics (such as socioeconomic status or ethnicity) of adolescents who are most likely to benefit from online peer support for chronic pain?",
+   "peer_support_in_the_treatment_of_chronic_pain_in_adolescents_pmc7552767.txt"
+  ],
+  [
+   "What is the long-term safety profile of mirtazapine when used for chronic pain management in children and adolescents?",
+   "beyond_amitriptyline_a_pediatric_and_adolescent_oriented_nar_pmc7761583.txt"
+  ],
+  [
+   "What are the long-term neurodevelopmental outcomes for infants who receive parent-delivered pain management interventions in the neonatal period?",
+   "state_of_the_art_in_parent_delivered_pain_relieving_interven_pmc8112545.txt"
+  ],
+  [
+   "What specific non-pharmacological interventions were most effective for managing acute pain in children in the pre-hospital setting?",
+   "the_predictors_barriers_and_facilitators_to_effective_manage_pmc8422593.txt"
+  ],
+  [
+   "What was the average time to analgesic administration for children experiencing acute pain in pre-hospital emergency care?",
+   "the_predictors_barriers_and_facilitators_to_effective_manage_pmc8422593.txt"
+  ],
+  [
+   "What was the average duration of distraction interventions applied during needle-related procedures in pediatric patients?",
+   "effect_of_distraction_intervention_for_needle_related_pain_a_pmc8430753.txt"
+  ],
+  [
+   "What is the average effect size of coping interventions on pain outcomes in pediatric chronic pain populations?",
+   "the_measurement_and_conceptualization_of_coping_responses_in_pmc8519346.txt"
+  ],
+  [
+   "Which specific coping responses were found to be most effective in reducing pain-related disability among youth with chronic pain?",
+   "the_measurement_and_conceptualization_of_coping_responses_in_pmc8519346.txt"
+  ],
+  [
+   "What is the prevalence of breakthrough pain specifically in paediatric palliative care patients with neurological conditions?",
+   "pain_assessment_tools_in_paediatric_palliative_care_a_system_pmc8796159.txt"
+  ],
+  [
+   "What are the specific training requirements or duration for clinicians to use the FLACC scale in paediatric palliative care settings?",
+   "pain_assessment_tools_in_paediatric_palliative_care_a_system_pmc8796159.txt"
+  ],
+  [
+   "What is the optimal dosing schedule for oral sucrose administration in preterm infants to minimize long-term neurodevelopmental risks?",
+   "assessment_and_management_of_pain_in_preterm_infants_a_pract_pmc8869922.txt"
+  ],
+  [
+   "Are there specific genetic or epigenetic markers identified that predict increased pain sensitivity in preterm infants exposed to repeated procedural pain?",
+   "assessment_and_management_of_pain_in_preterm_infants_a_pract_pmc8869922.txt"
+  ],
+  [
+   "What is the average cost of implementing electronic pain assessment tools compared to traditional paper-based methods in pediatric clinical settings?",
+   "emerging_tools_to_capture_self_reported_acute_and_chronic_pa_pmc8884018.txt"
+  ],
+  [
+   "How do electronic pain assessment tools impact long-term clinical outcomes or quality of life in children and adolescents with chronic pain?",
+   "emerging_tools_to_capture_self_reported_acute_and_chronic_pa_pmc8884018.txt"
+  ],
+  [
+   "What is the long-term prognosis for children diagnosed with chronic orofacial pain into adulthood?",
+   "pediatric_chronic_orofacial_pain_a_narrative_review_of_biops_pmc8915750.txt"
+  ],
+  [
+   "What is the average duration of pain relief provided by celiac plexus blockade in pediatric cancer patients?",
+   "interventional_pain_management_for_the_pediatric_cancer_pati_pmc8947062.txt"
+  ],
+  [
+   "How do the long-term neurodevelopmental outcomes compare between pediatric cancer patients who receive interventional pain management and those who do not?",
+   "interventional_pain_management_for_the_pediatric_cancer_pati_pmc8947062.txt"
+  ],
+  [
+   "What are the long-term comparative outcomes of digital versus face-to-face cognitive-behavioral therapy for insomnia in pediatric chronic pain populations?",
+   "sleep_health_assessment_and_treatment_in_children_and_adoles_pmc8954024.txt"
+  ],
+  [
+   "What is the long-term neurodevelopmental outcome for infants with moderate to severe osteogenesis imperfecta who receive the described pain management strategy in the neonatal period?",
+   "comprehensive_pain_management_strategy_for_infants_with_mode_pmc8975205.txt"
+  ],
+  [
+   "What are the specific genetic mutations identified in the patient cohort with moderate to severe osteogenesis imperfecta managed at Nemours Children's Hospital?",
+   "comprehensive_pain_management_strategy_for_infants_with_mode_pmc8975205.txt"
+  ],
+  [
+   "What is the long-term neurocognitive impact of methadone use in pediatric palliative care patients?",
+   "old_drug_new_pain_roles_and_challenges_of_methadone_therapy_pmc9196103.txt"
+  ],
+  [
+   "What are the pharmacokinetic differences of methadone between pediatric cancer and non-cancer palliative care populations?",
+   "old_drug_new_pain_roles_and_challenges_of_methadone_therapy_pmc9196103.txt"
+  ],
+  [
+   "What is the average duration of postoperative pain episodes in children with cognitive impairment following surgical procedures?",
+   "detection_and_assessment_of_postoperative_pain_in_children_w_pmc9311729.txt"
+  ],
+  [
+   "What specific acupuncture points or protocols were found to be most effective for pain relief in pediatric sickle cell disease patients during acute vaso-occlusive episodes?",
+   "acupuncture_for_pain_management_in_pediatric_patients_with_s_pmc9324601.txt"
+  ],
+  [
+   "What specific virtual reality content or games were most effective in reducing pain and fear during pediatric needle procedures?",
+   "effect_of_virtual_reality_on_pediatric_pain_and_fear_during_pmc9399850.txt"
+  ],
+  [
+   "What were the long-term effects of using virtual reality as a distraction during needle procedures on children's future responses to medical interventions?",
+   "effect_of_virtual_reality_on_pediatric_pain_and_fear_during_pmc9399850.txt"
+  ],
+  [
+   "What was the average duration of kangaroo care provided during invasive procedures in the studies analyzed?",
+   "kangaroo_care_for_relieving_neonatal_pain_caused_by_invasive_pmc9525192.txt"
+  ],
+  [
+   "Were there any differences in the effectiveness of kangaroo care for pain relief between preterm and full-term infants during invasive procedures?",
+   "kangaroo_care_for_relieving_neonatal_pain_caused_by_invasive_pmc9525192.txt"
+  ],
+  [
+   "What specific types or brands of virtual reality hardware were most effective in reducing pain and anxiety in pediatric oncology patients?",
+   "virtual_reality_for_pain_and_anxiety_of_pediatric_oncology_p_pmc9640949.txt"
+  ],
+  [
+   "What were the long-term effects of virtual reality interventions on psychological outcomes in children with cancer after hospital discharge?",
+   "virtual_reality_for_pain_and_anxiety_of_pediatric_oncology_p_pmc9640949.txt"
+  ],
+  [
+   "What specific interventions have been proven effective in increasing flourishing among adolescents with chronic pain?",
+   "flourishing_among_adolescents_living_with_chronic_pain_and_t_pmc9798043.txt"
+  ],
+  [
+   "What is the prevalence rate of flourishing among adolescents with chronic pain across different countries?",
+   "flourishing_among_adolescents_living_with_chronic_pain_and_t_pmc9798043.txt"
+  ],
+  [
+   "What was the average duration of virtual reality sessions used for pain and anxiety management in pediatric cancer patients?",
+   "immersive_and_non_immersive_virtual_reality_for_pain_and_anx_pmc9913167.txt"
+  ],
+  [
+   "Which specific virtual reality environments or games were most effective in reducing anxiety during chemotherapy in children with cancer?",
+   "immersive_and_non_immersive_virtual_reality_for_pain_and_anx_pmc9913167.txt"
+  ],
+  [
+   "What is the prevalence of chronic pain among neonates in the NICU as measured by the reviewed pain assessment tools?",
+   "neonatal_pain_assessment_do_we_have_the_right_tools_pmc9932268.txt"
+  ],
+  [
+   "Which specific training modules or educational programs are most effective for improving inter-rater reliability when using neonatal pain assessment scales?",
+   "neonatal_pain_assessment_do_we_have_the_right_tools_pmc9932268.txt"
+  ],
+  [
+   "What were the long-term neurodevelopmental outcomes for neonates who received non-pharmacological pain interventions compared to those who did not?",
+   "effect_of_non_pharmacological_methods_in_the_reduction_of_ne_pmc9959594.txt"
+  ],
+  [
+   "What is the recommended dosage and duration of morphine for children with chronic pain associated with life-limiting conditions?",
+   "who_guidelines_management_chronic_pain_children_2020.pdf"
+  ]
+ ]
+}
