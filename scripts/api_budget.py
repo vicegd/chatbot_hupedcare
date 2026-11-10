@@ -21,6 +21,8 @@ PRICES = {  # USD per million tokens (input, cached input, output)
     "mistralai/mistral-large-2512": (0.50, 0.50, 1.50),
     "mistralai/mistral-large-4-0": (0.70, 0.70, 2.10),
     "mistralai/mistral-small-2603": (0.15, 0.15, 0.60),
+    "deepseek/deepseek-v4-flash": (0.09, 0.09, 0.18),  # DeepInfra, pinned in eval_second_judge
+    "anthropic/claude-sonnet-5.5": (2.00, 2.00, 10.00),  # for the translation check
 }
 
 

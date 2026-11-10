@@ -131,13 +131,19 @@ Exploratory, added after the results were seen: chunk F1 is broken down by the r
 
 ## Second automated judge (added 2026-11-10)
 
-Added after the results of the first judge were seen and before any verdict of the second. It is a sensitivity analysis and does not replace the first judge. The judge is mistralai/mistral-large-2512 through OpenRouter, an open-weight model from a provider that wrote no answer in the study, with temperature 0 requested. scripts/eval_second_judge.py runs it with the prompts of the first judge on:
+Added after the results of the first judge were seen and before any verdict of the second. It is a sensitivity analysis and does not replace the first judge. The judge is deepseek/deepseek-v4-flash through OpenRouter, an open-weight model from a provider that wrote no answer in the study, with temperature 0 requested, reasoning disabled, and DeepInfra as the only provider. It replaced mistralai/mistral-large-2512, whose run was stopped after 1,731 of 8,365 verdicts because of rate limits. Only counts of those verdicts were seen, never their agreement with the first judge, and they are not used. scripts/eval_second_judge.py runs it with the prompts of the first judge on:
 
 - the claims already extracted by the first judge for the five analysed methods and top_chunk, in the three models, so that differences come from the verdict and not from the extraction, which remains an OpenAI step;
 - the same control pairs;
 - the near-miss answers of chunk and clean_prompt in the three models, for abstention.
 
 Reported: Cohen's kappa with the first judge, with a 95% interval resampling gold documents, raw agreement, share of fully supported answers per method and model, control acceptance, and abstention counts. If the judges differ, both are reported and neither is preferred. Each verdict is an independent call, so a run interrupted by infrastructure resumes from its saved verdicts, unlike the answer runs, and any such resumption is reported.
+
+## Automatic check of the translations (added 2026-11-10)
+
+Added after the language results were seen and before any verdict of this check, because the translations were not reviewed by native speakers. It is a sensitivity analysis and does not replace such a review. scripts/eval_translation_check.py asks anthropic/claude-haiku-5.5 through OpenRouter, a model that did not translate the questions, with reasoning disabled, to compare each English question with each of its four translations (1,672 verdicts). The model has no temperature setting on OpenRouter. It replaced anthropic/claude-sonnet-5.5 before any verdict was obtained, because OpenRouter does not allow reasoning to be disabled for that model.
+
+For each translation it returns same_meaning (yes, minor or no) and natural (yes, odd or no). A translation is flagged if same_meaning is no. Reported, for each language: the counts of each verdict; and, for chunk in each of the three answer models, the difference in F1 from English on all questions and without the flagged translations, and the share of questions with the gold document first among flagged and other translations. The conclusions on languages are qualified if the difference from English changes materially without the flagged translations. Each verdict is an independent call, so a run interrupted by infrastructure resumes from its saved verdicts.
 
 ## Run rules
 

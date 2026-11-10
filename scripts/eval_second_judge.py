@@ -40,22 +40,24 @@ import test_h3_ragas as base  # noqa: E402
 
 SUPPORT_FILES = os.path.join(ROOT, "experiments", "synthetic_corpus", "claim_support", "support_*.json")
 RUNS = os.path.join(ROOT, "experiments", "synthetic_corpus", "attribution_methods")
+BANK = os.path.join(ROOT, "experiments", "open_corpus", "questions.json")
 OUTPUT = os.path.join(ROOT, "experiments", "synthetic_corpus", "claim_support")
 OPENROUTER_URL = "https://openrouter.ai/api/v1"
-MODEL = "mistralai/mistral-large-2512"
+MODEL = "deepseek/deepseek-v4-flash"
 ABSTENTION_METHODS = ("chunk", "clean_prompt")
 CONTROL_CLAIMS = 3
 CHARS_PER_TOKEN = 4
 PROMPT_TOKENS = 60
 OUTPUT_TOKENS = {"verify": 3, "abstain": 12}
-WORKERS = 2
+WORKERS = 8
 ATTEMPTS = 6
 RATE_LIMIT_ATTEMPTS = 400  # refused calls are not charged, so these can wait for hours
 MAX_WAIT = 120
 SEED = 20261109
 SAMPLES = 10_000
 MAX_TOKENS = 64
-REASONING_MODELS = ("mistralai/mistral-large-4-0",)  # OpenRouter lists a reasoning switch only for these
+REASONING_MODELS = ("mistralai/mistral-large-4-0", "deepseek/deepseek-v4-flash")  # OpenRouter lists a reasoning switch only for these
+PROVIDERS = {"deepseek/deepseek-v4-flash": {"order": ["deepinfra"], "allow_fallbacks": False}}  # one provider, for reproducibility
 
 
 def control_pairs(items):
@@ -135,7 +137,12 @@ def judge(client, model, task, limit):
         if api_budget.spent() >= limit:
             raise api_budget.BudgetExceeded(f"Spending limit of {limit} USD reached")
         try:
-            options = {"extra_body": {"reasoning": {"enabled": False}}} if model in REASONING_MODELS else {}
+            body = {}
+            if model in REASONING_MODELS:
+                body["reasoning"] = {"enabled": False}
+            if model in PROVIDERS:
+                body["provider"] = PROVIDERS[model]
+            options = {"extra_body": body} if body else {}
             response = client.chat.completions.create(
                 model=model, temperature=0, max_tokens=MAX_TOKENS,
                 messages=[{"role": "user", "content": prompt_for(task)}], **options,
@@ -232,6 +239,8 @@ def analyse(study, verdicts):
         summary[item["method"]].append((share, bool(checks) and share >= base.MIN_SUPPORT))
     accepted = [verdicts["verify", claim, context] for claim, context in study["control"]]
 
+    with open(BANK, encoding="utf-8") as handle:
+        topics = {q["question"]: q["topic_source"] for q in json.load(handle)["near_miss"]}
     by_question = {}
     abstention_pairs = []
     counts = collections.Counter()
@@ -242,7 +251,7 @@ def analyse(study, verdicts):
             continue
         counts[record["method"], "abstained"] += second
         counts[record["method"], "n"] += 1
-        abstention_pairs.append((bool(record.get("abstains")), second, record["gold"]))
+        abstention_pairs.append((bool(record.get("abstains")), second, topics[record["question"]]))
         by_question[record["method"], record["question"]] = second
 
     return {
