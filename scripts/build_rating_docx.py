@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Write the Word form for the human rating from experiments/open_corpus/rating/items.json.
+Write the Word form for the human rating from experiments/open_corpus_private/rating/items.json.
 
 Each item has three clickable boxes, tagged item<N>_si, item<N>_parcial and item<N>_no, so the
 answers can be read back from the returned files. Raters never see the method or the model.

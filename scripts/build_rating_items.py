@@ -7,7 +7,7 @@ Writes two files: items.json, with only what raters see, and key.json, with the 
 method, model and sampling fractions of each item, which raters must not see.
 
 Usage:
-    python scripts/build_rating_items.py --out experiments/open_corpus/rating
+    python scripts/build_rating_items.py --out experiments/open_corpus_private/rating
 """
 
 import argparse

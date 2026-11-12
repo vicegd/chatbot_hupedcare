@@ -50,6 +50,5 @@ Thumbs.db
 # Project-local notes
 TODO.txt
 
-# Rating forms and keys, published only after the raters finish
-experiments/open_corpus/rating/
-experiments/open_corpus/translation_review/
+# Everything about the open corpus that is not published: experiments/open_corpus holds only public files
+experiments/open_corpus_private/
