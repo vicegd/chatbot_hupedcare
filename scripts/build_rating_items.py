@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Sample the 60 items of the human rating, as fixed by the second amendment in
-experiments/open_corpus/PREREGISTRATION.md. Makes no API call.
+experiments/open_corpus_private/PREREGISTRATION.md. Makes no API call.
 
 Writes two files: items.json, with only what raters see, and key.json, with the stratum,
 method, model and sampling fractions of each item, which raters must not see.

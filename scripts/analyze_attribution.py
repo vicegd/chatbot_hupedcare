@@ -3,7 +3,7 @@
 Preregistered analysis of the open-corpus attribution runs. Makes no API call.
 
 Reads the English and language runs, the claim-support result and the question bank, and
-writes the comparisons of experiments/open_corpus/PREREGISTRATION.md. Paired differences use
+writes the comparisons of experiments/open_corpus_private/PREREGISTRATION.md. Paired differences use
 a sign-flip permutation test and a bootstrap that resamples gold documents, since questions
 from one document are not independent.
 
@@ -26,7 +26,7 @@ sys.path.insert(0, SCRIPT_DIR)
 import attribution_metrics as metrics  # noqa: E402
 import test_h3_ragas as base  # noqa: E402
 
-BANK = os.path.join(ROOT, "experiments", "open_corpus", "questions.json")
+BANK = os.path.join(ROOT, "experiments", "open_corpus_private", "questions.json")
 OUTPUT = os.path.join(ROOT, "experiments", "synthetic_corpus", "attribution_methods")
 SEED = 20261109
 SAMPLES = 10_000

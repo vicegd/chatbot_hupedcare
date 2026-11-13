@@ -63,7 +63,7 @@ import test_h3_ragas as base  # noqa: E402
 OUTPUT = os.path.join(ROOT, "experiments", "synthetic_corpus", "attribution_methods")
 OPEN_CORPUS = os.path.join(ROOT, "experiments", "open_corpus")
 CORPUS = os.path.join(OPEN_CORPUS, "corpus.txt")
-QUESTION_BANK = os.path.join(OPEN_CORPUS, "questions.json")
+QUESTION_BANK = os.path.join(ROOT, "experiments", "open_corpus_private", "questions.json")
 EMBEDDING_MODEL = "text-embedding-3-small"
 OPENROUTER_URL = "https://openrouter.ai/api/v1"
 REPLICATION_MAX_TOKENS = 4096

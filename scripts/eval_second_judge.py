@@ -40,7 +40,7 @@ import test_h3_ragas as base  # noqa: E402
 
 SUPPORT_FILES = os.path.join(ROOT, "experiments", "synthetic_corpus", "claim_support", "support_*.json")
 RUNS = os.path.join(ROOT, "experiments", "synthetic_corpus", "attribution_methods")
-BANK = os.path.join(ROOT, "experiments", "open_corpus", "questions.json")
+BANK = os.path.join(ROOT, "experiments", "open_corpus_private", "questions.json")
 OUTPUT = os.path.join(ROOT, "experiments", "synthetic_corpus", "claim_support")
 OPENROUTER_URL = "https://openrouter.ai/api/v1"
 MODEL = "deepseek/deepseek-v4-flash"

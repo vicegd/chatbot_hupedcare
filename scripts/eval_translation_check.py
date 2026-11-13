@@ -35,7 +35,7 @@ import analyze_attribution as analysis  # noqa: E402
 import api_budget  # noqa: E402
 import eval_holdout_provenance as holdout  # noqa: E402
 
-BANK = os.path.join(ROOT, "experiments", "open_corpus", "questions.json")
+BANK = os.path.join(ROOT, "experiments", "open_corpus_private", "questions.json")
 RUNS = os.path.join(ROOT, "experiments", "synthetic_corpus", "attribution_methods")
 OUTPUT = os.path.join(ROOT, "experiments", "synthetic_corpus", "translation_check")
 OPENROUTER_URL = "https://openrouter.ai/api/v1"

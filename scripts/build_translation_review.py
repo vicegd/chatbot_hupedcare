@@ -28,7 +28,7 @@ sys.path.insert(0, SCRIPT_DIR)
 
 import build_rating_docx as form  # noqa: E402
 
-BANK = os.path.join(ROOT, "experiments", "open_corpus", "questions.json")
+BANK = os.path.join(ROOT, "experiments", "open_corpus_private", "questions.json")
 SEED = 20261109
 PER_GROUP = 20
 LANGUAGES = {"es": "Spanish", "pt": "Portuguese", "tr": "Turkish", "pl": "Polish"}
