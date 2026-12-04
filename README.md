@@ -4,7 +4,7 @@ HUPEDCARE Assistant is a cost-aware, provenance-aware Retrieval-Augmented Genera
 
 The project is designed for educational and decision-support workflows. It is not a diagnostic system, a certified medical device, or a substitute for professional clinical assessment.
 
-Project websites:
+Project main websites:
 
 - https://hupedcare.com
 - https://project.hupedcare.com
