@@ -38,6 +38,7 @@ Multimodal support applies to ingestion: images and audio are converted to text 
 - [scripts/test_h1_idempotency.py](scripts/test_h1_idempotency.py): controlled ingestion idempotency test.
 - [scripts/test_h2_cost_simulation.py](scripts/test_h2_cost_simulation.py): deterministic hash-gated cost simulation.
 - [scripts/test_h3_ragas.py](scripts/test_h3_ragas.py): LLM-as-judge faithfulness and citation experiment.
+- [experiments/open_corpus/](experiments/open_corpus/): public materials of the source-attribution study (corpus, attribution table, question bank and analysis plan).
 
 Runtime data, logs, `.env` files, frontend runtime configuration, and LaTeX build output are ignored by Git. The checked-in `data/` tree may therefore differ between deployments.
 
@@ -63,6 +64,17 @@ flowchart TD
 ```
 
 The collector also uses a process lock and a configurable minimum interval to prevent overlapping or excessively frequent scheduled runs. File extraction is guarded by modification time; orphaned cache entries are removed when their source files disappear.
+
+## Source-Attribution Study
+
+[experiments/open_corpus/](experiments/open_corpus/) holds the public materials of the study on whether the assistant's citations name the right source document:
+
+- `corpus.txt`: 112 English documents on pediatric pain (111 CC BY articles from PubMed Central and the 2020 WHO guideline on chronic pain in children), SHA-256 `fd56b8230d2213cd99b18204e5c3f485dbed00b3cdeb74fa560a6be85ee7c5de`.
+- `ATTRIBUTION.csv` and `selection.csv`: source, licence and adaptation of each document, and the screening decision for every candidate.
+- `questions.json`: 418 answerable and 185 near-miss questions, with Spanish, Portuguese, Turkish and Polish translations.
+- `PREREGISTRATION.md`: the analysis plan and its amendments.
+
+The evaluation scripts and the model outputs are not in this repository; they are available from the authors on request. The corpus is test material, not clinical guidance.
 
 ## Requirements
 
@@ -164,7 +176,7 @@ python src/client.py
 
 ## Validation Scripts
 
-The focused scripts reproduce the architectural checks described in the project paper:
+These scripts check the ingestion pipeline:
 
 ```bash
 python scripts/test_h1_idempotency.py
