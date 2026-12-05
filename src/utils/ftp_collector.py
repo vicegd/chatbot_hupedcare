@@ -3,16 +3,17 @@
 RAG FTP SYNCHRONIZER
 =============================================================================
 
-This module acts as the "Bridge" between your company's live file server 
-(FTP) and the local AI Knowledge Base. 
+This module mirrors the remote file server (FTP) into a local folder that
+feeds the knowledge base.
 
 Instead of requiring humans to manually upload new PDFs or Word documents 
 to the chatbot, this script automatically mirrors a remote FTP server.
 
 How the pipeline works (Step-by-Step):
 -----------------------------------------------------------------------------
-1. CONNECTION: It securely connects to the remote FTP server using credentials 
-   stored in the .env file.
+1. CONNECTION: It connects to the remote FTP server with the credentials
+   stored in the .env file. Note that plain FTP is not encrypted: use it only
+   on a trusted network, or switch to FTPS (ftplib.FTP_TLS) if the server supports it.
 2. FILTERING: It only looks for specific file types (PDF, DOCX, JPG, MP3, etc.) 
    that the `helper.py` knows how to extract text from. It ignores junk files.
 3. SMART SYNC (Bandwidth Saver): It doesn't download everything every time. 
@@ -52,12 +53,16 @@ def sync_ftp_files(metadata, temp_folder):
     # We use a Set to keep track of every file we see on the server today.
     # Later, we compare this against our memory and local drive to see if anything was deleted.
     remote_files_found = set()
+
+    # Set to True if any remote folder cannot be listed. In that case the list of
+    # remote files is incomplete, so nothing is purged in this run.
+    listing_failed = False
     
     # Only mirror the file types that have downstream extractors in the helper.py.
     # Why: This prevents downloading heavy .exe, .zip, or unreadable proprietary files.
     VALID_EXTENSIONS = (
         ".html", ".htm", ".php", ".txt", ".pdf", ".docx", 
-        ".doc",".jpg", ".jpeg", ".png", ".mp3", ".wav", ".m4a", ".flac"
+        ".doc", ".jpg", ".jpeg", ".png", ".webp", ".mp3", ".wav", ".m4a", ".flac"
     )
 
     try:
@@ -78,6 +83,7 @@ def sync_ftp_files(metadata, temp_folder):
             Internal helper function to navigate FTP folders folder-by-folder.
             It mirrors the exact remote folder structure on your local drive.
             """
+            nonlocal listing_failed
             # Create the local directory if it doesn't exist yet
             if not os.path.exists(local_path):
                 os.makedirs(local_path)
@@ -131,6 +137,7 @@ def sync_ftp_files(metadata, temp_folder):
                                 logger.debug(f"Skipping unchanged remote file: {remote_full_path}")
 
             except Exception as e:
+                listing_failed = True
                 logger.exception(f"Error while walking {remote_path}: {e}")
 
         # 2. Trigger the Recursive Walk starting from the root folder
@@ -139,38 +146,41 @@ def sync_ftp_files(metadata, temp_folder):
         # ---------------------------------------------------------
         # 3. GHOST PURGE (Delete local files that were removed remotely)
         # ---------------------------------------------------------
-        logger.debug("Starting Ghost Purge comparing local physical files with remote state...")
+        if listing_failed:
+            logger.warning("Some remote folders could not be listed; skipping the purge in this run.")
+        else:
+            logger.debug("Starting Ghost Purge comparing local physical files with remote state...")
         
-        # A. Delete orphaned physical files from the local hard drive
-        for root, _, files in os.walk(temp_folder):
-            for file_name in files:
-                local_full_path = os.path.join(root, file_name)
+            # A. Delete orphaned physical files from the local hard drive
+            for root, _, files in os.walk(temp_folder):
+                for file_name in files:
+                    local_full_path = os.path.join(root, file_name)
                 
-                # Reconstruct the expected remote path for this local file
-                rel_path = os.path.relpath(local_full_path, temp_folder).replace("\\", "/")
+                    # Reconstruct the expected remote path for this local file
+                    rel_path = os.path.relpath(local_full_path, temp_folder).replace("\\", "/")
                 
-                # Ensure the path matches the structure of remote_root
-                expected_remote_path = f"{remote_root.rstrip('/')}/{rel_path}"
+                    # Ensure the path matches the structure of remote_root
+                    expected_remote_path = f"{remote_root.rstrip('/')}/{rel_path}"
 
-                # If the local physical file is NOT in the list of files currently on the FTP...
-                if expected_remote_path not in remote_files_found:
-                    logger.info(f"Orphan physical file detected: {local_full_path} -> Deleting...")
-                    try:
-                        os.remove(local_full_path)
-                    except Exception as e:
-                        logger.error(f"Error deleting physical file {local_full_path}: {e}")
+                    # If the local physical file is NOT in the list of files currently on the FTP...
+                    if expected_remote_path not in remote_files_found:
+                        logger.info(f"Orphan physical file detected: {local_full_path} -> Deleting...")
+                        try:
+                            os.remove(local_full_path)
+                        except Exception as e:
+                            logger.error(f"Error deleting physical file {local_full_path}: {e}")
 
-        # B. Clean the memory (metadata) of old references
-        stored_paths = list(metadata.keys())
-        for path_in_meta in stored_paths:
-            # Ignore internal system variables to prevent wiping the orchestrator's memory
-            if path_in_meta in ["last_collector_run_ts", "master_context_hash"]:
-                continue
+            # B. Clean the memory (metadata) of old references
+            stored_paths = list(metadata.keys())
+            for path_in_meta in stored_paths:
+                # Ignore internal system variables to prevent wiping the orchestrator's memory
+                if path_in_meta in ["last_collector_run_ts", "master_context_hash"]:
+                    continue
                 
-            # Only delete if it is a file path that no longer exists on the FTP server
-            if path_in_meta not in remote_files_found:
-                logger.debug(f"Removing deleted file from memory: {path_in_meta}")
-                del metadata[path_in_meta]
+                # Only delete if it is a file path that no longer exists on the FTP server
+                if path_in_meta not in remote_files_found:
+                    logger.debug(f"Removing deleted file from memory: {path_in_meta}")
+                    del metadata[path_in_meta]
 
         # Close the connection politely
         ftp.quit()
