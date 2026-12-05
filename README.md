@@ -40,7 +40,7 @@ Multimodal support applies to ingestion: images and audio are converted to text 
 - [scripts/test_h3_ragas.py](scripts/test_h3_ragas.py): LLM-as-judge faithfulness and citation experiment.
 - [experiments/open_corpus/](experiments/open_corpus/): public materials of the source-attribution study (corpus, attribution table, question bank and analysis plan).
 
-Runtime data, logs, `.env` files, frontend runtime configuration, and LaTeX build output are ignored by Git. The checked-in `data/` tree may therefore differ between deployments.
+Runtime data (`data/`), logs, `.env` files, the frontend runtime configuration and the `docs/` folder (LaTeX sources and diagrams) are ignored by Git, so each deployment builds its own `data/` tree.
 
 ## Architecture
 
@@ -218,7 +218,7 @@ It compares provenance-enabled and provenance-stripped collections using LLM-as-
 - Setup: [scripts/setup.sh](scripts/setup.sh) and [scripts/setup.bat](scripts/setup.bat).
 - Process supervision: [scripts/supervisor.sh](scripts/supervisor.sh) and [scripts/supervisor.bat](scripts/supervisor.bat).
 - Dependency refresh: [scripts/update_reqs.sh](scripts/update_reqs.sh) and [scripts/update_reqs.bat](scripts/update_reqs.bat).
-- Mermaid export: [scripts/export_mermaid.sh](scripts/export_mermaid.sh) and [scripts/export_mermaid.bat](scripts/export_mermaid.bat).
+- Mermaid export: [scripts/export_mermaid.sh](scripts/export_mermaid.sh) and [scripts/export_mermaid.bat](scripts/export_mermaid.bat) (they expect the diagrams in the local, untracked `docs/images/` folder).
 
 ## License
 

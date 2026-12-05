@@ -3,18 +3,17 @@
 RAG SYSTEM LOGGER
 =============================================================================
 
-This module acts as the "Black Box" flight recorder for the entire RAG system. 
-Every time a file is downloaded, a database is updated, or the AI answers a 
-question, this module safely records the event.
+This module configures the logging of the whole RAG system: file downloads,
+database updates, answers, errors, etc.
 
-Why this is a robust, production-grade logger:
+Main features:
 -----------------------------------------------------------------------------
 1. AUTONOMOUS ROOT DETECTION: No matter where you launch your scripts from 
    (a cronjob, a sub-folder, or the root), it actively hunts for the project 
-   root so the 'LOGS' folder is always created in the exact right place.
+   root so the log folder is always created in the right place.
 2. DUAL-STREAM OUTPUT: It maintains two different levels of verbosity. It prints 
-   clean, simple 'INFO' to the terminal so you can watch it run, but it secretly 
-   writes highly detailed 'DEBUG' data to a hidden file for troubleshooting.
+   'INFO' messages to the terminal and writes detailed 'DEBUG' messages to the
+   log file for troubleshooting.
 3. SELF-CLEANING (ROTATION): Servers often crash when log files consume all 
    hard drive space. This uses a `RotatingFileHandler` that automatically 
    archives and deletes old logs once they reach a certain size (e.g., 5MB), 
@@ -81,7 +80,7 @@ def setup_logger(logger_name: str, log_filename: str) -> logging.Logger:
     # ---------------------------------------------------------
     # 3. EXTRACT SETTINGS (With Bulletproof Defaults)
     # ---------------------------------------------------------
-    log_folder = log_cfg.get("log_folder", "LOGS")
+    log_folder = log_cfg.get("log_folder", "logs")
     console_level_name = log_cfg.get("log_console_level", "INFO")
     file_level_name = log_cfg.get("log_file_level", "DEBUG")
     console_format = log_cfg.get("log_console_format", "%(asctime)s - %(levelname)s - %(message)s")

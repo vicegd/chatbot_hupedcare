@@ -3,27 +3,25 @@
 RAG VECTOR PROCESSOR
 =============================================================================
 
-This module acts as the "Mathematical Librarian" of the RAG system. 
+This module builds the vector index of the RAG system.
 
-Language Models (LLMs) cannot read a 10,000-page document every time you ask 
-them a question; it would be too slow and expensive. Instead, we use a Vector 
-Database. This script takes the massive `master_context.txt` file, chops it 
- up into small, digestible paragraphs (Chunks), and converts them into numbers 
-(Embeddings) so the Chatbot can perform instant semantic searches later.
+A language model cannot read the whole corpus for every question; it would be
+too slow and expensive. Instead, this script splits `master_context.txt` into
+small chunks and converts them into vectors (embeddings), so that the server
+can retrieve the most similar chunks for each question.
 
 How the pipeline works (Step-by-Step):
 -----------------------------------------------------------------------------
 1. LOAD ENGINE: Connects to the Embedding Model (e.g., OpenAI or Open Source).
-2. READ CONTEXT: Loads the giant text file created by the `data_collector`.
-3. SEMANTIC CHUNKING: It splits the giant file into smaller pieces (e.g., 1000 
-   characters each). It uses smart separators to ensure it doesn't accidentally 
-   cut a sentence in half or mix two different documents together.
+2. READ CONTEXT: Loads the corpus file written by `collector.py`.
+3. CHUNKING: It splits the corpus into pieces of a configured size (1,100
+   characters by default). Its separators try to avoid cutting a sentence in
+   half or mixing two documents, and every chunk is labelled with its source.
 4. MEMORY WIPE: It connects to the local ChromaDB database and deletes the old 
-   knowledge base. This prevents duplicates and ensures the AI only remembers 
-   the absolute latest version of the files.
-5. VECTORIZATION: It sends the chunks to the Embedding model, turns them into 
-   mathematical coordinates (vectors), and saves them into the database in batches
-   to avoid exceeding API token limits.
+   knowledge base. This prevents duplicates and ensures that only the latest
+   version of the files is indexed.
+5. VECTORIZATION: It sends the chunks to the embedding model and saves the
+   resulting vectors in batches, to stay within the API limits.
 =============================================================================
 """
 
@@ -166,8 +164,7 @@ def update_vector_db():
                 documents=batch_chunks,
                 ids=batch_ids
             )
-            # CAMBIADO a .info y mejorado el texto para ver el progreso real
-            logger.info(f"   -> Insertados {min(i + BATCH_SIZE, total_chunks)} de {total_chunks} fragmentos en la BD...")
+            logger.info(f"   -> Indexed {min(i + BATCH_SIZE, total_chunks)} of {total_chunks} chunks...")
             
             # Small pause to respect API rate limits (RPM - Requests Per Minute)
             time.sleep(0.5)
