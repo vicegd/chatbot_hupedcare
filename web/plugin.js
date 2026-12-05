@@ -37,25 +37,25 @@ const translations = {
         header: "Assistente Virtual",
         typing: "A escrever...",
         placeholder: "Escreva a sua mensagem...",
-        welcome: "Ola! Sou o seu assistente virtual. Como posso ajudar hoje?",
+        welcome: "Olá! Sou o seu assistente virtual. Como posso ajudar hoje?",
         error: "Desculpe, ocorreu um erro: ",
-        connectionError: "Erro de ligacao. Verifique a sua ligacao a internet ou confirme que o servidor esta ligado."
+        connectionError: "Erro de ligação. Verifique a sua ligação à internet ou confirme que o servidor está ligado."
     },
     tr: {
         header: "Sanal Asistan",
-        typing: "Yaziyor...",
-        placeholder: "Mesajinizi yazin...",
-        welcome: "Merhaba! Ben sanal asistaninizim. Bugun size nasil yardim edebilirim?",
-        error: "Uzgunum, bir hata olustu: ",
-        connectionError: "Baglanti hatasi. Lutfen internet baglantinizi kontrol edin veya sunucunun acik oldugundan emin olun."
+        typing: "Yazıyor...",
+        placeholder: "Mesajınızı yazın...",
+        welcome: "Merhaba! Ben sanal asistanınızım. Bugün size nasıl yardım edebilirim?",
+        error: "Üzgünüm, bir hata oluştu: ",
+        connectionError: "Bağlantı hatası. Lütfen internet bağlantınızı kontrol edin veya sunucunun açık olduğundan emin olun."
     },
     pl: {
         header: "Wirtualny Asystent",
         typing: "Pisze...",
-        placeholder: "Wpisz wiadomosc...",
-        welcome: "Czesc! Jestem Twoim wirtualnym asystentem. Jak moge Ci dzisiaj pomoc?",
-        error: "Przepraszam, wystapil blad: ",
-        connectionError: "Blad polaczenia. Sprawdz polaczenie z internetem lub upewnij sie, ze serwer jest uruchomiony."
+        placeholder: "Wpisz wiadomość...",
+        welcome: "Cześć! Jestem Twoim wirtualnym asystentem. Jak mogę Ci dzisiaj pomóc?",
+        error: "Przepraszam, wystąpił błąd: ",
+        connectionError: "Błąd połączenia. Sprawdź połączenie z internetem lub upewnij się, że serwer jest uruchomiony."
     },
 };
 

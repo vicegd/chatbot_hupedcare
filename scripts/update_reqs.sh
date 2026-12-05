@@ -20,7 +20,7 @@ echo "[1/2] Activating virtual environment..."
 . .venv/bin/activate
 
 echo "[2/2] Scanning installed libraries and updating requirements.txt..."
-# Use the exact same pip command you had in Windows
+# Same command as in update_reqs.bat: top-level packages only
 pip list --format=freeze --not-required > requirements.txt
 
 echo ""
