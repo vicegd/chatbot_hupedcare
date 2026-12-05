@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import Any, Dict, List, Protocol
 
 
@@ -16,7 +16,7 @@ class PipelineEvent:
     payload: Dict[str, Any] = field(default_factory=dict)
     
     # Automatically set the timestamp to the current UTC time when the event is created
-    timestamp: datetime = field(default_factory=datetime.utcnow)
+    timestamp: datetime = field(default_factory=lambda: datetime.now(timezone.utc))
 
 
 class EventObserver(Protocol):

@@ -3,9 +3,10 @@
 RAG API SERVER
 =============================================================================
 
-This module is the heart of the user-facing application. It runs a blazing-fast 
-FastAPI web server that listens for questions from your website, searches the 
-Vector Database for facts, and asks the AI to generate a fully sourced answer.
+This module is the user-facing part of the application. It runs a FastAPI web
+server that receives questions from the website, retrieves the most similar
+chunks from the vector database, and asks the language model to answer from
+them, citing the source.
 
 How the pipeline works (Step-by-Step):
 -----------------------------------------------------------------------------
@@ -20,9 +21,10 @@ How the pipeline works (Step-by-Step):
 4. DYNAMIC RETRIEVAL: When a user asks a question, it fetches the ChromaDB 
    collection dynamically. (This prevents the server from crashing if the 
    `collector.py` happens to be rebuilding the database at that exact second).
-5. RAG GENERATION: It pulls the top matching paragraphs, injects them into 
-   the AI's System Prompt, and streams back a highly accurate, hallucination-free 
-   response to the frontend client.
+5. RAG GENERATION: It injects the top matching chunks into the system prompt
+   and returns the model's answer to the client. The prompt asks the model to
+   answer only from the retrieved context and to cite its source; this reduces
+   hallucinations but does not rule them out.
 =============================================================================
 """
 
@@ -151,7 +153,7 @@ collection = chroma_client.get_or_create_collection(
 app = FastAPI()
 
 # Lightweight in-memory metrics for operational visibility.
-# Thread Lock is used to prevent data corruption if 50 users ask a question at the same exact millisecond.
+# The lock keeps the counters consistent when several requests arrive at the same time.
 METRICS_LOCK = Lock()
 METRICS = {
     "total_requests": 0,
@@ -347,8 +349,13 @@ async def answer_user(item: Query):
         }
         
     except Exception as e:
-        logger.exception(f"Error processing question '{item.question}': {e}")
-        return {"error": str(e)}
+        # Log the length only (not the text) to keep user questions out of the logs,
+        # and do not expose internal error details to the client.
+        logger.exception(f"Error processing question with length {len(item.question)}: {e}")
+        return JSONResponse(
+            status_code=500,
+            content={"status": "error", "error": "Internal error. Please try again later."},
+        )
 
 
 # =============================================================================

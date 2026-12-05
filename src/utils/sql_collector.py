@@ -3,8 +3,8 @@
 RAG SQL DATA COLLECTOR
 =============================================================================
 
-This module acts as the bridge between the structured relational database 
-(like a WordPress MySQL backend) and the unstructured RAG AI. 
+This module brings the content of the relational database (a WordPress
+MySQL backend) into the text corpus of the RAG system.
 
 While files (PDFs, Word) are great, a lot of a company's dynamic knowledge 
 lives in databases (Blog posts, User Comments, Categories, Author Bios). 
@@ -24,8 +24,8 @@ How the pipeline works (Step-by-Step):
    and WordPress block comments (). It uses BeautifulSoup 
    to strip all web-code away, leaving only pure human-readable text.
 5. PRIORITY TAGGING: It wraps the data in `[DB | ...]` tags. Because of 
-   the rules in the `config.yaml`, the AI knows to treat this data as the 
-   absolute "Highest Priority Truth".
+   the rules in the `config.yaml`, the model is asked to give this data the
+   highest priority.
 =============================================================================
 """
 
@@ -108,7 +108,8 @@ def collect_sql_data(config):
         
         if not queries:
             logger.debug("No SQL queries configured")
-            return "No queries configured in config.yaml"
+            connection.close()
+            return ""
         
         # 3. Execute Queries and Process Results
         for query in queries:
@@ -173,8 +174,7 @@ def collect_sql_data(config):
                 # SANITIZATION: Clean up the data for the AI
                 # -----------------------------------------------------------
                 
-                # 1. Remove hidden HTML/WordPress block comments (e.g., )
-                # (Note: Fixed the regex pattern to actually target HTML comments)
+                # 1. Remove hidden HTML/WordPress block comments (e.g., <!-- wp:paragraph -->)
                 clean_content = re.sub(r'<!--.*?-->', '', content, flags=re.DOTALL)
                 
                 # 2. Parse and strip all HTML tags (turns <strong>Hello</strong> into Hello)
@@ -209,5 +209,6 @@ def collect_sql_data(config):
         
     except Exception as e:
         logger.exception(f"MySQL error: {e}")
-        # If the DB is down, we don't crash the whole pipeline, we just log it and move on
-        return f"MySQL Error: {e}"
+        # If the DB is down, we don't crash the whole pipeline, we just log it and move on.
+        # Nothing is returned for the corpus, so the error text is never indexed.
+        return ""

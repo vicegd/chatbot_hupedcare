@@ -3,8 +3,8 @@
 RAG UTILITY & EXTRACTION HELPER
 =============================================================================
 
-This module acts as the "Swiss Army Knife" for the entire RAG project. It 
-centralizes two critical responsibilities:
+This module gathers the shared utilities of the RAG project. It has two
+responsibilities:
 
 1. GLOBAL STATE MANAGEMENT:
    It dynamically locates the root of the project, loads the `config.yaml`, 
@@ -12,21 +12,20 @@ centralizes two critical responsibilities:
    (like server.py or collector.py) don't have to guess where files are saved.
 
 2. MULTI-MODAL DATA EXTRACTION:
-   It contains specialized functions to crack open almost any file format and 
-   extract pure, clean text from it. This is the core of the RAG system: turning 
-   messy human files into clean strings that the AI can read.
+   It contains one function per file format to extract plain text, which is
+   what the rest of the pipeline indexes.
 
 Supported Formats & Strategies:
 -----------------------------------------------------------------------------
 - .PDF / .DOCX : Uses native Python libraries to extract text and tables.
-- .DOC (Legacy) : Uses a clever binary-scraping fallback to rescue text from 
-                  old 1990s/2000s Microsoft Word files without needing Word installed.
+- .DOC (Legacy) : Scrapes readable strings from the binary file, so old Word
+                  files can be read without Word installed (best effort).
 - .HTML / .PHP  : Uses BeautifulSoup to strip away website code (navbars, scripts) 
                   and keep only the article content.
 - Images (.JPG) : Converts the image to Base64 and asks an AI Vision model to 
                   describe it in text format.
-- Audio (.MP3)  : Sends the audio to a Speech-to-Text model (like Whisper) to 
-                  get a perfect transcription.
+- Audio (.MP3)  : Sends the audio to a speech-to-text model (like Whisper) to
+                  get a transcription.
 =============================================================================
 """
 
@@ -178,19 +177,25 @@ def extract_description_from_image_with_ai(image_path):
         with open(image_path, "rb") as img:
             # The Vision API requires the image to be converted into a Base64 string
             b64_img = base64.b64encode(img.read()).decode('utf-8')
+
+        # Send the right MIME type for each format (JPEG, PNG or WebP)
+        extension = os.path.splitext(image_path)[1].lower()
+        mime_type = {".png": "image/png", ".webp": "image/webp"}.get(extension, "image/jpeg")
             
         response = client.chat.completions.create(
             model=config['ai']['vision_model'],
             messages=[{"role": "user", "content": [
                 {"type": "text", "text": "Describe this image in detail for a RAG system. Transcribe any text."},
-                {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64_img}"}}
+                {"type": "image_url", "image_url": {"url": f"data:{mime_type};base64,{b64_img}"}}
             ]}],
             max_tokens=300
         )
         return response.choices[0].message.content
     except Exception as e:
         logger.exception(f"Image description error for {image_path}: {e}")
-        return f"Vision Error: {e}"
+        # Re-raise so the collector does not cache (and index) an error message;
+        # the file is retried on the next run.
+        raise
 
 def extract_description_from_audio_with_ai(audio_path):
     """
@@ -208,7 +213,8 @@ def extract_description_from_audio_with_ai(audio_path):
         return f"AUDIO TRANSCRIPTION: {transcription}"
     except Exception as e:
         logger.exception(f"Audio transcription error for {audio_path}: {e}")
-        return "Error transcribing audio content."
+        # Re-raise so the collector does not cache (and index) an error message
+        raise
 
 def extract_from_docx(file_path):
     """
@@ -233,7 +239,7 @@ def extract_from_docx(file_path):
         return extract_clean_text("\n".join(full_text))
     except Exception as e:
         logger.exception(f"DOCX extraction error for {file_path}: {e}")
-        return ""
+        raise  # Do not cache an empty result; retry on the next run
 
 def extract_from_doc(file_path):
     """
@@ -262,9 +268,10 @@ def extract_from_doc(file_path):
         
         # 3. Clean up the mess. The binary scraping catches Word's internal metadata.
         # We use Regex to hunt down and delete these useless system tags.
+        # Whole words only, so that words such as "titles" or "authorship" are kept
         noise_patterns = [
-            r'Microsoft\sWord', r'Normal\.dotm', r'Title', r'Subject', 
-            r'Author', r'Keywords', r'Comments'
+            r'Microsoft\sWord', r'Normal\.dotm', r'\bTitle\b', r'\bSubject\b',
+            r'\bAuthor\b', r'\bKeywords\b', r'\bComments\b'
         ]
         for pattern in noise_patterns:
             combined_text = re.sub(pattern, '', combined_text, flags=re.I)
@@ -273,4 +280,4 @@ def extract_from_doc(file_path):
 
     except Exception as e:
         logger.exception(f"Legacy DOC extraction error for {file_path}: {e}")
-        return ""
+        raise  # Do not cache an empty result; retry on the next run
